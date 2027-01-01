@@ -4,13 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**UpdatedPriorities** | Pointer to [**[]InlineResponse200390UpdatedPriorities**](InlineResponse200390UpdatedPriorities.md) | List of updated priorities | [optional] 
+**Items** | [**[]InlineResponse200390Items**](InlineResponse200390Items.md) | Dashboard settings configured between MCG clusters and networks | 
+**Meta** | [**InlineResponse200386Meta**](InlineResponse200386Meta.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200390
 
-`func NewInlineResponse200390() *InlineResponse200390`
+`func NewInlineResponse200390(items []InlineResponse200390Items, meta InlineResponse200386Meta, ) *InlineResponse200390`
 
 NewInlineResponse200390 instantiates a new InlineResponse200390 object
 This constructor will assign default values to properties that have it defined,
@@ -25,30 +26,45 @@ NewInlineResponse200390WithDefaults instantiates a new InlineResponse200390 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetUpdatedPriorities
+### GetItems
 
-`func (o *InlineResponse200390) GetUpdatedPriorities() []InlineResponse200390UpdatedPriorities`
+`func (o *InlineResponse200390) GetItems() []InlineResponse200390Items`
 
-GetUpdatedPriorities returns the UpdatedPriorities field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetUpdatedPrioritiesOk
+### GetItemsOk
 
-`func (o *InlineResponse200390) GetUpdatedPrioritiesOk() (*[]InlineResponse200390UpdatedPriorities, bool)`
+`func (o *InlineResponse200390) GetItemsOk() (*[]InlineResponse200390Items, bool)`
 
-GetUpdatedPrioritiesOk returns a tuple with the UpdatedPriorities field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUpdatedPriorities
+### SetItems
 
-`func (o *InlineResponse200390) SetUpdatedPriorities(v []InlineResponse200390UpdatedPriorities)`
+`func (o *InlineResponse200390) SetItems(v []InlineResponse200390Items)`
 
-SetUpdatedPriorities sets UpdatedPriorities field to given value.
+SetItems sets Items field to given value.
 
-### HasUpdatedPriorities
 
-`func (o *InlineResponse200390) HasUpdatedPriorities() bool`
+### GetMeta
 
-HasUpdatedPriorities returns a boolean if a field has been set.
+`func (o *InlineResponse200390) GetMeta() InlineResponse200386Meta`
+
+GetMeta returns the Meta field if non-nil, zero value otherwise.
+
+### GetMetaOk
+
+`func (o *InlineResponse200390) GetMetaOk() (*InlineResponse200386Meta, bool)`
+
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMeta
+
+`func (o *InlineResponse200390) SetMeta(v InlineResponse200386Meta)`
+
+SetMeta sets Meta field to given value.
+
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

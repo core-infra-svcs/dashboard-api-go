@@ -4,8 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AccountId** | Pointer to **string** | Account ID of plans to be fetched | [optional] 
-**Name** | Pointer to **string** | Rate plan name | [optional] 
+**Network** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork.md) |  | [optional] 
+**Band** | Pointer to **string** | Wireless band. | [optional] 
+**FailureContribution** | Pointer to [**InlineResponse200355FailureContribution**](InlineResponse200355FailureContribution.md) |  | [optional] 
+**Successes** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses.md) |  | [optional] 
+**Failures** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures.md) |  | [optional] 
+**ClientFailureContribution** | Pointer to [**InlineResponse200355ClientFailureContribution**](InlineResponse200355ClientFailureContribution.md) |  | [optional] 
+**Clients** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients.md) |  | [optional] 
+**ByContributor** | Pointer to [**[]InlineResponse200355ByContributor**](InlineResponse200355ByContributor.md) | Categories of failure that degraded the given experience objective. | [optional] 
 
 ## Methods
 
@@ -26,55 +32,205 @@ NewInlineResponse200355ItemsWithDefaults instantiates a new InlineResponse200355
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAccountId
+### GetNetwork
 
-`func (o *InlineResponse200355Items) GetAccountId() string`
+`func (o *InlineResponse200355Items) GetNetwork() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork`
 
-GetAccountId returns the AccountId field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetAccountIdOk
+### GetNetworkOk
 
-`func (o *InlineResponse200355Items) GetAccountIdOk() (*string, bool)`
+`func (o *InlineResponse200355Items) GetNetworkOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork, bool)`
 
-GetAccountIdOk returns a tuple with the AccountId field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAccountId
+### SetNetwork
 
-`func (o *InlineResponse200355Items) SetAccountId(v string)`
+`func (o *InlineResponse200355Items) SetNetwork(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork)`
 
-SetAccountId sets AccountId field to given value.
+SetNetwork sets Network field to given value.
 
-### HasAccountId
+### HasNetwork
 
-`func (o *InlineResponse200355Items) HasAccountId() bool`
+`func (o *InlineResponse200355Items) HasNetwork() bool`
 
-HasAccountId returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetName
+### GetBand
 
-`func (o *InlineResponse200355Items) GetName() string`
+`func (o *InlineResponse200355Items) GetBand() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetBand returns the Band field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetBandOk
 
-`func (o *InlineResponse200355Items) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200355Items) GetBandOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetBandOk returns a tuple with the Band field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetBand
 
-`func (o *InlineResponse200355Items) SetName(v string)`
+`func (o *InlineResponse200355Items) SetBand(v string)`
 
-SetName sets Name field to given value.
+SetBand sets Band field to given value.
 
-### HasName
+### HasBand
 
-`func (o *InlineResponse200355Items) HasName() bool`
+`func (o *InlineResponse200355Items) HasBand() bool`
 
-HasName returns a boolean if a field has been set.
+HasBand returns a boolean if a field has been set.
+
+### GetFailureContribution
+
+`func (o *InlineResponse200355Items) GetFailureContribution() InlineResponse200355FailureContribution`
+
+GetFailureContribution returns the FailureContribution field if non-nil, zero value otherwise.
+
+### GetFailureContributionOk
+
+`func (o *InlineResponse200355Items) GetFailureContributionOk() (*InlineResponse200355FailureContribution, bool)`
+
+GetFailureContributionOk returns a tuple with the FailureContribution field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailureContribution
+
+`func (o *InlineResponse200355Items) SetFailureContribution(v InlineResponse200355FailureContribution)`
+
+SetFailureContribution sets FailureContribution field to given value.
+
+### HasFailureContribution
+
+`func (o *InlineResponse200355Items) HasFailureContribution() bool`
+
+HasFailureContribution returns a boolean if a field has been set.
+
+### GetSuccesses
+
+`func (o *InlineResponse200355Items) GetSuccesses() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses`
+
+GetSuccesses returns the Successes field if non-nil, zero value otherwise.
+
+### GetSuccessesOk
+
+`func (o *InlineResponse200355Items) GetSuccessesOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses, bool)`
+
+GetSuccessesOk returns a tuple with the Successes field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSuccesses
+
+`func (o *InlineResponse200355Items) SetSuccesses(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses)`
+
+SetSuccesses sets Successes field to given value.
+
+### HasSuccesses
+
+`func (o *InlineResponse200355Items) HasSuccesses() bool`
+
+HasSuccesses returns a boolean if a field has been set.
+
+### GetFailures
+
+`func (o *InlineResponse200355Items) GetFailures() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures`
+
+GetFailures returns the Failures field if non-nil, zero value otherwise.
+
+### GetFailuresOk
+
+`func (o *InlineResponse200355Items) GetFailuresOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures, bool)`
+
+GetFailuresOk returns a tuple with the Failures field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailures
+
+`func (o *InlineResponse200355Items) SetFailures(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures)`
+
+SetFailures sets Failures field to given value.
+
+### HasFailures
+
+`func (o *InlineResponse200355Items) HasFailures() bool`
+
+HasFailures returns a boolean if a field has been set.
+
+### GetClientFailureContribution
+
+`func (o *InlineResponse200355Items) GetClientFailureContribution() InlineResponse200355ClientFailureContribution`
+
+GetClientFailureContribution returns the ClientFailureContribution field if non-nil, zero value otherwise.
+
+### GetClientFailureContributionOk
+
+`func (o *InlineResponse200355Items) GetClientFailureContributionOk() (*InlineResponse200355ClientFailureContribution, bool)`
+
+GetClientFailureContributionOk returns a tuple with the ClientFailureContribution field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClientFailureContribution
+
+`func (o *InlineResponse200355Items) SetClientFailureContribution(v InlineResponse200355ClientFailureContribution)`
+
+SetClientFailureContribution sets ClientFailureContribution field to given value.
+
+### HasClientFailureContribution
+
+`func (o *InlineResponse200355Items) HasClientFailureContribution() bool`
+
+HasClientFailureContribution returns a boolean if a field has been set.
+
+### GetClients
+
+`func (o *InlineResponse200355Items) GetClients() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients`
+
+GetClients returns the Clients field if non-nil, zero value otherwise.
+
+### GetClientsOk
+
+`func (o *InlineResponse200355Items) GetClientsOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients, bool)`
+
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClients
+
+`func (o *InlineResponse200355Items) SetClients(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients)`
+
+SetClients sets Clients field to given value.
+
+### HasClients
+
+`func (o *InlineResponse200355Items) HasClients() bool`
+
+HasClients returns a boolean if a field has been set.
+
+### GetByContributor
+
+`func (o *InlineResponse200355Items) GetByContributor() []InlineResponse200355ByContributor`
+
+GetByContributor returns the ByContributor field if non-nil, zero value otherwise.
+
+### GetByContributorOk
+
+`func (o *InlineResponse200355Items) GetByContributorOk() (*[]InlineResponse200355ByContributor, bool)`
+
+GetByContributorOk returns a tuple with the ByContributor field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetByContributor
+
+`func (o *InlineResponse200355Items) SetByContributor(v []InlineResponse200355ByContributor)`
+
+SetByContributor sets ByContributor field to given value.
+
+### HasByContributor
+
+`func (o *InlineResponse200355Items) HasByContributor() bool`
+
+HasByContributor returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

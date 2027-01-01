@@ -4,12 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ThroughputTestId** | Pointer to **string** | ID of throughput test job | [optional] 
-**Url** | Pointer to **string** | GET this url to check the status of your throughput test request | [optional] 
-**Status** | Pointer to **string** | Status of the throughput test request | [optional] 
-**Result** | Pointer to [**InlineResponse20114Result**](InlineResponse20114Result.md) |  | [optional] 
-**Request** | Pointer to [**InlineResponse20114Request**](InlineResponse20114Request.md) |  | [optional] 
-**Error** | Pointer to **string** | Description of the error. | [optional] 
+**SummaryId** | Pointer to **string** | Id of the route table summary request. Used to check the status of the request. | [optional] 
+**Url** | Pointer to **string** | GET this url to check the status of your routing table summary request. | [optional] 
+**Status** | Pointer to **string** | Status of the routing table summary request. | [optional] 
 **Callback** | Pointer to [**InlineResponse2011Callback**](InlineResponse2011Callback.md) |  | [optional] 
 
 ## Methods
@@ -31,30 +28,30 @@ NewInlineResponse20114WithDefaults instantiates a new InlineResponse20114 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetThroughputTestId
+### GetSummaryId
 
-`func (o *InlineResponse20114) GetThroughputTestId() string`
+`func (o *InlineResponse20114) GetSummaryId() string`
 
-GetThroughputTestId returns the ThroughputTestId field if non-nil, zero value otherwise.
+GetSummaryId returns the SummaryId field if non-nil, zero value otherwise.
 
-### GetThroughputTestIdOk
+### GetSummaryIdOk
 
-`func (o *InlineResponse20114) GetThroughputTestIdOk() (*string, bool)`
+`func (o *InlineResponse20114) GetSummaryIdOk() (*string, bool)`
 
-GetThroughputTestIdOk returns a tuple with the ThroughputTestId field if it's non-nil, zero value otherwise
+GetSummaryIdOk returns a tuple with the SummaryId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetThroughputTestId
+### SetSummaryId
 
-`func (o *InlineResponse20114) SetThroughputTestId(v string)`
+`func (o *InlineResponse20114) SetSummaryId(v string)`
 
-SetThroughputTestId sets ThroughputTestId field to given value.
+SetSummaryId sets SummaryId field to given value.
 
-### HasThroughputTestId
+### HasSummaryId
 
-`func (o *InlineResponse20114) HasThroughputTestId() bool`
+`func (o *InlineResponse20114) HasSummaryId() bool`
 
-HasThroughputTestId returns a boolean if a field has been set.
+HasSummaryId returns a boolean if a field has been set.
 
 ### GetUrl
 
@@ -105,81 +102,6 @@ SetStatus sets Status field to given value.
 `func (o *InlineResponse20114) HasStatus() bool`
 
 HasStatus returns a boolean if a field has been set.
-
-### GetResult
-
-`func (o *InlineResponse20114) GetResult() InlineResponse20114Result`
-
-GetResult returns the Result field if non-nil, zero value otherwise.
-
-### GetResultOk
-
-`func (o *InlineResponse20114) GetResultOk() (*InlineResponse20114Result, bool)`
-
-GetResultOk returns a tuple with the Result field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetResult
-
-`func (o *InlineResponse20114) SetResult(v InlineResponse20114Result)`
-
-SetResult sets Result field to given value.
-
-### HasResult
-
-`func (o *InlineResponse20114) HasResult() bool`
-
-HasResult returns a boolean if a field has been set.
-
-### GetRequest
-
-`func (o *InlineResponse20114) GetRequest() InlineResponse20114Request`
-
-GetRequest returns the Request field if non-nil, zero value otherwise.
-
-### GetRequestOk
-
-`func (o *InlineResponse20114) GetRequestOk() (*InlineResponse20114Request, bool)`
-
-GetRequestOk returns a tuple with the Request field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRequest
-
-`func (o *InlineResponse20114) SetRequest(v InlineResponse20114Request)`
-
-SetRequest sets Request field to given value.
-
-### HasRequest
-
-`func (o *InlineResponse20114) HasRequest() bool`
-
-HasRequest returns a boolean if a field has been set.
-
-### GetError
-
-`func (o *InlineResponse20114) GetError() string`
-
-GetError returns the Error field if non-nil, zero value otherwise.
-
-### GetErrorOk
-
-`func (o *InlineResponse20114) GetErrorOk() (*string, bool)`
-
-GetErrorOk returns a tuple with the Error field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetError
-
-`func (o *InlineResponse20114) SetError(v string)`
-
-SetError sets Error field to given value.
-
-### HasError
-
-`func (o *InlineResponse20114) HasError() bool`
-
-HasError returns a boolean if a field has been set.
 
 ### GetCallback
 

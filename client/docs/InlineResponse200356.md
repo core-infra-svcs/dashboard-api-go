@@ -4,15 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Eid** | **string** | eSIM EID | 
-**Iccid** | **string** | eSIM ICCID | 
-**Status** | **string** | Swap status | 
+**Meta** | Pointer to [**InlineResponse200354Meta**](InlineResponse200354Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200356Items**](InlineResponse200356Items.md) | Wireless connection counts by network. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200356
 
-`func NewInlineResponse200356(eid string, iccid string, status string, ) *InlineResponse200356`
+`func NewInlineResponse200356() *InlineResponse200356`
 
 NewInlineResponse200356 instantiates a new InlineResponse200356 object
 This constructor will assign default values to properties that have it defined,
@@ -27,65 +26,55 @@ NewInlineResponse200356WithDefaults instantiates a new InlineResponse200356 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetEid
+### GetMeta
 
-`func (o *InlineResponse200356) GetEid() string`
+`func (o *InlineResponse200356) GetMeta() InlineResponse200354Meta`
 
-GetEid returns the Eid field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetEidOk
+### GetMetaOk
 
-`func (o *InlineResponse200356) GetEidOk() (*string, bool)`
+`func (o *InlineResponse200356) GetMetaOk() (*InlineResponse200354Meta, bool)`
 
-GetEidOk returns a tuple with the Eid field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEid
+### SetMeta
 
-`func (o *InlineResponse200356) SetEid(v string)`
+`func (o *InlineResponse200356) SetMeta(v InlineResponse200354Meta)`
 
-SetEid sets Eid field to given value.
+SetMeta sets Meta field to given value.
 
+### HasMeta
 
-### GetIccid
+`func (o *InlineResponse200356) HasMeta() bool`
 
-`func (o *InlineResponse200356) GetIccid() string`
+HasMeta returns a boolean if a field has been set.
 
-GetIccid returns the Iccid field if non-nil, zero value otherwise.
+### GetItems
 
-### GetIccidOk
+`func (o *InlineResponse200356) GetItems() []InlineResponse200356Items`
 
-`func (o *InlineResponse200356) GetIccidOk() (*string, bool)`
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-GetIccidOk returns a tuple with the Iccid field if it's non-nil, zero value otherwise
+### GetItemsOk
+
+`func (o *InlineResponse200356) GetItemsOk() (*[]InlineResponse200356Items, bool)`
+
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIccid
+### SetItems
 
-`func (o *InlineResponse200356) SetIccid(v string)`
+`func (o *InlineResponse200356) SetItems(v []InlineResponse200356Items)`
 
-SetIccid sets Iccid field to given value.
+SetItems sets Items field to given value.
 
+### HasItems
 
-### GetStatus
+`func (o *InlineResponse200356) HasItems() bool`
 
-`func (o *InlineResponse200356) GetStatus() string`
-
-GetStatus returns the Status field if non-nil, zero value otherwise.
-
-### GetStatusOk
-
-`func (o *InlineResponse200356) GetStatusOk() (*string, bool)`
-
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetStatus
-
-`func (o *InlineResponse200356) SetStatus(v string)`
-
-SetStatus sets Status field to given value.
-
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

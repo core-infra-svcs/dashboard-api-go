@@ -4,9 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ApplicationId** | Pointer to **string** | Application identifier | [optional] 
-**Name** | Pointer to **string** | Application name | [optional] 
-**Thresholds** | Pointer to [**OrganizationsOrganizationIdInsightApplicationsThresholds**](OrganizationsOrganizationIdInsightApplicationsThresholds.md) |  | [optional] 
+**Orders** | Pointer to **[]string** | The numbers of the orders claimed | [optional] 
+**Serials** | Pointer to **[]string** | The serials of the devices claimed | [optional] 
+**Licenses** | Pointer to [**[]InlineResponse200406Licenses**](InlineResponse200406Licenses.md) | The licenses claimed | [optional] 
 
 ## Methods
 
@@ -27,80 +27,80 @@ NewInlineResponse200406WithDefaults instantiates a new InlineResponse200406 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetApplicationId
+### GetOrders
 
-`func (o *InlineResponse200406) GetApplicationId() string`
+`func (o *InlineResponse200406) GetOrders() []string`
 
-GetApplicationId returns the ApplicationId field if non-nil, zero value otherwise.
+GetOrders returns the Orders field if non-nil, zero value otherwise.
 
-### GetApplicationIdOk
+### GetOrdersOk
 
-`func (o *InlineResponse200406) GetApplicationIdOk() (*string, bool)`
+`func (o *InlineResponse200406) GetOrdersOk() (*[]string, bool)`
 
-GetApplicationIdOk returns a tuple with the ApplicationId field if it's non-nil, zero value otherwise
+GetOrdersOk returns a tuple with the Orders field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetApplicationId
+### SetOrders
 
-`func (o *InlineResponse200406) SetApplicationId(v string)`
+`func (o *InlineResponse200406) SetOrders(v []string)`
 
-SetApplicationId sets ApplicationId field to given value.
+SetOrders sets Orders field to given value.
 
-### HasApplicationId
+### HasOrders
 
-`func (o *InlineResponse200406) HasApplicationId() bool`
+`func (o *InlineResponse200406) HasOrders() bool`
 
-HasApplicationId returns a boolean if a field has been set.
+HasOrders returns a boolean if a field has been set.
 
-### GetName
+### GetSerials
 
-`func (o *InlineResponse200406) GetName() string`
+`func (o *InlineResponse200406) GetSerials() []string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetSerials returns the Serials field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetSerialsOk
 
-`func (o *InlineResponse200406) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200406) GetSerialsOk() (*[]string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetSerials
 
-`func (o *InlineResponse200406) SetName(v string)`
+`func (o *InlineResponse200406) SetSerials(v []string)`
 
-SetName sets Name field to given value.
+SetSerials sets Serials field to given value.
 
-### HasName
+### HasSerials
 
-`func (o *InlineResponse200406) HasName() bool`
+`func (o *InlineResponse200406) HasSerials() bool`
 
-HasName returns a boolean if a field has been set.
+HasSerials returns a boolean if a field has been set.
 
-### GetThresholds
+### GetLicenses
 
-`func (o *InlineResponse200406) GetThresholds() OrganizationsOrganizationIdInsightApplicationsThresholds`
+`func (o *InlineResponse200406) GetLicenses() []InlineResponse200406Licenses`
 
-GetThresholds returns the Thresholds field if non-nil, zero value otherwise.
+GetLicenses returns the Licenses field if non-nil, zero value otherwise.
 
-### GetThresholdsOk
+### GetLicensesOk
 
-`func (o *InlineResponse200406) GetThresholdsOk() (*OrganizationsOrganizationIdInsightApplicationsThresholds, bool)`
+`func (o *InlineResponse200406) GetLicensesOk() (*[]InlineResponse200406Licenses, bool)`
 
-GetThresholdsOk returns a tuple with the Thresholds field if it's non-nil, zero value otherwise
+GetLicensesOk returns a tuple with the Licenses field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetThresholds
+### SetLicenses
 
-`func (o *InlineResponse200406) SetThresholds(v OrganizationsOrganizationIdInsightApplicationsThresholds)`
+`func (o *InlineResponse200406) SetLicenses(v []InlineResponse200406Licenses)`
 
-SetThresholds sets Thresholds field to given value.
+SetLicenses sets Licenses field to given value.
 
-### HasThresholds
+### HasLicenses
 
-`func (o *InlineResponse200406) HasThresholds() bool`
+`func (o *InlineResponse200406) HasLicenses() bool`
 
-HasThresholds returns a boolean if a field has been set.
+HasLicenses returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

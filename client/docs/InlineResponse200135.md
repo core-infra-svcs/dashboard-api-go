@@ -4,22 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | Name of the device | [optional] 
-**Lat** | Pointer to **float32** | Latitude of the device | [optional] 
-**Lng** | Pointer to **float32** | Longitude of the device | [optional] 
-**Address** | Pointer to **string** | Physical address of the device | [optional] 
-**Notes** | Pointer to **string** | Notes for the device, limited to 255 characters | [optional] 
-**Tags** | Pointer to **[]string** | List of tags assigned to the device | [optional] 
-**NetworkId** | Pointer to **string** | ID of the network the device belongs to | [optional] 
-**Serial** | Pointer to **string** | Serial number of the device | [optional] 
-**Model** | Pointer to **string** | Model of the device | [optional] 
-**Imei** | Pointer to **string** | IMEI of the device, if applicable | [optional] 
-**Mac** | Pointer to **string** | MAC address of the device | [optional] 
-**LanIp** | Pointer to **string** | LAN IP address of the device | [optional] 
-**Firmware** | Pointer to **string** | Firmware version of the device | [optional] 
-**ProductType** | Pointer to **string** | Product type of the device | [optional] 
-**Details** | Pointer to [**[]InlineResponse2006Details**](InlineResponse2006Details.md) | Additional device information | [optional] 
-**ConfigurationUpdatedAt** | Pointer to **time.Time** | Time at which network configuration is updated (ISO 8601 UTC format) | [optional] 
+**Ts** | Pointer to **time.Time** | The start time from which daily traffic data was collected | [optional] 
+**Application** | Pointer to **string** | The name of the application the client is connected to | [optional] 
+**Destination** | Pointer to **string** | The IP or web address the client is connected to | [optional] 
+**Protocol** | Pointer to **string** | The client protocol | [optional] 
+**Port** | Pointer to **int32** | The port the client is connected to | [optional] 
+**Recv** | Pointer to **float32** | Usage received by the client | [optional] 
+**Sent** | Pointer to **float32** | Usage sent by the client | [optional] 
+**NumFlows** | Pointer to **int32** | The number of flows the client has | [optional] 
+**ActiveSeconds** | Pointer to **int32** | The amount of seconds the client was active | [optional] 
 
 ## Methods
 
@@ -40,405 +33,230 @@ NewInlineResponse200135WithDefaults instantiates a new InlineResponse200135 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetTs
 
-`func (o *InlineResponse200135) GetName() string`
+`func (o *InlineResponse200135) GetTs() time.Time`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetTs returns the Ts field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetTsOk
 
-`func (o *InlineResponse200135) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200135) GetTsOk() (*time.Time, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetTsOk returns a tuple with the Ts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetTs
 
-`func (o *InlineResponse200135) SetName(v string)`
+`func (o *InlineResponse200135) SetTs(v time.Time)`
 
-SetName sets Name field to given value.
+SetTs sets Ts field to given value.
 
-### HasName
+### HasTs
 
-`func (o *InlineResponse200135) HasName() bool`
+`func (o *InlineResponse200135) HasTs() bool`
 
-HasName returns a boolean if a field has been set.
+HasTs returns a boolean if a field has been set.
 
-### GetLat
+### GetApplication
 
-`func (o *InlineResponse200135) GetLat() float32`
+`func (o *InlineResponse200135) GetApplication() string`
 
-GetLat returns the Lat field if non-nil, zero value otherwise.
+GetApplication returns the Application field if non-nil, zero value otherwise.
 
-### GetLatOk
+### GetApplicationOk
 
-`func (o *InlineResponse200135) GetLatOk() (*float32, bool)`
+`func (o *InlineResponse200135) GetApplicationOk() (*string, bool)`
 
-GetLatOk returns a tuple with the Lat field if it's non-nil, zero value otherwise
+GetApplicationOk returns a tuple with the Application field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLat
+### SetApplication
 
-`func (o *InlineResponse200135) SetLat(v float32)`
+`func (o *InlineResponse200135) SetApplication(v string)`
 
-SetLat sets Lat field to given value.
+SetApplication sets Application field to given value.
 
-### HasLat
+### HasApplication
 
-`func (o *InlineResponse200135) HasLat() bool`
+`func (o *InlineResponse200135) HasApplication() bool`
 
-HasLat returns a boolean if a field has been set.
+HasApplication returns a boolean if a field has been set.
 
-### GetLng
+### GetDestination
 
-`func (o *InlineResponse200135) GetLng() float32`
+`func (o *InlineResponse200135) GetDestination() string`
 
-GetLng returns the Lng field if non-nil, zero value otherwise.
+GetDestination returns the Destination field if non-nil, zero value otherwise.
 
-### GetLngOk
+### GetDestinationOk
 
-`func (o *InlineResponse200135) GetLngOk() (*float32, bool)`
+`func (o *InlineResponse200135) GetDestinationOk() (*string, bool)`
 
-GetLngOk returns a tuple with the Lng field if it's non-nil, zero value otherwise
+GetDestinationOk returns a tuple with the Destination field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLng
+### SetDestination
 
-`func (o *InlineResponse200135) SetLng(v float32)`
+`func (o *InlineResponse200135) SetDestination(v string)`
 
-SetLng sets Lng field to given value.
+SetDestination sets Destination field to given value.
 
-### HasLng
+### HasDestination
 
-`func (o *InlineResponse200135) HasLng() bool`
+`func (o *InlineResponse200135) HasDestination() bool`
 
-HasLng returns a boolean if a field has been set.
+HasDestination returns a boolean if a field has been set.
 
-### GetAddress
+### GetProtocol
 
-`func (o *InlineResponse200135) GetAddress() string`
+`func (o *InlineResponse200135) GetProtocol() string`
 
-GetAddress returns the Address field if non-nil, zero value otherwise.
+GetProtocol returns the Protocol field if non-nil, zero value otherwise.
 
-### GetAddressOk
+### GetProtocolOk
 
-`func (o *InlineResponse200135) GetAddressOk() (*string, bool)`
+`func (o *InlineResponse200135) GetProtocolOk() (*string, bool)`
 
-GetAddressOk returns a tuple with the Address field if it's non-nil, zero value otherwise
+GetProtocolOk returns a tuple with the Protocol field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAddress
+### SetProtocol
 
-`func (o *InlineResponse200135) SetAddress(v string)`
+`func (o *InlineResponse200135) SetProtocol(v string)`
 
-SetAddress sets Address field to given value.
+SetProtocol sets Protocol field to given value.
 
-### HasAddress
+### HasProtocol
 
-`func (o *InlineResponse200135) HasAddress() bool`
+`func (o *InlineResponse200135) HasProtocol() bool`
 
-HasAddress returns a boolean if a field has been set.
+HasProtocol returns a boolean if a field has been set.
 
-### GetNotes
+### GetPort
 
-`func (o *InlineResponse200135) GetNotes() string`
+`func (o *InlineResponse200135) GetPort() int32`
 
-GetNotes returns the Notes field if non-nil, zero value otherwise.
+GetPort returns the Port field if non-nil, zero value otherwise.
 
-### GetNotesOk
+### GetPortOk
 
-`func (o *InlineResponse200135) GetNotesOk() (*string, bool)`
+`func (o *InlineResponse200135) GetPortOk() (*int32, bool)`
 
-GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
+GetPortOk returns a tuple with the Port field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNotes
+### SetPort
 
-`func (o *InlineResponse200135) SetNotes(v string)`
+`func (o *InlineResponse200135) SetPort(v int32)`
 
-SetNotes sets Notes field to given value.
+SetPort sets Port field to given value.
 
-### HasNotes
+### HasPort
 
-`func (o *InlineResponse200135) HasNotes() bool`
+`func (o *InlineResponse200135) HasPort() bool`
 
-HasNotes returns a boolean if a field has been set.
+HasPort returns a boolean if a field has been set.
 
-### GetTags
+### GetRecv
 
-`func (o *InlineResponse200135) GetTags() []string`
+`func (o *InlineResponse200135) GetRecv() float32`
 
-GetTags returns the Tags field if non-nil, zero value otherwise.
+GetRecv returns the Recv field if non-nil, zero value otherwise.
 
-### GetTagsOk
+### GetRecvOk
 
-`func (o *InlineResponse200135) GetTagsOk() (*[]string, bool)`
+`func (o *InlineResponse200135) GetRecvOk() (*float32, bool)`
 
-GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
+GetRecvOk returns a tuple with the Recv field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTags
+### SetRecv
 
-`func (o *InlineResponse200135) SetTags(v []string)`
+`func (o *InlineResponse200135) SetRecv(v float32)`
 
-SetTags sets Tags field to given value.
+SetRecv sets Recv field to given value.
 
-### HasTags
+### HasRecv
 
-`func (o *InlineResponse200135) HasTags() bool`
+`func (o *InlineResponse200135) HasRecv() bool`
 
-HasTags returns a boolean if a field has been set.
+HasRecv returns a boolean if a field has been set.
 
-### GetNetworkId
+### GetSent
 
-`func (o *InlineResponse200135) GetNetworkId() string`
+`func (o *InlineResponse200135) GetSent() float32`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetSent returns the Sent field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetSentOk
 
-`func (o *InlineResponse200135) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200135) GetSentOk() (*float32, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetSentOk returns a tuple with the Sent field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetSent
 
-`func (o *InlineResponse200135) SetNetworkId(v string)`
+`func (o *InlineResponse200135) SetSent(v float32)`
 
-SetNetworkId sets NetworkId field to given value.
+SetSent sets Sent field to given value.
 
-### HasNetworkId
+### HasSent
 
-`func (o *InlineResponse200135) HasNetworkId() bool`
+`func (o *InlineResponse200135) HasSent() bool`
 
-HasNetworkId returns a boolean if a field has been set.
+HasSent returns a boolean if a field has been set.
 
-### GetSerial
+### GetNumFlows
 
-`func (o *InlineResponse200135) GetSerial() string`
+`func (o *InlineResponse200135) GetNumFlows() int32`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetNumFlows returns the NumFlows field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetNumFlowsOk
 
-`func (o *InlineResponse200135) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200135) GetNumFlowsOk() (*int32, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetNumFlowsOk returns a tuple with the NumFlows field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetNumFlows
 
-`func (o *InlineResponse200135) SetSerial(v string)`
+`func (o *InlineResponse200135) SetNumFlows(v int32)`
 
-SetSerial sets Serial field to given value.
+SetNumFlows sets NumFlows field to given value.
 
-### HasSerial
+### HasNumFlows
 
-`func (o *InlineResponse200135) HasSerial() bool`
+`func (o *InlineResponse200135) HasNumFlows() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasNumFlows returns a boolean if a field has been set.
 
-### GetModel
+### GetActiveSeconds
 
-`func (o *InlineResponse200135) GetModel() string`
+`func (o *InlineResponse200135) GetActiveSeconds() int32`
 
-GetModel returns the Model field if non-nil, zero value otherwise.
+GetActiveSeconds returns the ActiveSeconds field if non-nil, zero value otherwise.
 
-### GetModelOk
+### GetActiveSecondsOk
 
-`func (o *InlineResponse200135) GetModelOk() (*string, bool)`
+`func (o *InlineResponse200135) GetActiveSecondsOk() (*int32, bool)`
 
-GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
+GetActiveSecondsOk returns a tuple with the ActiveSeconds field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetModel
+### SetActiveSeconds
 
-`func (o *InlineResponse200135) SetModel(v string)`
+`func (o *InlineResponse200135) SetActiveSeconds(v int32)`
 
-SetModel sets Model field to given value.
+SetActiveSeconds sets ActiveSeconds field to given value.
 
-### HasModel
+### HasActiveSeconds
 
-`func (o *InlineResponse200135) HasModel() bool`
+`func (o *InlineResponse200135) HasActiveSeconds() bool`
 
-HasModel returns a boolean if a field has been set.
-
-### GetImei
-
-`func (o *InlineResponse200135) GetImei() string`
-
-GetImei returns the Imei field if non-nil, zero value otherwise.
-
-### GetImeiOk
-
-`func (o *InlineResponse200135) GetImeiOk() (*string, bool)`
-
-GetImeiOk returns a tuple with the Imei field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetImei
-
-`func (o *InlineResponse200135) SetImei(v string)`
-
-SetImei sets Imei field to given value.
-
-### HasImei
-
-`func (o *InlineResponse200135) HasImei() bool`
-
-HasImei returns a boolean if a field has been set.
-
-### GetMac
-
-`func (o *InlineResponse200135) GetMac() string`
-
-GetMac returns the Mac field if non-nil, zero value otherwise.
-
-### GetMacOk
-
-`func (o *InlineResponse200135) GetMacOk() (*string, bool)`
-
-GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMac
-
-`func (o *InlineResponse200135) SetMac(v string)`
-
-SetMac sets Mac field to given value.
-
-### HasMac
-
-`func (o *InlineResponse200135) HasMac() bool`
-
-HasMac returns a boolean if a field has been set.
-
-### GetLanIp
-
-`func (o *InlineResponse200135) GetLanIp() string`
-
-GetLanIp returns the LanIp field if non-nil, zero value otherwise.
-
-### GetLanIpOk
-
-`func (o *InlineResponse200135) GetLanIpOk() (*string, bool)`
-
-GetLanIpOk returns a tuple with the LanIp field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetLanIp
-
-`func (o *InlineResponse200135) SetLanIp(v string)`
-
-SetLanIp sets LanIp field to given value.
-
-### HasLanIp
-
-`func (o *InlineResponse200135) HasLanIp() bool`
-
-HasLanIp returns a boolean if a field has been set.
-
-### GetFirmware
-
-`func (o *InlineResponse200135) GetFirmware() string`
-
-GetFirmware returns the Firmware field if non-nil, zero value otherwise.
-
-### GetFirmwareOk
-
-`func (o *InlineResponse200135) GetFirmwareOk() (*string, bool)`
-
-GetFirmwareOk returns a tuple with the Firmware field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetFirmware
-
-`func (o *InlineResponse200135) SetFirmware(v string)`
-
-SetFirmware sets Firmware field to given value.
-
-### HasFirmware
-
-`func (o *InlineResponse200135) HasFirmware() bool`
-
-HasFirmware returns a boolean if a field has been set.
-
-### GetProductType
-
-`func (o *InlineResponse200135) GetProductType() string`
-
-GetProductType returns the ProductType field if non-nil, zero value otherwise.
-
-### GetProductTypeOk
-
-`func (o *InlineResponse200135) GetProductTypeOk() (*string, bool)`
-
-GetProductTypeOk returns a tuple with the ProductType field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetProductType
-
-`func (o *InlineResponse200135) SetProductType(v string)`
-
-SetProductType sets ProductType field to given value.
-
-### HasProductType
-
-`func (o *InlineResponse200135) HasProductType() bool`
-
-HasProductType returns a boolean if a field has been set.
-
-### GetDetails
-
-`func (o *InlineResponse200135) GetDetails() []InlineResponse2006Details`
-
-GetDetails returns the Details field if non-nil, zero value otherwise.
-
-### GetDetailsOk
-
-`func (o *InlineResponse200135) GetDetailsOk() (*[]InlineResponse2006Details, bool)`
-
-GetDetailsOk returns a tuple with the Details field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDetails
-
-`func (o *InlineResponse200135) SetDetails(v []InlineResponse2006Details)`
-
-SetDetails sets Details field to given value.
-
-### HasDetails
-
-`func (o *InlineResponse200135) HasDetails() bool`
-
-HasDetails returns a boolean if a field has been set.
-
-### GetConfigurationUpdatedAt
-
-`func (o *InlineResponse200135) GetConfigurationUpdatedAt() time.Time`
-
-GetConfigurationUpdatedAt returns the ConfigurationUpdatedAt field if non-nil, zero value otherwise.
-
-### GetConfigurationUpdatedAtOk
-
-`func (o *InlineResponse200135) GetConfigurationUpdatedAtOk() (*time.Time, bool)`
-
-GetConfigurationUpdatedAtOk returns a tuple with the ConfigurationUpdatedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetConfigurationUpdatedAt
-
-`func (o *InlineResponse200135) SetConfigurationUpdatedAt(v time.Time)`
-
-SetConfigurationUpdatedAt sets ConfigurationUpdatedAt field to given value.
-
-### HasConfigurationUpdatedAt
-
-`func (o *InlineResponse200135) HasConfigurationUpdatedAt() bool`
-
-HasConfigurationUpdatedAt returns a boolean if a field has been set.
+HasActiveSeconds returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

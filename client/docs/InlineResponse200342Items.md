@@ -4,19 +4,21 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkId** | **string** | Network identifier | 
-**Name** | **string** | Network name | 
-**Tunneling** | [**InlineResponse200342Tunneling**](InlineResponse200342Tunneling.md) |  | 
-**Site** | Pointer to [**InlineResponse200342Site**](InlineResponse200342Site.md) |  | [optional] 
-**Url** | **string** | Network management URL | 
-**Counts** | [**InlineResponse200342Counts**](InlineResponse200342Counts.md) |  | 
-**Cluster** | [**InlineResponse200342Cluster**](InlineResponse200342Cluster.md) |  | 
+**Network** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork.md) |  | [optional] 
+**ClientType** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientClientType**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientClientType.md) |  | [optional] 
+**Usage** | Pointer to [**InlineResponse200339Usage**](InlineResponse200339Usage.md) |  | [optional] 
+**ImpactedClientsUsage** | Pointer to [**InlineResponse200339ImpactedClientsUsage**](InlineResponse200339ImpactedClientsUsage.md) |  | [optional] 
+**Successes** | Pointer to [**InlineResponse200338Successes**](InlineResponse200338Successes.md) |  | [optional] 
+**Failures** | Pointer to [**InlineResponse200338Failures**](InlineResponse200338Failures.md) |  | [optional] 
+**ClientFailureContribution** | Pointer to [**InlineResponse200338ClientFailureContribution**](InlineResponse200338ClientFailureContribution.md) |  | [optional] 
+**Clients** | Pointer to [**InlineResponse200338Clients**](InlineResponse200338Clients.md) |  | [optional] 
+**ByContributor** | Pointer to [**[]InlineResponse200338ByContributor**](InlineResponse200338ByContributor.md) | Categories of failure that degraded the given experience objective. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200342Items
 
-`func NewInlineResponse200342Items(networkId string, name string, tunneling InlineResponse200342Tunneling, url string, counts InlineResponse200342Counts, cluster InlineResponse200342Cluster, ) *InlineResponse200342Items`
+`func NewInlineResponse200342Items() *InlineResponse200342Items`
 
 NewInlineResponse200342Items instantiates a new InlineResponse200342Items object
 This constructor will assign default values to properties that have it defined,
@@ -31,150 +33,230 @@ NewInlineResponse200342ItemsWithDefaults instantiates a new InlineResponse200342
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkId
+### GetNetwork
 
-`func (o *InlineResponse200342Items) GetNetworkId() string`
+`func (o *InlineResponse200342Items) GetNetwork() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetNetworkOk
 
-`func (o *InlineResponse200342Items) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200342Items) GetNetworkOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetNetwork
 
-`func (o *InlineResponse200342Items) SetNetworkId(v string)`
+`func (o *InlineResponse200342Items) SetNetwork(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork)`
 
-SetNetworkId sets NetworkId field to given value.
+SetNetwork sets Network field to given value.
 
+### HasNetwork
 
-### GetName
+`func (o *InlineResponse200342Items) HasNetwork() bool`
 
-`func (o *InlineResponse200342Items) GetName() string`
+HasNetwork returns a boolean if a field has been set.
 
-GetName returns the Name field if non-nil, zero value otherwise.
+### GetClientType
 
-### GetNameOk
+`func (o *InlineResponse200342Items) GetClientType() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientClientType`
 
-`func (o *InlineResponse200342Items) GetNameOk() (*string, bool)`
+GetClientType returns the ClientType field if non-nil, zero value otherwise.
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+### GetClientTypeOk
+
+`func (o *InlineResponse200342Items) GetClientTypeOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientClientType, bool)`
+
+GetClientTypeOk returns a tuple with the ClientType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetClientType
 
-`func (o *InlineResponse200342Items) SetName(v string)`
+`func (o *InlineResponse200342Items) SetClientType(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientClientType)`
 
-SetName sets Name field to given value.
+SetClientType sets ClientType field to given value.
 
+### HasClientType
 
-### GetTunneling
+`func (o *InlineResponse200342Items) HasClientType() bool`
 
-`func (o *InlineResponse200342Items) GetTunneling() InlineResponse200342Tunneling`
+HasClientType returns a boolean if a field has been set.
 
-GetTunneling returns the Tunneling field if non-nil, zero value otherwise.
+### GetUsage
 
-### GetTunnelingOk
+`func (o *InlineResponse200342Items) GetUsage() InlineResponse200339Usage`
 
-`func (o *InlineResponse200342Items) GetTunnelingOk() (*InlineResponse200342Tunneling, bool)`
+GetUsage returns the Usage field if non-nil, zero value otherwise.
 
-GetTunnelingOk returns a tuple with the Tunneling field if it's non-nil, zero value otherwise
+### GetUsageOk
+
+`func (o *InlineResponse200342Items) GetUsageOk() (*InlineResponse200339Usage, bool)`
+
+GetUsageOk returns a tuple with the Usage field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTunneling
+### SetUsage
 
-`func (o *InlineResponse200342Items) SetTunneling(v InlineResponse200342Tunneling)`
+`func (o *InlineResponse200342Items) SetUsage(v InlineResponse200339Usage)`
 
-SetTunneling sets Tunneling field to given value.
+SetUsage sets Usage field to given value.
 
+### HasUsage
 
-### GetSite
+`func (o *InlineResponse200342Items) HasUsage() bool`
 
-`func (o *InlineResponse200342Items) GetSite() InlineResponse200342Site`
+HasUsage returns a boolean if a field has been set.
 
-GetSite returns the Site field if non-nil, zero value otherwise.
+### GetImpactedClientsUsage
 
-### GetSiteOk
+`func (o *InlineResponse200342Items) GetImpactedClientsUsage() InlineResponse200339ImpactedClientsUsage`
 
-`func (o *InlineResponse200342Items) GetSiteOk() (*InlineResponse200342Site, bool)`
+GetImpactedClientsUsage returns the ImpactedClientsUsage field if non-nil, zero value otherwise.
 
-GetSiteOk returns a tuple with the Site field if it's non-nil, zero value otherwise
+### GetImpactedClientsUsageOk
+
+`func (o *InlineResponse200342Items) GetImpactedClientsUsageOk() (*InlineResponse200339ImpactedClientsUsage, bool)`
+
+GetImpactedClientsUsageOk returns a tuple with the ImpactedClientsUsage field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSite
+### SetImpactedClientsUsage
 
-`func (o *InlineResponse200342Items) SetSite(v InlineResponse200342Site)`
+`func (o *InlineResponse200342Items) SetImpactedClientsUsage(v InlineResponse200339ImpactedClientsUsage)`
 
-SetSite sets Site field to given value.
+SetImpactedClientsUsage sets ImpactedClientsUsage field to given value.
 
-### HasSite
+### HasImpactedClientsUsage
 
-`func (o *InlineResponse200342Items) HasSite() bool`
+`func (o *InlineResponse200342Items) HasImpactedClientsUsage() bool`
 
-HasSite returns a boolean if a field has been set.
+HasImpactedClientsUsage returns a boolean if a field has been set.
 
-### GetUrl
+### GetSuccesses
 
-`func (o *InlineResponse200342Items) GetUrl() string`
+`func (o *InlineResponse200342Items) GetSuccesses() InlineResponse200338Successes`
 
-GetUrl returns the Url field if non-nil, zero value otherwise.
+GetSuccesses returns the Successes field if non-nil, zero value otherwise.
 
-### GetUrlOk
+### GetSuccessesOk
 
-`func (o *InlineResponse200342Items) GetUrlOk() (*string, bool)`
+`func (o *InlineResponse200342Items) GetSuccessesOk() (*InlineResponse200338Successes, bool)`
 
-GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
+GetSuccessesOk returns a tuple with the Successes field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUrl
+### SetSuccesses
 
-`func (o *InlineResponse200342Items) SetUrl(v string)`
+`func (o *InlineResponse200342Items) SetSuccesses(v InlineResponse200338Successes)`
 
-SetUrl sets Url field to given value.
+SetSuccesses sets Successes field to given value.
 
+### HasSuccesses
 
-### GetCounts
+`func (o *InlineResponse200342Items) HasSuccesses() bool`
 
-`func (o *InlineResponse200342Items) GetCounts() InlineResponse200342Counts`
+HasSuccesses returns a boolean if a field has been set.
 
-GetCounts returns the Counts field if non-nil, zero value otherwise.
+### GetFailures
 
-### GetCountsOk
+`func (o *InlineResponse200342Items) GetFailures() InlineResponse200338Failures`
 
-`func (o *InlineResponse200342Items) GetCountsOk() (*InlineResponse200342Counts, bool)`
+GetFailures returns the Failures field if non-nil, zero value otherwise.
 
-GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
+### GetFailuresOk
+
+`func (o *InlineResponse200342Items) GetFailuresOk() (*InlineResponse200338Failures, bool)`
+
+GetFailuresOk returns a tuple with the Failures field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCounts
+### SetFailures
 
-`func (o *InlineResponse200342Items) SetCounts(v InlineResponse200342Counts)`
+`func (o *InlineResponse200342Items) SetFailures(v InlineResponse200338Failures)`
 
-SetCounts sets Counts field to given value.
+SetFailures sets Failures field to given value.
 
+### HasFailures
 
-### GetCluster
+`func (o *InlineResponse200342Items) HasFailures() bool`
 
-`func (o *InlineResponse200342Items) GetCluster() InlineResponse200342Cluster`
+HasFailures returns a boolean if a field has been set.
 
-GetCluster returns the Cluster field if non-nil, zero value otherwise.
+### GetClientFailureContribution
 
-### GetClusterOk
+`func (o *InlineResponse200342Items) GetClientFailureContribution() InlineResponse200338ClientFailureContribution`
 
-`func (o *InlineResponse200342Items) GetClusterOk() (*InlineResponse200342Cluster, bool)`
+GetClientFailureContribution returns the ClientFailureContribution field if non-nil, zero value otherwise.
 
-GetClusterOk returns a tuple with the Cluster field if it's non-nil, zero value otherwise
+### GetClientFailureContributionOk
+
+`func (o *InlineResponse200342Items) GetClientFailureContributionOk() (*InlineResponse200338ClientFailureContribution, bool)`
+
+GetClientFailureContributionOk returns a tuple with the ClientFailureContribution field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCluster
+### SetClientFailureContribution
 
-`func (o *InlineResponse200342Items) SetCluster(v InlineResponse200342Cluster)`
+`func (o *InlineResponse200342Items) SetClientFailureContribution(v InlineResponse200338ClientFailureContribution)`
 
-SetCluster sets Cluster field to given value.
+SetClientFailureContribution sets ClientFailureContribution field to given value.
 
+### HasClientFailureContribution
+
+`func (o *InlineResponse200342Items) HasClientFailureContribution() bool`
+
+HasClientFailureContribution returns a boolean if a field has been set.
+
+### GetClients
+
+`func (o *InlineResponse200342Items) GetClients() InlineResponse200338Clients`
+
+GetClients returns the Clients field if non-nil, zero value otherwise.
+
+### GetClientsOk
+
+`func (o *InlineResponse200342Items) GetClientsOk() (*InlineResponse200338Clients, bool)`
+
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClients
+
+`func (o *InlineResponse200342Items) SetClients(v InlineResponse200338Clients)`
+
+SetClients sets Clients field to given value.
+
+### HasClients
+
+`func (o *InlineResponse200342Items) HasClients() bool`
+
+HasClients returns a boolean if a field has been set.
+
+### GetByContributor
+
+`func (o *InlineResponse200342Items) GetByContributor() []InlineResponse200338ByContributor`
+
+GetByContributor returns the ByContributor field if non-nil, zero value otherwise.
+
+### GetByContributorOk
+
+`func (o *InlineResponse200342Items) GetByContributorOk() (*[]InlineResponse200338ByContributor, bool)`
+
+GetByContributorOk returns a tuple with the ByContributor field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetByContributor
+
+`func (o *InlineResponse200342Items) SetByContributor(v []InlineResponse200338ByContributor)`
+
+SetByContributor sets ByContributor field to given value.
+
+### HasByContributor
+
+`func (o *InlineResponse200342Items) HasByContributor() bool`
+
+HasByContributor returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

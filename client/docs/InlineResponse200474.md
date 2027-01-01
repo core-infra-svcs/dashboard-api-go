@@ -4,11 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**StartTime** | Pointer to **string** | Start time (ISO8601) | [optional] 
-**EndTime** | Pointer to **string** | End time (ISO8601) | [optional] 
-**PowerConsumption** | Pointer to **float32** | Total power consumption in kWh across all networks | [optional] 
-**CarbonEmissions** | Pointer to **float32** | Total carbon emissions in KgCO2 across all networks | [optional] 
-**PowerCost** | Pointer to **float32** | Total power cost across all networks | [optional] 
+**NetworkIds** | Pointer to **[]string** | The network IDs that were added to the network group | [optional] 
 
 ## Methods
 
@@ -29,130 +25,30 @@ NewInlineResponse200474WithDefaults instantiates a new InlineResponse200474 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetStartTime
+### GetNetworkIds
 
-`func (o *InlineResponse200474) GetStartTime() string`
+`func (o *InlineResponse200474) GetNetworkIds() []string`
 
-GetStartTime returns the StartTime field if non-nil, zero value otherwise.
+GetNetworkIds returns the NetworkIds field if non-nil, zero value otherwise.
 
-### GetStartTimeOk
+### GetNetworkIdsOk
 
-`func (o *InlineResponse200474) GetStartTimeOk() (*string, bool)`
+`func (o *InlineResponse200474) GetNetworkIdsOk() (*[]string, bool)`
 
-GetStartTimeOk returns a tuple with the StartTime field if it's non-nil, zero value otherwise
+GetNetworkIdsOk returns a tuple with the NetworkIds field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStartTime
+### SetNetworkIds
 
-`func (o *InlineResponse200474) SetStartTime(v string)`
+`func (o *InlineResponse200474) SetNetworkIds(v []string)`
 
-SetStartTime sets StartTime field to given value.
+SetNetworkIds sets NetworkIds field to given value.
 
-### HasStartTime
+### HasNetworkIds
 
-`func (o *InlineResponse200474) HasStartTime() bool`
+`func (o *InlineResponse200474) HasNetworkIds() bool`
 
-HasStartTime returns a boolean if a field has been set.
-
-### GetEndTime
-
-`func (o *InlineResponse200474) GetEndTime() string`
-
-GetEndTime returns the EndTime field if non-nil, zero value otherwise.
-
-### GetEndTimeOk
-
-`func (o *InlineResponse200474) GetEndTimeOk() (*string, bool)`
-
-GetEndTimeOk returns a tuple with the EndTime field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetEndTime
-
-`func (o *InlineResponse200474) SetEndTime(v string)`
-
-SetEndTime sets EndTime field to given value.
-
-### HasEndTime
-
-`func (o *InlineResponse200474) HasEndTime() bool`
-
-HasEndTime returns a boolean if a field has been set.
-
-### GetPowerConsumption
-
-`func (o *InlineResponse200474) GetPowerConsumption() float32`
-
-GetPowerConsumption returns the PowerConsumption field if non-nil, zero value otherwise.
-
-### GetPowerConsumptionOk
-
-`func (o *InlineResponse200474) GetPowerConsumptionOk() (*float32, bool)`
-
-GetPowerConsumptionOk returns a tuple with the PowerConsumption field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPowerConsumption
-
-`func (o *InlineResponse200474) SetPowerConsumption(v float32)`
-
-SetPowerConsumption sets PowerConsumption field to given value.
-
-### HasPowerConsumption
-
-`func (o *InlineResponse200474) HasPowerConsumption() bool`
-
-HasPowerConsumption returns a boolean if a field has been set.
-
-### GetCarbonEmissions
-
-`func (o *InlineResponse200474) GetCarbonEmissions() float32`
-
-GetCarbonEmissions returns the CarbonEmissions field if non-nil, zero value otherwise.
-
-### GetCarbonEmissionsOk
-
-`func (o *InlineResponse200474) GetCarbonEmissionsOk() (*float32, bool)`
-
-GetCarbonEmissionsOk returns a tuple with the CarbonEmissions field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetCarbonEmissions
-
-`func (o *InlineResponse200474) SetCarbonEmissions(v float32)`
-
-SetCarbonEmissions sets CarbonEmissions field to given value.
-
-### HasCarbonEmissions
-
-`func (o *InlineResponse200474) HasCarbonEmissions() bool`
-
-HasCarbonEmissions returns a boolean if a field has been set.
-
-### GetPowerCost
-
-`func (o *InlineResponse200474) GetPowerCost() float32`
-
-GetPowerCost returns the PowerCost field if non-nil, zero value otherwise.
-
-### GetPowerCostOk
-
-`func (o *InlineResponse200474) GetPowerCostOk() (*float32, bool)`
-
-GetPowerCostOk returns a tuple with the PowerCost field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPowerCost
-
-`func (o *InlineResponse200474) SetPowerCost(v float32)`
-
-SetPowerCost sets PowerCost field to given value.
-
-### HasPowerCost
-
-`func (o *InlineResponse200474) HasPowerCost() bool`
-
-HasPowerCost returns a boolean if a field has been set.
+HasNetworkIds returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

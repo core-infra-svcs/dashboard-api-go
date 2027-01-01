@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Orders** | Pointer to **[]string** | The numbers of the orders claimed | [optional] 
-**Serials** | Pointer to **[]string** | The serials of the devices claimed | [optional] 
-**Licenses** | Pointer to [**[]InlineResponse200362Licenses**](InlineResponse200362Licenses.md) | The licenses claimed | [optional] 
+**Meta** | Pointer to [**InlineResponse200354Meta**](InlineResponse200354Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200362Items**](InlineResponse200362Items.md) | Wireless connection counts by network. | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200362WithDefaults instantiates a new InlineResponse200362 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetOrders
+### GetMeta
 
-`func (o *InlineResponse200362) GetOrders() []string`
+`func (o *InlineResponse200362) GetMeta() InlineResponse200354Meta`
 
-GetOrders returns the Orders field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetOrdersOk
+### GetMetaOk
 
-`func (o *InlineResponse200362) GetOrdersOk() (*[]string, bool)`
+`func (o *InlineResponse200362) GetMetaOk() (*InlineResponse200354Meta, bool)`
 
-GetOrdersOk returns a tuple with the Orders field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrders
+### SetMeta
 
-`func (o *InlineResponse200362) SetOrders(v []string)`
+`func (o *InlineResponse200362) SetMeta(v InlineResponse200354Meta)`
 
-SetOrders sets Orders field to given value.
+SetMeta sets Meta field to given value.
 
-### HasOrders
+### HasMeta
 
-`func (o *InlineResponse200362) HasOrders() bool`
+`func (o *InlineResponse200362) HasMeta() bool`
 
-HasOrders returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetSerials
+### GetItems
 
-`func (o *InlineResponse200362) GetSerials() []string`
+`func (o *InlineResponse200362) GetItems() []InlineResponse200362Items`
 
-GetSerials returns the Serials field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetSerialsOk
+### GetItemsOk
 
-`func (o *InlineResponse200362) GetSerialsOk() (*[]string, bool)`
+`func (o *InlineResponse200362) GetItemsOk() (*[]InlineResponse200362Items, bool)`
 
-GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerials
+### SetItems
 
-`func (o *InlineResponse200362) SetSerials(v []string)`
+`func (o *InlineResponse200362) SetItems(v []InlineResponse200362Items)`
 
-SetSerials sets Serials field to given value.
+SetItems sets Items field to given value.
 
-### HasSerials
+### HasItems
 
-`func (o *InlineResponse200362) HasSerials() bool`
+`func (o *InlineResponse200362) HasItems() bool`
 
-HasSerials returns a boolean if a field has been set.
-
-### GetLicenses
-
-`func (o *InlineResponse200362) GetLicenses() []InlineResponse200362Licenses`
-
-GetLicenses returns the Licenses field if non-nil, zero value otherwise.
-
-### GetLicensesOk
-
-`func (o *InlineResponse200362) GetLicensesOk() (*[]InlineResponse200362Licenses, bool)`
-
-GetLicensesOk returns a tuple with the Licenses field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetLicenses
-
-`func (o *InlineResponse200362) SetLicenses(v []InlineResponse200362Licenses)`
-
-SetLicenses sets Licenses field to given value.
-
-### HasLicenses
-
-`func (o *InlineResponse200362) HasLicenses() bool`
-
-HasLicenses returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

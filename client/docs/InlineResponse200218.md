@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Mode** | Pointer to **string** |     The traffic analysis mode for the network. Can be one of &#39;disabled&#39; (do not collect traffic types),     &#39;basic&#39; (collect generic traffic categories), or &#39;detailed&#39; (collect destination hostnames).  | [optional] 
-**CustomPieChartItems** | Pointer to [**[]InlineResponse200218CustomPieChartItems**](InlineResponse200218CustomPieChartItems.md) | The list of items that make up the custom pie chart for traffic reporting. | [optional] 
+**Nodes** | Pointer to [**[]InlineResponse200218Nodes**](InlineResponse200218Nodes.md) | List of nodes in the network topology | [optional] 
+**Links** | Pointer to [**[]InlineResponse200218Links**](InlineResponse200218Links.md) | List of links between nodes | [optional] 
+**Errors** | Pointer to **[]string** | List of errors encountered while building the topology | [optional] 
 
 ## Methods
 
@@ -26,55 +27,80 @@ NewInlineResponse200218WithDefaults instantiates a new InlineResponse200218 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetMode
+### GetNodes
 
-`func (o *InlineResponse200218) GetMode() string`
+`func (o *InlineResponse200218) GetNodes() []InlineResponse200218Nodes`
 
-GetMode returns the Mode field if non-nil, zero value otherwise.
+GetNodes returns the Nodes field if non-nil, zero value otherwise.
 
-### GetModeOk
+### GetNodesOk
 
-`func (o *InlineResponse200218) GetModeOk() (*string, bool)`
+`func (o *InlineResponse200218) GetNodesOk() (*[]InlineResponse200218Nodes, bool)`
 
-GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
+GetNodesOk returns a tuple with the Nodes field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMode
+### SetNodes
 
-`func (o *InlineResponse200218) SetMode(v string)`
+`func (o *InlineResponse200218) SetNodes(v []InlineResponse200218Nodes)`
 
-SetMode sets Mode field to given value.
+SetNodes sets Nodes field to given value.
 
-### HasMode
+### HasNodes
 
-`func (o *InlineResponse200218) HasMode() bool`
+`func (o *InlineResponse200218) HasNodes() bool`
 
-HasMode returns a boolean if a field has been set.
+HasNodes returns a boolean if a field has been set.
 
-### GetCustomPieChartItems
+### GetLinks
 
-`func (o *InlineResponse200218) GetCustomPieChartItems() []InlineResponse200218CustomPieChartItems`
+`func (o *InlineResponse200218) GetLinks() []InlineResponse200218Links`
 
-GetCustomPieChartItems returns the CustomPieChartItems field if non-nil, zero value otherwise.
+GetLinks returns the Links field if non-nil, zero value otherwise.
 
-### GetCustomPieChartItemsOk
+### GetLinksOk
 
-`func (o *InlineResponse200218) GetCustomPieChartItemsOk() (*[]InlineResponse200218CustomPieChartItems, bool)`
+`func (o *InlineResponse200218) GetLinksOk() (*[]InlineResponse200218Links, bool)`
 
-GetCustomPieChartItemsOk returns a tuple with the CustomPieChartItems field if it's non-nil, zero value otherwise
+GetLinksOk returns a tuple with the Links field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCustomPieChartItems
+### SetLinks
 
-`func (o *InlineResponse200218) SetCustomPieChartItems(v []InlineResponse200218CustomPieChartItems)`
+`func (o *InlineResponse200218) SetLinks(v []InlineResponse200218Links)`
 
-SetCustomPieChartItems sets CustomPieChartItems field to given value.
+SetLinks sets Links field to given value.
 
-### HasCustomPieChartItems
+### HasLinks
 
-`func (o *InlineResponse200218) HasCustomPieChartItems() bool`
+`func (o *InlineResponse200218) HasLinks() bool`
 
-HasCustomPieChartItems returns a boolean if a field has been set.
+HasLinks returns a boolean if a field has been set.
+
+### GetErrors
+
+`func (o *InlineResponse200218) GetErrors() []string`
+
+GetErrors returns the Errors field if non-nil, zero value otherwise.
+
+### GetErrorsOk
+
+`func (o *InlineResponse200218) GetErrorsOk() (*[]string, bool)`
+
+GetErrorsOk returns a tuple with the Errors field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetErrors
+
+`func (o *InlineResponse200218) SetErrors(v []string)`
+
+SetErrors sets Errors field to given value.
+
+### HasErrors
+
+`func (o *InlineResponse200218) HasErrors() bool`
+
+HasErrors returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

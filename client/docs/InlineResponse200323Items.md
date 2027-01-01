@@ -4,19 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ProfileId** | Pointer to **string** | id of this alert profile | [optional] 
-**Name** | Pointer to **string** | Name of this alert profile | [optional] 
-**OrganizationId** | Pointer to **string** | Organization ID | [optional] 
-**NetworkIds** | Pointer to **[]string** | Networks associated with this alert profile | [optional] 
-**AlertTypes** | Pointer to **[]string** | Alert types associated with this alert profile | [optional] 
-**AlertScheduleId** | Pointer to **NullableString** | ID of the alert schedule associated with this profile | [optional] 
-**Configuration** | Pointer to [**InlineResponse200323Configuration**](InlineResponse200323Configuration.md) |  | [optional] 
+**NetworkId** | **string** | id | 
+**NetworkName** | **string** | Name | 
+**AlertCount** | **int32** | Total Alerts | 
+**LastAlertedAt** | **time.Time** | Last time an alert was seen for this network | 
+**SeverityCounts** | [**[]InlineResponse200323SeverityCounts**](InlineResponse200323SeverityCounts.md) | Alerts By Severity | 
 
 ## Methods
 
 ### NewInlineResponse200323Items
 
-`func NewInlineResponse200323Items() *InlineResponse200323Items`
+`func NewInlineResponse200323Items(networkId string, networkName string, alertCount int32, lastAlertedAt time.Time, severityCounts []InlineResponse200323SeverityCounts, ) *InlineResponse200323Items`
 
 NewInlineResponse200323Items instantiates a new InlineResponse200323Items object
 This constructor will assign default values to properties that have it defined,
@@ -31,190 +29,105 @@ NewInlineResponse200323ItemsWithDefaults instantiates a new InlineResponse200323
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetProfileId
+### GetNetworkId
 
-`func (o *InlineResponse200323Items) GetProfileId() string`
+`func (o *InlineResponse200323Items) GetNetworkId() string`
 
-GetProfileId returns the ProfileId field if non-nil, zero value otherwise.
+GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
 
-### GetProfileIdOk
+### GetNetworkIdOk
 
-`func (o *InlineResponse200323Items) GetProfileIdOk() (*string, bool)`
+`func (o *InlineResponse200323Items) GetNetworkIdOk() (*string, bool)`
 
-GetProfileIdOk returns a tuple with the ProfileId field if it's non-nil, zero value otherwise
+GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetProfileId
+### SetNetworkId
 
-`func (o *InlineResponse200323Items) SetProfileId(v string)`
+`func (o *InlineResponse200323Items) SetNetworkId(v string)`
 
-SetProfileId sets ProfileId field to given value.
+SetNetworkId sets NetworkId field to given value.
 
-### HasProfileId
 
-`func (o *InlineResponse200323Items) HasProfileId() bool`
+### GetNetworkName
 
-HasProfileId returns a boolean if a field has been set.
+`func (o *InlineResponse200323Items) GetNetworkName() string`
 
-### GetName
+GetNetworkName returns the NetworkName field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200323Items) GetName() string`
+### GetNetworkNameOk
 
-GetName returns the Name field if non-nil, zero value otherwise.
+`func (o *InlineResponse200323Items) GetNetworkNameOk() (*string, bool)`
 
-### GetNameOk
-
-`func (o *InlineResponse200323Items) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetNetworkNameOk returns a tuple with the NetworkName field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetNetworkName
 
-`func (o *InlineResponse200323Items) SetName(v string)`
+`func (o *InlineResponse200323Items) SetNetworkName(v string)`
 
-SetName sets Name field to given value.
+SetNetworkName sets NetworkName field to given value.
 
-### HasName
 
-`func (o *InlineResponse200323Items) HasName() bool`
+### GetAlertCount
 
-HasName returns a boolean if a field has been set.
+`func (o *InlineResponse200323Items) GetAlertCount() int32`
 
-### GetOrganizationId
+GetAlertCount returns the AlertCount field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200323Items) GetOrganizationId() string`
+### GetAlertCountOk
 
-GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
+`func (o *InlineResponse200323Items) GetAlertCountOk() (*int32, bool)`
 
-### GetOrganizationIdOk
-
-`func (o *InlineResponse200323Items) GetOrganizationIdOk() (*string, bool)`
-
-GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
+GetAlertCountOk returns a tuple with the AlertCount field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrganizationId
+### SetAlertCount
 
-`func (o *InlineResponse200323Items) SetOrganizationId(v string)`
+`func (o *InlineResponse200323Items) SetAlertCount(v int32)`
 
-SetOrganizationId sets OrganizationId field to given value.
+SetAlertCount sets AlertCount field to given value.
 
-### HasOrganizationId
 
-`func (o *InlineResponse200323Items) HasOrganizationId() bool`
+### GetLastAlertedAt
 
-HasOrganizationId returns a boolean if a field has been set.
+`func (o *InlineResponse200323Items) GetLastAlertedAt() time.Time`
 
-### GetNetworkIds
+GetLastAlertedAt returns the LastAlertedAt field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200323Items) GetNetworkIds() []string`
+### GetLastAlertedAtOk
 
-GetNetworkIds returns the NetworkIds field if non-nil, zero value otherwise.
+`func (o *InlineResponse200323Items) GetLastAlertedAtOk() (*time.Time, bool)`
 
-### GetNetworkIdsOk
-
-`func (o *InlineResponse200323Items) GetNetworkIdsOk() (*[]string, bool)`
-
-GetNetworkIdsOk returns a tuple with the NetworkIds field if it's non-nil, zero value otherwise
+GetLastAlertedAtOk returns a tuple with the LastAlertedAt field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkIds
+### SetLastAlertedAt
 
-`func (o *InlineResponse200323Items) SetNetworkIds(v []string)`
+`func (o *InlineResponse200323Items) SetLastAlertedAt(v time.Time)`
 
-SetNetworkIds sets NetworkIds field to given value.
+SetLastAlertedAt sets LastAlertedAt field to given value.
 
-### HasNetworkIds
 
-`func (o *InlineResponse200323Items) HasNetworkIds() bool`
+### GetSeverityCounts
 
-HasNetworkIds returns a boolean if a field has been set.
+`func (o *InlineResponse200323Items) GetSeverityCounts() []InlineResponse200323SeverityCounts`
 
-### GetAlertTypes
+GetSeverityCounts returns the SeverityCounts field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200323Items) GetAlertTypes() []string`
+### GetSeverityCountsOk
 
-GetAlertTypes returns the AlertTypes field if non-nil, zero value otherwise.
+`func (o *InlineResponse200323Items) GetSeverityCountsOk() (*[]InlineResponse200323SeverityCounts, bool)`
 
-### GetAlertTypesOk
-
-`func (o *InlineResponse200323Items) GetAlertTypesOk() (*[]string, bool)`
-
-GetAlertTypesOk returns a tuple with the AlertTypes field if it's non-nil, zero value otherwise
+GetSeverityCountsOk returns a tuple with the SeverityCounts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAlertTypes
+### SetSeverityCounts
 
-`func (o *InlineResponse200323Items) SetAlertTypes(v []string)`
+`func (o *InlineResponse200323Items) SetSeverityCounts(v []InlineResponse200323SeverityCounts)`
 
-SetAlertTypes sets AlertTypes field to given value.
+SetSeverityCounts sets SeverityCounts field to given value.
 
-### HasAlertTypes
-
-`func (o *InlineResponse200323Items) HasAlertTypes() bool`
-
-HasAlertTypes returns a boolean if a field has been set.
-
-### GetAlertScheduleId
-
-`func (o *InlineResponse200323Items) GetAlertScheduleId() string`
-
-GetAlertScheduleId returns the AlertScheduleId field if non-nil, zero value otherwise.
-
-### GetAlertScheduleIdOk
-
-`func (o *InlineResponse200323Items) GetAlertScheduleIdOk() (*string, bool)`
-
-GetAlertScheduleIdOk returns a tuple with the AlertScheduleId field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAlertScheduleId
-
-`func (o *InlineResponse200323Items) SetAlertScheduleId(v string)`
-
-SetAlertScheduleId sets AlertScheduleId field to given value.
-
-### HasAlertScheduleId
-
-`func (o *InlineResponse200323Items) HasAlertScheduleId() bool`
-
-HasAlertScheduleId returns a boolean if a field has been set.
-
-### SetAlertScheduleIdNil
-
-`func (o *InlineResponse200323Items) SetAlertScheduleIdNil(b bool)`
-
- SetAlertScheduleIdNil sets the value for AlertScheduleId to be an explicit nil
-
-### UnsetAlertScheduleId
-`func (o *InlineResponse200323Items) UnsetAlertScheduleId()`
-
-UnsetAlertScheduleId ensures that no value is present for AlertScheduleId, not even an explicit nil
-### GetConfiguration
-
-`func (o *InlineResponse200323Items) GetConfiguration() InlineResponse200323Configuration`
-
-GetConfiguration returns the Configuration field if non-nil, zero value otherwise.
-
-### GetConfigurationOk
-
-`func (o *InlineResponse200323Items) GetConfigurationOk() (*InlineResponse200323Configuration, bool)`
-
-GetConfigurationOk returns a tuple with the Configuration field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetConfiguration
-
-`func (o *InlineResponse200323Items) SetConfiguration(v InlineResponse200323Configuration)`
-
-SetConfiguration sets Configuration field to given value.
-
-### HasConfiguration
-
-`func (o *InlineResponse200323Items) HasConfiguration() bool`
-
-HasConfiguration returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -5,7 +5,6 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Counts** | Pointer to [**InlineResponse200338MetaCounts**](InlineResponse200338MetaCounts.md) |  | [optional] 
-**Units** | Pointer to [**InlineResponse200338MetaUnits**](InlineResponse200338MetaUnits.md) |  | [optional] 
 
 ## Methods
 
@@ -50,31 +49,6 @@ SetCounts sets Counts field to given value.
 `func (o *InlineResponse200338Meta) HasCounts() bool`
 
 HasCounts returns a boolean if a field has been set.
-
-### GetUnits
-
-`func (o *InlineResponse200338Meta) GetUnits() InlineResponse200338MetaUnits`
-
-GetUnits returns the Units field if non-nil, zero value otherwise.
-
-### GetUnitsOk
-
-`func (o *InlineResponse200338Meta) GetUnitsOk() (*InlineResponse200338MetaUnits, bool)`
-
-GetUnitsOk returns a tuple with the Units field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUnits
-
-`func (o *InlineResponse200338Meta) SetUnits(v InlineResponse200338MetaUnits)`
-
-SetUnits sets Units field to given value.
-
-### HasUnits
-
-`func (o *InlineResponse200338Meta) HasUnits() bool`
-
-HasUnits returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

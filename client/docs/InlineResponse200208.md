@@ -4,14 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enabled** | Pointer to **bool** | Boolean value to enable or disable OSPF routing. OSPF routing is disabled by default. | [optional] 
-**HelloTimerInSeconds** | Pointer to **int32** | Time interval in seconds at which hello packet will be sent to OSPF neighbors to maintain connectivity. Value must be between 1 and 255. Default is 10 seconds. | [optional] 
-**DeadTimerInSeconds** | Pointer to **int32** | Time interval to determine when the peer will be declared inactive/dead. Value must be between 1 and 65535 | [optional] 
-**Areas** | Pointer to [**[]InlineResponse200208Areas**](InlineResponse200208Areas.md) | OSPF areas | [optional] 
-**V3** | Pointer to [**InlineResponse200208V3**](InlineResponse200208V3.md) |  | [optional] 
-**Md5AuthenticationEnabled** | Pointer to **bool** | Boolean value to enable or disable MD5 authentication. MD5 authentication is disabled by default. | [optional] 
-**Md5AuthenticationKey** | Pointer to [**InlineResponse200208Md5AuthenticationKey**](InlineResponse200208Md5AuthenticationKey.md) |  | [optional] 
-**Vrf** | Pointer to [**InlineResponse200208Vrf**](InlineResponse200208Vrf.md) |  | [optional] 
+**DefaultSettings** | Pointer to [**InlineResponse200208DefaultSettings**](InlineResponse200208DefaultSettings.md) |  | [optional] 
+**Overrides** | Pointer to [**[]InlineResponse200208Overrides**](InlineResponse200208Overrides.md) | Array of paired switches/stacks/profiles and corresponding multicast settings.       An empty array will clear the multicast settings. | [optional] 
 
 ## Methods
 
@@ -32,205 +26,55 @@ NewInlineResponse200208WithDefaults instantiates a new InlineResponse200208 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetEnabled
+### GetDefaultSettings
 
-`func (o *InlineResponse200208) GetEnabled() bool`
+`func (o *InlineResponse200208) GetDefaultSettings() InlineResponse200208DefaultSettings`
 
-GetEnabled returns the Enabled field if non-nil, zero value otherwise.
+GetDefaultSettings returns the DefaultSettings field if non-nil, zero value otherwise.
 
-### GetEnabledOk
+### GetDefaultSettingsOk
 
-`func (o *InlineResponse200208) GetEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200208) GetDefaultSettingsOk() (*InlineResponse200208DefaultSettings, bool)`
 
-GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
+GetDefaultSettingsOk returns a tuple with the DefaultSettings field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnabled
+### SetDefaultSettings
 
-`func (o *InlineResponse200208) SetEnabled(v bool)`
+`func (o *InlineResponse200208) SetDefaultSettings(v InlineResponse200208DefaultSettings)`
 
-SetEnabled sets Enabled field to given value.
+SetDefaultSettings sets DefaultSettings field to given value.
 
-### HasEnabled
+### HasDefaultSettings
 
-`func (o *InlineResponse200208) HasEnabled() bool`
+`func (o *InlineResponse200208) HasDefaultSettings() bool`
 
-HasEnabled returns a boolean if a field has been set.
+HasDefaultSettings returns a boolean if a field has been set.
 
-### GetHelloTimerInSeconds
+### GetOverrides
 
-`func (o *InlineResponse200208) GetHelloTimerInSeconds() int32`
+`func (o *InlineResponse200208) GetOverrides() []InlineResponse200208Overrides`
 
-GetHelloTimerInSeconds returns the HelloTimerInSeconds field if non-nil, zero value otherwise.
+GetOverrides returns the Overrides field if non-nil, zero value otherwise.
 
-### GetHelloTimerInSecondsOk
+### GetOverridesOk
 
-`func (o *InlineResponse200208) GetHelloTimerInSecondsOk() (*int32, bool)`
+`func (o *InlineResponse200208) GetOverridesOk() (*[]InlineResponse200208Overrides, bool)`
 
-GetHelloTimerInSecondsOk returns a tuple with the HelloTimerInSeconds field if it's non-nil, zero value otherwise
+GetOverridesOk returns a tuple with the Overrides field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetHelloTimerInSeconds
+### SetOverrides
 
-`func (o *InlineResponse200208) SetHelloTimerInSeconds(v int32)`
+`func (o *InlineResponse200208) SetOverrides(v []InlineResponse200208Overrides)`
 
-SetHelloTimerInSeconds sets HelloTimerInSeconds field to given value.
+SetOverrides sets Overrides field to given value.
 
-### HasHelloTimerInSeconds
+### HasOverrides
 
-`func (o *InlineResponse200208) HasHelloTimerInSeconds() bool`
+`func (o *InlineResponse200208) HasOverrides() bool`
 
-HasHelloTimerInSeconds returns a boolean if a field has been set.
-
-### GetDeadTimerInSeconds
-
-`func (o *InlineResponse200208) GetDeadTimerInSeconds() int32`
-
-GetDeadTimerInSeconds returns the DeadTimerInSeconds field if non-nil, zero value otherwise.
-
-### GetDeadTimerInSecondsOk
-
-`func (o *InlineResponse200208) GetDeadTimerInSecondsOk() (*int32, bool)`
-
-GetDeadTimerInSecondsOk returns a tuple with the DeadTimerInSeconds field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDeadTimerInSeconds
-
-`func (o *InlineResponse200208) SetDeadTimerInSeconds(v int32)`
-
-SetDeadTimerInSeconds sets DeadTimerInSeconds field to given value.
-
-### HasDeadTimerInSeconds
-
-`func (o *InlineResponse200208) HasDeadTimerInSeconds() bool`
-
-HasDeadTimerInSeconds returns a boolean if a field has been set.
-
-### GetAreas
-
-`func (o *InlineResponse200208) GetAreas() []InlineResponse200208Areas`
-
-GetAreas returns the Areas field if non-nil, zero value otherwise.
-
-### GetAreasOk
-
-`func (o *InlineResponse200208) GetAreasOk() (*[]InlineResponse200208Areas, bool)`
-
-GetAreasOk returns a tuple with the Areas field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAreas
-
-`func (o *InlineResponse200208) SetAreas(v []InlineResponse200208Areas)`
-
-SetAreas sets Areas field to given value.
-
-### HasAreas
-
-`func (o *InlineResponse200208) HasAreas() bool`
-
-HasAreas returns a boolean if a field has been set.
-
-### GetV3
-
-`func (o *InlineResponse200208) GetV3() InlineResponse200208V3`
-
-GetV3 returns the V3 field if non-nil, zero value otherwise.
-
-### GetV3Ok
-
-`func (o *InlineResponse200208) GetV3Ok() (*InlineResponse200208V3, bool)`
-
-GetV3Ok returns a tuple with the V3 field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetV3
-
-`func (o *InlineResponse200208) SetV3(v InlineResponse200208V3)`
-
-SetV3 sets V3 field to given value.
-
-### HasV3
-
-`func (o *InlineResponse200208) HasV3() bool`
-
-HasV3 returns a boolean if a field has been set.
-
-### GetMd5AuthenticationEnabled
-
-`func (o *InlineResponse200208) GetMd5AuthenticationEnabled() bool`
-
-GetMd5AuthenticationEnabled returns the Md5AuthenticationEnabled field if non-nil, zero value otherwise.
-
-### GetMd5AuthenticationEnabledOk
-
-`func (o *InlineResponse200208) GetMd5AuthenticationEnabledOk() (*bool, bool)`
-
-GetMd5AuthenticationEnabledOk returns a tuple with the Md5AuthenticationEnabled field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMd5AuthenticationEnabled
-
-`func (o *InlineResponse200208) SetMd5AuthenticationEnabled(v bool)`
-
-SetMd5AuthenticationEnabled sets Md5AuthenticationEnabled field to given value.
-
-### HasMd5AuthenticationEnabled
-
-`func (o *InlineResponse200208) HasMd5AuthenticationEnabled() bool`
-
-HasMd5AuthenticationEnabled returns a boolean if a field has been set.
-
-### GetMd5AuthenticationKey
-
-`func (o *InlineResponse200208) GetMd5AuthenticationKey() InlineResponse200208Md5AuthenticationKey`
-
-GetMd5AuthenticationKey returns the Md5AuthenticationKey field if non-nil, zero value otherwise.
-
-### GetMd5AuthenticationKeyOk
-
-`func (o *InlineResponse200208) GetMd5AuthenticationKeyOk() (*InlineResponse200208Md5AuthenticationKey, bool)`
-
-GetMd5AuthenticationKeyOk returns a tuple with the Md5AuthenticationKey field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMd5AuthenticationKey
-
-`func (o *InlineResponse200208) SetMd5AuthenticationKey(v InlineResponse200208Md5AuthenticationKey)`
-
-SetMd5AuthenticationKey sets Md5AuthenticationKey field to given value.
-
-### HasMd5AuthenticationKey
-
-`func (o *InlineResponse200208) HasMd5AuthenticationKey() bool`
-
-HasMd5AuthenticationKey returns a boolean if a field has been set.
-
-### GetVrf
-
-`func (o *InlineResponse200208) GetVrf() InlineResponse200208Vrf`
-
-GetVrf returns the Vrf field if non-nil, zero value otherwise.
-
-### GetVrfOk
-
-`func (o *InlineResponse200208) GetVrfOk() (*InlineResponse200208Vrf, bool)`
-
-GetVrfOk returns a tuple with the Vrf field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVrf
-
-`func (o *InlineResponse200208) SetVrf(v InlineResponse200208Vrf)`
-
-SetVrf sets Vrf field to given value.
-
-### HasVrf
-
-`func (o *InlineResponse200208) HasVrf() bool`
-
-HasVrf returns a boolean if a field has been set.
+HasOverrides returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

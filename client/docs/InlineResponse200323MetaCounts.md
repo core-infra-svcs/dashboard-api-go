@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | [**InlineResponse200323MetaCountsItems**](InlineResponse200323MetaCountsItems.md) |  | 
+**Items** | **int32** | Total Alerts | 
 
 ## Methods
 
 ### NewInlineResponse200323MetaCounts
 
-`func NewInlineResponse200323MetaCounts(items InlineResponse200323MetaCountsItems, ) *InlineResponse200323MetaCounts`
+`func NewInlineResponse200323MetaCounts(items int32, ) *InlineResponse200323MetaCounts`
 
 NewInlineResponse200323MetaCounts instantiates a new InlineResponse200323MetaCounts object
 This constructor will assign default values to properties that have it defined,
@@ -27,20 +27,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetItems
 
-`func (o *InlineResponse200323MetaCounts) GetItems() InlineResponse200323MetaCountsItems`
+`func (o *InlineResponse200323MetaCounts) GetItems() int32`
 
 GetItems returns the Items field if non-nil, zero value otherwise.
 
 ### GetItemsOk
 
-`func (o *InlineResponse200323MetaCounts) GetItemsOk() (*InlineResponse200323MetaCountsItems, bool)`
+`func (o *InlineResponse200323MetaCounts) GetItemsOk() (*int32, bool)`
 
 GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetItems
 
-`func (o *InlineResponse200323MetaCounts) SetItems(v InlineResponse200323MetaCountsItems)`
+`func (o *InlineResponse200323MetaCounts) SetItems(v int32)`
 
 SetItems sets Items field to given value.
 

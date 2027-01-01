@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AuthorityId** | **string** | ID of the feature certificate authority to revoke | 
+**FeatureType** | **string** | Feature this CA serves (e.g., radsec, openroaming, zigbee) | 
 
 ## Methods
 
 ### NewInlineObject297
 
-`func NewInlineObject297(authorityId string, ) *InlineObject297`
+`func NewInlineObject297(featureType string, ) *InlineObject297`
 
 NewInlineObject297 instantiates a new InlineObject297 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject297WithDefaults instantiates a new InlineObject297 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAuthorityId
+### GetFeatureType
 
-`func (o *InlineObject297) GetAuthorityId() string`
+`func (o *InlineObject297) GetFeatureType() string`
 
-GetAuthorityId returns the AuthorityId field if non-nil, zero value otherwise.
+GetFeatureType returns the FeatureType field if non-nil, zero value otherwise.
 
-### GetAuthorityIdOk
+### GetFeatureTypeOk
 
-`func (o *InlineObject297) GetAuthorityIdOk() (*string, bool)`
+`func (o *InlineObject297) GetFeatureTypeOk() (*string, bool)`
 
-GetAuthorityIdOk returns a tuple with the AuthorityId field if it's non-nil, zero value otherwise
+GetFeatureTypeOk returns a tuple with the FeatureType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAuthorityId
+### SetFeatureType
 
-`func (o *InlineObject297) SetAuthorityId(v string)`
+`func (o *InlineObject297) SetFeatureType(v string)`
 
-SetAuthorityId sets AuthorityId field to given value.
+SetFeatureType sets FeatureType field to given value.
 
 
 

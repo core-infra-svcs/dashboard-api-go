@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**SpoofingProtection** | Pointer to [**InlineResponse20086SpoofingProtection**](InlineResponse20086SpoofingProtection.md) |  | [optional] 
+**Rules** | Pointer to [**[]InlineResponse20086Rules**](InlineResponse20086Rules.md) | An array of port forwarding rules | [optional] 
 
 ## Methods
 
@@ -25,30 +25,30 @@ NewInlineResponse20086WithDefaults instantiates a new InlineResponse20086 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSpoofingProtection
+### GetRules
 
-`func (o *InlineResponse20086) GetSpoofingProtection() InlineResponse20086SpoofingProtection`
+`func (o *InlineResponse20086) GetRules() []InlineResponse20086Rules`
 
-GetSpoofingProtection returns the SpoofingProtection field if non-nil, zero value otherwise.
+GetRules returns the Rules field if non-nil, zero value otherwise.
 
-### GetSpoofingProtectionOk
+### GetRulesOk
 
-`func (o *InlineResponse20086) GetSpoofingProtectionOk() (*InlineResponse20086SpoofingProtection, bool)`
+`func (o *InlineResponse20086) GetRulesOk() (*[]InlineResponse20086Rules, bool)`
 
-GetSpoofingProtectionOk returns a tuple with the SpoofingProtection field if it's non-nil, zero value otherwise
+GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSpoofingProtection
+### SetRules
 
-`func (o *InlineResponse20086) SetSpoofingProtection(v InlineResponse20086SpoofingProtection)`
+`func (o *InlineResponse20086) SetRules(v []InlineResponse20086Rules)`
 
-SetSpoofingProtection sets SpoofingProtection field to given value.
+SetRules sets Rules field to given value.
 
-### HasSpoofingProtection
+### HasRules
 
-`func (o *InlineResponse20086) HasSpoofingProtection() bool`
+`func (o *InlineResponse20086) HasRules() bool`
 
-HasSpoofingProtection returns a boolean if a field has been set.
+HasRules returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

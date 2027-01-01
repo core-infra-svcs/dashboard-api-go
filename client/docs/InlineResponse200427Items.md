@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**GroupId** | Pointer to **string** | Network group identifier | [optional] 
-**OrganizationId** | Pointer to **string** | Organization identifier | [optional] 
-**Name** | Pointer to **string** | Network group name | [optional] 
+**Serial** | Pointer to **string** | Device serial number | [optional] 
+**Connection** | Pointer to [**InlineResponse200427Connection**](InlineResponse200427Connection.md) |  | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200427ItemsWithDefaults instantiates a new InlineResponse200427
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetGroupId
+### GetSerial
 
-`func (o *InlineResponse200427Items) GetGroupId() string`
+`func (o *InlineResponse200427Items) GetSerial() string`
 
-GetGroupId returns the GroupId field if non-nil, zero value otherwise.
+GetSerial returns the Serial field if non-nil, zero value otherwise.
 
-### GetGroupIdOk
+### GetSerialOk
 
-`func (o *InlineResponse200427Items) GetGroupIdOk() (*string, bool)`
+`func (o *InlineResponse200427Items) GetSerialOk() (*string, bool)`
 
-GetGroupIdOk returns a tuple with the GroupId field if it's non-nil, zero value otherwise
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroupId
+### SetSerial
 
-`func (o *InlineResponse200427Items) SetGroupId(v string)`
+`func (o *InlineResponse200427Items) SetSerial(v string)`
 
-SetGroupId sets GroupId field to given value.
+SetSerial sets Serial field to given value.
 
-### HasGroupId
+### HasSerial
 
-`func (o *InlineResponse200427Items) HasGroupId() bool`
+`func (o *InlineResponse200427Items) HasSerial() bool`
 
-HasGroupId returns a boolean if a field has been set.
+HasSerial returns a boolean if a field has been set.
 
-### GetOrganizationId
+### GetConnection
 
-`func (o *InlineResponse200427Items) GetOrganizationId() string`
+`func (o *InlineResponse200427Items) GetConnection() InlineResponse200427Connection`
 
-GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
+GetConnection returns the Connection field if non-nil, zero value otherwise.
 
-### GetOrganizationIdOk
+### GetConnectionOk
 
-`func (o *InlineResponse200427Items) GetOrganizationIdOk() (*string, bool)`
+`func (o *InlineResponse200427Items) GetConnectionOk() (*InlineResponse200427Connection, bool)`
 
-GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
+GetConnectionOk returns a tuple with the Connection field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrganizationId
+### SetConnection
 
-`func (o *InlineResponse200427Items) SetOrganizationId(v string)`
+`func (o *InlineResponse200427Items) SetConnection(v InlineResponse200427Connection)`
 
-SetOrganizationId sets OrganizationId field to given value.
+SetConnection sets Connection field to given value.
 
-### HasOrganizationId
+### HasConnection
 
-`func (o *InlineResponse200427Items) HasOrganizationId() bool`
+`func (o *InlineResponse200427Items) HasConnection() bool`
 
-HasOrganizationId returns a boolean if a field has been set.
-
-### GetName
-
-`func (o *InlineResponse200427Items) GetName() string`
-
-GetName returns the Name field if non-nil, zero value otherwise.
-
-### GetNameOk
-
-`func (o *InlineResponse200427Items) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetName
-
-`func (o *InlineResponse200427Items) SetName(v string)`
-
-SetName sets Name field to given value.
-
-### HasName
-
-`func (o *InlineResponse200427Items) HasName() bool`
-
-HasName returns a boolean if a field has been set.
+HasConnection returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

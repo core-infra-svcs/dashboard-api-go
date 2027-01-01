@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**PageItems** | Pointer to **int32** | Number of items in the page | [optional] 
-**Contents** | Pointer to [**[]InlineResponse200469Contents**](InlineResponse200469Contents.md) | Array of daily metrics | [optional] 
+**RemainderLicenses** | Pointer to [**[]InlineResponse200468**](InlineResponse200468.md) | Remainder licenses created in the source organization as a result of moving a subset of the counts of a license | [optional] 
+**MovedLicenses** | Pointer to [**[]InlineResponse200468**](InlineResponse200468.md) | Newly moved licenses created in the destination organization of the license move operation | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200469WithDefaults instantiates a new InlineResponse200469 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetPageItems
+### GetRemainderLicenses
 
-`func (o *InlineResponse200469) GetPageItems() int32`
+`func (o *InlineResponse200469) GetRemainderLicenses() []InlineResponse200468`
 
-GetPageItems returns the PageItems field if non-nil, zero value otherwise.
+GetRemainderLicenses returns the RemainderLicenses field if non-nil, zero value otherwise.
 
-### GetPageItemsOk
+### GetRemainderLicensesOk
 
-`func (o *InlineResponse200469) GetPageItemsOk() (*int32, bool)`
+`func (o *InlineResponse200469) GetRemainderLicensesOk() (*[]InlineResponse200468, bool)`
 
-GetPageItemsOk returns a tuple with the PageItems field if it's non-nil, zero value otherwise
+GetRemainderLicensesOk returns a tuple with the RemainderLicenses field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPageItems
+### SetRemainderLicenses
 
-`func (o *InlineResponse200469) SetPageItems(v int32)`
+`func (o *InlineResponse200469) SetRemainderLicenses(v []InlineResponse200468)`
 
-SetPageItems sets PageItems field to given value.
+SetRemainderLicenses sets RemainderLicenses field to given value.
 
-### HasPageItems
+### HasRemainderLicenses
 
-`func (o *InlineResponse200469) HasPageItems() bool`
+`func (o *InlineResponse200469) HasRemainderLicenses() bool`
 
-HasPageItems returns a boolean if a field has been set.
+HasRemainderLicenses returns a boolean if a field has been set.
 
-### GetContents
+### GetMovedLicenses
 
-`func (o *InlineResponse200469) GetContents() []InlineResponse200469Contents`
+`func (o *InlineResponse200469) GetMovedLicenses() []InlineResponse200468`
 
-GetContents returns the Contents field if non-nil, zero value otherwise.
+GetMovedLicenses returns the MovedLicenses field if non-nil, zero value otherwise.
 
-### GetContentsOk
+### GetMovedLicensesOk
 
-`func (o *InlineResponse200469) GetContentsOk() (*[]InlineResponse200469Contents, bool)`
+`func (o *InlineResponse200469) GetMovedLicensesOk() (*[]InlineResponse200468, bool)`
 
-GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
+GetMovedLicensesOk returns a tuple with the MovedLicenses field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetContents
+### SetMovedLicenses
 
-`func (o *InlineResponse200469) SetContents(v []InlineResponse200469Contents)`
+`func (o *InlineResponse200469) SetMovedLicenses(v []InlineResponse200468)`
 
-SetContents sets Contents field to given value.
+SetMovedLicenses sets MovedLicenses field to given value.
 
-### HasContents
+### HasMovedLicenses
 
-`func (o *InlineResponse200469) HasContents() bool`
+`func (o *InlineResponse200469) HasMovedLicenses() bool`
 
-HasContents returns a boolean if a field has been set.
+HasMovedLicenses returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

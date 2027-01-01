@@ -4,15 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | AP port profile name | [optional] 
-**Ports** | Pointer to [**[]NetworksNetworkIdWirelessEthernetPortsProfilesProfileIdPorts**](NetworksNetworkIdWirelessEthernetPortsProfilesProfileIdPorts.md) | AP ports configuration | [optional] 
-**UsbPorts** | Pointer to [**[]NetworksNetworkIdWirelessEthernetPortsProfilesUsbPorts1**](NetworksNetworkIdWirelessEthernetPortsProfilesUsbPorts1.md) | AP usb ports configuration | [optional] 
+**Serials** | **[]string** | List of AP serials | 
+**ProfileId** | **NullableString** | AP profile ID | 
 
 ## Methods
 
 ### NewInlineObject215
 
-`func NewInlineObject215() *InlineObject215`
+`func NewInlineObject215(serials []string, profileId NullableString, ) *InlineObject215`
 
 NewInlineObject215 instantiates a new InlineObject215 object
 This constructor will assign default values to properties that have it defined,
@@ -27,81 +26,56 @@ NewInlineObject215WithDefaults instantiates a new InlineObject215 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetSerials
 
-`func (o *InlineObject215) GetName() string`
+`func (o *InlineObject215) GetSerials() []string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetSerials returns the Serials field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetSerialsOk
 
-`func (o *InlineObject215) GetNameOk() (*string, bool)`
+`func (o *InlineObject215) GetSerialsOk() (*[]string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetSerials
 
-`func (o *InlineObject215) SetName(v string)`
+`func (o *InlineObject215) SetSerials(v []string)`
 
-SetName sets Name field to given value.
+SetSerials sets Serials field to given value.
 
-### HasName
 
-`func (o *InlineObject215) HasName() bool`
+### GetProfileId
 
-HasName returns a boolean if a field has been set.
+`func (o *InlineObject215) GetProfileId() string`
 
-### GetPorts
+GetProfileId returns the ProfileId field if non-nil, zero value otherwise.
 
-`func (o *InlineObject215) GetPorts() []NetworksNetworkIdWirelessEthernetPortsProfilesProfileIdPorts`
+### GetProfileIdOk
 
-GetPorts returns the Ports field if non-nil, zero value otherwise.
+`func (o *InlineObject215) GetProfileIdOk() (*string, bool)`
 
-### GetPortsOk
-
-`func (o *InlineObject215) GetPortsOk() (*[]NetworksNetworkIdWirelessEthernetPortsProfilesProfileIdPorts, bool)`
-
-GetPortsOk returns a tuple with the Ports field if it's non-nil, zero value otherwise
+GetProfileIdOk returns a tuple with the ProfileId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPorts
+### SetProfileId
 
-`func (o *InlineObject215) SetPorts(v []NetworksNetworkIdWirelessEthernetPortsProfilesProfileIdPorts)`
+`func (o *InlineObject215) SetProfileId(v string)`
 
-SetPorts sets Ports field to given value.
+SetProfileId sets ProfileId field to given value.
 
-### HasPorts
 
-`func (o *InlineObject215) HasPorts() bool`
+### SetProfileIdNil
 
-HasPorts returns a boolean if a field has been set.
+`func (o *InlineObject215) SetProfileIdNil(b bool)`
 
-### GetUsbPorts
+ SetProfileIdNil sets the value for ProfileId to be an explicit nil
 
-`func (o *InlineObject215) GetUsbPorts() []NetworksNetworkIdWirelessEthernetPortsProfilesUsbPorts1`
+### UnsetProfileId
+`func (o *InlineObject215) UnsetProfileId()`
 
-GetUsbPorts returns the UsbPorts field if non-nil, zero value otherwise.
-
-### GetUsbPortsOk
-
-`func (o *InlineObject215) GetUsbPortsOk() (*[]NetworksNetworkIdWirelessEthernetPortsProfilesUsbPorts1, bool)`
-
-GetUsbPortsOk returns a tuple with the UsbPorts field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUsbPorts
-
-`func (o *InlineObject215) SetUsbPorts(v []NetworksNetworkIdWirelessEthernetPortsProfilesUsbPorts1)`
-
-SetUsbPorts sets UsbPorts field to given value.
-
-### HasUsbPorts
-
-`func (o *InlineObject215) HasUsbPorts() bool`
-
-HasUsbPorts returns a boolean if a field has been set.
-
+UnsetProfileId ensures that no value is present for ProfileId, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

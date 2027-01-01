@@ -4,9 +4,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | Wireless LAN controller cloud ID | [optional] 
-**Network** | Pointer to [**InlineResponse200537Network**](InlineResponse200537Network.md) |  | [optional] 
-**Readings** | Pointer to [**[]InlineResponse200537Readings**](InlineResponse200537Readings.md) | Overview history of a wireless LAN controller | [optional] 
+**Name** | Pointer to **string** | The name of the switch. | [optional] 
+**Serial** | Pointer to **string** | The serial number of the switch. | [optional] 
+**Mac** | Pointer to **string** | The MAC address of the switch. | [optional] 
+**Network** | Pointer to [**InlineResponse200533Network**](InlineResponse200533Network.md) |  | [optional] 
+**Model** | Pointer to **string** | The model of the switch. | [optional] 
+**Ports** | Pointer to [**[]InlineResponse200537Ports**](InlineResponse200537Ports.md) | The number of ports on the switch with usage data. | [optional] 
 
 ## Methods
 
@@ -26,6 +29,31 @@ will change when the set of required properties is changed
 NewInlineResponse200537ItemsWithDefaults instantiates a new InlineResponse200537Items object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetName
+
+`func (o *InlineResponse200537Items) GetName() string`
+
+GetName returns the Name field if non-nil, zero value otherwise.
+
+### GetNameOk
+
+`func (o *InlineResponse200537Items) GetNameOk() (*string, bool)`
+
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetName
+
+`func (o *InlineResponse200537Items) SetName(v string)`
+
+SetName sets Name field to given value.
+
+### HasName
+
+`func (o *InlineResponse200537Items) HasName() bool`
+
+HasName returns a boolean if a field has been set.
 
 ### GetSerial
 
@@ -52,22 +80,47 @@ SetSerial sets Serial field to given value.
 
 HasSerial returns a boolean if a field has been set.
 
+### GetMac
+
+`func (o *InlineResponse200537Items) GetMac() string`
+
+GetMac returns the Mac field if non-nil, zero value otherwise.
+
+### GetMacOk
+
+`func (o *InlineResponse200537Items) GetMacOk() (*string, bool)`
+
+GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMac
+
+`func (o *InlineResponse200537Items) SetMac(v string)`
+
+SetMac sets Mac field to given value.
+
+### HasMac
+
+`func (o *InlineResponse200537Items) HasMac() bool`
+
+HasMac returns a boolean if a field has been set.
+
 ### GetNetwork
 
-`func (o *InlineResponse200537Items) GetNetwork() InlineResponse200537Network`
+`func (o *InlineResponse200537Items) GetNetwork() InlineResponse200533Network`
 
 GetNetwork returns the Network field if non-nil, zero value otherwise.
 
 ### GetNetworkOk
 
-`func (o *InlineResponse200537Items) GetNetworkOk() (*InlineResponse200537Network, bool)`
+`func (o *InlineResponse200537Items) GetNetworkOk() (*InlineResponse200533Network, bool)`
 
 GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNetwork
 
-`func (o *InlineResponse200537Items) SetNetwork(v InlineResponse200537Network)`
+`func (o *InlineResponse200537Items) SetNetwork(v InlineResponse200533Network)`
 
 SetNetwork sets Network field to given value.
 
@@ -77,30 +130,55 @@ SetNetwork sets Network field to given value.
 
 HasNetwork returns a boolean if a field has been set.
 
-### GetReadings
+### GetModel
 
-`func (o *InlineResponse200537Items) GetReadings() []InlineResponse200537Readings`
+`func (o *InlineResponse200537Items) GetModel() string`
 
-GetReadings returns the Readings field if non-nil, zero value otherwise.
+GetModel returns the Model field if non-nil, zero value otherwise.
 
-### GetReadingsOk
+### GetModelOk
 
-`func (o *InlineResponse200537Items) GetReadingsOk() (*[]InlineResponse200537Readings, bool)`
+`func (o *InlineResponse200537Items) GetModelOk() (*string, bool)`
 
-GetReadingsOk returns a tuple with the Readings field if it's non-nil, zero value otherwise
+GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetReadings
+### SetModel
 
-`func (o *InlineResponse200537Items) SetReadings(v []InlineResponse200537Readings)`
+`func (o *InlineResponse200537Items) SetModel(v string)`
 
-SetReadings sets Readings field to given value.
+SetModel sets Model field to given value.
 
-### HasReadings
+### HasModel
 
-`func (o *InlineResponse200537Items) HasReadings() bool`
+`func (o *InlineResponse200537Items) HasModel() bool`
 
-HasReadings returns a boolean if a field has been set.
+HasModel returns a boolean if a field has been set.
+
+### GetPorts
+
+`func (o *InlineResponse200537Items) GetPorts() []InlineResponse200537Ports`
+
+GetPorts returns the Ports field if non-nil, zero value otherwise.
+
+### GetPortsOk
+
+`func (o *InlineResponse200537Items) GetPortsOk() (*[]InlineResponse200537Ports, bool)`
+
+GetPortsOk returns a tuple with the Ports field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPorts
+
+`func (o *InlineResponse200537Items) SetPorts(v []InlineResponse200537Ports)`
+
+SetPorts sets Ports field to given value.
+
+### HasPorts
+
+`func (o *InlineResponse200537Items) HasPorts() bool`
+
+HasPorts returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

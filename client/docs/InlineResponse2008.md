@@ -12,6 +12,8 @@ Name | Type | Description | Notes
 **Uplink** | Pointer to [**InlineResponse2008Uplink**](InlineResponse2008Uplink.md) |  | [optional] 
 **Downlink** | Pointer to [**InlineResponse2008Downlink**](InlineResponse2008Downlink.md) |  | [optional] 
 **Profile** | Pointer to [**DevicesSerialApplianceInterfacesPortsUpdateProfile**](DevicesSerialApplianceInterfacesPortsUpdateProfile.md) |  | [optional] 
+**Speed** | Pointer to **string** | Link speed for the port, in Mbps | [optional] 
+**Duplex** | Pointer to **string** | Duplex configuration for the port | [optional] 
 
 ## Methods
 
@@ -231,6 +233,56 @@ SetProfile sets Profile field to given value.
 `func (o *InlineResponse2008) HasProfile() bool`
 
 HasProfile returns a boolean if a field has been set.
+
+### GetSpeed
+
+`func (o *InlineResponse2008) GetSpeed() string`
+
+GetSpeed returns the Speed field if non-nil, zero value otherwise.
+
+### GetSpeedOk
+
+`func (o *InlineResponse2008) GetSpeedOk() (*string, bool)`
+
+GetSpeedOk returns a tuple with the Speed field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSpeed
+
+`func (o *InlineResponse2008) SetSpeed(v string)`
+
+SetSpeed sets Speed field to given value.
+
+### HasSpeed
+
+`func (o *InlineResponse2008) HasSpeed() bool`
+
+HasSpeed returns a boolean if a field has been set.
+
+### GetDuplex
+
+`func (o *InlineResponse2008) GetDuplex() string`
+
+GetDuplex returns the Duplex field if non-nil, zero value otherwise.
+
+### GetDuplexOk
+
+`func (o *InlineResponse2008) GetDuplexOk() (*string, bool)`
+
+GetDuplexOk returns a tuple with the Duplex field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDuplex
+
+`func (o *InlineResponse2008) SetDuplex(v string)`
+
+SetDuplex sets Duplex field to given value.
+
+### HasDuplex
+
+`func (o *InlineResponse2008) HasDuplex() bool`
+
+HasDuplex returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkId** | Pointer to **string** | Network ID | [optional] 
-**NetworkName** | Pointer to **string** | Network name | [optional] 
-**MerakiVpnPeers** | Pointer to [**[]OrganizationsOrganizationIdApplianceVpnStatsMerakiVpnPeers**](OrganizationsOrganizationIdApplianceVpnStatsMerakiVpnPeers.md) | List of VPN peers with their summaries | [optional] 
+**Items** | Pointer to [**[]InlineResponse200315Items**](InlineResponse200315Items.md) | The source-to-hub VRF mappings. Each item represents one mapping. The combination of source.network.id and hub.network.id uniquely identifies one mapping within the organization. This identity remains stable while the mapping exists. A change to either network ID identifies a different mapping. An empty page returns an empty array. | [optional] 
+**Meta** | Pointer to [**InlineResponse200277Meta**](InlineResponse200277Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200315WithDefaults instantiates a new InlineResponse200315 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkId
+### GetItems
 
-`func (o *InlineResponse200315) GetNetworkId() string`
+`func (o *InlineResponse200315) GetItems() []InlineResponse200315Items`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetItemsOk
 
-`func (o *InlineResponse200315) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200315) GetItemsOk() (*[]InlineResponse200315Items, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetItems
 
-`func (o *InlineResponse200315) SetNetworkId(v string)`
+`func (o *InlineResponse200315) SetItems(v []InlineResponse200315Items)`
 
-SetNetworkId sets NetworkId field to given value.
+SetItems sets Items field to given value.
 
-### HasNetworkId
+### HasItems
 
-`func (o *InlineResponse200315) HasNetworkId() bool`
+`func (o *InlineResponse200315) HasItems() bool`
 
-HasNetworkId returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
-### GetNetworkName
+### GetMeta
 
-`func (o *InlineResponse200315) GetNetworkName() string`
+`func (o *InlineResponse200315) GetMeta() InlineResponse200277Meta`
 
-GetNetworkName returns the NetworkName field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetNetworkNameOk
+### GetMetaOk
 
-`func (o *InlineResponse200315) GetNetworkNameOk() (*string, bool)`
+`func (o *InlineResponse200315) GetMetaOk() (*InlineResponse200277Meta, bool)`
 
-GetNetworkNameOk returns a tuple with the NetworkName field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkName
+### SetMeta
 
-`func (o *InlineResponse200315) SetNetworkName(v string)`
+`func (o *InlineResponse200315) SetMeta(v InlineResponse200277Meta)`
 
-SetNetworkName sets NetworkName field to given value.
+SetMeta sets Meta field to given value.
 
-### HasNetworkName
+### HasMeta
 
-`func (o *InlineResponse200315) HasNetworkName() bool`
+`func (o *InlineResponse200315) HasMeta() bool`
 
-HasNetworkName returns a boolean if a field has been set.
-
-### GetMerakiVpnPeers
-
-`func (o *InlineResponse200315) GetMerakiVpnPeers() []OrganizationsOrganizationIdApplianceVpnStatsMerakiVpnPeers`
-
-GetMerakiVpnPeers returns the MerakiVpnPeers field if non-nil, zero value otherwise.
-
-### GetMerakiVpnPeersOk
-
-`func (o *InlineResponse200315) GetMerakiVpnPeersOk() (*[]OrganizationsOrganizationIdApplianceVpnStatsMerakiVpnPeers, bool)`
-
-GetMerakiVpnPeersOk returns a tuple with the MerakiVpnPeers field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMerakiVpnPeers
-
-`func (o *InlineResponse200315) SetMerakiVpnPeers(v []OrganizationsOrganizationIdApplianceVpnStatsMerakiVpnPeers)`
-
-SetMerakiVpnPeers sets MerakiVpnPeers field to given value.
-
-### HasMerakiVpnPeers
-
-`func (o *InlineResponse200315) HasMerakiVpnPeers() bool`
-
-HasMerakiVpnPeers returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

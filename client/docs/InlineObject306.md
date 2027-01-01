@@ -4,15 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ProfileId** | Pointer to **string** | ID of the profile. | [optional] 
-**Description** | Pointer to **string** | New description of the profile. | [optional] 
-**Rules** | [**[]OrganizationsOrganizationIdDevicesCellularDataProfilesRules**](OrganizationsOrganizationIdDevicesCellularDataProfilesRules.md) | The rules associated with this profile. At least one rule and no more than two rules may be defined for a profile. | 
+**Items** | [**[]OrganizationsOrganizationIdDevicesCellularDataProfilesAssignmentsBatchCreateItems**](OrganizationsOrganizationIdDevicesCellularDataProfilesAssignmentsBatchCreateItems.md) | List of device-to-profile assignments to create. | 
 
 ## Methods
 
 ### NewInlineObject306
 
-`func NewInlineObject306(rules []OrganizationsOrganizationIdDevicesCellularDataProfilesRules, ) *InlineObject306`
+`func NewInlineObject306(items []OrganizationsOrganizationIdDevicesCellularDataProfilesAssignmentsBatchCreateItems, ) *InlineObject306`
 
 NewInlineObject306 instantiates a new InlineObject306 object
 This constructor will assign default values to properties that have it defined,
@@ -27,74 +25,24 @@ NewInlineObject306WithDefaults instantiates a new InlineObject306 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetProfileId
+### GetItems
 
-`func (o *InlineObject306) GetProfileId() string`
+`func (o *InlineObject306) GetItems() []OrganizationsOrganizationIdDevicesCellularDataProfilesAssignmentsBatchCreateItems`
 
-GetProfileId returns the ProfileId field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetProfileIdOk
+### GetItemsOk
 
-`func (o *InlineObject306) GetProfileIdOk() (*string, bool)`
+`func (o *InlineObject306) GetItemsOk() (*[]OrganizationsOrganizationIdDevicesCellularDataProfilesAssignmentsBatchCreateItems, bool)`
 
-GetProfileIdOk returns a tuple with the ProfileId field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetProfileId
+### SetItems
 
-`func (o *InlineObject306) SetProfileId(v string)`
+`func (o *InlineObject306) SetItems(v []OrganizationsOrganizationIdDevicesCellularDataProfilesAssignmentsBatchCreateItems)`
 
-SetProfileId sets ProfileId field to given value.
-
-### HasProfileId
-
-`func (o *InlineObject306) HasProfileId() bool`
-
-HasProfileId returns a boolean if a field has been set.
-
-### GetDescription
-
-`func (o *InlineObject306) GetDescription() string`
-
-GetDescription returns the Description field if non-nil, zero value otherwise.
-
-### GetDescriptionOk
-
-`func (o *InlineObject306) GetDescriptionOk() (*string, bool)`
-
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDescription
-
-`func (o *InlineObject306) SetDescription(v string)`
-
-SetDescription sets Description field to given value.
-
-### HasDescription
-
-`func (o *InlineObject306) HasDescription() bool`
-
-HasDescription returns a boolean if a field has been set.
-
-### GetRules
-
-`func (o *InlineObject306) GetRules() []OrganizationsOrganizationIdDevicesCellularDataProfilesRules`
-
-GetRules returns the Rules field if non-nil, zero value otherwise.
-
-### GetRulesOk
-
-`func (o *InlineObject306) GetRulesOk() (*[]OrganizationsOrganizationIdDevicesCellularDataProfilesRules, bool)`
-
-GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRules
-
-`func (o *InlineObject306) SetRules(v []OrganizationsOrganizationIdDevicesCellularDataProfilesRules)`
-
-SetRules sets Rules field to given value.
+SetItems sets Items field to given value.
 
 
 

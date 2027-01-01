@@ -4,14 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | ID of network | [optional] 
-**Name** | Pointer to **string** | The name of the network | [optional] 
+**Id** | **string** | Network ID | 
 
 ## Methods
 
 ### NewInlineResponse200387Network
 
-`func NewInlineResponse200387Network() *InlineResponse200387Network`
+`func NewInlineResponse200387Network(id string, ) *InlineResponse200387Network`
 
 NewInlineResponse200387Network instantiates a new InlineResponse200387Network object
 This constructor will assign default values to properties that have it defined,
@@ -45,36 +44,6 @@ and a boolean to check if the value has been set.
 
 SetId sets Id field to given value.
 
-### HasId
-
-`func (o *InlineResponse200387Network) HasId() bool`
-
-HasId returns a boolean if a field has been set.
-
-### GetName
-
-`func (o *InlineResponse200387Network) GetName() string`
-
-GetName returns the Name field if non-nil, zero value otherwise.
-
-### GetNameOk
-
-`func (o *InlineResponse200387Network) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetName
-
-`func (o *InlineResponse200387Network) SetName(v string)`
-
-SetName sets Name field to given value.
-
-### HasName
-
-`func (o *InlineResponse200387Network) HasName() bool`
-
-HasName returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

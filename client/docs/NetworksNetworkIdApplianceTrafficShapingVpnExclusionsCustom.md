@@ -4,9 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Protocol** | **string** | Protocol. | 
+**Protocol** | **string** | Protocol. DNS-based custom rules are not supported on Secure Router networks. | 
 **Destination** | Pointer to **string** | Destination address; hostname required for DNS, IPv4 otherwise. | [optional] 
 **Port** | Pointer to **string** | Destination port. | [optional] 
+**Source** | Pointer to [**NetworksNetworkIdApplianceTrafficShapingVpnExclusionsSource**](NetworksNetworkIdApplianceTrafficShapingVpnExclusionsSource.md) |  | [optional] 
 
 ## Methods
 
@@ -96,6 +97,31 @@ SetPort sets Port field to given value.
 `func (o *NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom) HasPort() bool`
 
 HasPort returns a boolean if a field has been set.
+
+### GetSource
+
+`func (o *NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom) GetSource() NetworksNetworkIdApplianceTrafficShapingVpnExclusionsSource`
+
+GetSource returns the Source field if non-nil, zero value otherwise.
+
+### GetSourceOk
+
+`func (o *NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom) GetSourceOk() (*NetworksNetworkIdApplianceTrafficShapingVpnExclusionsSource, bool)`
+
+GetSourceOk returns a tuple with the Source field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSource
+
+`func (o *NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom) SetSource(v NetworksNetworkIdApplianceTrafficShapingVpnExclusionsSource)`
+
+SetSource sets Source field to given value.
+
+### HasSource
+
+`func (o *NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom) HasSource() bool`
+
+HasSource returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

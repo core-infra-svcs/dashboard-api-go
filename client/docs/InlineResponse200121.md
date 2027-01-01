@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enabled** | **bool** | If true, mDNS gateway settings is enabled for the ssid. | 
-**Rules** | [**[]InlineResponse200121Rules**](InlineResponse200121Rules.md) | All the settings configured by the user | 
+**Id** | Pointer to **string** | Schedule id | [optional] 
+**Name** | Pointer to **string** | Schedule name | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200121
 
-`func NewInlineResponse200121(enabled bool, rules []InlineResponse200121Rules, ) *InlineResponse200121`
+`func NewInlineResponse200121() *InlineResponse200121`
 
 NewInlineResponse200121 instantiates a new InlineResponse200121 object
 This constructor will assign default values to properties that have it defined,
@@ -26,45 +26,55 @@ NewInlineResponse200121WithDefaults instantiates a new InlineResponse200121 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetEnabled
+### GetId
 
-`func (o *InlineResponse200121) GetEnabled() bool`
+`func (o *InlineResponse200121) GetId() string`
 
-GetEnabled returns the Enabled field if non-nil, zero value otherwise.
+GetId returns the Id field if non-nil, zero value otherwise.
 
-### GetEnabledOk
+### GetIdOk
 
-`func (o *InlineResponse200121) GetEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200121) GetIdOk() (*string, bool)`
 
-GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
+GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnabled
+### SetId
 
-`func (o *InlineResponse200121) SetEnabled(v bool)`
+`func (o *InlineResponse200121) SetId(v string)`
 
-SetEnabled sets Enabled field to given value.
+SetId sets Id field to given value.
 
+### HasId
 
-### GetRules
+`func (o *InlineResponse200121) HasId() bool`
 
-`func (o *InlineResponse200121) GetRules() []InlineResponse200121Rules`
+HasId returns a boolean if a field has been set.
 
-GetRules returns the Rules field if non-nil, zero value otherwise.
+### GetName
 
-### GetRulesOk
+`func (o *InlineResponse200121) GetName() string`
 
-`func (o *InlineResponse200121) GetRulesOk() (*[]InlineResponse200121Rules, bool)`
+GetName returns the Name field if non-nil, zero value otherwise.
 
-GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
+### GetNameOk
+
+`func (o *InlineResponse200121) GetNameOk() (*string, bool)`
+
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRules
+### SetName
 
-`func (o *InlineResponse200121) SetRules(v []InlineResponse200121Rules)`
+`func (o *InlineResponse200121) SetName(v string)`
 
-SetRules sets Rules field to given value.
+SetName sets Name field to given value.
 
+### HasName
+
+`func (o *InlineResponse200121) HasName() bool`
+
+HasName returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

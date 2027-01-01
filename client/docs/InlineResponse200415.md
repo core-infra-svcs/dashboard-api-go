@@ -4,10 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ClaimId** | Pointer to **string** | The order claim id | [optional] 
-**Number** | Pointer to **string** | Order Number | [optional] 
-**Serials** | Pointer to **[]string** | All devices claimed in this order | [optional] 
-**Subscriptions** | Pointer to [**[]InlineResponse200415Subscriptions**](InlineResponse200415Subscriptions.md) | Details for subscriptions claimed in this order | [optional] 
+**Mac** | Pointer to **string** | The device MAC address. | [optional] 
+**Name** | Pointer to **string** | The device name. | [optional] 
+**Network** | Pointer to [**OrganizationsOrganizationIdDevicesAvailabilitiesNetwork**](OrganizationsOrganizationIdDevicesAvailabilitiesNetwork.md) |  | [optional] 
+**ProductType** | Pointer to **string** | Device product type. | [optional] 
+**Serial** | Pointer to **string** | The device serial number. | [optional] 
+**Status** | Pointer to **string** | Status of the device. Possible values are: online, alerting, offline, dormant. | [optional] 
+**Tags** | Pointer to **[]string** | List of custom tags for the device. | [optional] 
 
 ## Methods
 
@@ -28,105 +31,180 @@ NewInlineResponse200415WithDefaults instantiates a new InlineResponse200415 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClaimId
+### GetMac
 
-`func (o *InlineResponse200415) GetClaimId() string`
+`func (o *InlineResponse200415) GetMac() string`
 
-GetClaimId returns the ClaimId field if non-nil, zero value otherwise.
+GetMac returns the Mac field if non-nil, zero value otherwise.
 
-### GetClaimIdOk
+### GetMacOk
 
-`func (o *InlineResponse200415) GetClaimIdOk() (*string, bool)`
+`func (o *InlineResponse200415) GetMacOk() (*string, bool)`
 
-GetClaimIdOk returns a tuple with the ClaimId field if it's non-nil, zero value otherwise
+GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClaimId
+### SetMac
 
-`func (o *InlineResponse200415) SetClaimId(v string)`
+`func (o *InlineResponse200415) SetMac(v string)`
 
-SetClaimId sets ClaimId field to given value.
+SetMac sets Mac field to given value.
 
-### HasClaimId
+### HasMac
 
-`func (o *InlineResponse200415) HasClaimId() bool`
+`func (o *InlineResponse200415) HasMac() bool`
 
-HasClaimId returns a boolean if a field has been set.
+HasMac returns a boolean if a field has been set.
 
-### GetNumber
+### GetName
 
-`func (o *InlineResponse200415) GetNumber() string`
+`func (o *InlineResponse200415) GetName() string`
 
-GetNumber returns the Number field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetNumberOk
+### GetNameOk
 
-`func (o *InlineResponse200415) GetNumberOk() (*string, bool)`
+`func (o *InlineResponse200415) GetNameOk() (*string, bool)`
 
-GetNumberOk returns a tuple with the Number field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNumber
+### SetName
 
-`func (o *InlineResponse200415) SetNumber(v string)`
+`func (o *InlineResponse200415) SetName(v string)`
 
-SetNumber sets Number field to given value.
+SetName sets Name field to given value.
 
-### HasNumber
+### HasName
 
-`func (o *InlineResponse200415) HasNumber() bool`
+`func (o *InlineResponse200415) HasName() bool`
 
-HasNumber returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetSerials
+### GetNetwork
 
-`func (o *InlineResponse200415) GetSerials() []string`
+`func (o *InlineResponse200415) GetNetwork() OrganizationsOrganizationIdDevicesAvailabilitiesNetwork`
 
-GetSerials returns the Serials field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetSerialsOk
+### GetNetworkOk
 
-`func (o *InlineResponse200415) GetSerialsOk() (*[]string, bool)`
+`func (o *InlineResponse200415) GetNetworkOk() (*OrganizationsOrganizationIdDevicesAvailabilitiesNetwork, bool)`
 
-GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerials
+### SetNetwork
 
-`func (o *InlineResponse200415) SetSerials(v []string)`
+`func (o *InlineResponse200415) SetNetwork(v OrganizationsOrganizationIdDevicesAvailabilitiesNetwork)`
 
-SetSerials sets Serials field to given value.
+SetNetwork sets Network field to given value.
 
-### HasSerials
+### HasNetwork
 
-`func (o *InlineResponse200415) HasSerials() bool`
+`func (o *InlineResponse200415) HasNetwork() bool`
 
-HasSerials returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetSubscriptions
+### GetProductType
 
-`func (o *InlineResponse200415) GetSubscriptions() []InlineResponse200415Subscriptions`
+`func (o *InlineResponse200415) GetProductType() string`
 
-GetSubscriptions returns the Subscriptions field if non-nil, zero value otherwise.
+GetProductType returns the ProductType field if non-nil, zero value otherwise.
 
-### GetSubscriptionsOk
+### GetProductTypeOk
 
-`func (o *InlineResponse200415) GetSubscriptionsOk() (*[]InlineResponse200415Subscriptions, bool)`
+`func (o *InlineResponse200415) GetProductTypeOk() (*string, bool)`
 
-GetSubscriptionsOk returns a tuple with the Subscriptions field if it's non-nil, zero value otherwise
+GetProductTypeOk returns a tuple with the ProductType field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSubscriptions
+### SetProductType
 
-`func (o *InlineResponse200415) SetSubscriptions(v []InlineResponse200415Subscriptions)`
+`func (o *InlineResponse200415) SetProductType(v string)`
 
-SetSubscriptions sets Subscriptions field to given value.
+SetProductType sets ProductType field to given value.
 
-### HasSubscriptions
+### HasProductType
 
-`func (o *InlineResponse200415) HasSubscriptions() bool`
+`func (o *InlineResponse200415) HasProductType() bool`
 
-HasSubscriptions returns a boolean if a field has been set.
+HasProductType returns a boolean if a field has been set.
+
+### GetSerial
+
+`func (o *InlineResponse200415) GetSerial() string`
+
+GetSerial returns the Serial field if non-nil, zero value otherwise.
+
+### GetSerialOk
+
+`func (o *InlineResponse200415) GetSerialOk() (*string, bool)`
+
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSerial
+
+`func (o *InlineResponse200415) SetSerial(v string)`
+
+SetSerial sets Serial field to given value.
+
+### HasSerial
+
+`func (o *InlineResponse200415) HasSerial() bool`
+
+HasSerial returns a boolean if a field has been set.
+
+### GetStatus
+
+`func (o *InlineResponse200415) GetStatus() string`
+
+GetStatus returns the Status field if non-nil, zero value otherwise.
+
+### GetStatusOk
+
+`func (o *InlineResponse200415) GetStatusOk() (*string, bool)`
+
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStatus
+
+`func (o *InlineResponse200415) SetStatus(v string)`
+
+SetStatus sets Status field to given value.
+
+### HasStatus
+
+`func (o *InlineResponse200415) HasStatus() bool`
+
+HasStatus returns a boolean if a field has been set.
+
+### GetTags
+
+`func (o *InlineResponse200415) GetTags() []string`
+
+GetTags returns the Tags field if non-nil, zero value otherwise.
+
+### GetTagsOk
+
+`func (o *InlineResponse200415) GetTagsOk() (*[]string, bool)`
+
+GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTags
+
+`func (o *InlineResponse200415) SetTags(v []string)`
+
+SetTags sets Tags field to given value.
+
+### HasTags
+
+`func (o *InlineResponse200415) HasTags() bool`
+
+HasTags returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

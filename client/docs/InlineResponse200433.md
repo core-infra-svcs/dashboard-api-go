@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200433Items**](InlineResponse200433Items.md) | List of Firewall Rulesets | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**CaptureId** | Pointer to **string** | Id of packet capture file | [optional] 
+**DownloadUrl** | Pointer to **string** | Download URL of captured packet file -- Depracated | [optional] 
+**Url** | Pointer to **string** | Download URL of captured packet file | [optional] 
 
 ## Methods
 
@@ -26,55 +27,80 @@ NewInlineResponse200433WithDefaults instantiates a new InlineResponse200433 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetCaptureId
 
-`func (o *InlineResponse200433) GetItems() []InlineResponse200433Items`
+`func (o *InlineResponse200433) GetCaptureId() string`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetCaptureId returns the CaptureId field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetCaptureIdOk
 
-`func (o *InlineResponse200433) GetItemsOk() (*[]InlineResponse200433Items, bool)`
+`func (o *InlineResponse200433) GetCaptureIdOk() (*string, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetCaptureIdOk returns a tuple with the CaptureId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetCaptureId
 
-`func (o *InlineResponse200433) SetItems(v []InlineResponse200433Items)`
+`func (o *InlineResponse200433) SetCaptureId(v string)`
 
-SetItems sets Items field to given value.
+SetCaptureId sets CaptureId field to given value.
 
-### HasItems
+### HasCaptureId
 
-`func (o *InlineResponse200433) HasItems() bool`
+`func (o *InlineResponse200433) HasCaptureId() bool`
 
-HasItems returns a boolean if a field has been set.
+HasCaptureId returns a boolean if a field has been set.
 
-### GetMeta
+### GetDownloadUrl
 
-`func (o *InlineResponse200433) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200433) GetDownloadUrl() string`
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+GetDownloadUrl returns the DownloadUrl field if non-nil, zero value otherwise.
 
-### GetMetaOk
+### GetDownloadUrlOk
 
-`func (o *InlineResponse200433) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200433) GetDownloadUrlOk() (*string, bool)`
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+GetDownloadUrlOk returns a tuple with the DownloadUrl field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetDownloadUrl
 
-`func (o *InlineResponse200433) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200433) SetDownloadUrl(v string)`
 
-SetMeta sets Meta field to given value.
+SetDownloadUrl sets DownloadUrl field to given value.
 
-### HasMeta
+### HasDownloadUrl
 
-`func (o *InlineResponse200433) HasMeta() bool`
+`func (o *InlineResponse200433) HasDownloadUrl() bool`
 
-HasMeta returns a boolean if a field has been set.
+HasDownloadUrl returns a boolean if a field has been set.
+
+### GetUrl
+
+`func (o *InlineResponse200433) GetUrl() string`
+
+GetUrl returns the Url field if non-nil, zero value otherwise.
+
+### GetUrlOk
+
+`func (o *InlineResponse200433) GetUrlOk() (*string, bool)`
+
+GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUrl
+
+`func (o *InlineResponse200433) SetUrl(v string)`
+
+SetUrl sets Url field to given value.
+
+### HasUrl
+
+`func (o *InlineResponse200433) HasUrl() bool`
+
+HasUrl returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

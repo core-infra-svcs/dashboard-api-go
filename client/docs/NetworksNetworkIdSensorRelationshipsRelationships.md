@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Livestream** | Pointer to [**InlineResponse20052Livestream**](InlineResponse20052Livestream.md) |  | [optional] 
+**Livestream** | Pointer to [**InlineResponse20053Livestream**](InlineResponse20053Livestream.md) |  | [optional] 
 
 ## Methods
 
@@ -27,20 +27,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetLivestream
 
-`func (o *NetworksNetworkIdSensorRelationshipsRelationships) GetLivestream() InlineResponse20052Livestream`
+`func (o *NetworksNetworkIdSensorRelationshipsRelationships) GetLivestream() InlineResponse20053Livestream`
 
 GetLivestream returns the Livestream field if non-nil, zero value otherwise.
 
 ### GetLivestreamOk
 
-`func (o *NetworksNetworkIdSensorRelationshipsRelationships) GetLivestreamOk() (*InlineResponse20052Livestream, bool)`
+`func (o *NetworksNetworkIdSensorRelationshipsRelationships) GetLivestreamOk() (*InlineResponse20053Livestream, bool)`
 
 GetLivestreamOk returns a tuple with the Livestream field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetLivestream
 
-`func (o *NetworksNetworkIdSensorRelationshipsRelationships) SetLivestream(v InlineResponse20052Livestream)`
+`func (o *NetworksNetworkIdSensorRelationshipsRelationships) SetLivestream(v InlineResponse20053Livestream)`
 
 SetLivestream sets Livestream field to given value.
 

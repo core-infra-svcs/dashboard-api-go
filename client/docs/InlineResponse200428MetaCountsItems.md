@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Total** | Pointer to **int32** | Total number of network groups | [optional] 
-**Remaining** | Pointer to **int32** | Number of network groups not included in this response | [optional] 
+**Total** | Pointer to **int32** | Total number of items returned | [optional] 
+**Remaining** | Pointer to **int32** | Number of items remaining after this page | [optional] 
 
 ## Methods
 

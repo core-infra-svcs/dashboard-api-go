@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkIds** | **[]string** | A list of network IDs to remove from the network group | 
+**Name** | **string** | The new name of the network group | 
 
 ## Methods
 
 ### NewInlineObject340
 
-`func NewInlineObject340(networkIds []string, ) *InlineObject340`
+`func NewInlineObject340(name string, ) *InlineObject340`
 
 NewInlineObject340 instantiates a new InlineObject340 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject340WithDefaults instantiates a new InlineObject340 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkIds
+### GetName
 
-`func (o *InlineObject340) GetNetworkIds() []string`
+`func (o *InlineObject340) GetName() string`
 
-GetNetworkIds returns the NetworkIds field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetNetworkIdsOk
+### GetNameOk
 
-`func (o *InlineObject340) GetNetworkIdsOk() (*[]string, bool)`
+`func (o *InlineObject340) GetNameOk() (*string, bool)`
 
-GetNetworkIdsOk returns a tuple with the NetworkIds field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkIds
+### SetName
 
-`func (o *InlineObject340) SetNetworkIds(v []string)`
+`func (o *InlineObject340) SetName(v string)`
 
-SetNetworkIds sets NetworkIds field to given value.
+SetName sets Name field to given value.
 
 
 

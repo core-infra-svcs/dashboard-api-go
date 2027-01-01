@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200442Items**](InlineResponse200442Items.md) | List of network enforcement target assignments for the specified filters. Maximum 100 items per page. | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200442Items**](InlineResponse200442Items.md) | The top-level property containing all memory utilization data. | [optional] 
+**Meta** | Pointer to [**InlineResponse200383Meta**](InlineResponse200383Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200442) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200442) GetMeta() InlineResponse200383Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200442) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200442) GetMetaOk() (*InlineResponse200383Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200442) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200442) SetMeta(v InlineResponse200383Meta)`
 
 SetMeta sets Meta field to given value.
 

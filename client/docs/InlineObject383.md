@@ -4,16 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Network** | [**OrganizationsOrganizationIdWirelessMqttSettingsNetwork**](OrganizationsOrganizationIdWirelessMqttSettingsNetwork.md) |  | 
-**Mqtt** | [**OrganizationsOrganizationIdWirelessMqttSettingsMqtt**](OrganizationsOrganizationIdWirelessMqttSettingsMqtt.md) |  | 
-**Ble** | Pointer to [**InlineResponse200521Ble**](InlineResponse200521Ble.md) |  | [optional] 
-**Wifi** | Pointer to [**InlineResponse200521Wifi**](InlineResponse200521Wifi.md) |  | [optional] 
+**Network** | [**OrganizationsOrganizationIdWirelessLocationScanningReceiversNetwork**](OrganizationsOrganizationIdWirelessLocationScanningReceiversNetwork.md) |  | 
+**Url** | **string** | Receiver Url | 
+**Version** | **string** | Scanning API Version | 
+**Radio** | [**OrganizationsOrganizationIdWirelessLocationScanningReceiversRadio**](OrganizationsOrganizationIdWirelessLocationScanningReceiversRadio.md) |  | 
+**SharedSecret** | **string** | Secret Value for Receiver | 
 
 ## Methods
 
 ### NewInlineObject383
 
-`func NewInlineObject383(network OrganizationsOrganizationIdWirelessMqttSettingsNetwork, mqtt OrganizationsOrganizationIdWirelessMqttSettingsMqtt, ) *InlineObject383`
+`func NewInlineObject383(network OrganizationsOrganizationIdWirelessLocationScanningReceiversNetwork, url string, version string, radio OrganizationsOrganizationIdWirelessLocationScanningReceiversRadio, sharedSecret string, ) *InlineObject383`
 
 NewInlineObject383 instantiates a new InlineObject383 object
 This constructor will assign default values to properties that have it defined,
@@ -30,93 +31,103 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetNetwork
 
-`func (o *InlineObject383) GetNetwork() OrganizationsOrganizationIdWirelessMqttSettingsNetwork`
+`func (o *InlineObject383) GetNetwork() OrganizationsOrganizationIdWirelessLocationScanningReceiversNetwork`
 
 GetNetwork returns the Network field if non-nil, zero value otherwise.
 
 ### GetNetworkOk
 
-`func (o *InlineObject383) GetNetworkOk() (*OrganizationsOrganizationIdWirelessMqttSettingsNetwork, bool)`
+`func (o *InlineObject383) GetNetworkOk() (*OrganizationsOrganizationIdWirelessLocationScanningReceiversNetwork, bool)`
 
 GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNetwork
 
-`func (o *InlineObject383) SetNetwork(v OrganizationsOrganizationIdWirelessMqttSettingsNetwork)`
+`func (o *InlineObject383) SetNetwork(v OrganizationsOrganizationIdWirelessLocationScanningReceiversNetwork)`
 
 SetNetwork sets Network field to given value.
 
 
-### GetMqtt
+### GetUrl
 
-`func (o *InlineObject383) GetMqtt() OrganizationsOrganizationIdWirelessMqttSettingsMqtt`
+`func (o *InlineObject383) GetUrl() string`
 
-GetMqtt returns the Mqtt field if non-nil, zero value otherwise.
+GetUrl returns the Url field if non-nil, zero value otherwise.
 
-### GetMqttOk
+### GetUrlOk
 
-`func (o *InlineObject383) GetMqttOk() (*OrganizationsOrganizationIdWirelessMqttSettingsMqtt, bool)`
+`func (o *InlineObject383) GetUrlOk() (*string, bool)`
 
-GetMqttOk returns a tuple with the Mqtt field if it's non-nil, zero value otherwise
+GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMqtt
+### SetUrl
 
-`func (o *InlineObject383) SetMqtt(v OrganizationsOrganizationIdWirelessMqttSettingsMqtt)`
+`func (o *InlineObject383) SetUrl(v string)`
 
-SetMqtt sets Mqtt field to given value.
+SetUrl sets Url field to given value.
 
 
-### GetBle
+### GetVersion
 
-`func (o *InlineObject383) GetBle() InlineResponse200521Ble`
+`func (o *InlineObject383) GetVersion() string`
 
-GetBle returns the Ble field if non-nil, zero value otherwise.
+GetVersion returns the Version field if non-nil, zero value otherwise.
 
-### GetBleOk
+### GetVersionOk
 
-`func (o *InlineObject383) GetBleOk() (*InlineResponse200521Ble, bool)`
+`func (o *InlineObject383) GetVersionOk() (*string, bool)`
 
-GetBleOk returns a tuple with the Ble field if it's non-nil, zero value otherwise
+GetVersionOk returns a tuple with the Version field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBle
+### SetVersion
 
-`func (o *InlineObject383) SetBle(v InlineResponse200521Ble)`
+`func (o *InlineObject383) SetVersion(v string)`
 
-SetBle sets Ble field to given value.
+SetVersion sets Version field to given value.
 
-### HasBle
 
-`func (o *InlineObject383) HasBle() bool`
+### GetRadio
 
-HasBle returns a boolean if a field has been set.
+`func (o *InlineObject383) GetRadio() OrganizationsOrganizationIdWirelessLocationScanningReceiversRadio`
 
-### GetWifi
+GetRadio returns the Radio field if non-nil, zero value otherwise.
 
-`func (o *InlineObject383) GetWifi() InlineResponse200521Wifi`
+### GetRadioOk
 
-GetWifi returns the Wifi field if non-nil, zero value otherwise.
+`func (o *InlineObject383) GetRadioOk() (*OrganizationsOrganizationIdWirelessLocationScanningReceiversRadio, bool)`
 
-### GetWifiOk
-
-`func (o *InlineObject383) GetWifiOk() (*InlineResponse200521Wifi, bool)`
-
-GetWifiOk returns a tuple with the Wifi field if it's non-nil, zero value otherwise
+GetRadioOk returns a tuple with the Radio field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetWifi
+### SetRadio
 
-`func (o *InlineObject383) SetWifi(v InlineResponse200521Wifi)`
+`func (o *InlineObject383) SetRadio(v OrganizationsOrganizationIdWirelessLocationScanningReceiversRadio)`
 
-SetWifi sets Wifi field to given value.
+SetRadio sets Radio field to given value.
 
-### HasWifi
 
-`func (o *InlineObject383) HasWifi() bool`
+### GetSharedSecret
 
-HasWifi returns a boolean if a field has been set.
+`func (o *InlineObject383) GetSharedSecret() string`
+
+GetSharedSecret returns the SharedSecret field if non-nil, zero value otherwise.
+
+### GetSharedSecretOk
+
+`func (o *InlineObject383) GetSharedSecretOk() (*string, bool)`
+
+GetSharedSecretOk returns a tuple with the SharedSecret field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSharedSecret
+
+`func (o *InlineObject383) SetSharedSecret(v string)`
+
+SetSharedSecret sets SharedSecret field to given value.
+
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

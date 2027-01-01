@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AuthorityId** | Pointer to **string** | ID of the deleted certificate authority | [optional] 
-**Name** | Pointer to **string** | Certificate authority name | [optional] 
-**DeletedAt** | Pointer to **string** | ISO8601 timestamp (UTC) when the certificate authority was deleted | [optional] 
+**Meta** | Pointer to [**InlineResponse200354Meta**](InlineResponse200354Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200360Items**](InlineResponse200360Items.md) | Wireless connection counts by network. | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200360WithDefaults instantiates a new InlineResponse200360 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAuthorityId
+### GetMeta
 
-`func (o *InlineResponse200360) GetAuthorityId() string`
+`func (o *InlineResponse200360) GetMeta() InlineResponse200354Meta`
 
-GetAuthorityId returns the AuthorityId field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetAuthorityIdOk
+### GetMetaOk
 
-`func (o *InlineResponse200360) GetAuthorityIdOk() (*string, bool)`
+`func (o *InlineResponse200360) GetMetaOk() (*InlineResponse200354Meta, bool)`
 
-GetAuthorityIdOk returns a tuple with the AuthorityId field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAuthorityId
+### SetMeta
 
-`func (o *InlineResponse200360) SetAuthorityId(v string)`
+`func (o *InlineResponse200360) SetMeta(v InlineResponse200354Meta)`
 
-SetAuthorityId sets AuthorityId field to given value.
+SetMeta sets Meta field to given value.
 
-### HasAuthorityId
+### HasMeta
 
-`func (o *InlineResponse200360) HasAuthorityId() bool`
+`func (o *InlineResponse200360) HasMeta() bool`
 
-HasAuthorityId returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetName
+### GetItems
 
-`func (o *InlineResponse200360) GetName() string`
+`func (o *InlineResponse200360) GetItems() []InlineResponse200360Items`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetItemsOk
 
-`func (o *InlineResponse200360) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200360) GetItemsOk() (*[]InlineResponse200360Items, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetItems
 
-`func (o *InlineResponse200360) SetName(v string)`
+`func (o *InlineResponse200360) SetItems(v []InlineResponse200360Items)`
 
-SetName sets Name field to given value.
+SetItems sets Items field to given value.
 
-### HasName
+### HasItems
 
-`func (o *InlineResponse200360) HasName() bool`
+`func (o *InlineResponse200360) HasItems() bool`
 
-HasName returns a boolean if a field has been set.
-
-### GetDeletedAt
-
-`func (o *InlineResponse200360) GetDeletedAt() string`
-
-GetDeletedAt returns the DeletedAt field if non-nil, zero value otherwise.
-
-### GetDeletedAtOk
-
-`func (o *InlineResponse200360) GetDeletedAtOk() (*string, bool)`
-
-GetDeletedAtOk returns a tuple with the DeletedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDeletedAt
-
-`func (o *InlineResponse200360) SetDeletedAt(v string)`
-
-SetDeletedAt sets DeletedAt field to given value.
-
-### HasDeletedAt
-
-`func (o *InlineResponse200360) HasDeletedAt() bool`
-
-HasDeletedAt returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

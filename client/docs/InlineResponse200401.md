@@ -4,11 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | ID of Early Access Feature | [optional] 
-**ShortName** | Pointer to **string** | Name of Early Access Feature | [optional] 
-**LimitScopeToNetworks** | Pointer to [**[]InlineResponse200401LimitScopeToNetworks**](InlineResponse200401LimitScopeToNetworks.md) | Networks assigned to the Early Access Feature | [optional] 
-**OptOutEligibility** | Pointer to [**InlineResponse200401OptOutEligibility**](InlineResponse200401OptOutEligibility.md) |  | [optional] 
-**CreatedAt** | Pointer to **time.Time** | Time when Early Access Feature was created | [optional] 
+**NetworkId** | Pointer to **string** | Network Id | [optional] 
+**Serial** | Pointer to **string** | Serial number of the device | [optional] 
+**Model** | Pointer to **string** | Device model | [optional] 
+**LastReportedAt** | Pointer to **time.Time** | Last reported time for the device | [optional] 
+**Uplinks** | Pointer to [**[]OrganizationsOrganizationIdCellularGatewayUplinkStatusesUplinks**](OrganizationsOrganizationIdCellularGatewayUplinkStatusesUplinks.md) | Uplinks info | [optional] 
 
 ## Methods
 
@@ -29,130 +29,130 @@ NewInlineResponse200401WithDefaults instantiates a new InlineResponse200401 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetNetworkId
 
-`func (o *InlineResponse200401) GetId() string`
+`func (o *InlineResponse200401) GetNetworkId() string`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetNetworkIdOk
 
-`func (o *InlineResponse200401) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200401) GetNetworkIdOk() (*string, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetNetworkId
 
-`func (o *InlineResponse200401) SetId(v string)`
+`func (o *InlineResponse200401) SetNetworkId(v string)`
 
-SetId sets Id field to given value.
+SetNetworkId sets NetworkId field to given value.
 
-### HasId
+### HasNetworkId
 
-`func (o *InlineResponse200401) HasId() bool`
+`func (o *InlineResponse200401) HasNetworkId() bool`
 
-HasId returns a boolean if a field has been set.
+HasNetworkId returns a boolean if a field has been set.
 
-### GetShortName
+### GetSerial
 
-`func (o *InlineResponse200401) GetShortName() string`
+`func (o *InlineResponse200401) GetSerial() string`
 
-GetShortName returns the ShortName field if non-nil, zero value otherwise.
+GetSerial returns the Serial field if non-nil, zero value otherwise.
 
-### GetShortNameOk
+### GetSerialOk
 
-`func (o *InlineResponse200401) GetShortNameOk() (*string, bool)`
+`func (o *InlineResponse200401) GetSerialOk() (*string, bool)`
 
-GetShortNameOk returns a tuple with the ShortName field if it's non-nil, zero value otherwise
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetShortName
+### SetSerial
 
-`func (o *InlineResponse200401) SetShortName(v string)`
+`func (o *InlineResponse200401) SetSerial(v string)`
 
-SetShortName sets ShortName field to given value.
+SetSerial sets Serial field to given value.
 
-### HasShortName
+### HasSerial
 
-`func (o *InlineResponse200401) HasShortName() bool`
+`func (o *InlineResponse200401) HasSerial() bool`
 
-HasShortName returns a boolean if a field has been set.
+HasSerial returns a boolean if a field has been set.
 
-### GetLimitScopeToNetworks
+### GetModel
 
-`func (o *InlineResponse200401) GetLimitScopeToNetworks() []InlineResponse200401LimitScopeToNetworks`
+`func (o *InlineResponse200401) GetModel() string`
 
-GetLimitScopeToNetworks returns the LimitScopeToNetworks field if non-nil, zero value otherwise.
+GetModel returns the Model field if non-nil, zero value otherwise.
 
-### GetLimitScopeToNetworksOk
+### GetModelOk
 
-`func (o *InlineResponse200401) GetLimitScopeToNetworksOk() (*[]InlineResponse200401LimitScopeToNetworks, bool)`
+`func (o *InlineResponse200401) GetModelOk() (*string, bool)`
 
-GetLimitScopeToNetworksOk returns a tuple with the LimitScopeToNetworks field if it's non-nil, zero value otherwise
+GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLimitScopeToNetworks
+### SetModel
 
-`func (o *InlineResponse200401) SetLimitScopeToNetworks(v []InlineResponse200401LimitScopeToNetworks)`
+`func (o *InlineResponse200401) SetModel(v string)`
 
-SetLimitScopeToNetworks sets LimitScopeToNetworks field to given value.
+SetModel sets Model field to given value.
 
-### HasLimitScopeToNetworks
+### HasModel
 
-`func (o *InlineResponse200401) HasLimitScopeToNetworks() bool`
+`func (o *InlineResponse200401) HasModel() bool`
 
-HasLimitScopeToNetworks returns a boolean if a field has been set.
+HasModel returns a boolean if a field has been set.
 
-### GetOptOutEligibility
+### GetLastReportedAt
 
-`func (o *InlineResponse200401) GetOptOutEligibility() InlineResponse200401OptOutEligibility`
+`func (o *InlineResponse200401) GetLastReportedAt() time.Time`
 
-GetOptOutEligibility returns the OptOutEligibility field if non-nil, zero value otherwise.
+GetLastReportedAt returns the LastReportedAt field if non-nil, zero value otherwise.
 
-### GetOptOutEligibilityOk
+### GetLastReportedAtOk
 
-`func (o *InlineResponse200401) GetOptOutEligibilityOk() (*InlineResponse200401OptOutEligibility, bool)`
+`func (o *InlineResponse200401) GetLastReportedAtOk() (*time.Time, bool)`
 
-GetOptOutEligibilityOk returns a tuple with the OptOutEligibility field if it's non-nil, zero value otherwise
+GetLastReportedAtOk returns a tuple with the LastReportedAt field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOptOutEligibility
+### SetLastReportedAt
 
-`func (o *InlineResponse200401) SetOptOutEligibility(v InlineResponse200401OptOutEligibility)`
+`func (o *InlineResponse200401) SetLastReportedAt(v time.Time)`
 
-SetOptOutEligibility sets OptOutEligibility field to given value.
+SetLastReportedAt sets LastReportedAt field to given value.
 
-### HasOptOutEligibility
+### HasLastReportedAt
 
-`func (o *InlineResponse200401) HasOptOutEligibility() bool`
+`func (o *InlineResponse200401) HasLastReportedAt() bool`
 
-HasOptOutEligibility returns a boolean if a field has been set.
+HasLastReportedAt returns a boolean if a field has been set.
 
-### GetCreatedAt
+### GetUplinks
 
-`func (o *InlineResponse200401) GetCreatedAt() time.Time`
+`func (o *InlineResponse200401) GetUplinks() []OrganizationsOrganizationIdCellularGatewayUplinkStatusesUplinks`
 
-GetCreatedAt returns the CreatedAt field if non-nil, zero value otherwise.
+GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
 
-### GetCreatedAtOk
+### GetUplinksOk
 
-`func (o *InlineResponse200401) GetCreatedAtOk() (*time.Time, bool)`
+`func (o *InlineResponse200401) GetUplinksOk() (*[]OrganizationsOrganizationIdCellularGatewayUplinkStatusesUplinks, bool)`
 
-GetCreatedAtOk returns a tuple with the CreatedAt field if it's non-nil, zero value otherwise
+GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCreatedAt
+### SetUplinks
 
-`func (o *InlineResponse200401) SetCreatedAt(v time.Time)`
+`func (o *InlineResponse200401) SetUplinks(v []OrganizationsOrganizationIdCellularGatewayUplinkStatusesUplinks)`
 
-SetCreatedAt sets CreatedAt field to given value.
+SetUplinks sets Uplinks field to given value.
 
-### HasCreatedAt
+### HasUplinks
 
-`func (o *InlineResponse200401) HasCreatedAt() bool`
+`func (o *InlineResponse200401) HasUplinks() bool`
 
-HasCreatedAt returns a boolean if a field has been set.
+HasUplinks returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**JobId** | Pointer to **string** | ID of the route details request. Used to check the status of the request. | [optional] 
-**Url** | Pointer to **string** | GET this URL to check the status of your route details request. | [optional] 
+**ReadFileId** | Pointer to **string** | ID of the read file request. Used to check the status of the request. | [optional] 
+**Url** | Pointer to **string** | GET this URL to check the status of your read file request. | [optional] 
 **Request** | Pointer to [**InlineResponse20111Request**](InlineResponse20111Request.md) |  | [optional] 
-**Status** | Pointer to **string** | Status of the route details request. | [optional] 
+**Status** | Pointer to **string** | Status of the read file request. | [optional] 
 **Callback** | Pointer to [**InlineResponse2011Callback**](InlineResponse2011Callback.md) |  | [optional] 
 
 ## Methods
@@ -29,30 +29,30 @@ NewInlineResponse20111WithDefaults instantiates a new InlineResponse20111 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetJobId
+### GetReadFileId
 
-`func (o *InlineResponse20111) GetJobId() string`
+`func (o *InlineResponse20111) GetReadFileId() string`
 
-GetJobId returns the JobId field if non-nil, zero value otherwise.
+GetReadFileId returns the ReadFileId field if non-nil, zero value otherwise.
 
-### GetJobIdOk
+### GetReadFileIdOk
 
-`func (o *InlineResponse20111) GetJobIdOk() (*string, bool)`
+`func (o *InlineResponse20111) GetReadFileIdOk() (*string, bool)`
 
-GetJobIdOk returns a tuple with the JobId field if it's non-nil, zero value otherwise
+GetReadFileIdOk returns a tuple with the ReadFileId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetJobId
+### SetReadFileId
 
-`func (o *InlineResponse20111) SetJobId(v string)`
+`func (o *InlineResponse20111) SetReadFileId(v string)`
 
-SetJobId sets JobId field to given value.
+SetReadFileId sets ReadFileId field to given value.
 
-### HasJobId
+### HasReadFileId
 
-`func (o *InlineResponse20111) HasJobId() bool`
+`func (o *InlineResponse20111) HasReadFileId() bool`
 
-HasJobId returns a boolean if a field has been set.
+HasReadFileId returns a boolean if a field has been set.
 
 ### GetUrl
 

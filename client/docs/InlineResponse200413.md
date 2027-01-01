@@ -4,21 +4,20 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Mac** | Pointer to **string** | MAC address of the device | [optional] 
-**Serial** | Pointer to **string** | Serial number of the device | [optional] 
-**Name** | Pointer to **string** | Name of the device | [optional] 
-**Address** | Pointer to **NullableString** | Physical address of the device | [optional] 
-**Model** | Pointer to **string** | Model type of the device | [optional] 
-**Sku** | Pointer to **string** | Full product model SKU of the device | [optional] 
-**NetworkId** | Pointer to **string** | Network Id of the device | [optional] 
-**OrderNumber** | Pointer to **string** | Order number of the device | [optional] 
-**ClaimedAt** | Pointer to **time.Time** | Claimed time of the device | [optional] 
-**LicenseExpirationDate** | Pointer to **time.Time** | License expiration date of the device | [optional] 
-**Tags** | Pointer to **[]string** | Device tags | [optional] 
-**ProductType** | Pointer to **string** | Product type of the device | [optional] 
-**CountryCode** | Pointer to **string** | Country/region code from device, network, or store order | [optional] 
-**Details** | Pointer to [**[]InlineResponse2006Details**](InlineResponse2006Details.md) | Additional device information | [optional] 
-**Eox** | Pointer to [**OrganizationsOrganizationIdInventoryDevicesEox**](OrganizationsOrganizationIdInventoryDevicesEox.md) |  | [optional] 
+**Ts** | Pointer to **time.Time** | Time, in ISO8601 format, when the configuration change was made. | [optional] 
+**AdminName** | Pointer to **string** | The name of the admin who made the configuration change. | [optional] 
+**AdminEmail** | Pointer to **string** | The email address of the admin who made the configuration change. This attribute may be null. | [optional] 
+**AdminId** | Pointer to **string** | The ID of the admin who made the configuration change. This attribute may be null. | [optional] 
+**NetworkName** | Pointer to **string** | The name of the network that the configuration change was applied to. This attribute may be null. | [optional] 
+**NetworkId** | Pointer to **string** | The ID of the network that the configuration change was applied to. This attribute may be null. | [optional] 
+**NetworkUrl** | Pointer to **string** | The url of the network that the configuration change was applied to. This attribute may be null. | [optional] 
+**SsidName** | Pointer to **string** | The name of the ssid that the configuration change was applied to, if applicable. This attribute may be null. | [optional] 
+**SsidNumber** | Pointer to **int32** | The ssid number that the configuration change was applied to, if applicable. This attribute may be null. | [optional] 
+**Page** | Pointer to **string** | The name of the Meraki Dashboard page on which the configuration change was made. | [optional] 
+**Label** | Pointer to **string** | Description of the configuration change. | [optional] 
+**OldValue** | Pointer to **string** | The value of the configuration, before the change was applied. | [optional] 
+**NewValue** | Pointer to **string** | The value of the configuration, after the change was applied. | [optional] 
+**Client** | Pointer to [**OrganizationsOrganizationIdConfigurationChangesClient**](OrganizationsOrganizationIdConfigurationChangesClient.md) |  | [optional] 
 
 ## Methods
 
@@ -39,165 +38,130 @@ NewInlineResponse200413WithDefaults instantiates a new InlineResponse200413 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetMac
+### GetTs
 
-`func (o *InlineResponse200413) GetMac() string`
+`func (o *InlineResponse200413) GetTs() time.Time`
 
-GetMac returns the Mac field if non-nil, zero value otherwise.
+GetTs returns the Ts field if non-nil, zero value otherwise.
 
-### GetMacOk
+### GetTsOk
 
-`func (o *InlineResponse200413) GetMacOk() (*string, bool)`
+`func (o *InlineResponse200413) GetTsOk() (*time.Time, bool)`
 
-GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
+GetTsOk returns a tuple with the Ts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMac
+### SetTs
 
-`func (o *InlineResponse200413) SetMac(v string)`
+`func (o *InlineResponse200413) SetTs(v time.Time)`
 
-SetMac sets Mac field to given value.
+SetTs sets Ts field to given value.
 
-### HasMac
+### HasTs
 
-`func (o *InlineResponse200413) HasMac() bool`
+`func (o *InlineResponse200413) HasTs() bool`
 
-HasMac returns a boolean if a field has been set.
+HasTs returns a boolean if a field has been set.
 
-### GetSerial
+### GetAdminName
 
-`func (o *InlineResponse200413) GetSerial() string`
+`func (o *InlineResponse200413) GetAdminName() string`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetAdminName returns the AdminName field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetAdminNameOk
 
-`func (o *InlineResponse200413) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200413) GetAdminNameOk() (*string, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetAdminNameOk returns a tuple with the AdminName field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetAdminName
 
-`func (o *InlineResponse200413) SetSerial(v string)`
+`func (o *InlineResponse200413) SetAdminName(v string)`
 
-SetSerial sets Serial field to given value.
+SetAdminName sets AdminName field to given value.
 
-### HasSerial
+### HasAdminName
 
-`func (o *InlineResponse200413) HasSerial() bool`
+`func (o *InlineResponse200413) HasAdminName() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasAdminName returns a boolean if a field has been set.
 
-### GetName
+### GetAdminEmail
 
-`func (o *InlineResponse200413) GetName() string`
+`func (o *InlineResponse200413) GetAdminEmail() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetAdminEmail returns the AdminEmail field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetAdminEmailOk
 
-`func (o *InlineResponse200413) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200413) GetAdminEmailOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetAdminEmailOk returns a tuple with the AdminEmail field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetAdminEmail
 
-`func (o *InlineResponse200413) SetName(v string)`
+`func (o *InlineResponse200413) SetAdminEmail(v string)`
 
-SetName sets Name field to given value.
+SetAdminEmail sets AdminEmail field to given value.
 
-### HasName
+### HasAdminEmail
 
-`func (o *InlineResponse200413) HasName() bool`
+`func (o *InlineResponse200413) HasAdminEmail() bool`
 
-HasName returns a boolean if a field has been set.
+HasAdminEmail returns a boolean if a field has been set.
 
-### GetAddress
+### GetAdminId
 
-`func (o *InlineResponse200413) GetAddress() string`
+`func (o *InlineResponse200413) GetAdminId() string`
 
-GetAddress returns the Address field if non-nil, zero value otherwise.
+GetAdminId returns the AdminId field if non-nil, zero value otherwise.
 
-### GetAddressOk
+### GetAdminIdOk
 
-`func (o *InlineResponse200413) GetAddressOk() (*string, bool)`
+`func (o *InlineResponse200413) GetAdminIdOk() (*string, bool)`
 
-GetAddressOk returns a tuple with the Address field if it's non-nil, zero value otherwise
+GetAdminIdOk returns a tuple with the AdminId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAddress
+### SetAdminId
 
-`func (o *InlineResponse200413) SetAddress(v string)`
+`func (o *InlineResponse200413) SetAdminId(v string)`
 
-SetAddress sets Address field to given value.
+SetAdminId sets AdminId field to given value.
 
-### HasAddress
+### HasAdminId
 
-`func (o *InlineResponse200413) HasAddress() bool`
+`func (o *InlineResponse200413) HasAdminId() bool`
 
-HasAddress returns a boolean if a field has been set.
+HasAdminId returns a boolean if a field has been set.
 
-### SetAddressNil
+### GetNetworkName
 
-`func (o *InlineResponse200413) SetAddressNil(b bool)`
+`func (o *InlineResponse200413) GetNetworkName() string`
 
- SetAddressNil sets the value for Address to be an explicit nil
+GetNetworkName returns the NetworkName field if non-nil, zero value otherwise.
 
-### UnsetAddress
-`func (o *InlineResponse200413) UnsetAddress()`
+### GetNetworkNameOk
 
-UnsetAddress ensures that no value is present for Address, not even an explicit nil
-### GetModel
+`func (o *InlineResponse200413) GetNetworkNameOk() (*string, bool)`
 
-`func (o *InlineResponse200413) GetModel() string`
-
-GetModel returns the Model field if non-nil, zero value otherwise.
-
-### GetModelOk
-
-`func (o *InlineResponse200413) GetModelOk() (*string, bool)`
-
-GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
+GetNetworkNameOk returns a tuple with the NetworkName field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetModel
+### SetNetworkName
 
-`func (o *InlineResponse200413) SetModel(v string)`
+`func (o *InlineResponse200413) SetNetworkName(v string)`
 
-SetModel sets Model field to given value.
+SetNetworkName sets NetworkName field to given value.
 
-### HasModel
+### HasNetworkName
 
-`func (o *InlineResponse200413) HasModel() bool`
+`func (o *InlineResponse200413) HasNetworkName() bool`
 
-HasModel returns a boolean if a field has been set.
-
-### GetSku
-
-`func (o *InlineResponse200413) GetSku() string`
-
-GetSku returns the Sku field if non-nil, zero value otherwise.
-
-### GetSkuOk
-
-`func (o *InlineResponse200413) GetSkuOk() (*string, bool)`
-
-GetSkuOk returns a tuple with the Sku field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSku
-
-`func (o *InlineResponse200413) SetSku(v string)`
-
-SetSku sets Sku field to given value.
-
-### HasSku
-
-`func (o *InlineResponse200413) HasSku() bool`
-
-HasSku returns a boolean if a field has been set.
+HasNetworkName returns a boolean if a field has been set.
 
 ### GetNetworkId
 
@@ -224,205 +188,205 @@ SetNetworkId sets NetworkId field to given value.
 
 HasNetworkId returns a boolean if a field has been set.
 
-### GetOrderNumber
+### GetNetworkUrl
 
-`func (o *InlineResponse200413) GetOrderNumber() string`
+`func (o *InlineResponse200413) GetNetworkUrl() string`
 
-GetOrderNumber returns the OrderNumber field if non-nil, zero value otherwise.
+GetNetworkUrl returns the NetworkUrl field if non-nil, zero value otherwise.
 
-### GetOrderNumberOk
+### GetNetworkUrlOk
 
-`func (o *InlineResponse200413) GetOrderNumberOk() (*string, bool)`
+`func (o *InlineResponse200413) GetNetworkUrlOk() (*string, bool)`
 
-GetOrderNumberOk returns a tuple with the OrderNumber field if it's non-nil, zero value otherwise
+GetNetworkUrlOk returns a tuple with the NetworkUrl field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrderNumber
+### SetNetworkUrl
 
-`func (o *InlineResponse200413) SetOrderNumber(v string)`
+`func (o *InlineResponse200413) SetNetworkUrl(v string)`
 
-SetOrderNumber sets OrderNumber field to given value.
+SetNetworkUrl sets NetworkUrl field to given value.
 
-### HasOrderNumber
+### HasNetworkUrl
 
-`func (o *InlineResponse200413) HasOrderNumber() bool`
+`func (o *InlineResponse200413) HasNetworkUrl() bool`
 
-HasOrderNumber returns a boolean if a field has been set.
+HasNetworkUrl returns a boolean if a field has been set.
 
-### GetClaimedAt
+### GetSsidName
 
-`func (o *InlineResponse200413) GetClaimedAt() time.Time`
+`func (o *InlineResponse200413) GetSsidName() string`
 
-GetClaimedAt returns the ClaimedAt field if non-nil, zero value otherwise.
+GetSsidName returns the SsidName field if non-nil, zero value otherwise.
 
-### GetClaimedAtOk
+### GetSsidNameOk
 
-`func (o *InlineResponse200413) GetClaimedAtOk() (*time.Time, bool)`
+`func (o *InlineResponse200413) GetSsidNameOk() (*string, bool)`
 
-GetClaimedAtOk returns a tuple with the ClaimedAt field if it's non-nil, zero value otherwise
+GetSsidNameOk returns a tuple with the SsidName field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClaimedAt
+### SetSsidName
 
-`func (o *InlineResponse200413) SetClaimedAt(v time.Time)`
+`func (o *InlineResponse200413) SetSsidName(v string)`
 
-SetClaimedAt sets ClaimedAt field to given value.
+SetSsidName sets SsidName field to given value.
 
-### HasClaimedAt
+### HasSsidName
 
-`func (o *InlineResponse200413) HasClaimedAt() bool`
+`func (o *InlineResponse200413) HasSsidName() bool`
 
-HasClaimedAt returns a boolean if a field has been set.
+HasSsidName returns a boolean if a field has been set.
 
-### GetLicenseExpirationDate
+### GetSsidNumber
 
-`func (o *InlineResponse200413) GetLicenseExpirationDate() time.Time`
+`func (o *InlineResponse200413) GetSsidNumber() int32`
 
-GetLicenseExpirationDate returns the LicenseExpirationDate field if non-nil, zero value otherwise.
+GetSsidNumber returns the SsidNumber field if non-nil, zero value otherwise.
 
-### GetLicenseExpirationDateOk
+### GetSsidNumberOk
 
-`func (o *InlineResponse200413) GetLicenseExpirationDateOk() (*time.Time, bool)`
+`func (o *InlineResponse200413) GetSsidNumberOk() (*int32, bool)`
 
-GetLicenseExpirationDateOk returns a tuple with the LicenseExpirationDate field if it's non-nil, zero value otherwise
+GetSsidNumberOk returns a tuple with the SsidNumber field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLicenseExpirationDate
+### SetSsidNumber
 
-`func (o *InlineResponse200413) SetLicenseExpirationDate(v time.Time)`
+`func (o *InlineResponse200413) SetSsidNumber(v int32)`
 
-SetLicenseExpirationDate sets LicenseExpirationDate field to given value.
+SetSsidNumber sets SsidNumber field to given value.
 
-### HasLicenseExpirationDate
+### HasSsidNumber
 
-`func (o *InlineResponse200413) HasLicenseExpirationDate() bool`
+`func (o *InlineResponse200413) HasSsidNumber() bool`
 
-HasLicenseExpirationDate returns a boolean if a field has been set.
+HasSsidNumber returns a boolean if a field has been set.
 
-### GetTags
+### GetPage
 
-`func (o *InlineResponse200413) GetTags() []string`
+`func (o *InlineResponse200413) GetPage() string`
 
-GetTags returns the Tags field if non-nil, zero value otherwise.
+GetPage returns the Page field if non-nil, zero value otherwise.
 
-### GetTagsOk
+### GetPageOk
 
-`func (o *InlineResponse200413) GetTagsOk() (*[]string, bool)`
+`func (o *InlineResponse200413) GetPageOk() (*string, bool)`
 
-GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
+GetPageOk returns a tuple with the Page field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTags
+### SetPage
 
-`func (o *InlineResponse200413) SetTags(v []string)`
+`func (o *InlineResponse200413) SetPage(v string)`
 
-SetTags sets Tags field to given value.
+SetPage sets Page field to given value.
 
-### HasTags
+### HasPage
 
-`func (o *InlineResponse200413) HasTags() bool`
+`func (o *InlineResponse200413) HasPage() bool`
 
-HasTags returns a boolean if a field has been set.
+HasPage returns a boolean if a field has been set.
 
-### GetProductType
+### GetLabel
 
-`func (o *InlineResponse200413) GetProductType() string`
+`func (o *InlineResponse200413) GetLabel() string`
 
-GetProductType returns the ProductType field if non-nil, zero value otherwise.
+GetLabel returns the Label field if non-nil, zero value otherwise.
 
-### GetProductTypeOk
+### GetLabelOk
 
-`func (o *InlineResponse200413) GetProductTypeOk() (*string, bool)`
+`func (o *InlineResponse200413) GetLabelOk() (*string, bool)`
 
-GetProductTypeOk returns a tuple with the ProductType field if it's non-nil, zero value otherwise
+GetLabelOk returns a tuple with the Label field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetProductType
+### SetLabel
 
-`func (o *InlineResponse200413) SetProductType(v string)`
+`func (o *InlineResponse200413) SetLabel(v string)`
 
-SetProductType sets ProductType field to given value.
+SetLabel sets Label field to given value.
 
-### HasProductType
+### HasLabel
 
-`func (o *InlineResponse200413) HasProductType() bool`
+`func (o *InlineResponse200413) HasLabel() bool`
 
-HasProductType returns a boolean if a field has been set.
+HasLabel returns a boolean if a field has been set.
 
-### GetCountryCode
+### GetOldValue
 
-`func (o *InlineResponse200413) GetCountryCode() string`
+`func (o *InlineResponse200413) GetOldValue() string`
 
-GetCountryCode returns the CountryCode field if non-nil, zero value otherwise.
+GetOldValue returns the OldValue field if non-nil, zero value otherwise.
 
-### GetCountryCodeOk
+### GetOldValueOk
 
-`func (o *InlineResponse200413) GetCountryCodeOk() (*string, bool)`
+`func (o *InlineResponse200413) GetOldValueOk() (*string, bool)`
 
-GetCountryCodeOk returns a tuple with the CountryCode field if it's non-nil, zero value otherwise
+GetOldValueOk returns a tuple with the OldValue field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCountryCode
+### SetOldValue
 
-`func (o *InlineResponse200413) SetCountryCode(v string)`
+`func (o *InlineResponse200413) SetOldValue(v string)`
 
-SetCountryCode sets CountryCode field to given value.
+SetOldValue sets OldValue field to given value.
 
-### HasCountryCode
+### HasOldValue
 
-`func (o *InlineResponse200413) HasCountryCode() bool`
+`func (o *InlineResponse200413) HasOldValue() bool`
 
-HasCountryCode returns a boolean if a field has been set.
+HasOldValue returns a boolean if a field has been set.
 
-### GetDetails
+### GetNewValue
 
-`func (o *InlineResponse200413) GetDetails() []InlineResponse2006Details`
+`func (o *InlineResponse200413) GetNewValue() string`
 
-GetDetails returns the Details field if non-nil, zero value otherwise.
+GetNewValue returns the NewValue field if non-nil, zero value otherwise.
 
-### GetDetailsOk
+### GetNewValueOk
 
-`func (o *InlineResponse200413) GetDetailsOk() (*[]InlineResponse2006Details, bool)`
+`func (o *InlineResponse200413) GetNewValueOk() (*string, bool)`
 
-GetDetailsOk returns a tuple with the Details field if it's non-nil, zero value otherwise
+GetNewValueOk returns a tuple with the NewValue field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDetails
+### SetNewValue
 
-`func (o *InlineResponse200413) SetDetails(v []InlineResponse2006Details)`
+`func (o *InlineResponse200413) SetNewValue(v string)`
 
-SetDetails sets Details field to given value.
+SetNewValue sets NewValue field to given value.
 
-### HasDetails
+### HasNewValue
 
-`func (o *InlineResponse200413) HasDetails() bool`
+`func (o *InlineResponse200413) HasNewValue() bool`
 
-HasDetails returns a boolean if a field has been set.
+HasNewValue returns a boolean if a field has been set.
 
-### GetEox
+### GetClient
 
-`func (o *InlineResponse200413) GetEox() OrganizationsOrganizationIdInventoryDevicesEox`
+`func (o *InlineResponse200413) GetClient() OrganizationsOrganizationIdConfigurationChangesClient`
 
-GetEox returns the Eox field if non-nil, zero value otherwise.
+GetClient returns the Client field if non-nil, zero value otherwise.
 
-### GetEoxOk
+### GetClientOk
 
-`func (o *InlineResponse200413) GetEoxOk() (*OrganizationsOrganizationIdInventoryDevicesEox, bool)`
+`func (o *InlineResponse200413) GetClientOk() (*OrganizationsOrganizationIdConfigurationChangesClient, bool)`
 
-GetEoxOk returns a tuple with the Eox field if it's non-nil, zero value otherwise
+GetClientOk returns a tuple with the Client field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEox
+### SetClient
 
-`func (o *InlineResponse200413) SetEox(v OrganizationsOrganizationIdInventoryDevicesEox)`
+`func (o *InlineResponse200413) SetClient(v OrganizationsOrganizationIdConfigurationChangesClient)`
 
-SetEox sets Eox field to given value.
+SetClient sets Client field to given value.
 
-### HasEox
+### HasClient
 
-`func (o *InlineResponse200413) HasEox() bool`
+`func (o *InlineResponse200413) HasClient() bool`
 
-HasEox returns a boolean if a field has been set.
+HasClient returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

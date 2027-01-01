@@ -4,16 +4,18 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Network** | [**InlineResponse200338Network**](InlineResponse200338Network.md) |  | 
-**Clients** | [**InlineResponse200501Clients**](InlineResponse200501Clients.md) |  | 
-**Devices** | [**InlineResponse200501Devices**](InlineResponse200501Devices.md) |  | 
-**Usage** | [**InlineResponse200501Usage**](InlineResponse200501Usage.md) |  | 
+**LastReportedAt** | **time.Time** | Time, in ISO8601 format, when RSSI was last reported for the sensor and gateway pair. | 
+**LastConnectedAt** | Pointer to **time.Time** | Time, in ISO8601 format, when the sensor and gateway pair last connected. | [optional] 
+**Rssi** | **int32** | Last reported RSSI value. | 
+**Network** | [**InlineResponse200501Network**](InlineResponse200501Network.md) |  | 
+**Sensor** | [**InlineResponse200501Sensor**](InlineResponse200501Sensor.md) |  | 
+**Gateway** | [**InlineResponse200501Gateway**](InlineResponse200501Gateway.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200501Items
 
-`func NewInlineResponse200501Items(network InlineResponse200338Network, clients InlineResponse200501Clients, devices InlineResponse200501Devices, usage InlineResponse200501Usage, ) *InlineResponse200501Items`
+`func NewInlineResponse200501Items(lastReportedAt time.Time, rssi int32, network InlineResponse200501Network, sensor InlineResponse200501Sensor, gateway InlineResponse200501Gateway, ) *InlineResponse200501Items`
 
 NewInlineResponse200501Items instantiates a new InlineResponse200501Items object
 This constructor will assign default values to properties that have it defined,
@@ -28,84 +30,129 @@ NewInlineResponse200501ItemsWithDefaults instantiates a new InlineResponse200501
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
+### GetLastReportedAt
+
+`func (o *InlineResponse200501Items) GetLastReportedAt() time.Time`
+
+GetLastReportedAt returns the LastReportedAt field if non-nil, zero value otherwise.
+
+### GetLastReportedAtOk
+
+`func (o *InlineResponse200501Items) GetLastReportedAtOk() (*time.Time, bool)`
+
+GetLastReportedAtOk returns a tuple with the LastReportedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLastReportedAt
+
+`func (o *InlineResponse200501Items) SetLastReportedAt(v time.Time)`
+
+SetLastReportedAt sets LastReportedAt field to given value.
+
+
+### GetLastConnectedAt
+
+`func (o *InlineResponse200501Items) GetLastConnectedAt() time.Time`
+
+GetLastConnectedAt returns the LastConnectedAt field if non-nil, zero value otherwise.
+
+### GetLastConnectedAtOk
+
+`func (o *InlineResponse200501Items) GetLastConnectedAtOk() (*time.Time, bool)`
+
+GetLastConnectedAtOk returns a tuple with the LastConnectedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLastConnectedAt
+
+`func (o *InlineResponse200501Items) SetLastConnectedAt(v time.Time)`
+
+SetLastConnectedAt sets LastConnectedAt field to given value.
+
+### HasLastConnectedAt
+
+`func (o *InlineResponse200501Items) HasLastConnectedAt() bool`
+
+HasLastConnectedAt returns a boolean if a field has been set.
+
+### GetRssi
+
+`func (o *InlineResponse200501Items) GetRssi() int32`
+
+GetRssi returns the Rssi field if non-nil, zero value otherwise.
+
+### GetRssiOk
+
+`func (o *InlineResponse200501Items) GetRssiOk() (*int32, bool)`
+
+GetRssiOk returns a tuple with the Rssi field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRssi
+
+`func (o *InlineResponse200501Items) SetRssi(v int32)`
+
+SetRssi sets Rssi field to given value.
+
+
 ### GetNetwork
 
-`func (o *InlineResponse200501Items) GetNetwork() InlineResponse200338Network`
+`func (o *InlineResponse200501Items) GetNetwork() InlineResponse200501Network`
 
 GetNetwork returns the Network field if non-nil, zero value otherwise.
 
 ### GetNetworkOk
 
-`func (o *InlineResponse200501Items) GetNetworkOk() (*InlineResponse200338Network, bool)`
+`func (o *InlineResponse200501Items) GetNetworkOk() (*InlineResponse200501Network, bool)`
 
 GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNetwork
 
-`func (o *InlineResponse200501Items) SetNetwork(v InlineResponse200338Network)`
+`func (o *InlineResponse200501Items) SetNetwork(v InlineResponse200501Network)`
 
 SetNetwork sets Network field to given value.
 
 
-### GetClients
+### GetSensor
 
-`func (o *InlineResponse200501Items) GetClients() InlineResponse200501Clients`
+`func (o *InlineResponse200501Items) GetSensor() InlineResponse200501Sensor`
 
-GetClients returns the Clients field if non-nil, zero value otherwise.
+GetSensor returns the Sensor field if non-nil, zero value otherwise.
 
-### GetClientsOk
+### GetSensorOk
 
-`func (o *InlineResponse200501Items) GetClientsOk() (*InlineResponse200501Clients, bool)`
+`func (o *InlineResponse200501Items) GetSensorOk() (*InlineResponse200501Sensor, bool)`
 
-GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+GetSensorOk returns a tuple with the Sensor field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClients
+### SetSensor
 
-`func (o *InlineResponse200501Items) SetClients(v InlineResponse200501Clients)`
+`func (o *InlineResponse200501Items) SetSensor(v InlineResponse200501Sensor)`
 
-SetClients sets Clients field to given value.
+SetSensor sets Sensor field to given value.
 
 
-### GetDevices
+### GetGateway
 
-`func (o *InlineResponse200501Items) GetDevices() InlineResponse200501Devices`
+`func (o *InlineResponse200501Items) GetGateway() InlineResponse200501Gateway`
 
-GetDevices returns the Devices field if non-nil, zero value otherwise.
+GetGateway returns the Gateway field if non-nil, zero value otherwise.
 
-### GetDevicesOk
+### GetGatewayOk
 
-`func (o *InlineResponse200501Items) GetDevicesOk() (*InlineResponse200501Devices, bool)`
+`func (o *InlineResponse200501Items) GetGatewayOk() (*InlineResponse200501Gateway, bool)`
 
-GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
+GetGatewayOk returns a tuple with the Gateway field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevices
+### SetGateway
 
-`func (o *InlineResponse200501Items) SetDevices(v InlineResponse200501Devices)`
+`func (o *InlineResponse200501Items) SetGateway(v InlineResponse200501Gateway)`
 
-SetDevices sets Devices field to given value.
-
-
-### GetUsage
-
-`func (o *InlineResponse200501Items) GetUsage() InlineResponse200501Usage`
-
-GetUsage returns the Usage field if non-nil, zero value otherwise.
-
-### GetUsageOk
-
-`func (o *InlineResponse200501Items) GetUsageOk() (*InlineResponse200501Usage, bool)`
-
-GetUsageOk returns a tuple with the Usage field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUsage
-
-`func (o *InlineResponse200501Items) SetUsage(v InlineResponse200501Usage)`
-
-SetUsage sets Usage field to given value.
+SetGateway sets Gateway field to given value.
 
 
 

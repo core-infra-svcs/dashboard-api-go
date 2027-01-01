@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**BrandingPolicyIds** | Pointer to **[]string** |       An ordered list of branding policy IDs that determines the priority order of how to apply the policies  | [optional] 
+**Network** | Pointer to [**InlineResponse200329Network**](InlineResponse200329Network.md) |  | [optional] 
+**Counts** | Pointer to [**InlineResponse200329Counts**](InlineResponse200329Counts.md) |  | [optional] 
 
 ## Methods
 
@@ -25,30 +26,55 @@ NewInlineResponse200329WithDefaults instantiates a new InlineResponse200329 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetBrandingPolicyIds
+### GetNetwork
 
-`func (o *InlineResponse200329) GetBrandingPolicyIds() []string`
+`func (o *InlineResponse200329) GetNetwork() InlineResponse200329Network`
 
-GetBrandingPolicyIds returns the BrandingPolicyIds field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetBrandingPolicyIdsOk
+### GetNetworkOk
 
-`func (o *InlineResponse200329) GetBrandingPolicyIdsOk() (*[]string, bool)`
+`func (o *InlineResponse200329) GetNetworkOk() (*InlineResponse200329Network, bool)`
 
-GetBrandingPolicyIdsOk returns a tuple with the BrandingPolicyIds field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBrandingPolicyIds
+### SetNetwork
 
-`func (o *InlineResponse200329) SetBrandingPolicyIds(v []string)`
+`func (o *InlineResponse200329) SetNetwork(v InlineResponse200329Network)`
 
-SetBrandingPolicyIds sets BrandingPolicyIds field to given value.
+SetNetwork sets Network field to given value.
 
-### HasBrandingPolicyIds
+### HasNetwork
 
-`func (o *InlineResponse200329) HasBrandingPolicyIds() bool`
+`func (o *InlineResponse200329) HasNetwork() bool`
 
-HasBrandingPolicyIds returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
+
+### GetCounts
+
+`func (o *InlineResponse200329) GetCounts() InlineResponse200329Counts`
+
+GetCounts returns the Counts field if non-nil, zero value otherwise.
+
+### GetCountsOk
+
+`func (o *InlineResponse200329) GetCountsOk() (*InlineResponse200329Counts, bool)`
+
+GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCounts
+
+`func (o *InlineResponse200329) SetCounts(v InlineResponse200329Counts)`
+
+SetCounts sets Counts field to given value.
+
+### HasCounts
+
+`func (o *InlineResponse200329) HasCounts() bool`
+
+HasCounts returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesItems**](OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesItems.md) | List of Certificate Authorities | [optional] 
-**Meta** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesMeta**](OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesMeta.md) |  | [optional] 
+**PageItems** | Pointer to **int32** | Number of items in the page | [optional] 
+**Contents** | Pointer to [**[]InlineResponse200514Contents**](InlineResponse200514Contents.md) | Array of daily metrics | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200514WithDefaults instantiates a new InlineResponse200514 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetPageItems
 
-`func (o *InlineResponse200514) GetItems() []OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesItems`
+`func (o *InlineResponse200514) GetPageItems() int32`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetPageItems returns the PageItems field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetPageItemsOk
 
-`func (o *InlineResponse200514) GetItemsOk() (*[]OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesItems, bool)`
+`func (o *InlineResponse200514) GetPageItemsOk() (*int32, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetPageItemsOk returns a tuple with the PageItems field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetPageItems
 
-`func (o *InlineResponse200514) SetItems(v []OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesItems)`
+`func (o *InlineResponse200514) SetPageItems(v int32)`
 
-SetItems sets Items field to given value.
+SetPageItems sets PageItems field to given value.
 
-### HasItems
+### HasPageItems
 
-`func (o *InlineResponse200514) HasItems() bool`
+`func (o *InlineResponse200514) HasPageItems() bool`
 
-HasItems returns a boolean if a field has been set.
+HasPageItems returns a boolean if a field has been set.
 
-### GetMeta
+### GetContents
 
-`func (o *InlineResponse200514) GetMeta() OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesMeta`
+`func (o *InlineResponse200514) GetContents() []InlineResponse200514Contents`
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+GetContents returns the Contents field if non-nil, zero value otherwise.
 
-### GetMetaOk
+### GetContentsOk
 
-`func (o *InlineResponse200514) GetMetaOk() (*OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesMeta, bool)`
+`func (o *InlineResponse200514) GetContentsOk() (*[]InlineResponse200514Contents, bool)`
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetContents
 
-`func (o *InlineResponse200514) SetMeta(v OrganizationsOrganizationIdWirelessDevicesRadsecCertificatesAuthoritiesMeta)`
+`func (o *InlineResponse200514) SetContents(v []InlineResponse200514Contents)`
 
-SetMeta sets Meta field to given value.
+SetContents sets Contents field to given value.
 
-### HasMeta
+### HasContents
 
-`func (o *InlineResponse200514) HasMeta() bool`
+`func (o *InlineResponse200514) HasContents() bool`
 
-HasMeta returns a boolean if a field has been set.
+HasContents returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

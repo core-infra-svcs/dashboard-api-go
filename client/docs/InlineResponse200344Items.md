@@ -4,17 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ClusterId** | **string** | The unique identifier of the campus gateway cluster | 
-**Name** | **string** | The name of the campus gateway cluster | 
-**Url** | **string** | Dashboard URL for campus gateway cluster settings for this row&#39;s campus gateway network | 
-**Network** | [**InlineResponse200344Network**](InlineResponse200344Network.md) |  | 
-**Source** | [**InlineResponse200344Source**](InlineResponse200344Source.md) |  | 
+**Network** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork.md) |  | [optional] 
+**ByInterval** | Pointer to [**[]InlineResponse200344ByInterval**](InlineResponse200344ByInterval.md) | Successes and failures, bucketed into time intervals. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200344Items
 
-`func NewInlineResponse200344Items(clusterId string, name string, url string, network InlineResponse200344Network, source InlineResponse200344Source, ) *InlineResponse200344Items`
+`func NewInlineResponse200344Items() *InlineResponse200344Items`
 
 NewInlineResponse200344Items instantiates a new InlineResponse200344Items object
 This constructor will assign default values to properties that have it defined,
@@ -29,105 +26,55 @@ NewInlineResponse200344ItemsWithDefaults instantiates a new InlineResponse200344
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClusterId
-
-`func (o *InlineResponse200344Items) GetClusterId() string`
-
-GetClusterId returns the ClusterId field if non-nil, zero value otherwise.
-
-### GetClusterIdOk
-
-`func (o *InlineResponse200344Items) GetClusterIdOk() (*string, bool)`
-
-GetClusterIdOk returns a tuple with the ClusterId field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetClusterId
-
-`func (o *InlineResponse200344Items) SetClusterId(v string)`
-
-SetClusterId sets ClusterId field to given value.
-
-
-### GetName
-
-`func (o *InlineResponse200344Items) GetName() string`
-
-GetName returns the Name field if non-nil, zero value otherwise.
-
-### GetNameOk
-
-`func (o *InlineResponse200344Items) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetName
-
-`func (o *InlineResponse200344Items) SetName(v string)`
-
-SetName sets Name field to given value.
-
-
-### GetUrl
-
-`func (o *InlineResponse200344Items) GetUrl() string`
-
-GetUrl returns the Url field if non-nil, zero value otherwise.
-
-### GetUrlOk
-
-`func (o *InlineResponse200344Items) GetUrlOk() (*string, bool)`
-
-GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUrl
-
-`func (o *InlineResponse200344Items) SetUrl(v string)`
-
-SetUrl sets Url field to given value.
-
-
 ### GetNetwork
 
-`func (o *InlineResponse200344Items) GetNetwork() InlineResponse200344Network`
+`func (o *InlineResponse200344Items) GetNetwork() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork`
 
 GetNetwork returns the Network field if non-nil, zero value otherwise.
 
 ### GetNetworkOk
 
-`func (o *InlineResponse200344Items) GetNetworkOk() (*InlineResponse200344Network, bool)`
+`func (o *InlineResponse200344Items) GetNetworkOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork, bool)`
 
 GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNetwork
 
-`func (o *InlineResponse200344Items) SetNetwork(v InlineResponse200344Network)`
+`func (o *InlineResponse200344Items) SetNetwork(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork)`
 
 SetNetwork sets Network field to given value.
 
+### HasNetwork
 
-### GetSource
+`func (o *InlineResponse200344Items) HasNetwork() bool`
 
-`func (o *InlineResponse200344Items) GetSource() InlineResponse200344Source`
+HasNetwork returns a boolean if a field has been set.
 
-GetSource returns the Source field if non-nil, zero value otherwise.
+### GetByInterval
 
-### GetSourceOk
+`func (o *InlineResponse200344Items) GetByInterval() []InlineResponse200344ByInterval`
 
-`func (o *InlineResponse200344Items) GetSourceOk() (*InlineResponse200344Source, bool)`
+GetByInterval returns the ByInterval field if non-nil, zero value otherwise.
 
-GetSourceOk returns a tuple with the Source field if it's non-nil, zero value otherwise
+### GetByIntervalOk
+
+`func (o *InlineResponse200344Items) GetByIntervalOk() (*[]InlineResponse200344ByInterval, bool)`
+
+GetByIntervalOk returns a tuple with the ByInterval field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSource
+### SetByInterval
 
-`func (o *InlineResponse200344Items) SetSource(v InlineResponse200344Source)`
+`func (o *InlineResponse200344Items) SetByInterval(v []InlineResponse200344ByInterval)`
 
-SetSource sets Source field to given value.
+SetByInterval sets ByInterval field to given value.
 
+### HasByInterval
+
+`func (o *InlineResponse200344Items) HasByInterval() bool`
+
+HasByInterval returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

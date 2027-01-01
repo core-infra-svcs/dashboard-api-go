@@ -4,19 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | Name of the sensor alert profile. | 
-**Schedule** | Pointer to [**NetworksNetworkIdSensorAlertsProfilesSchedule1**](NetworksNetworkIdSensorAlertsProfilesSchedule1.md) |  | [optional] 
-**Conditions** | [**[]NetworksNetworkIdSensorAlertsProfilesConditions**](NetworksNetworkIdSensorAlertsProfilesConditions.md) | List of conditions that will cause the profile to send an alert. | 
-**Recipients** | Pointer to [**NetworksNetworkIdSensorAlertsProfilesRecipients**](NetworksNetworkIdSensorAlertsProfilesRecipients.md) |  | [optional] 
-**Serials** | Pointer to **[]string** | List of device serials assigned to this sensor alert profile. | [optional] 
-**IncludeSensorUrl** | Pointer to **bool** | Include dashboard link to sensor in messages (default: true). | [optional] [default to true]
-**Message** | Pointer to **NullableString** | A custom message that will appear in email and text message alerts. | [optional] 
+**ReportingEnabled** | Pointer to **bool** | Boolean indicating whether NetFlow traffic reporting is enabled (true) or disabled (false). | [optional] 
+**CollectorIp** | Pointer to **string** | The IPv4 address of the NetFlow collector. | [optional] 
+**CollectorPort** | Pointer to **int32** | The port that the NetFlow collector will be listening on. | [optional] 
+**EtaEnabled** | Pointer to **bool** | Boolean indicating whether Encrypted Traffic Analytics is enabled (true) or disabled (false). | [optional] 
+**EtaDstPort** | Pointer to **int32** | The port that the Encrypted Traffic Analytics collector will be listening on. | [optional] 
 
 ## Methods
 
 ### NewInlineObject144
 
-`func NewInlineObject144(name string, conditions []NetworksNetworkIdSensorAlertsProfilesConditions, ) *InlineObject144`
+`func NewInlineObject144() *InlineObject144`
 
 NewInlineObject144 instantiates a new InlineObject144 object
 This constructor will assign default values to properties that have it defined,
@@ -31,181 +29,131 @@ NewInlineObject144WithDefaults instantiates a new InlineObject144 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetReportingEnabled
 
-`func (o *InlineObject144) GetName() string`
+`func (o *InlineObject144) GetReportingEnabled() bool`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetReportingEnabled returns the ReportingEnabled field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetReportingEnabledOk
 
-`func (o *InlineObject144) GetNameOk() (*string, bool)`
+`func (o *InlineObject144) GetReportingEnabledOk() (*bool, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetReportingEnabledOk returns a tuple with the ReportingEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetReportingEnabled
 
-`func (o *InlineObject144) SetName(v string)`
+`func (o *InlineObject144) SetReportingEnabled(v bool)`
 
-SetName sets Name field to given value.
+SetReportingEnabled sets ReportingEnabled field to given value.
 
+### HasReportingEnabled
 
-### GetSchedule
+`func (o *InlineObject144) HasReportingEnabled() bool`
 
-`func (o *InlineObject144) GetSchedule() NetworksNetworkIdSensorAlertsProfilesSchedule1`
+HasReportingEnabled returns a boolean if a field has been set.
 
-GetSchedule returns the Schedule field if non-nil, zero value otherwise.
+### GetCollectorIp
 
-### GetScheduleOk
+`func (o *InlineObject144) GetCollectorIp() string`
 
-`func (o *InlineObject144) GetScheduleOk() (*NetworksNetworkIdSensorAlertsProfilesSchedule1, bool)`
+GetCollectorIp returns the CollectorIp field if non-nil, zero value otherwise.
 
-GetScheduleOk returns a tuple with the Schedule field if it's non-nil, zero value otherwise
+### GetCollectorIpOk
+
+`func (o *InlineObject144) GetCollectorIpOk() (*string, bool)`
+
+GetCollectorIpOk returns a tuple with the CollectorIp field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSchedule
+### SetCollectorIp
 
-`func (o *InlineObject144) SetSchedule(v NetworksNetworkIdSensorAlertsProfilesSchedule1)`
+`func (o *InlineObject144) SetCollectorIp(v string)`
 
-SetSchedule sets Schedule field to given value.
+SetCollectorIp sets CollectorIp field to given value.
 
-### HasSchedule
+### HasCollectorIp
 
-`func (o *InlineObject144) HasSchedule() bool`
+`func (o *InlineObject144) HasCollectorIp() bool`
 
-HasSchedule returns a boolean if a field has been set.
+HasCollectorIp returns a boolean if a field has been set.
 
-### GetConditions
+### GetCollectorPort
 
-`func (o *InlineObject144) GetConditions() []NetworksNetworkIdSensorAlertsProfilesConditions`
+`func (o *InlineObject144) GetCollectorPort() int32`
 
-GetConditions returns the Conditions field if non-nil, zero value otherwise.
+GetCollectorPort returns the CollectorPort field if non-nil, zero value otherwise.
 
-### GetConditionsOk
+### GetCollectorPortOk
 
-`func (o *InlineObject144) GetConditionsOk() (*[]NetworksNetworkIdSensorAlertsProfilesConditions, bool)`
+`func (o *InlineObject144) GetCollectorPortOk() (*int32, bool)`
 
-GetConditionsOk returns a tuple with the Conditions field if it's non-nil, zero value otherwise
+GetCollectorPortOk returns a tuple with the CollectorPort field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetConditions
+### SetCollectorPort
 
-`func (o *InlineObject144) SetConditions(v []NetworksNetworkIdSensorAlertsProfilesConditions)`
+`func (o *InlineObject144) SetCollectorPort(v int32)`
 
-SetConditions sets Conditions field to given value.
+SetCollectorPort sets CollectorPort field to given value.
 
+### HasCollectorPort
 
-### GetRecipients
+`func (o *InlineObject144) HasCollectorPort() bool`
 
-`func (o *InlineObject144) GetRecipients() NetworksNetworkIdSensorAlertsProfilesRecipients`
+HasCollectorPort returns a boolean if a field has been set.
 
-GetRecipients returns the Recipients field if non-nil, zero value otherwise.
+### GetEtaEnabled
 
-### GetRecipientsOk
+`func (o *InlineObject144) GetEtaEnabled() bool`
 
-`func (o *InlineObject144) GetRecipientsOk() (*NetworksNetworkIdSensorAlertsProfilesRecipients, bool)`
+GetEtaEnabled returns the EtaEnabled field if non-nil, zero value otherwise.
 
-GetRecipientsOk returns a tuple with the Recipients field if it's non-nil, zero value otherwise
+### GetEtaEnabledOk
+
+`func (o *InlineObject144) GetEtaEnabledOk() (*bool, bool)`
+
+GetEtaEnabledOk returns a tuple with the EtaEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRecipients
+### SetEtaEnabled
 
-`func (o *InlineObject144) SetRecipients(v NetworksNetworkIdSensorAlertsProfilesRecipients)`
+`func (o *InlineObject144) SetEtaEnabled(v bool)`
 
-SetRecipients sets Recipients field to given value.
+SetEtaEnabled sets EtaEnabled field to given value.
 
-### HasRecipients
+### HasEtaEnabled
 
-`func (o *InlineObject144) HasRecipients() bool`
+`func (o *InlineObject144) HasEtaEnabled() bool`
 
-HasRecipients returns a boolean if a field has been set.
+HasEtaEnabled returns a boolean if a field has been set.
 
-### GetSerials
+### GetEtaDstPort
 
-`func (o *InlineObject144) GetSerials() []string`
+`func (o *InlineObject144) GetEtaDstPort() int32`
 
-GetSerials returns the Serials field if non-nil, zero value otherwise.
+GetEtaDstPort returns the EtaDstPort field if non-nil, zero value otherwise.
 
-### GetSerialsOk
+### GetEtaDstPortOk
 
-`func (o *InlineObject144) GetSerialsOk() (*[]string, bool)`
+`func (o *InlineObject144) GetEtaDstPortOk() (*int32, bool)`
 
-GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+GetEtaDstPortOk returns a tuple with the EtaDstPort field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerials
+### SetEtaDstPort
 
-`func (o *InlineObject144) SetSerials(v []string)`
+`func (o *InlineObject144) SetEtaDstPort(v int32)`
 
-SetSerials sets Serials field to given value.
+SetEtaDstPort sets EtaDstPort field to given value.
 
-### HasSerials
+### HasEtaDstPort
 
-`func (o *InlineObject144) HasSerials() bool`
+`func (o *InlineObject144) HasEtaDstPort() bool`
 
-HasSerials returns a boolean if a field has been set.
+HasEtaDstPort returns a boolean if a field has been set.
 
-### GetIncludeSensorUrl
-
-`func (o *InlineObject144) GetIncludeSensorUrl() bool`
-
-GetIncludeSensorUrl returns the IncludeSensorUrl field if non-nil, zero value otherwise.
-
-### GetIncludeSensorUrlOk
-
-`func (o *InlineObject144) GetIncludeSensorUrlOk() (*bool, bool)`
-
-GetIncludeSensorUrlOk returns a tuple with the IncludeSensorUrl field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIncludeSensorUrl
-
-`func (o *InlineObject144) SetIncludeSensorUrl(v bool)`
-
-SetIncludeSensorUrl sets IncludeSensorUrl field to given value.
-
-### HasIncludeSensorUrl
-
-`func (o *InlineObject144) HasIncludeSensorUrl() bool`
-
-HasIncludeSensorUrl returns a boolean if a field has been set.
-
-### GetMessage
-
-`func (o *InlineObject144) GetMessage() string`
-
-GetMessage returns the Message field if non-nil, zero value otherwise.
-
-### GetMessageOk
-
-`func (o *InlineObject144) GetMessageOk() (*string, bool)`
-
-GetMessageOk returns a tuple with the Message field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMessage
-
-`func (o *InlineObject144) SetMessage(v string)`
-
-SetMessage sets Message field to given value.
-
-### HasMessage
-
-`func (o *InlineObject144) HasMessage() bool`
-
-HasMessage returns a boolean if a field has been set.
-
-### SetMessageNil
-
-`func (o *InlineObject144) SetMessageNil(b bool)`
-
- SetMessageNil sets the value for Message to be an explicit nil
-
-### UnsetMessage
-`func (o *InlineObject144) UnsetMessage()`
-
-UnsetMessage ensures that no value is present for Message, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

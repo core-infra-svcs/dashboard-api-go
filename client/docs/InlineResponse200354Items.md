@@ -4,9 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AccountId** | Pointer to **string** | Account ID of plans to be fetched | [optional] 
-**Apns** | Pointer to [**[]InlineResponse200354Apns**](InlineResponse200354Apns.md) | Available APNs | [optional] 
-**Name** | Pointer to **string** | Communication plan name | [optional] 
+**Network** | Pointer to [**InlineResponse200354Network**](InlineResponse200354Network.md) |  | [optional] 
+**Successes** | Pointer to [**InlineResponse200354Successes**](InlineResponse200354Successes.md) |  | [optional] 
+**Failures** | Pointer to [**InlineResponse200354Failures**](InlineResponse200354Failures.md) |  | [optional] 
+**Clients** | Pointer to [**InlineResponse200354Clients**](InlineResponse200354Clients.md) |  | [optional] 
+**ByContributor** | Pointer to [**[]InlineResponse200354ByContributor**](InlineResponse200354ByContributor.md) | Connection failures grouped by contributor. Maximum 5 entries. No ordering is guaranteed. | [optional] 
 
 ## Methods
 
@@ -27,80 +29,130 @@ NewInlineResponse200354ItemsWithDefaults instantiates a new InlineResponse200354
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAccountId
+### GetNetwork
 
-`func (o *InlineResponse200354Items) GetAccountId() string`
+`func (o *InlineResponse200354Items) GetNetwork() InlineResponse200354Network`
 
-GetAccountId returns the AccountId field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetAccountIdOk
+### GetNetworkOk
 
-`func (o *InlineResponse200354Items) GetAccountIdOk() (*string, bool)`
+`func (o *InlineResponse200354Items) GetNetworkOk() (*InlineResponse200354Network, bool)`
 
-GetAccountIdOk returns a tuple with the AccountId field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAccountId
+### SetNetwork
 
-`func (o *InlineResponse200354Items) SetAccountId(v string)`
+`func (o *InlineResponse200354Items) SetNetwork(v InlineResponse200354Network)`
 
-SetAccountId sets AccountId field to given value.
+SetNetwork sets Network field to given value.
 
-### HasAccountId
+### HasNetwork
 
-`func (o *InlineResponse200354Items) HasAccountId() bool`
+`func (o *InlineResponse200354Items) HasNetwork() bool`
 
-HasAccountId returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetApns
+### GetSuccesses
 
-`func (o *InlineResponse200354Items) GetApns() []InlineResponse200354Apns`
+`func (o *InlineResponse200354Items) GetSuccesses() InlineResponse200354Successes`
 
-GetApns returns the Apns field if non-nil, zero value otherwise.
+GetSuccesses returns the Successes field if non-nil, zero value otherwise.
 
-### GetApnsOk
+### GetSuccessesOk
 
-`func (o *InlineResponse200354Items) GetApnsOk() (*[]InlineResponse200354Apns, bool)`
+`func (o *InlineResponse200354Items) GetSuccessesOk() (*InlineResponse200354Successes, bool)`
 
-GetApnsOk returns a tuple with the Apns field if it's non-nil, zero value otherwise
+GetSuccessesOk returns a tuple with the Successes field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetApns
+### SetSuccesses
 
-`func (o *InlineResponse200354Items) SetApns(v []InlineResponse200354Apns)`
+`func (o *InlineResponse200354Items) SetSuccesses(v InlineResponse200354Successes)`
 
-SetApns sets Apns field to given value.
+SetSuccesses sets Successes field to given value.
 
-### HasApns
+### HasSuccesses
 
-`func (o *InlineResponse200354Items) HasApns() bool`
+`func (o *InlineResponse200354Items) HasSuccesses() bool`
 
-HasApns returns a boolean if a field has been set.
+HasSuccesses returns a boolean if a field has been set.
 
-### GetName
+### GetFailures
 
-`func (o *InlineResponse200354Items) GetName() string`
+`func (o *InlineResponse200354Items) GetFailures() InlineResponse200354Failures`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetFailures returns the Failures field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetFailuresOk
 
-`func (o *InlineResponse200354Items) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200354Items) GetFailuresOk() (*InlineResponse200354Failures, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetFailuresOk returns a tuple with the Failures field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetFailures
 
-`func (o *InlineResponse200354Items) SetName(v string)`
+`func (o *InlineResponse200354Items) SetFailures(v InlineResponse200354Failures)`
 
-SetName sets Name field to given value.
+SetFailures sets Failures field to given value.
 
-### HasName
+### HasFailures
 
-`func (o *InlineResponse200354Items) HasName() bool`
+`func (o *InlineResponse200354Items) HasFailures() bool`
 
-HasName returns a boolean if a field has been set.
+HasFailures returns a boolean if a field has been set.
+
+### GetClients
+
+`func (o *InlineResponse200354Items) GetClients() InlineResponse200354Clients`
+
+GetClients returns the Clients field if non-nil, zero value otherwise.
+
+### GetClientsOk
+
+`func (o *InlineResponse200354Items) GetClientsOk() (*InlineResponse200354Clients, bool)`
+
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClients
+
+`func (o *InlineResponse200354Items) SetClients(v InlineResponse200354Clients)`
+
+SetClients sets Clients field to given value.
+
+### HasClients
+
+`func (o *InlineResponse200354Items) HasClients() bool`
+
+HasClients returns a boolean if a field has been set.
+
+### GetByContributor
+
+`func (o *InlineResponse200354Items) GetByContributor() []InlineResponse200354ByContributor`
+
+GetByContributor returns the ByContributor field if non-nil, zero value otherwise.
+
+### GetByContributorOk
+
+`func (o *InlineResponse200354Items) GetByContributorOk() (*[]InlineResponse200354ByContributor, bool)`
+
+GetByContributorOk returns a tuple with the ByContributor field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetByContributor
+
+`func (o *InlineResponse200354Items) SetByContributor(v []InlineResponse200354ByContributor)`
+
+SetByContributor sets ByContributor field to given value.
+
+### HasByContributor
+
+`func (o *InlineResponse200354Items) HasByContributor() bool`
+
+HasByContributor returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -9,7 +9,7 @@ Name | Type | Description | Notes
 **Network** | Pointer to **string** | Meraki network ID. Currently only available under a template network, and the value should be ID of either same template network, or another template network currently. E.g.: \&quot;L_12345678\&quot;. | [optional] 
 **Vlan** | Pointer to **int32** | VLAN ID of the configured VLAN in the Meraki network. Currently only available under a template network. | [optional] 
 **Host** | Pointer to **int32** | Host ID in the VLAN, should be used along with &#39;vlan&#39;, and not exceed the vlan subnet capacity. Currently only available under a template network. | [optional] 
-**Fqdn** | Pointer to **string** | FQDN format address. Currently only availabe in &#39;destination&#39; of &#39;vpnTrafficUplinkPreference&#39; object. E.g.: &#39;www.google.com&#39; | [optional] 
+**Fqdn** | Pointer to **string** | Fully qualified domain name address. Only available in &#39;destination&#39; of MX VPN policies; not supported for Secure Router policies. E.g.: &#39;www.google.com&#39; | [optional] 
 
 ## Methods
 

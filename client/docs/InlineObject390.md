@@ -4,14 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | Name of the SSID profile | [optional] 
-**Ssid** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid**](OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid.md) |  | [optional] 
+**Profile** | [**OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsProfile**](OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsProfile.md) |  | 
+**Ssid** | [**OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid**](OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid.md) |  | 
+**Network** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork**](OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineObject390
 
-`func NewInlineObject390() *InlineObject390`
+`func NewInlineObject390(profile OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsProfile, ssid OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid, ) *InlineObject390`
 
 NewInlineObject390 instantiates a new InlineObject390 object
 This constructor will assign default values to properties that have it defined,
@@ -26,55 +27,70 @@ NewInlineObject390WithDefaults instantiates a new InlineObject390 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetProfile
 
-`func (o *InlineObject390) GetName() string`
+`func (o *InlineObject390) GetProfile() OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsProfile`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetProfile returns the Profile field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetProfileOk
 
-`func (o *InlineObject390) GetNameOk() (*string, bool)`
+`func (o *InlineObject390) GetProfileOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsProfile, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetProfileOk returns a tuple with the Profile field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetProfile
 
-`func (o *InlineObject390) SetName(v string)`
+`func (o *InlineObject390) SetProfile(v OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsProfile)`
 
-SetName sets Name field to given value.
+SetProfile sets Profile field to given value.
 
-### HasName
-
-`func (o *InlineObject390) HasName() bool`
-
-HasName returns a boolean if a field has been set.
 
 ### GetSsid
 
-`func (o *InlineObject390) GetSsid() OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid`
+`func (o *InlineObject390) GetSsid() OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid`
 
 GetSsid returns the Ssid field if non-nil, zero value otherwise.
 
 ### GetSsidOk
 
-`func (o *InlineObject390) GetSsidOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid, bool)`
+`func (o *InlineObject390) GetSsidOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid, bool)`
 
 GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetSsid
 
-`func (o *InlineObject390) SetSsid(v OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid)`
+`func (o *InlineObject390) SetSsid(v OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid)`
 
 SetSsid sets Ssid field to given value.
 
-### HasSsid
 
-`func (o *InlineObject390) HasSsid() bool`
+### GetNetwork
 
-HasSsid returns a boolean if a field has been set.
+`func (o *InlineObject390) GetNetwork() OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork`
+
+GetNetwork returns the Network field if non-nil, zero value otherwise.
+
+### GetNetworkOk
+
+`func (o *InlineObject390) GetNetworkOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork, bool)`
+
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNetwork
+
+`func (o *InlineObject390) SetNetwork(v OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork)`
+
+SetNetwork sets Network field to given value.
+
+### HasNetwork
+
+`func (o *InlineObject390) HasNetwork() bool`
+
+HasNetwork returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

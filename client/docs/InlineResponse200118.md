@@ -4,19 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Unique identifier for the quality retention profile | [optional] 
-**NetworkId** | Pointer to **string** | Network ID | [optional] 
-**Name** | Pointer to **string** | Name of the quality retention profile | [optional] 
-**RestrictedBandwidthModeEnabled** | Pointer to **bool** | Whether restricted bandwidth mode is enabled | [optional] 
-**MotionBasedRetentionEnabled** | Pointer to **bool** | Whether motion-based retention is enabled | [optional] 
-**AudioRecordingEnabled** | Pointer to **bool** | Whether audio recording is enabled | [optional] 
-**CloudArchiveEnabled** | Pointer to **bool** | Whether cloud archive is enabled | [optional] 
-**MaxRetentionDays** | Pointer to **int32** | Maximum retention days | [optional] 
-**ScheduleId** | Pointer to **NullableString** | Schedule ID | [optional] 
-**MotionDetectorVersion** | Pointer to **int32** | Motion detector version | [optional] 
-**SmartRetention** | Pointer to [**NetworksNetworkIdCameraQualityRetentionProfilesSmartRetention**](NetworksNetworkIdCameraQualityRetentionProfilesSmartRetention.md) |  | [optional] 
-**AxisVideoQuality** | Pointer to **string** | Video quality settings applied to all Axis cameras | [optional] 
-**VideoSettings** | Pointer to [**map[string]NetworksNetworkIdCameraQualityRetentionProfilesVideoSettings**](NetworksNetworkIdCameraQualityRetentionProfilesVideoSettings.md) | Video quality and resolution settings for camera models | [optional] 
+**Id** | Pointer to **string** | Network ID | [optional] 
+**OrganizationId** | Pointer to **string** | Organization ID | [optional] 
+**Name** | Pointer to **string** | Network name | [optional] 
+**ProductTypes** | Pointer to **[]string** | List of the product types that the network supports | [optional] 
+**TimeZone** | Pointer to **string** | Timezone of the network | [optional] 
+**Tags** | Pointer to **[]string** | Network tags | [optional] 
+**EnrollmentString** | Pointer to **string** | Enrollment string for the network | [optional] 
+**Url** | Pointer to **string** | URL to the network Dashboard UI | [optional] 
+**Notes** | Pointer to **string** | Notes for the network | [optional] 
+**IsBoundToConfigTemplate** | Pointer to **bool** | If the network is bound to a config template | [optional] 
+**ConfigTemplateId** | Pointer to **string** | ID of the config template the network is being bound to | [optional] 
 
 ## Methods
 
@@ -62,30 +60,30 @@ SetId sets Id field to given value.
 
 HasId returns a boolean if a field has been set.
 
-### GetNetworkId
+### GetOrganizationId
 
-`func (o *InlineResponse200118) GetNetworkId() string`
+`func (o *InlineResponse200118) GetOrganizationId() string`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetOrganizationIdOk
 
-`func (o *InlineResponse200118) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200118) GetOrganizationIdOk() (*string, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetOrganizationId
 
-`func (o *InlineResponse200118) SetNetworkId(v string)`
+`func (o *InlineResponse200118) SetOrganizationId(v string)`
 
-SetNetworkId sets NetworkId field to given value.
+SetOrganizationId sets OrganizationId field to given value.
 
-### HasNetworkId
+### HasOrganizationId
 
-`func (o *InlineResponse200118) HasNetworkId() bool`
+`func (o *InlineResponse200118) HasOrganizationId() bool`
 
-HasNetworkId returns a boolean if a field has been set.
+HasOrganizationId returns a boolean if a field has been set.
 
 ### GetName
 
@@ -112,265 +110,205 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetRestrictedBandwidthModeEnabled
+### GetProductTypes
 
-`func (o *InlineResponse200118) GetRestrictedBandwidthModeEnabled() bool`
+`func (o *InlineResponse200118) GetProductTypes() []string`
 
-GetRestrictedBandwidthModeEnabled returns the RestrictedBandwidthModeEnabled field if non-nil, zero value otherwise.
+GetProductTypes returns the ProductTypes field if non-nil, zero value otherwise.
 
-### GetRestrictedBandwidthModeEnabledOk
+### GetProductTypesOk
 
-`func (o *InlineResponse200118) GetRestrictedBandwidthModeEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200118) GetProductTypesOk() (*[]string, bool)`
 
-GetRestrictedBandwidthModeEnabledOk returns a tuple with the RestrictedBandwidthModeEnabled field if it's non-nil, zero value otherwise
+GetProductTypesOk returns a tuple with the ProductTypes field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRestrictedBandwidthModeEnabled
+### SetProductTypes
 
-`func (o *InlineResponse200118) SetRestrictedBandwidthModeEnabled(v bool)`
+`func (o *InlineResponse200118) SetProductTypes(v []string)`
 
-SetRestrictedBandwidthModeEnabled sets RestrictedBandwidthModeEnabled field to given value.
+SetProductTypes sets ProductTypes field to given value.
 
-### HasRestrictedBandwidthModeEnabled
+### HasProductTypes
 
-`func (o *InlineResponse200118) HasRestrictedBandwidthModeEnabled() bool`
+`func (o *InlineResponse200118) HasProductTypes() bool`
 
-HasRestrictedBandwidthModeEnabled returns a boolean if a field has been set.
+HasProductTypes returns a boolean if a field has been set.
 
-### GetMotionBasedRetentionEnabled
+### GetTimeZone
 
-`func (o *InlineResponse200118) GetMotionBasedRetentionEnabled() bool`
+`func (o *InlineResponse200118) GetTimeZone() string`
 
-GetMotionBasedRetentionEnabled returns the MotionBasedRetentionEnabled field if non-nil, zero value otherwise.
+GetTimeZone returns the TimeZone field if non-nil, zero value otherwise.
 
-### GetMotionBasedRetentionEnabledOk
+### GetTimeZoneOk
 
-`func (o *InlineResponse200118) GetMotionBasedRetentionEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200118) GetTimeZoneOk() (*string, bool)`
 
-GetMotionBasedRetentionEnabledOk returns a tuple with the MotionBasedRetentionEnabled field if it's non-nil, zero value otherwise
+GetTimeZoneOk returns a tuple with the TimeZone field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMotionBasedRetentionEnabled
+### SetTimeZone
 
-`func (o *InlineResponse200118) SetMotionBasedRetentionEnabled(v bool)`
+`func (o *InlineResponse200118) SetTimeZone(v string)`
 
-SetMotionBasedRetentionEnabled sets MotionBasedRetentionEnabled field to given value.
+SetTimeZone sets TimeZone field to given value.
 
-### HasMotionBasedRetentionEnabled
+### HasTimeZone
 
-`func (o *InlineResponse200118) HasMotionBasedRetentionEnabled() bool`
+`func (o *InlineResponse200118) HasTimeZone() bool`
 
-HasMotionBasedRetentionEnabled returns a boolean if a field has been set.
+HasTimeZone returns a boolean if a field has been set.
 
-### GetAudioRecordingEnabled
+### GetTags
 
-`func (o *InlineResponse200118) GetAudioRecordingEnabled() bool`
+`func (o *InlineResponse200118) GetTags() []string`
 
-GetAudioRecordingEnabled returns the AudioRecordingEnabled field if non-nil, zero value otherwise.
+GetTags returns the Tags field if non-nil, zero value otherwise.
 
-### GetAudioRecordingEnabledOk
+### GetTagsOk
 
-`func (o *InlineResponse200118) GetAudioRecordingEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200118) GetTagsOk() (*[]string, bool)`
 
-GetAudioRecordingEnabledOk returns a tuple with the AudioRecordingEnabled field if it's non-nil, zero value otherwise
+GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAudioRecordingEnabled
+### SetTags
 
-`func (o *InlineResponse200118) SetAudioRecordingEnabled(v bool)`
+`func (o *InlineResponse200118) SetTags(v []string)`
 
-SetAudioRecordingEnabled sets AudioRecordingEnabled field to given value.
+SetTags sets Tags field to given value.
 
-### HasAudioRecordingEnabled
+### HasTags
 
-`func (o *InlineResponse200118) HasAudioRecordingEnabled() bool`
+`func (o *InlineResponse200118) HasTags() bool`
 
-HasAudioRecordingEnabled returns a boolean if a field has been set.
+HasTags returns a boolean if a field has been set.
 
-### GetCloudArchiveEnabled
+### GetEnrollmentString
 
-`func (o *InlineResponse200118) GetCloudArchiveEnabled() bool`
+`func (o *InlineResponse200118) GetEnrollmentString() string`
 
-GetCloudArchiveEnabled returns the CloudArchiveEnabled field if non-nil, zero value otherwise.
+GetEnrollmentString returns the EnrollmentString field if non-nil, zero value otherwise.
 
-### GetCloudArchiveEnabledOk
+### GetEnrollmentStringOk
 
-`func (o *InlineResponse200118) GetCloudArchiveEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200118) GetEnrollmentStringOk() (*string, bool)`
 
-GetCloudArchiveEnabledOk returns a tuple with the CloudArchiveEnabled field if it's non-nil, zero value otherwise
+GetEnrollmentStringOk returns a tuple with the EnrollmentString field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCloudArchiveEnabled
+### SetEnrollmentString
 
-`func (o *InlineResponse200118) SetCloudArchiveEnabled(v bool)`
+`func (o *InlineResponse200118) SetEnrollmentString(v string)`
 
-SetCloudArchiveEnabled sets CloudArchiveEnabled field to given value.
+SetEnrollmentString sets EnrollmentString field to given value.
 
-### HasCloudArchiveEnabled
+### HasEnrollmentString
 
-`func (o *InlineResponse200118) HasCloudArchiveEnabled() bool`
+`func (o *InlineResponse200118) HasEnrollmentString() bool`
 
-HasCloudArchiveEnabled returns a boolean if a field has been set.
+HasEnrollmentString returns a boolean if a field has been set.
 
-### GetMaxRetentionDays
+### GetUrl
 
-`func (o *InlineResponse200118) GetMaxRetentionDays() int32`
+`func (o *InlineResponse200118) GetUrl() string`
 
-GetMaxRetentionDays returns the MaxRetentionDays field if non-nil, zero value otherwise.
+GetUrl returns the Url field if non-nil, zero value otherwise.
 
-### GetMaxRetentionDaysOk
+### GetUrlOk
 
-`func (o *InlineResponse200118) GetMaxRetentionDaysOk() (*int32, bool)`
+`func (o *InlineResponse200118) GetUrlOk() (*string, bool)`
 
-GetMaxRetentionDaysOk returns a tuple with the MaxRetentionDays field if it's non-nil, zero value otherwise
+GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMaxRetentionDays
+### SetUrl
 
-`func (o *InlineResponse200118) SetMaxRetentionDays(v int32)`
+`func (o *InlineResponse200118) SetUrl(v string)`
 
-SetMaxRetentionDays sets MaxRetentionDays field to given value.
+SetUrl sets Url field to given value.
 
-### HasMaxRetentionDays
+### HasUrl
 
-`func (o *InlineResponse200118) HasMaxRetentionDays() bool`
+`func (o *InlineResponse200118) HasUrl() bool`
 
-HasMaxRetentionDays returns a boolean if a field has been set.
+HasUrl returns a boolean if a field has been set.
 
-### GetScheduleId
+### GetNotes
 
-`func (o *InlineResponse200118) GetScheduleId() string`
+`func (o *InlineResponse200118) GetNotes() string`
 
-GetScheduleId returns the ScheduleId field if non-nil, zero value otherwise.
+GetNotes returns the Notes field if non-nil, zero value otherwise.
 
-### GetScheduleIdOk
+### GetNotesOk
 
-`func (o *InlineResponse200118) GetScheduleIdOk() (*string, bool)`
+`func (o *InlineResponse200118) GetNotesOk() (*string, bool)`
 
-GetScheduleIdOk returns a tuple with the ScheduleId field if it's non-nil, zero value otherwise
+GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetScheduleId
+### SetNotes
 
-`func (o *InlineResponse200118) SetScheduleId(v string)`
+`func (o *InlineResponse200118) SetNotes(v string)`
 
-SetScheduleId sets ScheduleId field to given value.
+SetNotes sets Notes field to given value.
 
-### HasScheduleId
+### HasNotes
 
-`func (o *InlineResponse200118) HasScheduleId() bool`
+`func (o *InlineResponse200118) HasNotes() bool`
 
-HasScheduleId returns a boolean if a field has been set.
+HasNotes returns a boolean if a field has been set.
 
-### SetScheduleIdNil
+### GetIsBoundToConfigTemplate
 
-`func (o *InlineResponse200118) SetScheduleIdNil(b bool)`
+`func (o *InlineResponse200118) GetIsBoundToConfigTemplate() bool`
 
- SetScheduleIdNil sets the value for ScheduleId to be an explicit nil
+GetIsBoundToConfigTemplate returns the IsBoundToConfigTemplate field if non-nil, zero value otherwise.
 
-### UnsetScheduleId
-`func (o *InlineResponse200118) UnsetScheduleId()`
+### GetIsBoundToConfigTemplateOk
 
-UnsetScheduleId ensures that no value is present for ScheduleId, not even an explicit nil
-### GetMotionDetectorVersion
+`func (o *InlineResponse200118) GetIsBoundToConfigTemplateOk() (*bool, bool)`
 
-`func (o *InlineResponse200118) GetMotionDetectorVersion() int32`
-
-GetMotionDetectorVersion returns the MotionDetectorVersion field if non-nil, zero value otherwise.
-
-### GetMotionDetectorVersionOk
-
-`func (o *InlineResponse200118) GetMotionDetectorVersionOk() (*int32, bool)`
-
-GetMotionDetectorVersionOk returns a tuple with the MotionDetectorVersion field if it's non-nil, zero value otherwise
+GetIsBoundToConfigTemplateOk returns a tuple with the IsBoundToConfigTemplate field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMotionDetectorVersion
+### SetIsBoundToConfigTemplate
 
-`func (o *InlineResponse200118) SetMotionDetectorVersion(v int32)`
+`func (o *InlineResponse200118) SetIsBoundToConfigTemplate(v bool)`
 
-SetMotionDetectorVersion sets MotionDetectorVersion field to given value.
+SetIsBoundToConfigTemplate sets IsBoundToConfigTemplate field to given value.
 
-### HasMotionDetectorVersion
+### HasIsBoundToConfigTemplate
 
-`func (o *InlineResponse200118) HasMotionDetectorVersion() bool`
+`func (o *InlineResponse200118) HasIsBoundToConfigTemplate() bool`
 
-HasMotionDetectorVersion returns a boolean if a field has been set.
+HasIsBoundToConfigTemplate returns a boolean if a field has been set.
 
-### GetSmartRetention
+### GetConfigTemplateId
 
-`func (o *InlineResponse200118) GetSmartRetention() NetworksNetworkIdCameraQualityRetentionProfilesSmartRetention`
+`func (o *InlineResponse200118) GetConfigTemplateId() string`
 
-GetSmartRetention returns the SmartRetention field if non-nil, zero value otherwise.
+GetConfigTemplateId returns the ConfigTemplateId field if non-nil, zero value otherwise.
 
-### GetSmartRetentionOk
+### GetConfigTemplateIdOk
 
-`func (o *InlineResponse200118) GetSmartRetentionOk() (*NetworksNetworkIdCameraQualityRetentionProfilesSmartRetention, bool)`
+`func (o *InlineResponse200118) GetConfigTemplateIdOk() (*string, bool)`
 
-GetSmartRetentionOk returns a tuple with the SmartRetention field if it's non-nil, zero value otherwise
+GetConfigTemplateIdOk returns a tuple with the ConfigTemplateId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSmartRetention
+### SetConfigTemplateId
 
-`func (o *InlineResponse200118) SetSmartRetention(v NetworksNetworkIdCameraQualityRetentionProfilesSmartRetention)`
+`func (o *InlineResponse200118) SetConfigTemplateId(v string)`
 
-SetSmartRetention sets SmartRetention field to given value.
+SetConfigTemplateId sets ConfigTemplateId field to given value.
 
-### HasSmartRetention
+### HasConfigTemplateId
 
-`func (o *InlineResponse200118) HasSmartRetention() bool`
+`func (o *InlineResponse200118) HasConfigTemplateId() bool`
 
-HasSmartRetention returns a boolean if a field has been set.
-
-### GetAxisVideoQuality
-
-`func (o *InlineResponse200118) GetAxisVideoQuality() string`
-
-GetAxisVideoQuality returns the AxisVideoQuality field if non-nil, zero value otherwise.
-
-### GetAxisVideoQualityOk
-
-`func (o *InlineResponse200118) GetAxisVideoQualityOk() (*string, bool)`
-
-GetAxisVideoQualityOk returns a tuple with the AxisVideoQuality field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAxisVideoQuality
-
-`func (o *InlineResponse200118) SetAxisVideoQuality(v string)`
-
-SetAxisVideoQuality sets AxisVideoQuality field to given value.
-
-### HasAxisVideoQuality
-
-`func (o *InlineResponse200118) HasAxisVideoQuality() bool`
-
-HasAxisVideoQuality returns a boolean if a field has been set.
-
-### GetVideoSettings
-
-`func (o *InlineResponse200118) GetVideoSettings() map[string]NetworksNetworkIdCameraQualityRetentionProfilesVideoSettings`
-
-GetVideoSettings returns the VideoSettings field if non-nil, zero value otherwise.
-
-### GetVideoSettingsOk
-
-`func (o *InlineResponse200118) GetVideoSettingsOk() (*map[string]NetworksNetworkIdCameraQualityRetentionProfilesVideoSettings, bool)`
-
-GetVideoSettingsOk returns a tuple with the VideoSettings field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVideoSettings
-
-`func (o *InlineResponse200118) SetVideoSettings(v map[string]NetworksNetworkIdCameraQualityRetentionProfilesVideoSettings)`
-
-SetVideoSettings sets VideoSettings field to given value.
-
-### HasVideoSettings
-
-`func (o *InlineResponse200118) HasVideoSettings() bool`
-
-HasVideoSettings returns a boolean if a field has been set.
+HasConfigTemplateId returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

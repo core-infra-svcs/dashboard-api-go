@@ -4,7 +4,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200517Items**](InlineResponse200517Items.md) | The top-level property containing all cpu load data. | [optional] 
+**PageIndex** | Pointer to **int32** | Current page index | [optional] 
+**PageItems** | Pointer to **int32** | Number of items in the page | [optional] 
+**TotalItems** | Pointer to **int32** | Total number of items | [optional] 
+**HasNext** | Pointer to **bool** | Is there more data to load | [optional] 
+**HasPrevious** | Pointer to **bool** | Is there previous data to load | [optional] 
+**Contents** | Pointer to [**[]InlineResponse200517Contents**](InlineResponse200517Contents.md) | Metrics content | [optional] 
 
 ## Methods
 
@@ -25,30 +30,155 @@ NewInlineResponse200517WithDefaults instantiates a new InlineResponse200517 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetPageIndex
 
-`func (o *InlineResponse200517) GetItems() []InlineResponse200517Items`
+`func (o *InlineResponse200517) GetPageIndex() int32`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetPageIndex returns the PageIndex field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetPageIndexOk
 
-`func (o *InlineResponse200517) GetItemsOk() (*[]InlineResponse200517Items, bool)`
+`func (o *InlineResponse200517) GetPageIndexOk() (*int32, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetPageIndexOk returns a tuple with the PageIndex field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetPageIndex
 
-`func (o *InlineResponse200517) SetItems(v []InlineResponse200517Items)`
+`func (o *InlineResponse200517) SetPageIndex(v int32)`
 
-SetItems sets Items field to given value.
+SetPageIndex sets PageIndex field to given value.
 
-### HasItems
+### HasPageIndex
 
-`func (o *InlineResponse200517) HasItems() bool`
+`func (o *InlineResponse200517) HasPageIndex() bool`
 
-HasItems returns a boolean if a field has been set.
+HasPageIndex returns a boolean if a field has been set.
+
+### GetPageItems
+
+`func (o *InlineResponse200517) GetPageItems() int32`
+
+GetPageItems returns the PageItems field if non-nil, zero value otherwise.
+
+### GetPageItemsOk
+
+`func (o *InlineResponse200517) GetPageItemsOk() (*int32, bool)`
+
+GetPageItemsOk returns a tuple with the PageItems field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPageItems
+
+`func (o *InlineResponse200517) SetPageItems(v int32)`
+
+SetPageItems sets PageItems field to given value.
+
+### HasPageItems
+
+`func (o *InlineResponse200517) HasPageItems() bool`
+
+HasPageItems returns a boolean if a field has been set.
+
+### GetTotalItems
+
+`func (o *InlineResponse200517) GetTotalItems() int32`
+
+GetTotalItems returns the TotalItems field if non-nil, zero value otherwise.
+
+### GetTotalItemsOk
+
+`func (o *InlineResponse200517) GetTotalItemsOk() (*int32, bool)`
+
+GetTotalItemsOk returns a tuple with the TotalItems field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTotalItems
+
+`func (o *InlineResponse200517) SetTotalItems(v int32)`
+
+SetTotalItems sets TotalItems field to given value.
+
+### HasTotalItems
+
+`func (o *InlineResponse200517) HasTotalItems() bool`
+
+HasTotalItems returns a boolean if a field has been set.
+
+### GetHasNext
+
+`func (o *InlineResponse200517) GetHasNext() bool`
+
+GetHasNext returns the HasNext field if non-nil, zero value otherwise.
+
+### GetHasNextOk
+
+`func (o *InlineResponse200517) GetHasNextOk() (*bool, bool)`
+
+GetHasNextOk returns a tuple with the HasNext field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetHasNext
+
+`func (o *InlineResponse200517) SetHasNext(v bool)`
+
+SetHasNext sets HasNext field to given value.
+
+### HasHasNext
+
+`func (o *InlineResponse200517) HasHasNext() bool`
+
+HasHasNext returns a boolean if a field has been set.
+
+### GetHasPrevious
+
+`func (o *InlineResponse200517) GetHasPrevious() bool`
+
+GetHasPrevious returns the HasPrevious field if non-nil, zero value otherwise.
+
+### GetHasPreviousOk
+
+`func (o *InlineResponse200517) GetHasPreviousOk() (*bool, bool)`
+
+GetHasPreviousOk returns a tuple with the HasPrevious field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetHasPrevious
+
+`func (o *InlineResponse200517) SetHasPrevious(v bool)`
+
+SetHasPrevious sets HasPrevious field to given value.
+
+### HasHasPrevious
+
+`func (o *InlineResponse200517) HasHasPrevious() bool`
+
+HasHasPrevious returns a boolean if a field has been set.
+
+### GetContents
+
+`func (o *InlineResponse200517) GetContents() []InlineResponse200517Contents`
+
+GetContents returns the Contents field if non-nil, zero value otherwise.
+
+### GetContentsOk
+
+`func (o *InlineResponse200517) GetContentsOk() (*[]InlineResponse200517Contents, bool)`
+
+GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetContents
+
+`func (o *InlineResponse200517) SetContents(v []InlineResponse200517Contents)`
+
+SetContents sets Contents field to given value.
+
+### HasContents
+
+`func (o *InlineResponse200517) HasContents() bool`
+
+HasContents returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

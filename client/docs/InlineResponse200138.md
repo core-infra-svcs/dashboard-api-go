@@ -4,15 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Category** | Pointer to **string** | Event category | [optional] 
-**Type** | Pointer to **string** | Event type | [optional] 
-**Description** | Pointer to **string** | Description of the event | [optional] 
+**Network** | [**InlineResponse200138Network**](InlineResponse200138Network.md) |  | 
+**Servers** | [**[]InlineResponse200138Servers**](InlineResponse200138Servers.md) | The list of syslog server configurations that are assigned to this network; suggested maximum array size is 10 | 
 
 ## Methods
 
 ### NewInlineResponse200138
 
-`func NewInlineResponse200138() *InlineResponse200138`
+`func NewInlineResponse200138(network InlineResponse200138Network, servers []InlineResponse200138Servers, ) *InlineResponse200138`
 
 NewInlineResponse200138 instantiates a new InlineResponse200138 object
 This constructor will assign default values to properties that have it defined,
@@ -27,80 +26,45 @@ NewInlineResponse200138WithDefaults instantiates a new InlineResponse200138 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetCategory
+### GetNetwork
 
-`func (o *InlineResponse200138) GetCategory() string`
+`func (o *InlineResponse200138) GetNetwork() InlineResponse200138Network`
 
-GetCategory returns the Category field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetCategoryOk
+### GetNetworkOk
 
-`func (o *InlineResponse200138) GetCategoryOk() (*string, bool)`
+`func (o *InlineResponse200138) GetNetworkOk() (*InlineResponse200138Network, bool)`
 
-GetCategoryOk returns a tuple with the Category field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCategory
+### SetNetwork
 
-`func (o *InlineResponse200138) SetCategory(v string)`
+`func (o *InlineResponse200138) SetNetwork(v InlineResponse200138Network)`
 
-SetCategory sets Category field to given value.
+SetNetwork sets Network field to given value.
 
-### HasCategory
 
-`func (o *InlineResponse200138) HasCategory() bool`
+### GetServers
 
-HasCategory returns a boolean if a field has been set.
+`func (o *InlineResponse200138) GetServers() []InlineResponse200138Servers`
 
-### GetType
+GetServers returns the Servers field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200138) GetType() string`
+### GetServersOk
 
-GetType returns the Type field if non-nil, zero value otherwise.
+`func (o *InlineResponse200138) GetServersOk() (*[]InlineResponse200138Servers, bool)`
 
-### GetTypeOk
-
-`func (o *InlineResponse200138) GetTypeOk() (*string, bool)`
-
-GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+GetServersOk returns a tuple with the Servers field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetType
+### SetServers
 
-`func (o *InlineResponse200138) SetType(v string)`
+`func (o *InlineResponse200138) SetServers(v []InlineResponse200138Servers)`
 
-SetType sets Type field to given value.
+SetServers sets Servers field to given value.
 
-### HasType
-
-`func (o *InlineResponse200138) HasType() bool`
-
-HasType returns a boolean if a field has been set.
-
-### GetDescription
-
-`func (o *InlineResponse200138) GetDescription() string`
-
-GetDescription returns the Description field if non-nil, zero value otherwise.
-
-### GetDescriptionOk
-
-`func (o *InlineResponse200138) GetDescriptionOk() (*string, bool)`
-
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDescription
-
-`func (o *InlineResponse200138) SetDescription(v string)`
-
-SetDescription sets Description field to given value.
-
-### HasDescription
-
-`func (o *InlineResponse200138) HasDescription() bool`
-
-HasDescription returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

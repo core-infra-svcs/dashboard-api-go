@@ -4,8 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enabled** | Pointer to **bool** | If true, OpenRoaming is enabled on the SSID. | [optional] 
-**TenantId** | Pointer to **string** | The OpenRoaming DNA Spaces tenant ID. | [optional] 
+**Enabled** | Pointer to **bool** | Whether or not Hotspot 2.0 for this SSID is enabled | [optional] 
+**Operator** | Pointer to [**InlineResponse200259Operator**](InlineResponse200259Operator.md) |  | [optional] 
+**Venue** | Pointer to [**InlineResponse200259Venue**](InlineResponse200259Venue.md) |  | [optional] 
+**NetworkAccessType** | Pointer to **string** | The network type of this SSID | [optional] 
+**Domains** | Pointer to **[]string** | An array of domain names | [optional] 
+**RoamConsortOis** | Pointer to **[]string** | An array of roaming consortium OIs (hexadecimal number 3-5 octets in length) | [optional] 
+**MccMncs** | Pointer to [**[]InlineResponse200259MccMncs**](InlineResponse200259MccMncs.md) | An array of MCC/MNC pairs | [optional] 
+**NaiRealms** | Pointer to [**[]InlineResponse200259NaiRealms**](InlineResponse200259NaiRealms.md) | An array of NAI realms | [optional] 
 
 ## Methods
 
@@ -51,30 +57,180 @@ SetEnabled sets Enabled field to given value.
 
 HasEnabled returns a boolean if a field has been set.
 
-### GetTenantId
+### GetOperator
 
-`func (o *InlineResponse200259) GetTenantId() string`
+`func (o *InlineResponse200259) GetOperator() InlineResponse200259Operator`
 
-GetTenantId returns the TenantId field if non-nil, zero value otherwise.
+GetOperator returns the Operator field if non-nil, zero value otherwise.
 
-### GetTenantIdOk
+### GetOperatorOk
 
-`func (o *InlineResponse200259) GetTenantIdOk() (*string, bool)`
+`func (o *InlineResponse200259) GetOperatorOk() (*InlineResponse200259Operator, bool)`
 
-GetTenantIdOk returns a tuple with the TenantId field if it's non-nil, zero value otherwise
+GetOperatorOk returns a tuple with the Operator field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTenantId
+### SetOperator
 
-`func (o *InlineResponse200259) SetTenantId(v string)`
+`func (o *InlineResponse200259) SetOperator(v InlineResponse200259Operator)`
 
-SetTenantId sets TenantId field to given value.
+SetOperator sets Operator field to given value.
 
-### HasTenantId
+### HasOperator
 
-`func (o *InlineResponse200259) HasTenantId() bool`
+`func (o *InlineResponse200259) HasOperator() bool`
 
-HasTenantId returns a boolean if a field has been set.
+HasOperator returns a boolean if a field has been set.
+
+### GetVenue
+
+`func (o *InlineResponse200259) GetVenue() InlineResponse200259Venue`
+
+GetVenue returns the Venue field if non-nil, zero value otherwise.
+
+### GetVenueOk
+
+`func (o *InlineResponse200259) GetVenueOk() (*InlineResponse200259Venue, bool)`
+
+GetVenueOk returns a tuple with the Venue field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVenue
+
+`func (o *InlineResponse200259) SetVenue(v InlineResponse200259Venue)`
+
+SetVenue sets Venue field to given value.
+
+### HasVenue
+
+`func (o *InlineResponse200259) HasVenue() bool`
+
+HasVenue returns a boolean if a field has been set.
+
+### GetNetworkAccessType
+
+`func (o *InlineResponse200259) GetNetworkAccessType() string`
+
+GetNetworkAccessType returns the NetworkAccessType field if non-nil, zero value otherwise.
+
+### GetNetworkAccessTypeOk
+
+`func (o *InlineResponse200259) GetNetworkAccessTypeOk() (*string, bool)`
+
+GetNetworkAccessTypeOk returns a tuple with the NetworkAccessType field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNetworkAccessType
+
+`func (o *InlineResponse200259) SetNetworkAccessType(v string)`
+
+SetNetworkAccessType sets NetworkAccessType field to given value.
+
+### HasNetworkAccessType
+
+`func (o *InlineResponse200259) HasNetworkAccessType() bool`
+
+HasNetworkAccessType returns a boolean if a field has been set.
+
+### GetDomains
+
+`func (o *InlineResponse200259) GetDomains() []string`
+
+GetDomains returns the Domains field if non-nil, zero value otherwise.
+
+### GetDomainsOk
+
+`func (o *InlineResponse200259) GetDomainsOk() (*[]string, bool)`
+
+GetDomainsOk returns a tuple with the Domains field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDomains
+
+`func (o *InlineResponse200259) SetDomains(v []string)`
+
+SetDomains sets Domains field to given value.
+
+### HasDomains
+
+`func (o *InlineResponse200259) HasDomains() bool`
+
+HasDomains returns a boolean if a field has been set.
+
+### GetRoamConsortOis
+
+`func (o *InlineResponse200259) GetRoamConsortOis() []string`
+
+GetRoamConsortOis returns the RoamConsortOis field if non-nil, zero value otherwise.
+
+### GetRoamConsortOisOk
+
+`func (o *InlineResponse200259) GetRoamConsortOisOk() (*[]string, bool)`
+
+GetRoamConsortOisOk returns a tuple with the RoamConsortOis field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRoamConsortOis
+
+`func (o *InlineResponse200259) SetRoamConsortOis(v []string)`
+
+SetRoamConsortOis sets RoamConsortOis field to given value.
+
+### HasRoamConsortOis
+
+`func (o *InlineResponse200259) HasRoamConsortOis() bool`
+
+HasRoamConsortOis returns a boolean if a field has been set.
+
+### GetMccMncs
+
+`func (o *InlineResponse200259) GetMccMncs() []InlineResponse200259MccMncs`
+
+GetMccMncs returns the MccMncs field if non-nil, zero value otherwise.
+
+### GetMccMncsOk
+
+`func (o *InlineResponse200259) GetMccMncsOk() (*[]InlineResponse200259MccMncs, bool)`
+
+GetMccMncsOk returns a tuple with the MccMncs field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMccMncs
+
+`func (o *InlineResponse200259) SetMccMncs(v []InlineResponse200259MccMncs)`
+
+SetMccMncs sets MccMncs field to given value.
+
+### HasMccMncs
+
+`func (o *InlineResponse200259) HasMccMncs() bool`
+
+HasMccMncs returns a boolean if a field has been set.
+
+### GetNaiRealms
+
+`func (o *InlineResponse200259) GetNaiRealms() []InlineResponse200259NaiRealms`
+
+GetNaiRealms returns the NaiRealms field if non-nil, zero value otherwise.
+
+### GetNaiRealmsOk
+
+`func (o *InlineResponse200259) GetNaiRealmsOk() (*[]InlineResponse200259NaiRealms, bool)`
+
+GetNaiRealmsOk returns a tuple with the NaiRealms field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNaiRealms
+
+`func (o *InlineResponse200259) SetNaiRealms(v []InlineResponse200259NaiRealms)`
+
+SetNaiRealms sets NaiRealms field to given value.
+
+### HasNaiRealms
+
+`func (o *InlineResponse200259) HasNaiRealms() bool`
+
+HasNaiRealms returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

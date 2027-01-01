@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200450Items**](InlineResponse200450Items.md) | List of enrollable networks | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]OrganizationsOrganizationIdFloorPlansAutoLocateStatusesItems**](OrganizationsOrganizationIdFloorPlansAutoLocateStatusesItems.md) | Items in the paginated dataset | [optional] 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -28,20 +28,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetItems
 
-`func (o *InlineResponse200450) GetItems() []InlineResponse200450Items`
+`func (o *InlineResponse200450) GetItems() []OrganizationsOrganizationIdFloorPlansAutoLocateStatusesItems`
 
 GetItems returns the Items field if non-nil, zero value otherwise.
 
 ### GetItemsOk
 
-`func (o *InlineResponse200450) GetItemsOk() (*[]InlineResponse200450Items, bool)`
+`func (o *InlineResponse200450) GetItemsOk() (*[]OrganizationsOrganizationIdFloorPlansAutoLocateStatusesItems, bool)`
 
 GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetItems
 
-`func (o *InlineResponse200450) SetItems(v []InlineResponse200450Items)`
+`func (o *InlineResponse200450) SetItems(v []OrganizationsOrganizationIdFloorPlansAutoLocateStatusesItems)`
 
 SetItems sets Items field to given value.
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200450) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200450) GetMeta() InlineResponse200288Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200450) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200450) GetMetaOk() (*InlineResponse200288Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200450) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200450) SetMeta(v InlineResponse200288Meta)`
 
 SetMeta sets Meta field to given value.
 

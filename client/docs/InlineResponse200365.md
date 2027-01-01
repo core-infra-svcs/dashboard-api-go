@@ -4,10 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ClientId** | Pointer to **string** | The ID of the client | [optional] 
-**Mac** | Pointer to **string** | The MAC address of the client | [optional] 
-**Manufacturer** | Pointer to **string** | Manufacturer of the client | [optional] 
-**Records** | Pointer to [**[]InlineResponse200365Records**](InlineResponse200365Records.md) | The clients that appear on any networks within an organization | [optional] 
+**Meta** | Pointer to [**InlineResponse200338Meta**](InlineResponse200338Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200365Items**](InlineResponse200365Items.md) | Wireless connection successes and failures by network. | [optional] 
 
 ## Methods
 
@@ -28,105 +26,55 @@ NewInlineResponse200365WithDefaults instantiates a new InlineResponse200365 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClientId
+### GetMeta
 
-`func (o *InlineResponse200365) GetClientId() string`
+`func (o *InlineResponse200365) GetMeta() InlineResponse200338Meta`
 
-GetClientId returns the ClientId field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetClientIdOk
+### GetMetaOk
 
-`func (o *InlineResponse200365) GetClientIdOk() (*string, bool)`
+`func (o *InlineResponse200365) GetMetaOk() (*InlineResponse200338Meta, bool)`
 
-GetClientIdOk returns a tuple with the ClientId field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClientId
+### SetMeta
 
-`func (o *InlineResponse200365) SetClientId(v string)`
+`func (o *InlineResponse200365) SetMeta(v InlineResponse200338Meta)`
 
-SetClientId sets ClientId field to given value.
+SetMeta sets Meta field to given value.
 
-### HasClientId
+### HasMeta
 
-`func (o *InlineResponse200365) HasClientId() bool`
+`func (o *InlineResponse200365) HasMeta() bool`
 
-HasClientId returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetMac
+### GetItems
 
-`func (o *InlineResponse200365) GetMac() string`
+`func (o *InlineResponse200365) GetItems() []InlineResponse200365Items`
 
-GetMac returns the Mac field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetMacOk
+### GetItemsOk
 
-`func (o *InlineResponse200365) GetMacOk() (*string, bool)`
+`func (o *InlineResponse200365) GetItemsOk() (*[]InlineResponse200365Items, bool)`
 
-GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMac
+### SetItems
 
-`func (o *InlineResponse200365) SetMac(v string)`
+`func (o *InlineResponse200365) SetItems(v []InlineResponse200365Items)`
 
-SetMac sets Mac field to given value.
+SetItems sets Items field to given value.
 
-### HasMac
+### HasItems
 
-`func (o *InlineResponse200365) HasMac() bool`
+`func (o *InlineResponse200365) HasItems() bool`
 
-HasMac returns a boolean if a field has been set.
-
-### GetManufacturer
-
-`func (o *InlineResponse200365) GetManufacturer() string`
-
-GetManufacturer returns the Manufacturer field if non-nil, zero value otherwise.
-
-### GetManufacturerOk
-
-`func (o *InlineResponse200365) GetManufacturerOk() (*string, bool)`
-
-GetManufacturerOk returns a tuple with the Manufacturer field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetManufacturer
-
-`func (o *InlineResponse200365) SetManufacturer(v string)`
-
-SetManufacturer sets Manufacturer field to given value.
-
-### HasManufacturer
-
-`func (o *InlineResponse200365) HasManufacturer() bool`
-
-HasManufacturer returns a boolean if a field has been set.
-
-### GetRecords
-
-`func (o *InlineResponse200365) GetRecords() []InlineResponse200365Records`
-
-GetRecords returns the Records field if non-nil, zero value otherwise.
-
-### GetRecordsOk
-
-`func (o *InlineResponse200365) GetRecordsOk() (*[]InlineResponse200365Records, bool)`
-
-GetRecordsOk returns a tuple with the Records field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRecords
-
-`func (o *InlineResponse200365) SetRecords(v []InlineResponse200365Records)`
-
-SetRecords sets Records field to given value.
-
-### HasRecords
-
-`func (o *InlineResponse200365) HasRecords() bool`
-
-HasRecords returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

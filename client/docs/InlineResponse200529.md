@@ -4,10 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Unique identifier of the SSID profile | [optional] 
-**Name** | Pointer to **string** | Name of the SSID profile | [optional] 
-**Precedence** | Pointer to [**InlineResponse200529Precedence**](InlineResponse200529Precedence.md) |  | [optional] 
-**Ssid** | Pointer to [**InlineResponse200529Ssid**](InlineResponse200529Ssid.md) |  | [optional] 
+**Name** | Pointer to **string** | Name of the SSID | [optional] 
+**Usage** | Pointer to [**OrganizationsOrganizationIdSummaryTopSsidsByUsageUsage**](OrganizationsOrganizationIdSummaryTopSsidsByUsageUsage.md) |  | [optional] 
+**Clients** | Pointer to [**OrganizationsOrganizationIdSummaryTopSsidsByUsageClients**](OrganizationsOrganizationIdSummaryTopSsidsByUsageClients.md) |  | [optional] 
 
 ## Methods
 
@@ -27,31 +26,6 @@ will change when the set of required properties is changed
 NewInlineResponse200529WithDefaults instantiates a new InlineResponse200529 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
-
-### GetId
-
-`func (o *InlineResponse200529) GetId() string`
-
-GetId returns the Id field if non-nil, zero value otherwise.
-
-### GetIdOk
-
-`func (o *InlineResponse200529) GetIdOk() (*string, bool)`
-
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetId
-
-`func (o *InlineResponse200529) SetId(v string)`
-
-SetId sets Id field to given value.
-
-### HasId
-
-`func (o *InlineResponse200529) HasId() bool`
-
-HasId returns a boolean if a field has been set.
 
 ### GetName
 
@@ -78,55 +52,55 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetPrecedence
+### GetUsage
 
-`func (o *InlineResponse200529) GetPrecedence() InlineResponse200529Precedence`
+`func (o *InlineResponse200529) GetUsage() OrganizationsOrganizationIdSummaryTopSsidsByUsageUsage`
 
-GetPrecedence returns the Precedence field if non-nil, zero value otherwise.
+GetUsage returns the Usage field if non-nil, zero value otherwise.
 
-### GetPrecedenceOk
+### GetUsageOk
 
-`func (o *InlineResponse200529) GetPrecedenceOk() (*InlineResponse200529Precedence, bool)`
+`func (o *InlineResponse200529) GetUsageOk() (*OrganizationsOrganizationIdSummaryTopSsidsByUsageUsage, bool)`
 
-GetPrecedenceOk returns a tuple with the Precedence field if it's non-nil, zero value otherwise
+GetUsageOk returns a tuple with the Usage field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPrecedence
+### SetUsage
 
-`func (o *InlineResponse200529) SetPrecedence(v InlineResponse200529Precedence)`
+`func (o *InlineResponse200529) SetUsage(v OrganizationsOrganizationIdSummaryTopSsidsByUsageUsage)`
 
-SetPrecedence sets Precedence field to given value.
+SetUsage sets Usage field to given value.
 
-### HasPrecedence
+### HasUsage
 
-`func (o *InlineResponse200529) HasPrecedence() bool`
+`func (o *InlineResponse200529) HasUsage() bool`
 
-HasPrecedence returns a boolean if a field has been set.
+HasUsage returns a boolean if a field has been set.
 
-### GetSsid
+### GetClients
 
-`func (o *InlineResponse200529) GetSsid() InlineResponse200529Ssid`
+`func (o *InlineResponse200529) GetClients() OrganizationsOrganizationIdSummaryTopSsidsByUsageClients`
 
-GetSsid returns the Ssid field if non-nil, zero value otherwise.
+GetClients returns the Clients field if non-nil, zero value otherwise.
 
-### GetSsidOk
+### GetClientsOk
 
-`func (o *InlineResponse200529) GetSsidOk() (*InlineResponse200529Ssid, bool)`
+`func (o *InlineResponse200529) GetClientsOk() (*OrganizationsOrganizationIdSummaryTopSsidsByUsageClients, bool)`
 
-GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSsid
+### SetClients
 
-`func (o *InlineResponse200529) SetSsid(v InlineResponse200529Ssid)`
+`func (o *InlineResponse200529) SetClients(v OrganizationsOrganizationIdSummaryTopSsidsByUsageClients)`
 
-SetSsid sets Ssid field to given value.
+SetClients sets Clients field to given value.
 
-### HasSsid
+### HasClients
 
-`func (o *InlineResponse200529) HasSsid() bool`
+`func (o *InlineResponse200529) HasClients() bool`
 
-HasSsid returns a boolean if a field has been set.
+HasClients returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

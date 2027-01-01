@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200306Items**](InlineResponse200306Items.md) | Rules for the requested policy | [optional] 
+**Items** | Pointer to [**[]InlineResponse200303Items**](InlineResponse200303Items.md) | Rule group overrides collection | [optional] 
 **Meta** | Pointer to [**InlineResponse200306Meta**](InlineResponse200306Meta.md) |  | [optional] 
 
 ## Methods
@@ -28,20 +28,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetItems
 
-`func (o *InlineResponse200306) GetItems() []InlineResponse200306Items`
+`func (o *InlineResponse200306) GetItems() []InlineResponse200303Items`
 
 GetItems returns the Items field if non-nil, zero value otherwise.
 
 ### GetItemsOk
 
-`func (o *InlineResponse200306) GetItemsOk() (*[]InlineResponse200306Items, bool)`
+`func (o *InlineResponse200306) GetItemsOk() (*[]InlineResponse200303Items, bool)`
 
 GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetItems
 
-`func (o *InlineResponse200306) SetItems(v []InlineResponse200306Items)`
+`func (o *InlineResponse200306) SetItems(v []InlineResponse200303Items)`
 
 SetItems sets Items field to given value.
 

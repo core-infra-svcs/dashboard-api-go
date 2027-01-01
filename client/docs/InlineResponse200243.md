@@ -4,10 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**BackgroundTraffic** | Pointer to [**InlineResponse20065LatencyStatsBackgroundTraffic**](InlineResponse20065LatencyStatsBackgroundTraffic.md) |  | [optional] 
-**BestEffortTraffic** | Pointer to [**InlineResponse20065LatencyStatsBestEffortTraffic**](InlineResponse20065LatencyStatsBestEffortTraffic.md) |  | [optional] 
-**VideoTraffic** | Pointer to [**InlineResponse20065LatencyStatsVideoTraffic**](InlineResponse20065LatencyStatsVideoTraffic.md) |  | [optional] 
-**VoiceTraffic** | Pointer to [**InlineResponse20065LatencyStatsVoiceTraffic**](InlineResponse20065LatencyStatsVoiceTraffic.md) |  | [optional] 
+**SsidNumber** | Pointer to **int32** | SSID Number | [optional] 
+**Vlan** | Pointer to **int32** | LAN | [optional] 
+**ClientMac** | Pointer to **string** | Client Mac | [optional] 
+**Serial** | Pointer to **string** | Serial Number | [optional] 
+**Radio** | Pointer to **int32** | Radio number | [optional] 
+**FailureStep** | Pointer to **string** | The failed onboarding step. One of: assoc, auth, dhcp, dns. | [optional] 
+**Type** | Pointer to **string** | The failure type in the onboarding step | [optional] 
+**Ts** | Pointer to **time.Time** | The timestamp when the client mac failed | [optional] 
 
 ## Methods
 
@@ -28,105 +32,205 @@ NewInlineResponse200243WithDefaults instantiates a new InlineResponse200243 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetBackgroundTraffic
+### GetSsidNumber
 
-`func (o *InlineResponse200243) GetBackgroundTraffic() InlineResponse20065LatencyStatsBackgroundTraffic`
+`func (o *InlineResponse200243) GetSsidNumber() int32`
 
-GetBackgroundTraffic returns the BackgroundTraffic field if non-nil, zero value otherwise.
+GetSsidNumber returns the SsidNumber field if non-nil, zero value otherwise.
 
-### GetBackgroundTrafficOk
+### GetSsidNumberOk
 
-`func (o *InlineResponse200243) GetBackgroundTrafficOk() (*InlineResponse20065LatencyStatsBackgroundTraffic, bool)`
+`func (o *InlineResponse200243) GetSsidNumberOk() (*int32, bool)`
 
-GetBackgroundTrafficOk returns a tuple with the BackgroundTraffic field if it's non-nil, zero value otherwise
+GetSsidNumberOk returns a tuple with the SsidNumber field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBackgroundTraffic
+### SetSsidNumber
 
-`func (o *InlineResponse200243) SetBackgroundTraffic(v InlineResponse20065LatencyStatsBackgroundTraffic)`
+`func (o *InlineResponse200243) SetSsidNumber(v int32)`
 
-SetBackgroundTraffic sets BackgroundTraffic field to given value.
+SetSsidNumber sets SsidNumber field to given value.
 
-### HasBackgroundTraffic
+### HasSsidNumber
 
-`func (o *InlineResponse200243) HasBackgroundTraffic() bool`
+`func (o *InlineResponse200243) HasSsidNumber() bool`
 
-HasBackgroundTraffic returns a boolean if a field has been set.
+HasSsidNumber returns a boolean if a field has been set.
 
-### GetBestEffortTraffic
+### GetVlan
 
-`func (o *InlineResponse200243) GetBestEffortTraffic() InlineResponse20065LatencyStatsBestEffortTraffic`
+`func (o *InlineResponse200243) GetVlan() int32`
 
-GetBestEffortTraffic returns the BestEffortTraffic field if non-nil, zero value otherwise.
+GetVlan returns the Vlan field if non-nil, zero value otherwise.
 
-### GetBestEffortTrafficOk
+### GetVlanOk
 
-`func (o *InlineResponse200243) GetBestEffortTrafficOk() (*InlineResponse20065LatencyStatsBestEffortTraffic, bool)`
+`func (o *InlineResponse200243) GetVlanOk() (*int32, bool)`
 
-GetBestEffortTrafficOk returns a tuple with the BestEffortTraffic field if it's non-nil, zero value otherwise
+GetVlanOk returns a tuple with the Vlan field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBestEffortTraffic
+### SetVlan
 
-`func (o *InlineResponse200243) SetBestEffortTraffic(v InlineResponse20065LatencyStatsBestEffortTraffic)`
+`func (o *InlineResponse200243) SetVlan(v int32)`
 
-SetBestEffortTraffic sets BestEffortTraffic field to given value.
+SetVlan sets Vlan field to given value.
 
-### HasBestEffortTraffic
+### HasVlan
 
-`func (o *InlineResponse200243) HasBestEffortTraffic() bool`
+`func (o *InlineResponse200243) HasVlan() bool`
 
-HasBestEffortTraffic returns a boolean if a field has been set.
+HasVlan returns a boolean if a field has been set.
 
-### GetVideoTraffic
+### GetClientMac
 
-`func (o *InlineResponse200243) GetVideoTraffic() InlineResponse20065LatencyStatsVideoTraffic`
+`func (o *InlineResponse200243) GetClientMac() string`
 
-GetVideoTraffic returns the VideoTraffic field if non-nil, zero value otherwise.
+GetClientMac returns the ClientMac field if non-nil, zero value otherwise.
 
-### GetVideoTrafficOk
+### GetClientMacOk
 
-`func (o *InlineResponse200243) GetVideoTrafficOk() (*InlineResponse20065LatencyStatsVideoTraffic, bool)`
+`func (o *InlineResponse200243) GetClientMacOk() (*string, bool)`
 
-GetVideoTrafficOk returns a tuple with the VideoTraffic field if it's non-nil, zero value otherwise
+GetClientMacOk returns a tuple with the ClientMac field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVideoTraffic
+### SetClientMac
 
-`func (o *InlineResponse200243) SetVideoTraffic(v InlineResponse20065LatencyStatsVideoTraffic)`
+`func (o *InlineResponse200243) SetClientMac(v string)`
 
-SetVideoTraffic sets VideoTraffic field to given value.
+SetClientMac sets ClientMac field to given value.
 
-### HasVideoTraffic
+### HasClientMac
 
-`func (o *InlineResponse200243) HasVideoTraffic() bool`
+`func (o *InlineResponse200243) HasClientMac() bool`
 
-HasVideoTraffic returns a boolean if a field has been set.
+HasClientMac returns a boolean if a field has been set.
 
-### GetVoiceTraffic
+### GetSerial
 
-`func (o *InlineResponse200243) GetVoiceTraffic() InlineResponse20065LatencyStatsVoiceTraffic`
+`func (o *InlineResponse200243) GetSerial() string`
 
-GetVoiceTraffic returns the VoiceTraffic field if non-nil, zero value otherwise.
+GetSerial returns the Serial field if non-nil, zero value otherwise.
 
-### GetVoiceTrafficOk
+### GetSerialOk
 
-`func (o *InlineResponse200243) GetVoiceTrafficOk() (*InlineResponse20065LatencyStatsVoiceTraffic, bool)`
+`func (o *InlineResponse200243) GetSerialOk() (*string, bool)`
 
-GetVoiceTrafficOk returns a tuple with the VoiceTraffic field if it's non-nil, zero value otherwise
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVoiceTraffic
+### SetSerial
 
-`func (o *InlineResponse200243) SetVoiceTraffic(v InlineResponse20065LatencyStatsVoiceTraffic)`
+`func (o *InlineResponse200243) SetSerial(v string)`
 
-SetVoiceTraffic sets VoiceTraffic field to given value.
+SetSerial sets Serial field to given value.
 
-### HasVoiceTraffic
+### HasSerial
 
-`func (o *InlineResponse200243) HasVoiceTraffic() bool`
+`func (o *InlineResponse200243) HasSerial() bool`
 
-HasVoiceTraffic returns a boolean if a field has been set.
+HasSerial returns a boolean if a field has been set.
+
+### GetRadio
+
+`func (o *InlineResponse200243) GetRadio() int32`
+
+GetRadio returns the Radio field if non-nil, zero value otherwise.
+
+### GetRadioOk
+
+`func (o *InlineResponse200243) GetRadioOk() (*int32, bool)`
+
+GetRadioOk returns a tuple with the Radio field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRadio
+
+`func (o *InlineResponse200243) SetRadio(v int32)`
+
+SetRadio sets Radio field to given value.
+
+### HasRadio
+
+`func (o *InlineResponse200243) HasRadio() bool`
+
+HasRadio returns a boolean if a field has been set.
+
+### GetFailureStep
+
+`func (o *InlineResponse200243) GetFailureStep() string`
+
+GetFailureStep returns the FailureStep field if non-nil, zero value otherwise.
+
+### GetFailureStepOk
+
+`func (o *InlineResponse200243) GetFailureStepOk() (*string, bool)`
+
+GetFailureStepOk returns a tuple with the FailureStep field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailureStep
+
+`func (o *InlineResponse200243) SetFailureStep(v string)`
+
+SetFailureStep sets FailureStep field to given value.
+
+### HasFailureStep
+
+`func (o *InlineResponse200243) HasFailureStep() bool`
+
+HasFailureStep returns a boolean if a field has been set.
+
+### GetType
+
+`func (o *InlineResponse200243) GetType() string`
+
+GetType returns the Type field if non-nil, zero value otherwise.
+
+### GetTypeOk
+
+`func (o *InlineResponse200243) GetTypeOk() (*string, bool)`
+
+GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetType
+
+`func (o *InlineResponse200243) SetType(v string)`
+
+SetType sets Type field to given value.
+
+### HasType
+
+`func (o *InlineResponse200243) HasType() bool`
+
+HasType returns a boolean if a field has been set.
+
+### GetTs
+
+`func (o *InlineResponse200243) GetTs() time.Time`
+
+GetTs returns the Ts field if non-nil, zero value otherwise.
+
+### GetTsOk
+
+`func (o *InlineResponse200243) GetTsOk() (*time.Time, bool)`
+
+GetTsOk returns a tuple with the Ts field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTs
+
+`func (o *InlineResponse200243) SetTs(v time.Time)`
+
+SetTs sets Ts field to given value.
+
+### HasTs
+
+`func (o *InlineResponse200243) HasTs() bool`
+
+HasTs returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Ids** | **[]string** | The ids of the devices to attempt activation lock bypass. | 
+**Enabled** | **bool** | Set to true to enable MQTT broker for sensor network | 
 
 ## Methods
 
 ### NewInlineObject148
 
-`func NewInlineObject148(ids []string, ) *InlineObject148`
+`func NewInlineObject148(enabled bool, ) *InlineObject148`
 
 NewInlineObject148 instantiates a new InlineObject148 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject148WithDefaults instantiates a new InlineObject148 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetIds
+### GetEnabled
 
-`func (o *InlineObject148) GetIds() []string`
+`func (o *InlineObject148) GetEnabled() bool`
 
-GetIds returns the Ids field if non-nil, zero value otherwise.
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-### GetIdsOk
+### GetEnabledOk
 
-`func (o *InlineObject148) GetIdsOk() (*[]string, bool)`
+`func (o *InlineObject148) GetEnabledOk() (*bool, bool)`
 
-GetIdsOk returns a tuple with the Ids field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIds
+### SetEnabled
 
-`func (o *InlineObject148) SetIds(v []string)`
+`func (o *InlineObject148) SetEnabled(v bool)`
 
-SetIds sets Ids field to given value.
+SetEnabled sets Enabled field to given value.
 
 
 

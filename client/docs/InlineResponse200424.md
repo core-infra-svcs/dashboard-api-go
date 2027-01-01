@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**RemainderLicenses** | Pointer to [**[]InlineResponse200423**](InlineResponse200423.md) | Remainder licenses created in the source organization as a result of moving a subset of the counts of a license | [optional] 
-**MovedLicenses** | Pointer to [**[]InlineResponse200423**](InlineResponse200423.md) | Newly moved licenses created in the destination organization of the license move operation | [optional] 
+**Items** | Pointer to [**[]InlineResponse200424Items**](InlineResponse200424Items.md) | Historical cellular data usage grouped by device and interval. Maximum 10 devices per page. | [optional] 
+**Meta** | Pointer to [**InlineResponse200424Meta**](InlineResponse200424Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200424WithDefaults instantiates a new InlineResponse200424 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetRemainderLicenses
+### GetItems
 
-`func (o *InlineResponse200424) GetRemainderLicenses() []InlineResponse200423`
+`func (o *InlineResponse200424) GetItems() []InlineResponse200424Items`
 
-GetRemainderLicenses returns the RemainderLicenses field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetRemainderLicensesOk
+### GetItemsOk
 
-`func (o *InlineResponse200424) GetRemainderLicensesOk() (*[]InlineResponse200423, bool)`
+`func (o *InlineResponse200424) GetItemsOk() (*[]InlineResponse200424Items, bool)`
 
-GetRemainderLicensesOk returns a tuple with the RemainderLicenses field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRemainderLicenses
+### SetItems
 
-`func (o *InlineResponse200424) SetRemainderLicenses(v []InlineResponse200423)`
+`func (o *InlineResponse200424) SetItems(v []InlineResponse200424Items)`
 
-SetRemainderLicenses sets RemainderLicenses field to given value.
+SetItems sets Items field to given value.
 
-### HasRemainderLicenses
+### HasItems
 
-`func (o *InlineResponse200424) HasRemainderLicenses() bool`
+`func (o *InlineResponse200424) HasItems() bool`
 
-HasRemainderLicenses returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
-### GetMovedLicenses
+### GetMeta
 
-`func (o *InlineResponse200424) GetMovedLicenses() []InlineResponse200423`
+`func (o *InlineResponse200424) GetMeta() InlineResponse200424Meta`
 
-GetMovedLicenses returns the MovedLicenses field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetMovedLicensesOk
+### GetMetaOk
 
-`func (o *InlineResponse200424) GetMovedLicensesOk() (*[]InlineResponse200423, bool)`
+`func (o *InlineResponse200424) GetMetaOk() (*InlineResponse200424Meta, bool)`
 
-GetMovedLicensesOk returns a tuple with the MovedLicenses field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMovedLicenses
+### SetMeta
 
-`func (o *InlineResponse200424) SetMovedLicenses(v []InlineResponse200423)`
+`func (o *InlineResponse200424) SetMeta(v InlineResponse200424Meta)`
 
-SetMovedLicenses sets MovedLicenses field to given value.
+SetMeta sets Meta field to given value.
 
-### HasMovedLicenses
+### HasMeta
 
-`func (o *InlineResponse200424) HasMovedLicenses() bool`
+`func (o *InlineResponse200424) HasMeta() bool`
 
-HasMovedLicenses returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

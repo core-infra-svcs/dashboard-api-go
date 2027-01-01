@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Monitored media server id | [optional] 
-**Name** | Pointer to **string** | The name of the VoIP provider | [optional] 
-**Address** | Pointer to **string** | The IP address (IPv4 only) or hostname of the media server to monitor | [optional] 
-**BestEffortMonitoringEnabled** | Pointer to **bool** | Indicates that if the media server doesn&#39;t respond to ICMP pings, the nearest hop will be used in its stead | [optional] 
+**Ts** | Pointer to **time.Time** | Timestamp for the bandwidth usage snapshot. | [optional] 
+**Total** | Pointer to **int32** | Total bandwidth usage, in mbps. | [optional] 
+**Upstream** | Pointer to **int32** | Uploaded data, in mbps. | [optional] 
+**Downstream** | Pointer to **int32** | Downloaded data, in mbps. | [optional] 
 
 ## Methods
 
@@ -28,105 +28,105 @@ NewInlineResponse200407WithDefaults instantiates a new InlineResponse200407 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetTs
 
-`func (o *InlineResponse200407) GetId() string`
+`func (o *InlineResponse200407) GetTs() time.Time`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetTs returns the Ts field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetTsOk
 
-`func (o *InlineResponse200407) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200407) GetTsOk() (*time.Time, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetTsOk returns a tuple with the Ts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetTs
 
-`func (o *InlineResponse200407) SetId(v string)`
+`func (o *InlineResponse200407) SetTs(v time.Time)`
 
-SetId sets Id field to given value.
+SetTs sets Ts field to given value.
 
-### HasId
+### HasTs
 
-`func (o *InlineResponse200407) HasId() bool`
+`func (o *InlineResponse200407) HasTs() bool`
 
-HasId returns a boolean if a field has been set.
+HasTs returns a boolean if a field has been set.
 
-### GetName
+### GetTotal
 
-`func (o *InlineResponse200407) GetName() string`
+`func (o *InlineResponse200407) GetTotal() int32`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetTotal returns the Total field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetTotalOk
 
-`func (o *InlineResponse200407) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200407) GetTotalOk() (*int32, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetTotalOk returns a tuple with the Total field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetTotal
 
-`func (o *InlineResponse200407) SetName(v string)`
+`func (o *InlineResponse200407) SetTotal(v int32)`
 
-SetName sets Name field to given value.
+SetTotal sets Total field to given value.
 
-### HasName
+### HasTotal
 
-`func (o *InlineResponse200407) HasName() bool`
+`func (o *InlineResponse200407) HasTotal() bool`
 
-HasName returns a boolean if a field has been set.
+HasTotal returns a boolean if a field has been set.
 
-### GetAddress
+### GetUpstream
 
-`func (o *InlineResponse200407) GetAddress() string`
+`func (o *InlineResponse200407) GetUpstream() int32`
 
-GetAddress returns the Address field if non-nil, zero value otherwise.
+GetUpstream returns the Upstream field if non-nil, zero value otherwise.
 
-### GetAddressOk
+### GetUpstreamOk
 
-`func (o *InlineResponse200407) GetAddressOk() (*string, bool)`
+`func (o *InlineResponse200407) GetUpstreamOk() (*int32, bool)`
 
-GetAddressOk returns a tuple with the Address field if it's non-nil, zero value otherwise
+GetUpstreamOk returns a tuple with the Upstream field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAddress
+### SetUpstream
 
-`func (o *InlineResponse200407) SetAddress(v string)`
+`func (o *InlineResponse200407) SetUpstream(v int32)`
 
-SetAddress sets Address field to given value.
+SetUpstream sets Upstream field to given value.
 
-### HasAddress
+### HasUpstream
 
-`func (o *InlineResponse200407) HasAddress() bool`
+`func (o *InlineResponse200407) HasUpstream() bool`
 
-HasAddress returns a boolean if a field has been set.
+HasUpstream returns a boolean if a field has been set.
 
-### GetBestEffortMonitoringEnabled
+### GetDownstream
 
-`func (o *InlineResponse200407) GetBestEffortMonitoringEnabled() bool`
+`func (o *InlineResponse200407) GetDownstream() int32`
 
-GetBestEffortMonitoringEnabled returns the BestEffortMonitoringEnabled field if non-nil, zero value otherwise.
+GetDownstream returns the Downstream field if non-nil, zero value otherwise.
 
-### GetBestEffortMonitoringEnabledOk
+### GetDownstreamOk
 
-`func (o *InlineResponse200407) GetBestEffortMonitoringEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200407) GetDownstreamOk() (*int32, bool)`
 
-GetBestEffortMonitoringEnabledOk returns a tuple with the BestEffortMonitoringEnabled field if it's non-nil, zero value otherwise
+GetDownstreamOk returns a tuple with the Downstream field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBestEffortMonitoringEnabled
+### SetDownstream
 
-`func (o *InlineResponse200407) SetBestEffortMonitoringEnabled(v bool)`
+`func (o *InlineResponse200407) SetDownstream(v int32)`
 
-SetBestEffortMonitoringEnabled sets BestEffortMonitoringEnabled field to given value.
+SetDownstream sets Downstream field to given value.
 
-### HasBestEffortMonitoringEnabled
+### HasDownstream
 
-`func (o *InlineResponse200407) HasBestEffortMonitoringEnabled() bool`
+`func (o *InlineResponse200407) HasDownstream() bool`
 
-HasBestEffortMonitoringEnabled returns a boolean if a field has been set.
+HasDownstream returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

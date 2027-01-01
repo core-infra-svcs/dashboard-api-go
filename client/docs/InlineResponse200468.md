@@ -4,10 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | theme id | [optional] 
-**Name** | Pointer to **string** | theme name | [optional] 
-**IsSystemTheme** | Pointer to **bool** | is a Meraki provided theme | [optional] 
-**ThemeAssets** | Pointer to [**[]OrganizationsOrganizationIdSplashThemesThemeAssets**](OrganizationsOrganizationIdSplashThemesThemeAssets.md) | list of theme assets | [optional] 
+**Key** | Pointer to **string** | The key of the license | [optional] 
+**OrganizationId** | Pointer to **string** | The ID of the organization that the license is claimed in | [optional] 
+**Duration** | Pointer to **int32** | The duration (term length) of the license, measured in days | [optional] 
+**Mode** | Pointer to **string** | The operation mode of the license when it was claimed | [optional] 
+**StartedAt** | Pointer to **time.Time** | When the license&#39;s term began (approximately the date when the license was created) | [optional] 
+**ClaimedAt** | Pointer to **time.Time** | When the license was claimed into the organization | [optional] 
+**Invalidated** | Pointer to **bool** | Flag to indicated that the license is invalidated | [optional] 
+**InvalidatedAt** | Pointer to **time.Time** | When the license was invalidated. Will be null for active licenses | [optional] 
+**Expired** | Pointer to **bool** | Flag to indicate if the license is expired | [optional] 
+**Editions** | Pointer to [**[]OrganizationsOrganizationIdLicensingCotermLicensesEditions**](OrganizationsOrganizationIdLicensingCotermLicensesEditions.md) | The editions of the license for each relevant product type | [optional] 
+**Counts** | Pointer to [**[]OrganizationsOrganizationIdLicensingCotermLicensesCounts**](OrganizationsOrganizationIdLicensingCotermLicensesCounts.md) | The counts of the license by model type | [optional] 
 
 ## Methods
 
@@ -28,105 +35,280 @@ NewInlineResponse200468WithDefaults instantiates a new InlineResponse200468 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetKey
 
-`func (o *InlineResponse200468) GetId() string`
+`func (o *InlineResponse200468) GetKey() string`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetKey returns the Key field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetKeyOk
 
-`func (o *InlineResponse200468) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200468) GetKeyOk() (*string, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetKeyOk returns a tuple with the Key field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetKey
 
-`func (o *InlineResponse200468) SetId(v string)`
+`func (o *InlineResponse200468) SetKey(v string)`
 
-SetId sets Id field to given value.
+SetKey sets Key field to given value.
 
-### HasId
+### HasKey
 
-`func (o *InlineResponse200468) HasId() bool`
+`func (o *InlineResponse200468) HasKey() bool`
 
-HasId returns a boolean if a field has been set.
+HasKey returns a boolean if a field has been set.
 
-### GetName
+### GetOrganizationId
 
-`func (o *InlineResponse200468) GetName() string`
+`func (o *InlineResponse200468) GetOrganizationId() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetOrganizationIdOk
 
-`func (o *InlineResponse200468) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200468) GetOrganizationIdOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetOrganizationId
 
-`func (o *InlineResponse200468) SetName(v string)`
+`func (o *InlineResponse200468) SetOrganizationId(v string)`
 
-SetName sets Name field to given value.
+SetOrganizationId sets OrganizationId field to given value.
 
-### HasName
+### HasOrganizationId
 
-`func (o *InlineResponse200468) HasName() bool`
+`func (o *InlineResponse200468) HasOrganizationId() bool`
 
-HasName returns a boolean if a field has been set.
+HasOrganizationId returns a boolean if a field has been set.
 
-### GetIsSystemTheme
+### GetDuration
 
-`func (o *InlineResponse200468) GetIsSystemTheme() bool`
+`func (o *InlineResponse200468) GetDuration() int32`
 
-GetIsSystemTheme returns the IsSystemTheme field if non-nil, zero value otherwise.
+GetDuration returns the Duration field if non-nil, zero value otherwise.
 
-### GetIsSystemThemeOk
+### GetDurationOk
 
-`func (o *InlineResponse200468) GetIsSystemThemeOk() (*bool, bool)`
+`func (o *InlineResponse200468) GetDurationOk() (*int32, bool)`
 
-GetIsSystemThemeOk returns a tuple with the IsSystemTheme field if it's non-nil, zero value otherwise
+GetDurationOk returns a tuple with the Duration field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIsSystemTheme
+### SetDuration
 
-`func (o *InlineResponse200468) SetIsSystemTheme(v bool)`
+`func (o *InlineResponse200468) SetDuration(v int32)`
 
-SetIsSystemTheme sets IsSystemTheme field to given value.
+SetDuration sets Duration field to given value.
 
-### HasIsSystemTheme
+### HasDuration
 
-`func (o *InlineResponse200468) HasIsSystemTheme() bool`
+`func (o *InlineResponse200468) HasDuration() bool`
 
-HasIsSystemTheme returns a boolean if a field has been set.
+HasDuration returns a boolean if a field has been set.
 
-### GetThemeAssets
+### GetMode
 
-`func (o *InlineResponse200468) GetThemeAssets() []OrganizationsOrganizationIdSplashThemesThemeAssets`
+`func (o *InlineResponse200468) GetMode() string`
 
-GetThemeAssets returns the ThemeAssets field if non-nil, zero value otherwise.
+GetMode returns the Mode field if non-nil, zero value otherwise.
 
-### GetThemeAssetsOk
+### GetModeOk
 
-`func (o *InlineResponse200468) GetThemeAssetsOk() (*[]OrganizationsOrganizationIdSplashThemesThemeAssets, bool)`
+`func (o *InlineResponse200468) GetModeOk() (*string, bool)`
 
-GetThemeAssetsOk returns a tuple with the ThemeAssets field if it's non-nil, zero value otherwise
+GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetThemeAssets
+### SetMode
 
-`func (o *InlineResponse200468) SetThemeAssets(v []OrganizationsOrganizationIdSplashThemesThemeAssets)`
+`func (o *InlineResponse200468) SetMode(v string)`
 
-SetThemeAssets sets ThemeAssets field to given value.
+SetMode sets Mode field to given value.
 
-### HasThemeAssets
+### HasMode
 
-`func (o *InlineResponse200468) HasThemeAssets() bool`
+`func (o *InlineResponse200468) HasMode() bool`
 
-HasThemeAssets returns a boolean if a field has been set.
+HasMode returns a boolean if a field has been set.
+
+### GetStartedAt
+
+`func (o *InlineResponse200468) GetStartedAt() time.Time`
+
+GetStartedAt returns the StartedAt field if non-nil, zero value otherwise.
+
+### GetStartedAtOk
+
+`func (o *InlineResponse200468) GetStartedAtOk() (*time.Time, bool)`
+
+GetStartedAtOk returns a tuple with the StartedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStartedAt
+
+`func (o *InlineResponse200468) SetStartedAt(v time.Time)`
+
+SetStartedAt sets StartedAt field to given value.
+
+### HasStartedAt
+
+`func (o *InlineResponse200468) HasStartedAt() bool`
+
+HasStartedAt returns a boolean if a field has been set.
+
+### GetClaimedAt
+
+`func (o *InlineResponse200468) GetClaimedAt() time.Time`
+
+GetClaimedAt returns the ClaimedAt field if non-nil, zero value otherwise.
+
+### GetClaimedAtOk
+
+`func (o *InlineResponse200468) GetClaimedAtOk() (*time.Time, bool)`
+
+GetClaimedAtOk returns a tuple with the ClaimedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClaimedAt
+
+`func (o *InlineResponse200468) SetClaimedAt(v time.Time)`
+
+SetClaimedAt sets ClaimedAt field to given value.
+
+### HasClaimedAt
+
+`func (o *InlineResponse200468) HasClaimedAt() bool`
+
+HasClaimedAt returns a boolean if a field has been set.
+
+### GetInvalidated
+
+`func (o *InlineResponse200468) GetInvalidated() bool`
+
+GetInvalidated returns the Invalidated field if non-nil, zero value otherwise.
+
+### GetInvalidatedOk
+
+`func (o *InlineResponse200468) GetInvalidatedOk() (*bool, bool)`
+
+GetInvalidatedOk returns a tuple with the Invalidated field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetInvalidated
+
+`func (o *InlineResponse200468) SetInvalidated(v bool)`
+
+SetInvalidated sets Invalidated field to given value.
+
+### HasInvalidated
+
+`func (o *InlineResponse200468) HasInvalidated() bool`
+
+HasInvalidated returns a boolean if a field has been set.
+
+### GetInvalidatedAt
+
+`func (o *InlineResponse200468) GetInvalidatedAt() time.Time`
+
+GetInvalidatedAt returns the InvalidatedAt field if non-nil, zero value otherwise.
+
+### GetInvalidatedAtOk
+
+`func (o *InlineResponse200468) GetInvalidatedAtOk() (*time.Time, bool)`
+
+GetInvalidatedAtOk returns a tuple with the InvalidatedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetInvalidatedAt
+
+`func (o *InlineResponse200468) SetInvalidatedAt(v time.Time)`
+
+SetInvalidatedAt sets InvalidatedAt field to given value.
+
+### HasInvalidatedAt
+
+`func (o *InlineResponse200468) HasInvalidatedAt() bool`
+
+HasInvalidatedAt returns a boolean if a field has been set.
+
+### GetExpired
+
+`func (o *InlineResponse200468) GetExpired() bool`
+
+GetExpired returns the Expired field if non-nil, zero value otherwise.
+
+### GetExpiredOk
+
+`func (o *InlineResponse200468) GetExpiredOk() (*bool, bool)`
+
+GetExpiredOk returns a tuple with the Expired field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExpired
+
+`func (o *InlineResponse200468) SetExpired(v bool)`
+
+SetExpired sets Expired field to given value.
+
+### HasExpired
+
+`func (o *InlineResponse200468) HasExpired() bool`
+
+HasExpired returns a boolean if a field has been set.
+
+### GetEditions
+
+`func (o *InlineResponse200468) GetEditions() []OrganizationsOrganizationIdLicensingCotermLicensesEditions`
+
+GetEditions returns the Editions field if non-nil, zero value otherwise.
+
+### GetEditionsOk
+
+`func (o *InlineResponse200468) GetEditionsOk() (*[]OrganizationsOrganizationIdLicensingCotermLicensesEditions, bool)`
+
+GetEditionsOk returns a tuple with the Editions field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEditions
+
+`func (o *InlineResponse200468) SetEditions(v []OrganizationsOrganizationIdLicensingCotermLicensesEditions)`
+
+SetEditions sets Editions field to given value.
+
+### HasEditions
+
+`func (o *InlineResponse200468) HasEditions() bool`
+
+HasEditions returns a boolean if a field has been set.
+
+### GetCounts
+
+`func (o *InlineResponse200468) GetCounts() []OrganizationsOrganizationIdLicensingCotermLicensesCounts`
+
+GetCounts returns the Counts field if non-nil, zero value otherwise.
+
+### GetCountsOk
+
+`func (o *InlineResponse200468) GetCountsOk() (*[]OrganizationsOrganizationIdLicensingCotermLicensesCounts, bool)`
+
+GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCounts
+
+`func (o *InlineResponse200468) SetCounts(v []OrganizationsOrganizationIdLicensingCotermLicensesCounts)`
+
+SetCounts sets Counts field to given value.
+
+### HasCounts
+
+`func (o *InlineResponse200468) HasCounts() bool`
+
+HasCounts returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

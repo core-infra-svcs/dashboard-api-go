@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200383Items**](InlineResponse200383Items.md) | Device certificates | [optional] 
+**Items** | Pointer to [**[]InlineResponse200383Items**](InlineResponse200383Items.md) | List of clusters | [optional] 
 **Meta** | Pointer to [**InlineResponse200383Meta**](InlineResponse200383Meta.md) |  | [optional] 
 
 ## Methods

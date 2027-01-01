@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Network** | [**InlineResponse200136Network**](InlineResponse200136Network.md) |  | 
-**Servers** | [**[]InlineResponse200136Servers**](InlineResponse200136Servers.md) | The list of syslog server configurations that are assigned to this network; suggested maximum array size is 10 | 
+**Serials** | Pointer to **[]string** | The serials of the devices | [optional] 
+**Errors** | Pointer to [**[]InlineResponse200136Errors**](InlineResponse200136Errors.md) | Errors for devices that were not added | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200136
 
-`func NewInlineResponse200136(network InlineResponse200136Network, servers []InlineResponse200136Servers, ) *InlineResponse200136`
+`func NewInlineResponse200136() *InlineResponse200136`
 
 NewInlineResponse200136 instantiates a new InlineResponse200136 object
 This constructor will assign default values to properties that have it defined,
@@ -26,45 +26,55 @@ NewInlineResponse200136WithDefaults instantiates a new InlineResponse200136 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetwork
+### GetSerials
 
-`func (o *InlineResponse200136) GetNetwork() InlineResponse200136Network`
+`func (o *InlineResponse200136) GetSerials() []string`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetSerials returns the Serials field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetSerialsOk
 
-`func (o *InlineResponse200136) GetNetworkOk() (*InlineResponse200136Network, bool)`
+`func (o *InlineResponse200136) GetSerialsOk() (*[]string, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetSerials
 
-`func (o *InlineResponse200136) SetNetwork(v InlineResponse200136Network)`
+`func (o *InlineResponse200136) SetSerials(v []string)`
 
-SetNetwork sets Network field to given value.
+SetSerials sets Serials field to given value.
 
+### HasSerials
 
-### GetServers
+`func (o *InlineResponse200136) HasSerials() bool`
 
-`func (o *InlineResponse200136) GetServers() []InlineResponse200136Servers`
+HasSerials returns a boolean if a field has been set.
 
-GetServers returns the Servers field if non-nil, zero value otherwise.
+### GetErrors
 
-### GetServersOk
+`func (o *InlineResponse200136) GetErrors() []InlineResponse200136Errors`
 
-`func (o *InlineResponse200136) GetServersOk() (*[]InlineResponse200136Servers, bool)`
+GetErrors returns the Errors field if non-nil, zero value otherwise.
 
-GetServersOk returns a tuple with the Servers field if it's non-nil, zero value otherwise
+### GetErrorsOk
+
+`func (o *InlineResponse200136) GetErrorsOk() (*[]InlineResponse200136Errors, bool)`
+
+GetErrorsOk returns a tuple with the Errors field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetServers
+### SetErrors
 
-`func (o *InlineResponse200136) SetServers(v []InlineResponse200136Servers)`
+`func (o *InlineResponse200136) SetErrors(v []InlineResponse200136Errors)`
 
-SetServers sets Servers field to given value.
+SetErrors sets Errors field to given value.
 
+### HasErrors
+
+`func (o *InlineResponse200136) HasErrors() bool`
+
+HasErrors returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Rules** | Pointer to [**[]InlineResponse200255Rules**](InlineResponse200255Rules.md) | An ordered array of the firewall rules for this SSID (not including the local LAN access rule or the default rule). | [optional] 
-**AllowLanAccess** | Pointer to **bool** | Allows wireless client access to local LAN (boolean value - true allows access and false denies access) | [optional] 
+**Enabled** | Pointer to **bool** | If true, the SSID device type group policies are enabled. | [optional] 
+**DeviceTypePolicies** | Pointer to [**[]InlineResponse200255DeviceTypePolicies**](InlineResponse200255DeviceTypePolicies.md) | List of device type policies. | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200255WithDefaults instantiates a new InlineResponse200255 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetRules
+### GetEnabled
 
-`func (o *InlineResponse200255) GetRules() []InlineResponse200255Rules`
+`func (o *InlineResponse200255) GetEnabled() bool`
 
-GetRules returns the Rules field if non-nil, zero value otherwise.
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-### GetRulesOk
+### GetEnabledOk
 
-`func (o *InlineResponse200255) GetRulesOk() (*[]InlineResponse200255Rules, bool)`
+`func (o *InlineResponse200255) GetEnabledOk() (*bool, bool)`
 
-GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRules
+### SetEnabled
 
-`func (o *InlineResponse200255) SetRules(v []InlineResponse200255Rules)`
+`func (o *InlineResponse200255) SetEnabled(v bool)`
 
-SetRules sets Rules field to given value.
+SetEnabled sets Enabled field to given value.
 
-### HasRules
+### HasEnabled
 
-`func (o *InlineResponse200255) HasRules() bool`
+`func (o *InlineResponse200255) HasEnabled() bool`
 
-HasRules returns a boolean if a field has been set.
+HasEnabled returns a boolean if a field has been set.
 
-### GetAllowLanAccess
+### GetDeviceTypePolicies
 
-`func (o *InlineResponse200255) GetAllowLanAccess() bool`
+`func (o *InlineResponse200255) GetDeviceTypePolicies() []InlineResponse200255DeviceTypePolicies`
 
-GetAllowLanAccess returns the AllowLanAccess field if non-nil, zero value otherwise.
+GetDeviceTypePolicies returns the DeviceTypePolicies field if non-nil, zero value otherwise.
 
-### GetAllowLanAccessOk
+### GetDeviceTypePoliciesOk
 
-`func (o *InlineResponse200255) GetAllowLanAccessOk() (*bool, bool)`
+`func (o *InlineResponse200255) GetDeviceTypePoliciesOk() (*[]InlineResponse200255DeviceTypePolicies, bool)`
 
-GetAllowLanAccessOk returns a tuple with the AllowLanAccess field if it's non-nil, zero value otherwise
+GetDeviceTypePoliciesOk returns a tuple with the DeviceTypePolicies field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAllowLanAccess
+### SetDeviceTypePolicies
 
-`func (o *InlineResponse200255) SetAllowLanAccess(v bool)`
+`func (o *InlineResponse200255) SetDeviceTypePolicies(v []InlineResponse200255DeviceTypePolicies)`
 
-SetAllowLanAccess sets AllowLanAccess field to given value.
+SetDeviceTypePolicies sets DeviceTypePolicies field to given value.
 
-### HasAllowLanAccess
+### HasDeviceTypePolicies
 
-`func (o *InlineResponse200255) HasAllowLanAccess() bool`
+`func (o *InlineResponse200255) HasDeviceTypePolicies() bool`
 
-HasAllowLanAccess returns a boolean if a field has been set.
+HasDeviceTypePolicies returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

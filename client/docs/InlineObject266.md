@@ -4,13 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Policy** | Pointer to [**OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicy**](OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicy.md) |  | [optional] 
+**Contents** | **string** | The private key and certificate used to inspect HTTPS traffic. The certificate must be in .pem format. | 
+**Serials** | **[]string** | Serial numbers of the security appliances that will receive the new HTTPS certificate for HTTPS Inspection | 
 
 ## Methods
 
 ### NewInlineObject266
 
-`func NewInlineObject266() *InlineObject266`
+`func NewInlineObject266(contents string, serials []string, ) *InlineObject266`
 
 NewInlineObject266 instantiates a new InlineObject266 object
 This constructor will assign default values to properties that have it defined,
@@ -25,30 +26,45 @@ NewInlineObject266WithDefaults instantiates a new InlineObject266 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetPolicy
+### GetContents
 
-`func (o *InlineObject266) GetPolicy() OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicy`
+`func (o *InlineObject266) GetContents() string`
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+GetContents returns the Contents field if non-nil, zero value otherwise.
 
-### GetPolicyOk
+### GetContentsOk
 
-`func (o *InlineObject266) GetPolicyOk() (*OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicy, bool)`
+`func (o *InlineObject266) GetContentsOk() (*string, bool)`
 
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetContents
 
-`func (o *InlineObject266) SetPolicy(v OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicy)`
+`func (o *InlineObject266) SetContents(v string)`
 
-SetPolicy sets Policy field to given value.
+SetContents sets Contents field to given value.
 
-### HasPolicy
 
-`func (o *InlineObject266) HasPolicy() bool`
+### GetSerials
 
-HasPolicy returns a boolean if a field has been set.
+`func (o *InlineObject266) GetSerials() []string`
+
+GetSerials returns the Serials field if non-nil, zero value otherwise.
+
+### GetSerialsOk
+
+`func (o *InlineObject266) GetSerialsOk() (*[]string, bool)`
+
+GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSerials
+
+`func (o *InlineObject266) SetSerials(v []string)`
+
+SetSerials sets Serials field to given value.
+
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200501Items**](InlineResponse200501Items.md) | List of networks, along with details about client usage | [optional] 
-**Meta** | Pointer to [**InlineResponse200338Meta**](InlineResponse200338Meta.md) |  | [optional] 
+**Items** | [**[]InlineResponse200501Items**](InlineResponse200501Items.md) | The organization&#39;s RSSI information between sensor-gateway pairs. | 
+**Meta** | Pointer to [**InlineResponse200501Meta**](InlineResponse200501Meta.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200501
 
-`func NewInlineResponse200501() *InlineResponse200501`
+`func NewInlineResponse200501(items []InlineResponse200501Items, ) *InlineResponse200501`
 
 NewInlineResponse200501 instantiates a new InlineResponse200501 object
 This constructor will assign default values to properties that have it defined,
@@ -45,28 +45,23 @@ and a boolean to check if the value has been set.
 
 SetItems sets Items field to given value.
 
-### HasItems
-
-`func (o *InlineResponse200501) HasItems() bool`
-
-HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200501) GetMeta() InlineResponse200338Meta`
+`func (o *InlineResponse200501) GetMeta() InlineResponse200501Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200501) GetMetaOk() (*InlineResponse200338Meta, bool)`
+`func (o *InlineResponse200501) GetMetaOk() (*InlineResponse200501Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200501) SetMeta(v InlineResponse200338Meta)`
+`func (o *InlineResponse200501) SetMeta(v InlineResponse200501Meta)`
 
 SetMeta sets Meta field to given value.
 

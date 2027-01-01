@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ClaimId** | **string** | The unique order claim id | 
+**Swaps** | [**[]OrganizationsOrganizationIdInventoryDevicesSwapsBulkSwaps**](OrganizationsOrganizationIdInventoryDevicesSwapsBulkSwaps.md) | List of replacments to perform | 
 
 ## Methods
 
 ### NewInlineObject326
 
-`func NewInlineObject326(claimId string, ) *InlineObject326`
+`func NewInlineObject326(swaps []OrganizationsOrganizationIdInventoryDevicesSwapsBulkSwaps, ) *InlineObject326`
 
 NewInlineObject326 instantiates a new InlineObject326 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject326WithDefaults instantiates a new InlineObject326 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClaimId
+### GetSwaps
 
-`func (o *InlineObject326) GetClaimId() string`
+`func (o *InlineObject326) GetSwaps() []OrganizationsOrganizationIdInventoryDevicesSwapsBulkSwaps`
 
-GetClaimId returns the ClaimId field if non-nil, zero value otherwise.
+GetSwaps returns the Swaps field if non-nil, zero value otherwise.
 
-### GetClaimIdOk
+### GetSwapsOk
 
-`func (o *InlineObject326) GetClaimIdOk() (*string, bool)`
+`func (o *InlineObject326) GetSwapsOk() (*[]OrganizationsOrganizationIdInventoryDevicesSwapsBulkSwaps, bool)`
 
-GetClaimIdOk returns a tuple with the ClaimId field if it's non-nil, zero value otherwise
+GetSwapsOk returns a tuple with the Swaps field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClaimId
+### SetSwaps
 
-`func (o *InlineObject326) SetClaimId(v string)`
+`func (o *InlineObject326) SetSwaps(v []OrganizationsOrganizationIdInventoryDevicesSwapsBulkSwaps)`
 
-SetClaimId sets ClaimId field to given value.
+SetSwaps sets Swaps field to given value.
 
 
 

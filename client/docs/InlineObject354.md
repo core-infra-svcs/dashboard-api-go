@@ -4,14 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Policy** | [**OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignPolicy**](OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignPolicy.md) |  | 
-**Targets** | [**[]OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignTargets**](OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignTargets.md) | Network enforcement targets to assign to the specified policy. Maximum 1000 per request. | 
+**Policy** | [**OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesFirewallRulesetsAssignmentsCommitPolicy**](OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesFirewallRulesetsAssignmentsCommitPolicy.md) |  | 
 
 ## Methods
 
 ### NewInlineObject354
 
-`func NewInlineObject354(policy OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignPolicy, targets []OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignTargets, ) *InlineObject354`
+`func NewInlineObject354(policy OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesFirewallRulesetsAssignmentsCommitPolicy, ) *InlineObject354`
 
 NewInlineObject354 instantiates a new InlineObject354 object
 This constructor will assign default values to properties that have it defined,
@@ -28,42 +27,22 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetPolicy
 
-`func (o *InlineObject354) GetPolicy() OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignPolicy`
+`func (o *InlineObject354) GetPolicy() OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesFirewallRulesetsAssignmentsCommitPolicy`
 
 GetPolicy returns the Policy field if non-nil, zero value otherwise.
 
 ### GetPolicyOk
 
-`func (o *InlineObject354) GetPolicyOk() (*OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignPolicy, bool)`
+`func (o *InlineObject354) GetPolicyOk() (*OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesFirewallRulesetsAssignmentsCommitPolicy, bool)`
 
 GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetPolicy
 
-`func (o *InlineObject354) SetPolicy(v OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignPolicy)`
+`func (o *InlineObject354) SetPolicy(v OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesFirewallRulesetsAssignmentsCommitPolicy)`
 
 SetPolicy sets Policy field to given value.
-
-
-### GetTargets
-
-`func (o *InlineObject354) GetTargets() []OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignTargets`
-
-GetTargets returns the Targets field if non-nil, zero value otherwise.
-
-### GetTargetsOk
-
-`func (o *InlineObject354) GetTargetsOk() (*[]OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignTargets, bool)`
-
-GetTargetsOk returns a tuple with the Targets field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetTargets
-
-`func (o *InlineObject354) SetTargets(v []OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkAssignTargets)`
-
-SetTargets sets Targets field to given value.
 
 
 

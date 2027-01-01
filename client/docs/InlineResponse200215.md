@@ -4,7 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Servers** | Pointer to [**[]InlineResponse200215Servers**](InlineResponse200215Servers.md) | List of the syslog servers for this network | [optional] 
+**BroadcastThreshold** | Pointer to **int32** | Broadcast threshold. | [optional] 
+**MulticastThreshold** | Pointer to **int32** | Multicast threshold. | [optional] 
+**UnknownUnicastThreshold** | Pointer to **int32** | Unknown Unicast threshold. | [optional] 
+**TreatTheseTrafficTypesAsOneThreshold** | Pointer to **[]string** | Grouped traffic types | [optional] 
 
 ## Methods
 
@@ -25,30 +28,105 @@ NewInlineResponse200215WithDefaults instantiates a new InlineResponse200215 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetServers
+### GetBroadcastThreshold
 
-`func (o *InlineResponse200215) GetServers() []InlineResponse200215Servers`
+`func (o *InlineResponse200215) GetBroadcastThreshold() int32`
 
-GetServers returns the Servers field if non-nil, zero value otherwise.
+GetBroadcastThreshold returns the BroadcastThreshold field if non-nil, zero value otherwise.
 
-### GetServersOk
+### GetBroadcastThresholdOk
 
-`func (o *InlineResponse200215) GetServersOk() (*[]InlineResponse200215Servers, bool)`
+`func (o *InlineResponse200215) GetBroadcastThresholdOk() (*int32, bool)`
 
-GetServersOk returns a tuple with the Servers field if it's non-nil, zero value otherwise
+GetBroadcastThresholdOk returns a tuple with the BroadcastThreshold field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetServers
+### SetBroadcastThreshold
 
-`func (o *InlineResponse200215) SetServers(v []InlineResponse200215Servers)`
+`func (o *InlineResponse200215) SetBroadcastThreshold(v int32)`
 
-SetServers sets Servers field to given value.
+SetBroadcastThreshold sets BroadcastThreshold field to given value.
 
-### HasServers
+### HasBroadcastThreshold
 
-`func (o *InlineResponse200215) HasServers() bool`
+`func (o *InlineResponse200215) HasBroadcastThreshold() bool`
 
-HasServers returns a boolean if a field has been set.
+HasBroadcastThreshold returns a boolean if a field has been set.
+
+### GetMulticastThreshold
+
+`func (o *InlineResponse200215) GetMulticastThreshold() int32`
+
+GetMulticastThreshold returns the MulticastThreshold field if non-nil, zero value otherwise.
+
+### GetMulticastThresholdOk
+
+`func (o *InlineResponse200215) GetMulticastThresholdOk() (*int32, bool)`
+
+GetMulticastThresholdOk returns a tuple with the MulticastThreshold field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMulticastThreshold
+
+`func (o *InlineResponse200215) SetMulticastThreshold(v int32)`
+
+SetMulticastThreshold sets MulticastThreshold field to given value.
+
+### HasMulticastThreshold
+
+`func (o *InlineResponse200215) HasMulticastThreshold() bool`
+
+HasMulticastThreshold returns a boolean if a field has been set.
+
+### GetUnknownUnicastThreshold
+
+`func (o *InlineResponse200215) GetUnknownUnicastThreshold() int32`
+
+GetUnknownUnicastThreshold returns the UnknownUnicastThreshold field if non-nil, zero value otherwise.
+
+### GetUnknownUnicastThresholdOk
+
+`func (o *InlineResponse200215) GetUnknownUnicastThresholdOk() (*int32, bool)`
+
+GetUnknownUnicastThresholdOk returns a tuple with the UnknownUnicastThreshold field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUnknownUnicastThreshold
+
+`func (o *InlineResponse200215) SetUnknownUnicastThreshold(v int32)`
+
+SetUnknownUnicastThreshold sets UnknownUnicastThreshold field to given value.
+
+### HasUnknownUnicastThreshold
+
+`func (o *InlineResponse200215) HasUnknownUnicastThreshold() bool`
+
+HasUnknownUnicastThreshold returns a boolean if a field has been set.
+
+### GetTreatTheseTrafficTypesAsOneThreshold
+
+`func (o *InlineResponse200215) GetTreatTheseTrafficTypesAsOneThreshold() []string`
+
+GetTreatTheseTrafficTypesAsOneThreshold returns the TreatTheseTrafficTypesAsOneThreshold field if non-nil, zero value otherwise.
+
+### GetTreatTheseTrafficTypesAsOneThresholdOk
+
+`func (o *InlineResponse200215) GetTreatTheseTrafficTypesAsOneThresholdOk() (*[]string, bool)`
+
+GetTreatTheseTrafficTypesAsOneThresholdOk returns a tuple with the TreatTheseTrafficTypesAsOneThreshold field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTreatTheseTrafficTypesAsOneThreshold
+
+`func (o *InlineResponse200215) SetTreatTheseTrafficTypesAsOneThreshold(v []string)`
+
+SetTreatTheseTrafficTypesAsOneThreshold sets TreatTheseTrafficTypesAsOneThreshold field to given value.
+
+### HasTreatTheseTrafficTypesAsOneThreshold
+
+`func (o *InlineResponse200215) HasTreatTheseTrafficTypesAsOneThreshold() bool`
+
+HasTreatTheseTrafficTypesAsOneThreshold returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

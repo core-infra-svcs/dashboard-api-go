@@ -4,15 +4,16 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**RulesetId** | Pointer to **string** | ID of the ruleset to assign | [optional] 
-**PolicyId** | Pointer to **string** | ID of the policy to assign the ruleset to | [optional] 
+**RulesetId** | **string** | ID of the ruleset to assign | 
+**PolicyId** | **string** | ID of the policy to assign the ruleset to | 
 **Priority** | Pointer to **int32** | Priority of the ruleset assignment (lower numbers &#x3D; higher priority) | [optional] 
+**Staged** | Pointer to **bool** | Stage an assignment without applying it immediately to the policy | [optional] 
 
 ## Methods
 
 ### NewInlineObject353
 
-`func NewInlineObject353() *InlineObject353`
+`func NewInlineObject353(rulesetId string, policyId string, ) *InlineObject353`
 
 NewInlineObject353 instantiates a new InlineObject353 object
 This constructor will assign default values to properties that have it defined,
@@ -46,11 +47,6 @@ and a boolean to check if the value has been set.
 
 SetRulesetId sets RulesetId field to given value.
 
-### HasRulesetId
-
-`func (o *InlineObject353) HasRulesetId() bool`
-
-HasRulesetId returns a boolean if a field has been set.
 
 ### GetPolicyId
 
@@ -71,11 +67,6 @@ and a boolean to check if the value has been set.
 
 SetPolicyId sets PolicyId field to given value.
 
-### HasPolicyId
-
-`func (o *InlineObject353) HasPolicyId() bool`
-
-HasPolicyId returns a boolean if a field has been set.
 
 ### GetPriority
 
@@ -101,6 +92,31 @@ SetPriority sets Priority field to given value.
 `func (o *InlineObject353) HasPriority() bool`
 
 HasPriority returns a boolean if a field has been set.
+
+### GetStaged
+
+`func (o *InlineObject353) GetStaged() bool`
+
+GetStaged returns the Staged field if non-nil, zero value otherwise.
+
+### GetStagedOk
+
+`func (o *InlineObject353) GetStagedOk() (*bool, bool)`
+
+GetStagedOk returns a tuple with the Staged field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStaged
+
+`func (o *InlineObject353) SetStaged(v bool)`
+
+SetStaged sets Staged field to given value.
+
+### HasStaged
+
+`func (o *InlineObject353) HasStaged() bool`
+
+HasStaged returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

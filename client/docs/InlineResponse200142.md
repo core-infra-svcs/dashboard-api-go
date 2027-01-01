@@ -4,11 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**GroupId** | Pointer to **string** | Id of staged upgrade group | [optional] 
-**Name** | Pointer to **string** | Name of the Staged Upgrade Group | [optional] 
-**Description** | Pointer to **string** | Description of the Staged Upgrade Group | [optional] 
-**IsDefault** | Pointer to **bool** | Boolean indicating the default Group. Any device that does not have a group explicitly assigned will upgrade with this group | [optional] 
-**AssignedDevices** | Pointer to [**NetworksNetworkIdFirmwareUpgradesStagedGroupsAssignedDevices**](NetworksNetworkIdFirmwareUpgradesStagedGroupsAssignedDevices.md) |  | [optional] 
+**Product** | Pointer to **string** | Product type to rollback (if the network is a combined network) | [optional] 
+**Status** | Pointer to **string** | Status of the rollback | [optional] 
+**UpgradeBatchId** | Pointer to **string** | Batch ID of the firmware rollback | [optional] 
+**Time** | Pointer to **time.Time** | Scheduled time for the rollback | [optional] 
+**ToVersion** | Pointer to [**InlineResponse200142ToVersion**](InlineResponse200142ToVersion.md) |  | [optional] 
+**Reasons** | Pointer to [**[]InlineResponse200142Reasons**](InlineResponse200142Reasons.md) | Reasons for the rollback | [optional] 
+**Predownload** | Pointer to [**NetworksNetworkIdFirmwareUpgradesRollbacksPredownload**](NetworksNetworkIdFirmwareUpgradesRollbacksPredownload.md) |  | [optional] 
 
 ## Methods
 
@@ -29,130 +31,180 @@ NewInlineResponse200142WithDefaults instantiates a new InlineResponse200142 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetGroupId
+### GetProduct
 
-`func (o *InlineResponse200142) GetGroupId() string`
+`func (o *InlineResponse200142) GetProduct() string`
 
-GetGroupId returns the GroupId field if non-nil, zero value otherwise.
+GetProduct returns the Product field if non-nil, zero value otherwise.
 
-### GetGroupIdOk
+### GetProductOk
 
-`func (o *InlineResponse200142) GetGroupIdOk() (*string, bool)`
+`func (o *InlineResponse200142) GetProductOk() (*string, bool)`
 
-GetGroupIdOk returns a tuple with the GroupId field if it's non-nil, zero value otherwise
+GetProductOk returns a tuple with the Product field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroupId
+### SetProduct
 
-`func (o *InlineResponse200142) SetGroupId(v string)`
+`func (o *InlineResponse200142) SetProduct(v string)`
 
-SetGroupId sets GroupId field to given value.
+SetProduct sets Product field to given value.
 
-### HasGroupId
+### HasProduct
 
-`func (o *InlineResponse200142) HasGroupId() bool`
+`func (o *InlineResponse200142) HasProduct() bool`
 
-HasGroupId returns a boolean if a field has been set.
+HasProduct returns a boolean if a field has been set.
 
-### GetName
+### GetStatus
 
-`func (o *InlineResponse200142) GetName() string`
+`func (o *InlineResponse200142) GetStatus() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetStatus returns the Status field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetStatusOk
 
-`func (o *InlineResponse200142) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200142) GetStatusOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetStatus
 
-`func (o *InlineResponse200142) SetName(v string)`
+`func (o *InlineResponse200142) SetStatus(v string)`
 
-SetName sets Name field to given value.
+SetStatus sets Status field to given value.
 
-### HasName
+### HasStatus
 
-`func (o *InlineResponse200142) HasName() bool`
+`func (o *InlineResponse200142) HasStatus() bool`
 
-HasName returns a boolean if a field has been set.
+HasStatus returns a boolean if a field has been set.
 
-### GetDescription
+### GetUpgradeBatchId
 
-`func (o *InlineResponse200142) GetDescription() string`
+`func (o *InlineResponse200142) GetUpgradeBatchId() string`
 
-GetDescription returns the Description field if non-nil, zero value otherwise.
+GetUpgradeBatchId returns the UpgradeBatchId field if non-nil, zero value otherwise.
 
-### GetDescriptionOk
+### GetUpgradeBatchIdOk
 
-`func (o *InlineResponse200142) GetDescriptionOk() (*string, bool)`
+`func (o *InlineResponse200142) GetUpgradeBatchIdOk() (*string, bool)`
 
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
+GetUpgradeBatchIdOk returns a tuple with the UpgradeBatchId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDescription
+### SetUpgradeBatchId
 
-`func (o *InlineResponse200142) SetDescription(v string)`
+`func (o *InlineResponse200142) SetUpgradeBatchId(v string)`
 
-SetDescription sets Description field to given value.
+SetUpgradeBatchId sets UpgradeBatchId field to given value.
 
-### HasDescription
+### HasUpgradeBatchId
 
-`func (o *InlineResponse200142) HasDescription() bool`
+`func (o *InlineResponse200142) HasUpgradeBatchId() bool`
 
-HasDescription returns a boolean if a field has been set.
+HasUpgradeBatchId returns a boolean if a field has been set.
 
-### GetIsDefault
+### GetTime
 
-`func (o *InlineResponse200142) GetIsDefault() bool`
+`func (o *InlineResponse200142) GetTime() time.Time`
 
-GetIsDefault returns the IsDefault field if non-nil, zero value otherwise.
+GetTime returns the Time field if non-nil, zero value otherwise.
 
-### GetIsDefaultOk
+### GetTimeOk
 
-`func (o *InlineResponse200142) GetIsDefaultOk() (*bool, bool)`
+`func (o *InlineResponse200142) GetTimeOk() (*time.Time, bool)`
 
-GetIsDefaultOk returns a tuple with the IsDefault field if it's non-nil, zero value otherwise
+GetTimeOk returns a tuple with the Time field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIsDefault
+### SetTime
 
-`func (o *InlineResponse200142) SetIsDefault(v bool)`
+`func (o *InlineResponse200142) SetTime(v time.Time)`
 
-SetIsDefault sets IsDefault field to given value.
+SetTime sets Time field to given value.
 
-### HasIsDefault
+### HasTime
 
-`func (o *InlineResponse200142) HasIsDefault() bool`
+`func (o *InlineResponse200142) HasTime() bool`
 
-HasIsDefault returns a boolean if a field has been set.
+HasTime returns a boolean if a field has been set.
 
-### GetAssignedDevices
+### GetToVersion
 
-`func (o *InlineResponse200142) GetAssignedDevices() NetworksNetworkIdFirmwareUpgradesStagedGroupsAssignedDevices`
+`func (o *InlineResponse200142) GetToVersion() InlineResponse200142ToVersion`
 
-GetAssignedDevices returns the AssignedDevices field if non-nil, zero value otherwise.
+GetToVersion returns the ToVersion field if non-nil, zero value otherwise.
 
-### GetAssignedDevicesOk
+### GetToVersionOk
 
-`func (o *InlineResponse200142) GetAssignedDevicesOk() (*NetworksNetworkIdFirmwareUpgradesStagedGroupsAssignedDevices, bool)`
+`func (o *InlineResponse200142) GetToVersionOk() (*InlineResponse200142ToVersion, bool)`
 
-GetAssignedDevicesOk returns a tuple with the AssignedDevices field if it's non-nil, zero value otherwise
+GetToVersionOk returns a tuple with the ToVersion field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAssignedDevices
+### SetToVersion
 
-`func (o *InlineResponse200142) SetAssignedDevices(v NetworksNetworkIdFirmwareUpgradesStagedGroupsAssignedDevices)`
+`func (o *InlineResponse200142) SetToVersion(v InlineResponse200142ToVersion)`
 
-SetAssignedDevices sets AssignedDevices field to given value.
+SetToVersion sets ToVersion field to given value.
 
-### HasAssignedDevices
+### HasToVersion
 
-`func (o *InlineResponse200142) HasAssignedDevices() bool`
+`func (o *InlineResponse200142) HasToVersion() bool`
 
-HasAssignedDevices returns a boolean if a field has been set.
+HasToVersion returns a boolean if a field has been set.
+
+### GetReasons
+
+`func (o *InlineResponse200142) GetReasons() []InlineResponse200142Reasons`
+
+GetReasons returns the Reasons field if non-nil, zero value otherwise.
+
+### GetReasonsOk
+
+`func (o *InlineResponse200142) GetReasonsOk() (*[]InlineResponse200142Reasons, bool)`
+
+GetReasonsOk returns a tuple with the Reasons field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetReasons
+
+`func (o *InlineResponse200142) SetReasons(v []InlineResponse200142Reasons)`
+
+SetReasons sets Reasons field to given value.
+
+### HasReasons
+
+`func (o *InlineResponse200142) HasReasons() bool`
+
+HasReasons returns a boolean if a field has been set.
+
+### GetPredownload
+
+`func (o *InlineResponse200142) GetPredownload() NetworksNetworkIdFirmwareUpgradesRollbacksPredownload`
+
+GetPredownload returns the Predownload field if non-nil, zero value otherwise.
+
+### GetPredownloadOk
+
+`func (o *InlineResponse200142) GetPredownloadOk() (*NetworksNetworkIdFirmwareUpgradesRollbacksPredownload, bool)`
+
+GetPredownloadOk returns a tuple with the Predownload field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPredownload
+
+`func (o *InlineResponse200142) SetPredownload(v NetworksNetworkIdFirmwareUpgradesRollbacksPredownload)`
+
+SetPredownload sets Predownload field to given value.
+
+### HasPredownload
+
+`func (o *InlineResponse200142) HasPredownload() bool`
+
+HasPredownload returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

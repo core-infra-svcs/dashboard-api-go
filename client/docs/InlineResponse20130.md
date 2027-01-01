@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**DisenrollmentId** | Pointer to **string** | Id to check the status of your disenrollment | [optional] 
-**Url** | Pointer to **string** | Url to check the status of your disenrollment | [optional] 
-**Request** | Pointer to [**InlineResponse20130Request**](InlineResponse20130Request.md) |  | [optional] 
-**Status** | Pointer to **string** | Status of the disenrollment | [optional] 
+**Integrated** | Pointer to [**InlineResponse20130Integrated**](InlineResponse20130Integrated.md) |  | [optional] 
+**LastUsedAt** | Pointer to **string** | ISO8601Z timestamp when integration was last used | [optional] 
+**External** | Pointer to [**InlineResponse20130External**](InlineResponse20130External.md) |  | [optional] 
+**Status** | Pointer to **string** | Integration status | [optional] 
 
 ## Methods
 
@@ -28,80 +28,80 @@ NewInlineResponse20130WithDefaults instantiates a new InlineResponse20130 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDisenrollmentId
+### GetIntegrated
 
-`func (o *InlineResponse20130) GetDisenrollmentId() string`
+`func (o *InlineResponse20130) GetIntegrated() InlineResponse20130Integrated`
 
-GetDisenrollmentId returns the DisenrollmentId field if non-nil, zero value otherwise.
+GetIntegrated returns the Integrated field if non-nil, zero value otherwise.
 
-### GetDisenrollmentIdOk
+### GetIntegratedOk
 
-`func (o *InlineResponse20130) GetDisenrollmentIdOk() (*string, bool)`
+`func (o *InlineResponse20130) GetIntegratedOk() (*InlineResponse20130Integrated, bool)`
 
-GetDisenrollmentIdOk returns a tuple with the DisenrollmentId field if it's non-nil, zero value otherwise
+GetIntegratedOk returns a tuple with the Integrated field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDisenrollmentId
+### SetIntegrated
 
-`func (o *InlineResponse20130) SetDisenrollmentId(v string)`
+`func (o *InlineResponse20130) SetIntegrated(v InlineResponse20130Integrated)`
 
-SetDisenrollmentId sets DisenrollmentId field to given value.
+SetIntegrated sets Integrated field to given value.
 
-### HasDisenrollmentId
+### HasIntegrated
 
-`func (o *InlineResponse20130) HasDisenrollmentId() bool`
+`func (o *InlineResponse20130) HasIntegrated() bool`
 
-HasDisenrollmentId returns a boolean if a field has been set.
+HasIntegrated returns a boolean if a field has been set.
 
-### GetUrl
+### GetLastUsedAt
 
-`func (o *InlineResponse20130) GetUrl() string`
+`func (o *InlineResponse20130) GetLastUsedAt() string`
 
-GetUrl returns the Url field if non-nil, zero value otherwise.
+GetLastUsedAt returns the LastUsedAt field if non-nil, zero value otherwise.
 
-### GetUrlOk
+### GetLastUsedAtOk
 
-`func (o *InlineResponse20130) GetUrlOk() (*string, bool)`
+`func (o *InlineResponse20130) GetLastUsedAtOk() (*string, bool)`
 
-GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
+GetLastUsedAtOk returns a tuple with the LastUsedAt field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUrl
+### SetLastUsedAt
 
-`func (o *InlineResponse20130) SetUrl(v string)`
+`func (o *InlineResponse20130) SetLastUsedAt(v string)`
 
-SetUrl sets Url field to given value.
+SetLastUsedAt sets LastUsedAt field to given value.
 
-### HasUrl
+### HasLastUsedAt
 
-`func (o *InlineResponse20130) HasUrl() bool`
+`func (o *InlineResponse20130) HasLastUsedAt() bool`
 
-HasUrl returns a boolean if a field has been set.
+HasLastUsedAt returns a boolean if a field has been set.
 
-### GetRequest
+### GetExternal
 
-`func (o *InlineResponse20130) GetRequest() InlineResponse20130Request`
+`func (o *InlineResponse20130) GetExternal() InlineResponse20130External`
 
-GetRequest returns the Request field if non-nil, zero value otherwise.
+GetExternal returns the External field if non-nil, zero value otherwise.
 
-### GetRequestOk
+### GetExternalOk
 
-`func (o *InlineResponse20130) GetRequestOk() (*InlineResponse20130Request, bool)`
+`func (o *InlineResponse20130) GetExternalOk() (*InlineResponse20130External, bool)`
 
-GetRequestOk returns a tuple with the Request field if it's non-nil, zero value otherwise
+GetExternalOk returns a tuple with the External field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRequest
+### SetExternal
 
-`func (o *InlineResponse20130) SetRequest(v InlineResponse20130Request)`
+`func (o *InlineResponse20130) SetExternal(v InlineResponse20130External)`
 
-SetRequest sets Request field to given value.
+SetExternal sets External field to given value.
 
-### HasRequest
+### HasExternal
 
-`func (o *InlineResponse20130) HasRequest() bool`
+`func (o *InlineResponse20130) HasExternal() bool`
 
-HasRequest returns a boolean if a field has been set.
+HasExternal returns a boolean if a field has been set.
 
 ### GetStatus
 

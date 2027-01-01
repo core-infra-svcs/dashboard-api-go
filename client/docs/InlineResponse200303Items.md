@@ -4,13 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**GroupId** | Pointer to **string** | Identifier for the rule group | [optional] 
-**Parent** | Pointer to [**NullableInlineResponse200303Parent**](InlineResponse200303Parent.md) |  | [optional] 
-**Name** | Pointer to **string** | Display name of the rule group | [optional] 
-**Description** | Pointer to **string** | Details about the rule group | [optional] 
+**OverrideId** | Pointer to **string** | Identifier for the rule group override resource. | [optional] 
 **Policy** | Pointer to [**InlineResponse200303Policy**](InlineResponse200303Policy.md) |  | [optional] 
-**Base** | Pointer to [**InlineResponse200303Base**](InlineResponse200303Base.md) |  | [optional] 
-**Override** | Pointer to [**NullableInlineResponse200303Override**](InlineResponse200303Override.md) |  | [optional] 
+**Group** | Pointer to [**InlineResponse200303Group**](InlineResponse200303Group.md) |  | [optional] 
+**Security** | Pointer to [**InlineResponse200303Security**](InlineResponse200303Security.md) |  | [optional] 
 
 ## Methods
 
@@ -31,115 +28,30 @@ NewInlineResponse200303ItemsWithDefaults instantiates a new InlineResponse200303
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetGroupId
+### GetOverrideId
 
-`func (o *InlineResponse200303Items) GetGroupId() string`
+`func (o *InlineResponse200303Items) GetOverrideId() string`
 
-GetGroupId returns the GroupId field if non-nil, zero value otherwise.
+GetOverrideId returns the OverrideId field if non-nil, zero value otherwise.
 
-### GetGroupIdOk
+### GetOverrideIdOk
 
-`func (o *InlineResponse200303Items) GetGroupIdOk() (*string, bool)`
+`func (o *InlineResponse200303Items) GetOverrideIdOk() (*string, bool)`
 
-GetGroupIdOk returns a tuple with the GroupId field if it's non-nil, zero value otherwise
+GetOverrideIdOk returns a tuple with the OverrideId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroupId
+### SetOverrideId
 
-`func (o *InlineResponse200303Items) SetGroupId(v string)`
+`func (o *InlineResponse200303Items) SetOverrideId(v string)`
 
-SetGroupId sets GroupId field to given value.
+SetOverrideId sets OverrideId field to given value.
 
-### HasGroupId
+### HasOverrideId
 
-`func (o *InlineResponse200303Items) HasGroupId() bool`
+`func (o *InlineResponse200303Items) HasOverrideId() bool`
 
-HasGroupId returns a boolean if a field has been set.
-
-### GetParent
-
-`func (o *InlineResponse200303Items) GetParent() InlineResponse200303Parent`
-
-GetParent returns the Parent field if non-nil, zero value otherwise.
-
-### GetParentOk
-
-`func (o *InlineResponse200303Items) GetParentOk() (*InlineResponse200303Parent, bool)`
-
-GetParentOk returns a tuple with the Parent field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetParent
-
-`func (o *InlineResponse200303Items) SetParent(v InlineResponse200303Parent)`
-
-SetParent sets Parent field to given value.
-
-### HasParent
-
-`func (o *InlineResponse200303Items) HasParent() bool`
-
-HasParent returns a boolean if a field has been set.
-
-### SetParentNil
-
-`func (o *InlineResponse200303Items) SetParentNil(b bool)`
-
- SetParentNil sets the value for Parent to be an explicit nil
-
-### UnsetParent
-`func (o *InlineResponse200303Items) UnsetParent()`
-
-UnsetParent ensures that no value is present for Parent, not even an explicit nil
-### GetName
-
-`func (o *InlineResponse200303Items) GetName() string`
-
-GetName returns the Name field if non-nil, zero value otherwise.
-
-### GetNameOk
-
-`func (o *InlineResponse200303Items) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetName
-
-`func (o *InlineResponse200303Items) SetName(v string)`
-
-SetName sets Name field to given value.
-
-### HasName
-
-`func (o *InlineResponse200303Items) HasName() bool`
-
-HasName returns a boolean if a field has been set.
-
-### GetDescription
-
-`func (o *InlineResponse200303Items) GetDescription() string`
-
-GetDescription returns the Description field if non-nil, zero value otherwise.
-
-### GetDescriptionOk
-
-`func (o *InlineResponse200303Items) GetDescriptionOk() (*string, bool)`
-
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDescription
-
-`func (o *InlineResponse200303Items) SetDescription(v string)`
-
-SetDescription sets Description field to given value.
-
-### HasDescription
-
-`func (o *InlineResponse200303Items) HasDescription() bool`
-
-HasDescription returns a boolean if a field has been set.
+HasOverrideId returns a boolean if a field has been set.
 
 ### GetPolicy
 
@@ -166,66 +78,56 @@ SetPolicy sets Policy field to given value.
 
 HasPolicy returns a boolean if a field has been set.
 
-### GetBase
+### GetGroup
 
-`func (o *InlineResponse200303Items) GetBase() InlineResponse200303Base`
+`func (o *InlineResponse200303Items) GetGroup() InlineResponse200303Group`
 
-GetBase returns the Base field if non-nil, zero value otherwise.
+GetGroup returns the Group field if non-nil, zero value otherwise.
 
-### GetBaseOk
+### GetGroupOk
 
-`func (o *InlineResponse200303Items) GetBaseOk() (*InlineResponse200303Base, bool)`
+`func (o *InlineResponse200303Items) GetGroupOk() (*InlineResponse200303Group, bool)`
 
-GetBaseOk returns a tuple with the Base field if it's non-nil, zero value otherwise
+GetGroupOk returns a tuple with the Group field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBase
+### SetGroup
 
-`func (o *InlineResponse200303Items) SetBase(v InlineResponse200303Base)`
+`func (o *InlineResponse200303Items) SetGroup(v InlineResponse200303Group)`
 
-SetBase sets Base field to given value.
+SetGroup sets Group field to given value.
 
-### HasBase
+### HasGroup
 
-`func (o *InlineResponse200303Items) HasBase() bool`
+`func (o *InlineResponse200303Items) HasGroup() bool`
 
-HasBase returns a boolean if a field has been set.
+HasGroup returns a boolean if a field has been set.
 
-### GetOverride
+### GetSecurity
 
-`func (o *InlineResponse200303Items) GetOverride() InlineResponse200303Override`
+`func (o *InlineResponse200303Items) GetSecurity() InlineResponse200303Security`
 
-GetOverride returns the Override field if non-nil, zero value otherwise.
+GetSecurity returns the Security field if non-nil, zero value otherwise.
 
-### GetOverrideOk
+### GetSecurityOk
 
-`func (o *InlineResponse200303Items) GetOverrideOk() (*InlineResponse200303Override, bool)`
+`func (o *InlineResponse200303Items) GetSecurityOk() (*InlineResponse200303Security, bool)`
 
-GetOverrideOk returns a tuple with the Override field if it's non-nil, zero value otherwise
+GetSecurityOk returns a tuple with the Security field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOverride
+### SetSecurity
 
-`func (o *InlineResponse200303Items) SetOverride(v InlineResponse200303Override)`
+`func (o *InlineResponse200303Items) SetSecurity(v InlineResponse200303Security)`
 
-SetOverride sets Override field to given value.
+SetSecurity sets Security field to given value.
 
-### HasOverride
+### HasSecurity
 
-`func (o *InlineResponse200303Items) HasOverride() bool`
+`func (o *InlineResponse200303Items) HasSecurity() bool`
 
-HasOverride returns a boolean if a field has been set.
+HasSecurity returns a boolean if a field has been set.
 
-### SetOverrideNil
-
-`func (o *InlineResponse200303Items) SetOverrideNil(b bool)`
-
- SetOverrideNil sets the value for Override to be an explicit nil
-
-### UnsetOverride
-`func (o *InlineResponse200303Items) UnsetOverride()`
-
-UnsetOverride ensures that no value is present for Override, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200301Items**](InlineResponse200301Items.md) | Resulting rule group overrides | [optional] 
+**Items** | Pointer to [**[]InlineResponse200301Items**](InlineResponse200301Items.md) | Combined list of intrusion and base policies | [optional] 
+**Meta** | Pointer to [**InlineResponse200301Meta**](InlineResponse200301Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -49,6 +50,31 @@ SetItems sets Items field to given value.
 `func (o *InlineResponse200301) HasItems() bool`
 
 HasItems returns a boolean if a field has been set.
+
+### GetMeta
+
+`func (o *InlineResponse200301) GetMeta() InlineResponse200301Meta`
+
+GetMeta returns the Meta field if non-nil, zero value otherwise.
+
+### GetMetaOk
+
+`func (o *InlineResponse200301) GetMetaOk() (*InlineResponse200301Meta, bool)`
+
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMeta
+
+`func (o *InlineResponse200301) SetMeta(v InlineResponse200301Meta)`
+
+SetMeta sets Meta field to given value.
+
+### HasMeta
+
+`func (o *InlineResponse200301) HasMeta() bool`
+
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,18 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | The name of the switch. | 
-**Serial** | **string** | The serial number of the switch. | 
-**Mac** | **string** | The MAC address of the switch. | 
-**Network** | [**OrganizationsOrganizationIdSwitchPortsBySwitchNetwork**](OrganizationsOrganizationIdSwitchPortsBySwitchNetwork.md) |  | 
-**Model** | **string** | The model of the switch. | 
-**Ports** | [**[]OrganizationsOrganizationIdSwitchPortsBySwitchPorts**](OrganizationsOrganizationIdSwitchPortsBySwitchPorts.md) | Ports belonging to the switch | 
+**Items** | Pointer to [**[]InlineResponse200487Items**](InlineResponse200487Items.md) | List of network enforcement target assignments for the specified filters. Maximum 100 items per page. | [optional] 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200487
 
-`func NewInlineResponse200487(name string, serial string, mac string, network OrganizationsOrganizationIdSwitchPortsBySwitchNetwork, model string, ports []OrganizationsOrganizationIdSwitchPortsBySwitchPorts, ) *InlineResponse200487`
+`func NewInlineResponse200487() *InlineResponse200487`
 
 NewInlineResponse200487 instantiates a new InlineResponse200487 object
 This constructor will assign default values to properties that have it defined,
@@ -30,125 +26,55 @@ NewInlineResponse200487WithDefaults instantiates a new InlineResponse200487 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetItems
 
-`func (o *InlineResponse200487) GetName() string`
+`func (o *InlineResponse200487) GetItems() []InlineResponse200487Items`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetItemsOk
 
-`func (o *InlineResponse200487) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200487) GetItemsOk() (*[]InlineResponse200487Items, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetItems
 
-`func (o *InlineResponse200487) SetName(v string)`
+`func (o *InlineResponse200487) SetItems(v []InlineResponse200487Items)`
 
-SetName sets Name field to given value.
+SetItems sets Items field to given value.
 
+### HasItems
 
-### GetSerial
+`func (o *InlineResponse200487) HasItems() bool`
 
-`func (o *InlineResponse200487) GetSerial() string`
+HasItems returns a boolean if a field has been set.
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+### GetMeta
 
-### GetSerialOk
+`func (o *InlineResponse200487) GetMeta() InlineResponse200288Meta`
 
-`func (o *InlineResponse200487) GetSerialOk() (*string, bool)`
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+### GetMetaOk
+
+`func (o *InlineResponse200487) GetMetaOk() (*InlineResponse200288Meta, bool)`
+
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetMeta
 
-`func (o *InlineResponse200487) SetSerial(v string)`
+`func (o *InlineResponse200487) SetMeta(v InlineResponse200288Meta)`
 
-SetSerial sets Serial field to given value.
+SetMeta sets Meta field to given value.
 
+### HasMeta
 
-### GetMac
+`func (o *InlineResponse200487) HasMeta() bool`
 
-`func (o *InlineResponse200487) GetMac() string`
-
-GetMac returns the Mac field if non-nil, zero value otherwise.
-
-### GetMacOk
-
-`func (o *InlineResponse200487) GetMacOk() (*string, bool)`
-
-GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMac
-
-`func (o *InlineResponse200487) SetMac(v string)`
-
-SetMac sets Mac field to given value.
-
-
-### GetNetwork
-
-`func (o *InlineResponse200487) GetNetwork() OrganizationsOrganizationIdSwitchPortsBySwitchNetwork`
-
-GetNetwork returns the Network field if non-nil, zero value otherwise.
-
-### GetNetworkOk
-
-`func (o *InlineResponse200487) GetNetworkOk() (*OrganizationsOrganizationIdSwitchPortsBySwitchNetwork, bool)`
-
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNetwork
-
-`func (o *InlineResponse200487) SetNetwork(v OrganizationsOrganizationIdSwitchPortsBySwitchNetwork)`
-
-SetNetwork sets Network field to given value.
-
-
-### GetModel
-
-`func (o *InlineResponse200487) GetModel() string`
-
-GetModel returns the Model field if non-nil, zero value otherwise.
-
-### GetModelOk
-
-`func (o *InlineResponse200487) GetModelOk() (*string, bool)`
-
-GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetModel
-
-`func (o *InlineResponse200487) SetModel(v string)`
-
-SetModel sets Model field to given value.
-
-
-### GetPorts
-
-`func (o *InlineResponse200487) GetPorts() []OrganizationsOrganizationIdSwitchPortsBySwitchPorts`
-
-GetPorts returns the Ports field if non-nil, zero value otherwise.
-
-### GetPortsOk
-
-`func (o *InlineResponse200487) GetPortsOk() (*[]OrganizationsOrganizationIdSwitchPortsBySwitchPorts, bool)`
-
-GetPortsOk returns a tuple with the Ports field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPorts
-
-`func (o *InlineResponse200487) SetPorts(v []OrganizationsOrganizationIdSwitchPortsBySwitchPorts)`
-
-SetPorts sets Ports field to given value.
-
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

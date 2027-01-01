@@ -4,11 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | Device serial number. | [optional] 
-**Type** | Pointer to **string** | The route type to inspect. The only supported value is &#39;BGP&#39;. | [optional] 
-**Vrf** | Pointer to [**InlineResponse20111RequestVrf**](InlineResponse20111RequestVrf.md) |  | [optional] 
-**Destination** | Pointer to [**InlineResponse20111RequestDestination**](InlineResponse20111RequestDestination.md) |  | [optional] 
-**NextHop** | Pointer to [**InlineResponse20111RequestNextHop**](InlineResponse20111RequestNextHop.md) |  | [optional] 
+**Command** | Pointer to **string** | Command executed by the readFile live tool. | [optional] 
+**FilePath** | Pointer to **string** | Path of the file requested from the device for cat/readFile commands. | [optional] 
+**ClickHandler** | Pointer to **string** | Allowlisted click_read handler when command is click_read. | [optional] 
+**Args** | Pointer to **string** | Optional click_read parameter string. | [optional] 
+**Filter** | Pointer to **string** | Optional case-insensitive literal output filter. | [optional] 
+**Lines** | Pointer to **int32** | Maximum lines returned by head. | [optional] 
+**Flags** | Pointer to **string** | Optional grep or ls flags. | [optional] 
+**Purpose** | Pointer to **string** | Optional caller-provided metadata describing why the readFile request was submitted. | [optional] 
 
 ## Methods
 
@@ -29,130 +32,205 @@ NewInlineResponse20111RequestWithDefaults instantiates a new InlineResponse20111
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSerial
+### GetCommand
 
-`func (o *InlineResponse20111Request) GetSerial() string`
+`func (o *InlineResponse20111Request) GetCommand() string`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetCommand returns the Command field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetCommandOk
 
-`func (o *InlineResponse20111Request) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse20111Request) GetCommandOk() (*string, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetCommandOk returns a tuple with the Command field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetCommand
 
-`func (o *InlineResponse20111Request) SetSerial(v string)`
+`func (o *InlineResponse20111Request) SetCommand(v string)`
 
-SetSerial sets Serial field to given value.
+SetCommand sets Command field to given value.
 
-### HasSerial
+### HasCommand
 
-`func (o *InlineResponse20111Request) HasSerial() bool`
+`func (o *InlineResponse20111Request) HasCommand() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasCommand returns a boolean if a field has been set.
 
-### GetType
+### GetFilePath
 
-`func (o *InlineResponse20111Request) GetType() string`
+`func (o *InlineResponse20111Request) GetFilePath() string`
 
-GetType returns the Type field if non-nil, zero value otherwise.
+GetFilePath returns the FilePath field if non-nil, zero value otherwise.
 
-### GetTypeOk
+### GetFilePathOk
 
-`func (o *InlineResponse20111Request) GetTypeOk() (*string, bool)`
+`func (o *InlineResponse20111Request) GetFilePathOk() (*string, bool)`
 
-GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+GetFilePathOk returns a tuple with the FilePath field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetType
+### SetFilePath
 
-`func (o *InlineResponse20111Request) SetType(v string)`
+`func (o *InlineResponse20111Request) SetFilePath(v string)`
 
-SetType sets Type field to given value.
+SetFilePath sets FilePath field to given value.
 
-### HasType
+### HasFilePath
 
-`func (o *InlineResponse20111Request) HasType() bool`
+`func (o *InlineResponse20111Request) HasFilePath() bool`
 
-HasType returns a boolean if a field has been set.
+HasFilePath returns a boolean if a field has been set.
 
-### GetVrf
+### GetClickHandler
 
-`func (o *InlineResponse20111Request) GetVrf() InlineResponse20111RequestVrf`
+`func (o *InlineResponse20111Request) GetClickHandler() string`
 
-GetVrf returns the Vrf field if non-nil, zero value otherwise.
+GetClickHandler returns the ClickHandler field if non-nil, zero value otherwise.
 
-### GetVrfOk
+### GetClickHandlerOk
 
-`func (o *InlineResponse20111Request) GetVrfOk() (*InlineResponse20111RequestVrf, bool)`
+`func (o *InlineResponse20111Request) GetClickHandlerOk() (*string, bool)`
 
-GetVrfOk returns a tuple with the Vrf field if it's non-nil, zero value otherwise
+GetClickHandlerOk returns a tuple with the ClickHandler field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVrf
+### SetClickHandler
 
-`func (o *InlineResponse20111Request) SetVrf(v InlineResponse20111RequestVrf)`
+`func (o *InlineResponse20111Request) SetClickHandler(v string)`
 
-SetVrf sets Vrf field to given value.
+SetClickHandler sets ClickHandler field to given value.
 
-### HasVrf
+### HasClickHandler
 
-`func (o *InlineResponse20111Request) HasVrf() bool`
+`func (o *InlineResponse20111Request) HasClickHandler() bool`
 
-HasVrf returns a boolean if a field has been set.
+HasClickHandler returns a boolean if a field has been set.
 
-### GetDestination
+### GetArgs
 
-`func (o *InlineResponse20111Request) GetDestination() InlineResponse20111RequestDestination`
+`func (o *InlineResponse20111Request) GetArgs() string`
 
-GetDestination returns the Destination field if non-nil, zero value otherwise.
+GetArgs returns the Args field if non-nil, zero value otherwise.
 
-### GetDestinationOk
+### GetArgsOk
 
-`func (o *InlineResponse20111Request) GetDestinationOk() (*InlineResponse20111RequestDestination, bool)`
+`func (o *InlineResponse20111Request) GetArgsOk() (*string, bool)`
 
-GetDestinationOk returns a tuple with the Destination field if it's non-nil, zero value otherwise
+GetArgsOk returns a tuple with the Args field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDestination
+### SetArgs
 
-`func (o *InlineResponse20111Request) SetDestination(v InlineResponse20111RequestDestination)`
+`func (o *InlineResponse20111Request) SetArgs(v string)`
 
-SetDestination sets Destination field to given value.
+SetArgs sets Args field to given value.
 
-### HasDestination
+### HasArgs
 
-`func (o *InlineResponse20111Request) HasDestination() bool`
+`func (o *InlineResponse20111Request) HasArgs() bool`
 
-HasDestination returns a boolean if a field has been set.
+HasArgs returns a boolean if a field has been set.
 
-### GetNextHop
+### GetFilter
 
-`func (o *InlineResponse20111Request) GetNextHop() InlineResponse20111RequestNextHop`
+`func (o *InlineResponse20111Request) GetFilter() string`
 
-GetNextHop returns the NextHop field if non-nil, zero value otherwise.
+GetFilter returns the Filter field if non-nil, zero value otherwise.
 
-### GetNextHopOk
+### GetFilterOk
 
-`func (o *InlineResponse20111Request) GetNextHopOk() (*InlineResponse20111RequestNextHop, bool)`
+`func (o *InlineResponse20111Request) GetFilterOk() (*string, bool)`
 
-GetNextHopOk returns a tuple with the NextHop field if it's non-nil, zero value otherwise
+GetFilterOk returns a tuple with the Filter field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNextHop
+### SetFilter
 
-`func (o *InlineResponse20111Request) SetNextHop(v InlineResponse20111RequestNextHop)`
+`func (o *InlineResponse20111Request) SetFilter(v string)`
 
-SetNextHop sets NextHop field to given value.
+SetFilter sets Filter field to given value.
 
-### HasNextHop
+### HasFilter
 
-`func (o *InlineResponse20111Request) HasNextHop() bool`
+`func (o *InlineResponse20111Request) HasFilter() bool`
 
-HasNextHop returns a boolean if a field has been set.
+HasFilter returns a boolean if a field has been set.
+
+### GetLines
+
+`func (o *InlineResponse20111Request) GetLines() int32`
+
+GetLines returns the Lines field if non-nil, zero value otherwise.
+
+### GetLinesOk
+
+`func (o *InlineResponse20111Request) GetLinesOk() (*int32, bool)`
+
+GetLinesOk returns a tuple with the Lines field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLines
+
+`func (o *InlineResponse20111Request) SetLines(v int32)`
+
+SetLines sets Lines field to given value.
+
+### HasLines
+
+`func (o *InlineResponse20111Request) HasLines() bool`
+
+HasLines returns a boolean if a field has been set.
+
+### GetFlags
+
+`func (o *InlineResponse20111Request) GetFlags() string`
+
+GetFlags returns the Flags field if non-nil, zero value otherwise.
+
+### GetFlagsOk
+
+`func (o *InlineResponse20111Request) GetFlagsOk() (*string, bool)`
+
+GetFlagsOk returns a tuple with the Flags field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFlags
+
+`func (o *InlineResponse20111Request) SetFlags(v string)`
+
+SetFlags sets Flags field to given value.
+
+### HasFlags
+
+`func (o *InlineResponse20111Request) HasFlags() bool`
+
+HasFlags returns a boolean if a field has been set.
+
+### GetPurpose
+
+`func (o *InlineResponse20111Request) GetPurpose() string`
+
+GetPurpose returns the Purpose field if non-nil, zero value otherwise.
+
+### GetPurposeOk
+
+`func (o *InlineResponse20111Request) GetPurposeOk() (*string, bool)`
+
+GetPurposeOk returns a tuple with the Purpose field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPurpose
+
+`func (o *InlineResponse20111Request) SetPurpose(v string)`
+
+SetPurpose sets Purpose field to given value.
+
+### HasPurpose
+
+`func (o *InlineResponse20111Request) HasPurpose() bool`
+
+HasPurpose returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

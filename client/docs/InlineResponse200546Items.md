@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | The cloud ID of the wireless LAN controller | [optional] 
-**Intervals** | Pointer to [**[]InlineResponse200546Intervals**](InlineResponse200546Intervals.md) | Time interval snapshots of interfaces usage data of the wireless LAN controller | [optional] 
+**Network** | Pointer to [**InlineResponse200546Network**](InlineResponse200546Network.md) |  | [optional] 
+**Serial** | Pointer to **string** | Access point Serial number | [optional] 
+**Counts** | Pointer to [**InlineResponse200546Counts**](InlineResponse200546Counts.md) |  | [optional] 
 
 ## Methods
 
@@ -25,6 +26,31 @@ will change when the set of required properties is changed
 NewInlineResponse200546ItemsWithDefaults instantiates a new InlineResponse200546Items object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetNetwork
+
+`func (o *InlineResponse200546Items) GetNetwork() InlineResponse200546Network`
+
+GetNetwork returns the Network field if non-nil, zero value otherwise.
+
+### GetNetworkOk
+
+`func (o *InlineResponse200546Items) GetNetworkOk() (*InlineResponse200546Network, bool)`
+
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNetwork
+
+`func (o *InlineResponse200546Items) SetNetwork(v InlineResponse200546Network)`
+
+SetNetwork sets Network field to given value.
+
+### HasNetwork
+
+`func (o *InlineResponse200546Items) HasNetwork() bool`
+
+HasNetwork returns a boolean if a field has been set.
 
 ### GetSerial
 
@@ -51,30 +77,30 @@ SetSerial sets Serial field to given value.
 
 HasSerial returns a boolean if a field has been set.
 
-### GetIntervals
+### GetCounts
 
-`func (o *InlineResponse200546Items) GetIntervals() []InlineResponse200546Intervals`
+`func (o *InlineResponse200546Items) GetCounts() InlineResponse200546Counts`
 
-GetIntervals returns the Intervals field if non-nil, zero value otherwise.
+GetCounts returns the Counts field if non-nil, zero value otherwise.
 
-### GetIntervalsOk
+### GetCountsOk
 
-`func (o *InlineResponse200546Items) GetIntervalsOk() (*[]InlineResponse200546Intervals, bool)`
+`func (o *InlineResponse200546Items) GetCountsOk() (*InlineResponse200546Counts, bool)`
 
-GetIntervalsOk returns a tuple with the Intervals field if it's non-nil, zero value otherwise
+GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIntervals
+### SetCounts
 
-`func (o *InlineResponse200546Items) SetIntervals(v []InlineResponse200546Intervals)`
+`func (o *InlineResponse200546Items) SetCounts(v InlineResponse200546Counts)`
 
-SetIntervals sets Intervals field to given value.
+SetCounts sets Counts field to given value.
 
-### HasIntervals
+### HasCounts
 
-`func (o *InlineResponse200546Items) HasIntervals() bool`
+`func (o *InlineResponse200546Items) HasCounts() bool`
 
-HasIntervals returns a boolean if a field has been set.
+HasCounts returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

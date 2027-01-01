@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Pipeline operation identifier | [optional] 
+**Id** | Pointer to **string** | OpenAPI operationId of the endpoint that created this pipeline. Values may grow additively as new pipeline-backed operations are added. | [optional] 
 
 ## Methods
 

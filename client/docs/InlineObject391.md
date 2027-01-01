@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enrolled** | **bool** | Parameter to enroll or unenroll the zigbee devices | 
-**Channel** | Pointer to **string** | The new channel for the zigbee device | [optional] 
+**Ssid** | [**OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid1**](OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid1.md) |  | 
+**Network** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork**](OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineObject391
 
-`func NewInlineObject391(enrolled bool, ) *InlineObject391`
+`func NewInlineObject391(ssid OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid1, ) *InlineObject391`
 
 NewInlineObject391 instantiates a new InlineObject391 object
 This constructor will assign default values to properties that have it defined,
@@ -26,50 +26,50 @@ NewInlineObject391WithDefaults instantiates a new InlineObject391 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetEnrolled
+### GetSsid
 
-`func (o *InlineObject391) GetEnrolled() bool`
+`func (o *InlineObject391) GetSsid() OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid1`
 
-GetEnrolled returns the Enrolled field if non-nil, zero value otherwise.
+GetSsid returns the Ssid field if non-nil, zero value otherwise.
 
-### GetEnrolledOk
+### GetSsidOk
 
-`func (o *InlineObject391) GetEnrolledOk() (*bool, bool)`
+`func (o *InlineObject391) GetSsidOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid1, bool)`
 
-GetEnrolledOk returns a tuple with the Enrolled field if it's non-nil, zero value otherwise
+GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnrolled
+### SetSsid
 
-`func (o *InlineObject391) SetEnrolled(v bool)`
+`func (o *InlineObject391) SetSsid(v OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsSsid1)`
 
-SetEnrolled sets Enrolled field to given value.
+SetSsid sets Ssid field to given value.
 
 
-### GetChannel
+### GetNetwork
 
-`func (o *InlineObject391) GetChannel() string`
+`func (o *InlineObject391) GetNetwork() OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork`
 
-GetChannel returns the Channel field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetChannelOk
+### GetNetworkOk
 
-`func (o *InlineObject391) GetChannelOk() (*string, bool)`
+`func (o *InlineObject391) GetNetworkOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork, bool)`
 
-GetChannelOk returns a tuple with the Channel field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetChannel
+### SetNetwork
 
-`func (o *InlineObject391) SetChannel(v string)`
+`func (o *InlineObject391) SetNetwork(v OrganizationsOrganizationIdWirelessSsidsProfilesAssignmentsNetwork)`
 
-SetChannel sets Channel field to given value.
+SetNetwork sets Network field to given value.
 
-### HasChannel
+### HasNetwork
 
-`func (o *InlineObject391) HasChannel() bool`
+`func (o *InlineObject391) HasNetwork() bool`
 
-HasChannel returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -5,11 +5,11 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Name** | Pointer to **string** | SSID name | [optional] 
-**Advertisement** | Pointer to [**InlineResponse200529SsidAdvertisement**](InlineResponse200529SsidAdvertisement.md) |  | [optional] 
+**Advertisement** | Pointer to [**InlineResponse200575SsidAdvertisement**](InlineResponse200575SsidAdvertisement.md) |  | [optional] 
 **Security** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesSsidSecurity**](OrganizationsOrganizationIdWirelessSsidsProfilesSsidSecurity.md) |  | [optional] 
 **Radius** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadius**](OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadius.md) |  | [optional] 
 **Addressing** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesIdSsidAddressing**](OrganizationsOrganizationIdWirelessSsidsProfilesIdSsidAddressing.md) |  | [optional] 
-**Splash** | Pointer to [**InlineResponse200529SsidSplash**](InlineResponse200529SsidSplash.md) |  | [optional] 
+**Splash** | Pointer to [**InlineResponse200575SsidSplash**](InlineResponse200575SsidSplash.md) |  | [optional] 
 
 ## Methods
 
@@ -57,20 +57,20 @@ HasName returns a boolean if a field has been set.
 
 ### GetAdvertisement
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetAdvertisement() InlineResponse200529SsidAdvertisement`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetAdvertisement() InlineResponse200575SsidAdvertisement`
 
 GetAdvertisement returns the Advertisement field if non-nil, zero value otherwise.
 
 ### GetAdvertisementOk
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetAdvertisementOk() (*InlineResponse200529SsidAdvertisement, bool)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetAdvertisementOk() (*InlineResponse200575SsidAdvertisement, bool)`
 
 GetAdvertisementOk returns a tuple with the Advertisement field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetAdvertisement
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) SetAdvertisement(v InlineResponse200529SsidAdvertisement)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) SetAdvertisement(v InlineResponse200575SsidAdvertisement)`
 
 SetAdvertisement sets Advertisement field to given value.
 
@@ -157,20 +157,20 @@ HasAddressing returns a boolean if a field has been set.
 
 ### GetSplash
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetSplash() InlineResponse200529SsidSplash`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetSplash() InlineResponse200575SsidSplash`
 
 GetSplash returns the Splash field if non-nil, zero value otherwise.
 
 ### GetSplashOk
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetSplashOk() (*InlineResponse200529SsidSplash, bool)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) GetSplashOk() (*InlineResponse200575SsidSplash, bool)`
 
 GetSplashOk returns a tuple with the Splash field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetSplash
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) SetSplash(v InlineResponse200529SsidSplash)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid) SetSplash(v InlineResponse200575SsidSplash)`
 
 SetSplash sets Splash field to given value.
 

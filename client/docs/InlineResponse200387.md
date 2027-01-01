@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200387Items**](InlineResponse200387Items.md) | List of packet capture files | [optional] 
-**Meta** | Pointer to [**InlineResponse200387Meta**](InlineResponse200387Meta.md) |  | [optional] 
+**Items** | [**[]InlineResponse200387Items**](InlineResponse200387Items.md) | List of SSIDs tunneling through campus gateway clusters | 
+**Meta** | [**InlineResponse200386Meta**](InlineResponse200386Meta.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200387
 
-`func NewInlineResponse200387() *InlineResponse200387`
+`func NewInlineResponse200387(items []InlineResponse200387Items, meta InlineResponse200386Meta, ) *InlineResponse200387`
 
 NewInlineResponse200387 instantiates a new InlineResponse200387 object
 This constructor will assign default values to properties that have it defined,
@@ -45,36 +45,26 @@ and a boolean to check if the value has been set.
 
 SetItems sets Items field to given value.
 
-### HasItems
-
-`func (o *InlineResponse200387) HasItems() bool`
-
-HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200387) GetMeta() InlineResponse200387Meta`
+`func (o *InlineResponse200387) GetMeta() InlineResponse200386Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200387) GetMetaOk() (*InlineResponse200387Meta, bool)`
+`func (o *InlineResponse200387) GetMetaOk() (*InlineResponse200386Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200387) SetMeta(v InlineResponse200387Meta)`
+`func (o *InlineResponse200387) SetMeta(v InlineResponse200386Meta)`
 
 SetMeta sets Meta field to given value.
 
-### HasMeta
-
-`func (o *InlineResponse200387) HasMeta() bool`
-
-HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

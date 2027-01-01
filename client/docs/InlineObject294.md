@@ -4,13 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AuthorityId** | **string** | ID of the certificate authority to trust. The CA must currently be untrusted. | 
+**Title** | Pointer to **string** | Service provider account name used on the Meraki UI | [optional] 
+**ApiKey** | Pointer to **string** | Service provider account API key | [optional] 
 
 ## Methods
 
 ### NewInlineObject294
 
-`func NewInlineObject294(authorityId string, ) *InlineObject294`
+`func NewInlineObject294() *InlineObject294`
 
 NewInlineObject294 instantiates a new InlineObject294 object
 This constructor will assign default values to properties that have it defined,
@@ -25,25 +26,55 @@ NewInlineObject294WithDefaults instantiates a new InlineObject294 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAuthorityId
+### GetTitle
 
-`func (o *InlineObject294) GetAuthorityId() string`
+`func (o *InlineObject294) GetTitle() string`
 
-GetAuthorityId returns the AuthorityId field if non-nil, zero value otherwise.
+GetTitle returns the Title field if non-nil, zero value otherwise.
 
-### GetAuthorityIdOk
+### GetTitleOk
 
-`func (o *InlineObject294) GetAuthorityIdOk() (*string, bool)`
+`func (o *InlineObject294) GetTitleOk() (*string, bool)`
 
-GetAuthorityIdOk returns a tuple with the AuthorityId field if it's non-nil, zero value otherwise
+GetTitleOk returns a tuple with the Title field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAuthorityId
+### SetTitle
 
-`func (o *InlineObject294) SetAuthorityId(v string)`
+`func (o *InlineObject294) SetTitle(v string)`
 
-SetAuthorityId sets AuthorityId field to given value.
+SetTitle sets Title field to given value.
 
+### HasTitle
+
+`func (o *InlineObject294) HasTitle() bool`
+
+HasTitle returns a boolean if a field has been set.
+
+### GetApiKey
+
+`func (o *InlineObject294) GetApiKey() string`
+
+GetApiKey returns the ApiKey field if non-nil, zero value otherwise.
+
+### GetApiKeyOk
+
+`func (o *InlineObject294) GetApiKeyOk() (*string, bool)`
+
+GetApiKeyOk returns a tuple with the ApiKey field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetApiKey
+
+`func (o *InlineObject294) SetApiKey(v string)`
+
+SetApiKey sets ApiKey field to given value.
+
+### HasApiKey
+
+`func (o *InlineObject294) HasApiKey() bool`
+
+HasApiKey returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

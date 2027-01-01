@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200408Items**](InlineResponse200408Items.md) | An integration that you can add to your organization. | [optional] 
-**Meta** | Pointer to [**InlineResponse200275Meta**](InlineResponse200275Meta.md) |  | [optional] 
+**Usage** | Pointer to [**InlineResponse200408Usage**](InlineResponse200408Usage.md) |  | [optional] 
+**Counts** | Pointer to [**InlineResponse200408Counts**](InlineResponse200408Counts.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200408WithDefaults instantiates a new InlineResponse200408 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetUsage
 
-`func (o *InlineResponse200408) GetItems() []InlineResponse200408Items`
+`func (o *InlineResponse200408) GetUsage() InlineResponse200408Usage`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetUsage returns the Usage field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetUsageOk
 
-`func (o *InlineResponse200408) GetItemsOk() (*[]InlineResponse200408Items, bool)`
+`func (o *InlineResponse200408) GetUsageOk() (*InlineResponse200408Usage, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetUsageOk returns a tuple with the Usage field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetUsage
 
-`func (o *InlineResponse200408) SetItems(v []InlineResponse200408Items)`
+`func (o *InlineResponse200408) SetUsage(v InlineResponse200408Usage)`
 
-SetItems sets Items field to given value.
+SetUsage sets Usage field to given value.
 
-### HasItems
+### HasUsage
 
-`func (o *InlineResponse200408) HasItems() bool`
+`func (o *InlineResponse200408) HasUsage() bool`
 
-HasItems returns a boolean if a field has been set.
+HasUsage returns a boolean if a field has been set.
 
-### GetMeta
+### GetCounts
 
-`func (o *InlineResponse200408) GetMeta() InlineResponse200275Meta`
+`func (o *InlineResponse200408) GetCounts() InlineResponse200408Counts`
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+GetCounts returns the Counts field if non-nil, zero value otherwise.
 
-### GetMetaOk
+### GetCountsOk
 
-`func (o *InlineResponse200408) GetMetaOk() (*InlineResponse200275Meta, bool)`
+`func (o *InlineResponse200408) GetCountsOk() (*InlineResponse200408Counts, bool)`
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetCounts
 
-`func (o *InlineResponse200408) SetMeta(v InlineResponse200275Meta)`
+`func (o *InlineResponse200408) SetCounts(v InlineResponse200408Counts)`
 
-SetMeta sets Meta field to given value.
+SetCounts sets Counts field to given value.
 
-### HasMeta
+### HasCounts
 
-`func (o *InlineResponse200408) HasMeta() bool`
+`func (o *InlineResponse200408) HasCounts() bool`
 
-HasMeta returns a boolean if a field has been set.
+HasCounts returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

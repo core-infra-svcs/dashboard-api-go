@@ -4,8 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Network** | Pointer to [**InlineResponse200107Network**](InlineResponse200107Network.md) |  | [optional] 
-**Policies** | Pointer to [**[]InlineResponse200107Policies**](InlineResponse200107Policies.md) | Umbrella policies applied to the network. The maximum number of policies is determined by Cisco Umbrella account limits. | [optional] 
+**Domains** | Pointer to **[]string** | Domain names currently excluded from Umbrella DNS routing | [optional] 
 
 ## Methods
 
@@ -26,55 +25,30 @@ NewInlineResponse200107WithDefaults instantiates a new InlineResponse200107 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetwork
+### GetDomains
 
-`func (o *InlineResponse200107) GetNetwork() InlineResponse200107Network`
+`func (o *InlineResponse200107) GetDomains() []string`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetDomains returns the Domains field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetDomainsOk
 
-`func (o *InlineResponse200107) GetNetworkOk() (*InlineResponse200107Network, bool)`
+`func (o *InlineResponse200107) GetDomainsOk() (*[]string, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetDomainsOk returns a tuple with the Domains field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetDomains
 
-`func (o *InlineResponse200107) SetNetwork(v InlineResponse200107Network)`
+`func (o *InlineResponse200107) SetDomains(v []string)`
 
-SetNetwork sets Network field to given value.
+SetDomains sets Domains field to given value.
 
-### HasNetwork
+### HasDomains
 
-`func (o *InlineResponse200107) HasNetwork() bool`
+`func (o *InlineResponse200107) HasDomains() bool`
 
-HasNetwork returns a boolean if a field has been set.
-
-### GetPolicies
-
-`func (o *InlineResponse200107) GetPolicies() []InlineResponse200107Policies`
-
-GetPolicies returns the Policies field if non-nil, zero value otherwise.
-
-### GetPoliciesOk
-
-`func (o *InlineResponse200107) GetPoliciesOk() (*[]InlineResponse200107Policies, bool)`
-
-GetPoliciesOk returns a tuple with the Policies field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPolicies
-
-`func (o *InlineResponse200107) SetPolicies(v []InlineResponse200107Policies)`
-
-SetPolicies sets Policies field to given value.
-
-### HasPolicies
-
-`func (o *InlineResponse200107) HasPolicies() bool`
-
-HasPolicies returns a boolean if a field has been set.
+HasDomains returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

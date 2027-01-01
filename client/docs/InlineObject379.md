@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | [**[]OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems1**](OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems1.md) | List of zero touch deployments to create | 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**SourceSerial** | **string** | Serial number of the source switch (must be on a network not bound to a template) | 
+**TargetSerials** | **[]string** | Array of serial numbers of one or more target switches (must be on a network not bound to a template) | 
 
 ## Methods
 
 ### NewInlineObject379
 
-`func NewInlineObject379(items []OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems1, ) *InlineObject379`
+`func NewInlineObject379(sourceSerial string, targetSerials []string, ) *InlineObject379`
 
 NewInlineObject379 instantiates a new InlineObject379 object
 This constructor will assign default values to properties that have it defined,
@@ -26,50 +26,45 @@ NewInlineObject379WithDefaults instantiates a new InlineObject379 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetSourceSerial
 
-`func (o *InlineObject379) GetItems() []OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems1`
+`func (o *InlineObject379) GetSourceSerial() string`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetSourceSerial returns the SourceSerial field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetSourceSerialOk
 
-`func (o *InlineObject379) GetItemsOk() (*[]OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems1, bool)`
+`func (o *InlineObject379) GetSourceSerialOk() (*string, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetSourceSerialOk returns a tuple with the SourceSerial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetSourceSerial
 
-`func (o *InlineObject379) SetItems(v []OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems1)`
+`func (o *InlineObject379) SetSourceSerial(v string)`
 
-SetItems sets Items field to given value.
+SetSourceSerial sets SourceSerial field to given value.
 
 
-### GetMeta
+### GetTargetSerials
 
-`func (o *InlineObject379) GetMeta() InlineResponse200286Meta`
+`func (o *InlineObject379) GetTargetSerials() []string`
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+GetTargetSerials returns the TargetSerials field if non-nil, zero value otherwise.
 
-### GetMetaOk
+### GetTargetSerialsOk
 
-`func (o *InlineObject379) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineObject379) GetTargetSerialsOk() (*[]string, bool)`
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+GetTargetSerialsOk returns a tuple with the TargetSerials field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetTargetSerials
 
-`func (o *InlineObject379) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineObject379) SetTargetSerials(v []string)`
 
-SetMeta sets Meta field to given value.
+SetTargetSerials sets TargetSerials field to given value.
 
-### HasMeta
-
-`func (o *InlineObject379) HasMeta() bool`
-
-HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

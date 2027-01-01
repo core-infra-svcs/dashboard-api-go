@@ -4,7 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Group** | Pointer to [**NetworksNetworkIdFirmwareUpgradesStagedStagesGroup**](NetworksNetworkIdFirmwareUpgradesStagedStagesGroup.md) |  | [optional] 
+**Products** | Pointer to [**InlineResponse200143Products**](InlineResponse200143Products.md) |  | [optional] 
+**Stages** | Pointer to [**[]InlineResponse200143Stages**](InlineResponse200143Stages.md) | The ordered stages in the network | [optional] 
+**Reasons** | Pointer to [**[]InlineResponse200142Reasons**](InlineResponse200142Reasons.md) | Reasons for the rollback | [optional] 
 
 ## Methods
 
@@ -25,30 +27,80 @@ NewInlineResponse200143WithDefaults instantiates a new InlineResponse200143 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetGroup
+### GetProducts
 
-`func (o *InlineResponse200143) GetGroup() NetworksNetworkIdFirmwareUpgradesStagedStagesGroup`
+`func (o *InlineResponse200143) GetProducts() InlineResponse200143Products`
 
-GetGroup returns the Group field if non-nil, zero value otherwise.
+GetProducts returns the Products field if non-nil, zero value otherwise.
 
-### GetGroupOk
+### GetProductsOk
 
-`func (o *InlineResponse200143) GetGroupOk() (*NetworksNetworkIdFirmwareUpgradesStagedStagesGroup, bool)`
+`func (o *InlineResponse200143) GetProductsOk() (*InlineResponse200143Products, bool)`
 
-GetGroupOk returns a tuple with the Group field if it's non-nil, zero value otherwise
+GetProductsOk returns a tuple with the Products field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroup
+### SetProducts
 
-`func (o *InlineResponse200143) SetGroup(v NetworksNetworkIdFirmwareUpgradesStagedStagesGroup)`
+`func (o *InlineResponse200143) SetProducts(v InlineResponse200143Products)`
 
-SetGroup sets Group field to given value.
+SetProducts sets Products field to given value.
 
-### HasGroup
+### HasProducts
 
-`func (o *InlineResponse200143) HasGroup() bool`
+`func (o *InlineResponse200143) HasProducts() bool`
 
-HasGroup returns a boolean if a field has been set.
+HasProducts returns a boolean if a field has been set.
+
+### GetStages
+
+`func (o *InlineResponse200143) GetStages() []InlineResponse200143Stages`
+
+GetStages returns the Stages field if non-nil, zero value otherwise.
+
+### GetStagesOk
+
+`func (o *InlineResponse200143) GetStagesOk() (*[]InlineResponse200143Stages, bool)`
+
+GetStagesOk returns a tuple with the Stages field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStages
+
+`func (o *InlineResponse200143) SetStages(v []InlineResponse200143Stages)`
+
+SetStages sets Stages field to given value.
+
+### HasStages
+
+`func (o *InlineResponse200143) HasStages() bool`
+
+HasStages returns a boolean if a field has been set.
+
+### GetReasons
+
+`func (o *InlineResponse200143) GetReasons() []InlineResponse200142Reasons`
+
+GetReasons returns the Reasons field if non-nil, zero value otherwise.
+
+### GetReasonsOk
+
+`func (o *InlineResponse200143) GetReasonsOk() (*[]InlineResponse200142Reasons, bool)`
+
+GetReasonsOk returns a tuple with the Reasons field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetReasons
+
+`func (o *InlineResponse200143) SetReasons(v []InlineResponse200142Reasons)`
+
+SetReasons sets Reasons field to given value.
+
+### HasReasons
+
+`func (o *InlineResponse200143) HasReasons() bool`
+
+HasReasons returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,9 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Splash theme asset id | [optional] 
-**Name** | Pointer to **string** | Splash theme asset name | [optional] 
-**FileData** | Pointer to **string** | Splash theme asset file date base64 encoded | [optional] 
+**Status** | Pointer to **string** | License status (Co-termination licensing only) | [optional] 
+**ExpirationDate** | Pointer to **string** | License expiration date (Co-termination licensing only) | [optional] 
+**LicensedDeviceCounts** | Pointer to **map[string]int32** | License counts (Co-termination licensing only) | [optional] 
+**LicenseCount** | Pointer to **int32** | Total number of licenses (Per-device licensing only) | [optional] 
+**States** | Pointer to [**InlineResponse200467States**](InlineResponse200467States.md) |  | [optional] 
+**LicenseTypes** | Pointer to [**[]InlineResponse200467LicenseTypes**](InlineResponse200467LicenseTypes.md) | Data by license type (Per-device licensing only) | [optional] 
+**SystemsManager** | Pointer to [**InlineResponse200467SystemsManager**](InlineResponse200467SystemsManager.md) |  | [optional] 
 
 ## Methods
 
@@ -27,80 +31,180 @@ NewInlineResponse200467WithDefaults instantiates a new InlineResponse200467 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetStatus
 
-`func (o *InlineResponse200467) GetId() string`
+`func (o *InlineResponse200467) GetStatus() string`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetStatus returns the Status field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetStatusOk
 
-`func (o *InlineResponse200467) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200467) GetStatusOk() (*string, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetStatus
 
-`func (o *InlineResponse200467) SetId(v string)`
+`func (o *InlineResponse200467) SetStatus(v string)`
 
-SetId sets Id field to given value.
+SetStatus sets Status field to given value.
 
-### HasId
+### HasStatus
 
-`func (o *InlineResponse200467) HasId() bool`
+`func (o *InlineResponse200467) HasStatus() bool`
 
-HasId returns a boolean if a field has been set.
+HasStatus returns a boolean if a field has been set.
 
-### GetName
+### GetExpirationDate
 
-`func (o *InlineResponse200467) GetName() string`
+`func (o *InlineResponse200467) GetExpirationDate() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetExpirationDate returns the ExpirationDate field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetExpirationDateOk
 
-`func (o *InlineResponse200467) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200467) GetExpirationDateOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetExpirationDateOk returns a tuple with the ExpirationDate field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetExpirationDate
 
-`func (o *InlineResponse200467) SetName(v string)`
+`func (o *InlineResponse200467) SetExpirationDate(v string)`
 
-SetName sets Name field to given value.
+SetExpirationDate sets ExpirationDate field to given value.
 
-### HasName
+### HasExpirationDate
 
-`func (o *InlineResponse200467) HasName() bool`
+`func (o *InlineResponse200467) HasExpirationDate() bool`
 
-HasName returns a boolean if a field has been set.
+HasExpirationDate returns a boolean if a field has been set.
 
-### GetFileData
+### GetLicensedDeviceCounts
 
-`func (o *InlineResponse200467) GetFileData() string`
+`func (o *InlineResponse200467) GetLicensedDeviceCounts() map[string]int32`
 
-GetFileData returns the FileData field if non-nil, zero value otherwise.
+GetLicensedDeviceCounts returns the LicensedDeviceCounts field if non-nil, zero value otherwise.
 
-### GetFileDataOk
+### GetLicensedDeviceCountsOk
 
-`func (o *InlineResponse200467) GetFileDataOk() (*string, bool)`
+`func (o *InlineResponse200467) GetLicensedDeviceCountsOk() (*map[string]int32, bool)`
 
-GetFileDataOk returns a tuple with the FileData field if it's non-nil, zero value otherwise
+GetLicensedDeviceCountsOk returns a tuple with the LicensedDeviceCounts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFileData
+### SetLicensedDeviceCounts
 
-`func (o *InlineResponse200467) SetFileData(v string)`
+`func (o *InlineResponse200467) SetLicensedDeviceCounts(v map[string]int32)`
 
-SetFileData sets FileData field to given value.
+SetLicensedDeviceCounts sets LicensedDeviceCounts field to given value.
 
-### HasFileData
+### HasLicensedDeviceCounts
 
-`func (o *InlineResponse200467) HasFileData() bool`
+`func (o *InlineResponse200467) HasLicensedDeviceCounts() bool`
 
-HasFileData returns a boolean if a field has been set.
+HasLicensedDeviceCounts returns a boolean if a field has been set.
+
+### GetLicenseCount
+
+`func (o *InlineResponse200467) GetLicenseCount() int32`
+
+GetLicenseCount returns the LicenseCount field if non-nil, zero value otherwise.
+
+### GetLicenseCountOk
+
+`func (o *InlineResponse200467) GetLicenseCountOk() (*int32, bool)`
+
+GetLicenseCountOk returns a tuple with the LicenseCount field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLicenseCount
+
+`func (o *InlineResponse200467) SetLicenseCount(v int32)`
+
+SetLicenseCount sets LicenseCount field to given value.
+
+### HasLicenseCount
+
+`func (o *InlineResponse200467) HasLicenseCount() bool`
+
+HasLicenseCount returns a boolean if a field has been set.
+
+### GetStates
+
+`func (o *InlineResponse200467) GetStates() InlineResponse200467States`
+
+GetStates returns the States field if non-nil, zero value otherwise.
+
+### GetStatesOk
+
+`func (o *InlineResponse200467) GetStatesOk() (*InlineResponse200467States, bool)`
+
+GetStatesOk returns a tuple with the States field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStates
+
+`func (o *InlineResponse200467) SetStates(v InlineResponse200467States)`
+
+SetStates sets States field to given value.
+
+### HasStates
+
+`func (o *InlineResponse200467) HasStates() bool`
+
+HasStates returns a boolean if a field has been set.
+
+### GetLicenseTypes
+
+`func (o *InlineResponse200467) GetLicenseTypes() []InlineResponse200467LicenseTypes`
+
+GetLicenseTypes returns the LicenseTypes field if non-nil, zero value otherwise.
+
+### GetLicenseTypesOk
+
+`func (o *InlineResponse200467) GetLicenseTypesOk() (*[]InlineResponse200467LicenseTypes, bool)`
+
+GetLicenseTypesOk returns a tuple with the LicenseTypes field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLicenseTypes
+
+`func (o *InlineResponse200467) SetLicenseTypes(v []InlineResponse200467LicenseTypes)`
+
+SetLicenseTypes sets LicenseTypes field to given value.
+
+### HasLicenseTypes
+
+`func (o *InlineResponse200467) HasLicenseTypes() bool`
+
+HasLicenseTypes returns a boolean if a field has been set.
+
+### GetSystemsManager
+
+`func (o *InlineResponse200467) GetSystemsManager() InlineResponse200467SystemsManager`
+
+GetSystemsManager returns the SystemsManager field if non-nil, zero value otherwise.
+
+### GetSystemsManagerOk
+
+`func (o *InlineResponse200467) GetSystemsManagerOk() (*InlineResponse200467SystemsManager, bool)`
+
+GetSystemsManagerOk returns a tuple with the SystemsManager field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSystemsManager
+
+`func (o *InlineResponse200467) SetSystemsManager(v InlineResponse200467SystemsManager)`
+
+SetSystemsManager sets SystemsManager field to given value.
+
+### HasSystemsManager
+
+`func (o *InlineResponse200467) HasSystemsManager() bool`
+
+HasSystemsManager returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

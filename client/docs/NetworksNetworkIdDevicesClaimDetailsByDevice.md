@@ -5,7 +5,7 @@
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Serial** | **string** | The serial of the device these details relate to | 
-**Details** | [**[]NetworksNetworkIdDevicesClaimDetails**](NetworksNetworkIdDevicesClaimDetails.md) | An array of details. Supported list         of details includes: \&quot;device mode\&quot;, \&quot;username\&quot;, \&quot;password\&quot;, \&quot;enable password\&quot;, \&quot;ap mapping type\&quot; and         \&quot;ap network id\&quot;. For onboarding into hybrid mode, the value of the device mode detail must be \&quot;monitored\&quot; | 
+**Details** | [**[]NetworksNetworkIdDevicesClaimDetails**](NetworksNetworkIdDevicesClaimDetails.md) | An array of details. Supported list         of details includes: \&quot;device mode\&quot;, \&quot;username\&quot;, \&quot;password\&quot;, \&quot;enable password\&quot;, \&quot;ap mapping type\&quot; and         \&quot;ap network id\&quot;. For secure routers, set device mode to \&quot;monitored\&quot; to onboard in Configuration source: Device mode,         or to \&quot;managed\&quot; to onboard in Configuration source: Cloud mode | 
 
 ## Methods
 

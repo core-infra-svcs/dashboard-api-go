@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Network** | Pointer to [**InlineResponse200326Network**](InlineResponse200326Network.md) |  | [optional] 
-**Counts** | Pointer to [**InlineResponse200326Counts**](InlineResponse200326Counts.md) |  | [optional] 
+**Items** | [**[]InlineResponse200326Items**](InlineResponse200326Items.md) | Profiles for this organization | 
+**Meta** | [**InlineResponse200326Meta**](InlineResponse200326Meta.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200326
 
-`func NewInlineResponse200326() *InlineResponse200326`
+`func NewInlineResponse200326(items []InlineResponse200326Items, meta InlineResponse200326Meta, ) *InlineResponse200326`
 
 NewInlineResponse200326 instantiates a new InlineResponse200326 object
 This constructor will assign default values to properties that have it defined,
@@ -26,55 +26,45 @@ NewInlineResponse200326WithDefaults instantiates a new InlineResponse200326 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetwork
+### GetItems
 
-`func (o *InlineResponse200326) GetNetwork() InlineResponse200326Network`
+`func (o *InlineResponse200326) GetItems() []InlineResponse200326Items`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetItemsOk
 
-`func (o *InlineResponse200326) GetNetworkOk() (*InlineResponse200326Network, bool)`
+`func (o *InlineResponse200326) GetItemsOk() (*[]InlineResponse200326Items, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetItems
 
-`func (o *InlineResponse200326) SetNetwork(v InlineResponse200326Network)`
+`func (o *InlineResponse200326) SetItems(v []InlineResponse200326Items)`
 
-SetNetwork sets Network field to given value.
+SetItems sets Items field to given value.
 
-### HasNetwork
 
-`func (o *InlineResponse200326) HasNetwork() bool`
+### GetMeta
 
-HasNetwork returns a boolean if a field has been set.
+`func (o *InlineResponse200326) GetMeta() InlineResponse200326Meta`
 
-### GetCounts
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200326) GetCounts() InlineResponse200326Counts`
+### GetMetaOk
 
-GetCounts returns the Counts field if non-nil, zero value otherwise.
+`func (o *InlineResponse200326) GetMetaOk() (*InlineResponse200326Meta, bool)`
 
-### GetCountsOk
-
-`func (o *InlineResponse200326) GetCountsOk() (*InlineResponse200326Counts, bool)`
-
-GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCounts
+### SetMeta
 
-`func (o *InlineResponse200326) SetCounts(v InlineResponse200326Counts)`
+`func (o *InlineResponse200326) SetMeta(v InlineResponse200326Meta)`
 
-SetCounts sets Counts field to given value.
+SetMeta sets Meta field to given value.
 
-### HasCounts
-
-`func (o *InlineResponse200326) HasCounts() bool`
-
-HasCounts returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

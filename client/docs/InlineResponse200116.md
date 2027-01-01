@@ -4,17 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Network ID | [optional] 
-**OrganizationId** | Pointer to **string** | Organization ID | [optional] 
-**Name** | Pointer to **string** | Network name | [optional] 
-**ProductTypes** | Pointer to **[]string** | List of the product types that the network supports | [optional] 
-**TimeZone** | Pointer to **string** | Timezone of the network | [optional] 
-**Tags** | Pointer to **[]string** | Network tags | [optional] 
-**EnrollmentString** | Pointer to **string** | Enrollment string for the network | [optional] 
-**Url** | Pointer to **string** | URL to the network Dashboard UI | [optional] 
-**Notes** | Pointer to **string** | Notes for the network | [optional] 
-**IsBoundToConfigTemplate** | Pointer to **bool** | If the network is bound to a config template | [optional] 
-**ConfigTemplateId** | Pointer to **string** | ID of the config template the network is being bound to | [optional] 
+**Mode** | Pointer to **string** | The site-to-site VPN mode. | [optional] 
+**Hubs** | Pointer to [**[]InlineResponse200116Hubs**](InlineResponse200116Hubs.md) | The list of VPN hubs, in order of preference. | [optional] 
+**Subnets** | Pointer to [**[]InlineResponse200116Subnets**](InlineResponse200116Subnets.md) | The list of local VPN subnets and their VPN presence. VLAN entries include vlanId and subnetting where applicable. When the corresponding NFO is enabled, NAT settings are returned for every VLAN; non-VLAN entries omit vlanId, subnetting, and nat.legacy. | [optional] 
+**Sgt** | Pointer to [**InlineResponse200116Sgt**](InlineResponse200116Sgt.md) |  | [optional] 
+**Subnet** | Pointer to [**InlineResponse200116Subnet**](InlineResponse200116Subnet.md) |  | [optional] 
+**HostTranslations** | Pointer to [**[]InlineResponse200116HostTranslations**](InlineResponse200116HostTranslations.md) | The list of VPN host translations. Host translations are supported starting from MX firmware version 26.1.2 | [optional] 
+**NatTraversal** | Pointer to [**InlineResponse200116NatTraversal**](InlineResponse200116NatTraversal.md) |  | [optional] 
 
 ## Methods
 
@@ -35,280 +31,180 @@ NewInlineResponse200116WithDefaults instantiates a new InlineResponse200116 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetMode
 
-`func (o *InlineResponse200116) GetId() string`
+`func (o *InlineResponse200116) GetMode() string`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetMode returns the Mode field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetModeOk
 
-`func (o *InlineResponse200116) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200116) GetModeOk() (*string, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetMode
 
-`func (o *InlineResponse200116) SetId(v string)`
+`func (o *InlineResponse200116) SetMode(v string)`
 
-SetId sets Id field to given value.
+SetMode sets Mode field to given value.
 
-### HasId
+### HasMode
 
-`func (o *InlineResponse200116) HasId() bool`
+`func (o *InlineResponse200116) HasMode() bool`
 
-HasId returns a boolean if a field has been set.
+HasMode returns a boolean if a field has been set.
 
-### GetOrganizationId
+### GetHubs
 
-`func (o *InlineResponse200116) GetOrganizationId() string`
+`func (o *InlineResponse200116) GetHubs() []InlineResponse200116Hubs`
 
-GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
+GetHubs returns the Hubs field if non-nil, zero value otherwise.
 
-### GetOrganizationIdOk
+### GetHubsOk
 
-`func (o *InlineResponse200116) GetOrganizationIdOk() (*string, bool)`
+`func (o *InlineResponse200116) GetHubsOk() (*[]InlineResponse200116Hubs, bool)`
 
-GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
+GetHubsOk returns a tuple with the Hubs field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrganizationId
+### SetHubs
 
-`func (o *InlineResponse200116) SetOrganizationId(v string)`
+`func (o *InlineResponse200116) SetHubs(v []InlineResponse200116Hubs)`
 
-SetOrganizationId sets OrganizationId field to given value.
+SetHubs sets Hubs field to given value.
 
-### HasOrganizationId
+### HasHubs
 
-`func (o *InlineResponse200116) HasOrganizationId() bool`
+`func (o *InlineResponse200116) HasHubs() bool`
 
-HasOrganizationId returns a boolean if a field has been set.
+HasHubs returns a boolean if a field has been set.
 
-### GetName
+### GetSubnets
 
-`func (o *InlineResponse200116) GetName() string`
+`func (o *InlineResponse200116) GetSubnets() []InlineResponse200116Subnets`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetSubnets returns the Subnets field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetSubnetsOk
 
-`func (o *InlineResponse200116) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200116) GetSubnetsOk() (*[]InlineResponse200116Subnets, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetSubnetsOk returns a tuple with the Subnets field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetSubnets
 
-`func (o *InlineResponse200116) SetName(v string)`
+`func (o *InlineResponse200116) SetSubnets(v []InlineResponse200116Subnets)`
 
-SetName sets Name field to given value.
+SetSubnets sets Subnets field to given value.
 
-### HasName
+### HasSubnets
 
-`func (o *InlineResponse200116) HasName() bool`
+`func (o *InlineResponse200116) HasSubnets() bool`
 
-HasName returns a boolean if a field has been set.
+HasSubnets returns a boolean if a field has been set.
 
-### GetProductTypes
+### GetSgt
 
-`func (o *InlineResponse200116) GetProductTypes() []string`
+`func (o *InlineResponse200116) GetSgt() InlineResponse200116Sgt`
 
-GetProductTypes returns the ProductTypes field if non-nil, zero value otherwise.
+GetSgt returns the Sgt field if non-nil, zero value otherwise.
 
-### GetProductTypesOk
+### GetSgtOk
 
-`func (o *InlineResponse200116) GetProductTypesOk() (*[]string, bool)`
+`func (o *InlineResponse200116) GetSgtOk() (*InlineResponse200116Sgt, bool)`
 
-GetProductTypesOk returns a tuple with the ProductTypes field if it's non-nil, zero value otherwise
+GetSgtOk returns a tuple with the Sgt field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetProductTypes
+### SetSgt
 
-`func (o *InlineResponse200116) SetProductTypes(v []string)`
+`func (o *InlineResponse200116) SetSgt(v InlineResponse200116Sgt)`
 
-SetProductTypes sets ProductTypes field to given value.
+SetSgt sets Sgt field to given value.
 
-### HasProductTypes
+### HasSgt
 
-`func (o *InlineResponse200116) HasProductTypes() bool`
+`func (o *InlineResponse200116) HasSgt() bool`
 
-HasProductTypes returns a boolean if a field has been set.
+HasSgt returns a boolean if a field has been set.
 
-### GetTimeZone
+### GetSubnet
 
-`func (o *InlineResponse200116) GetTimeZone() string`
+`func (o *InlineResponse200116) GetSubnet() InlineResponse200116Subnet`
 
-GetTimeZone returns the TimeZone field if non-nil, zero value otherwise.
+GetSubnet returns the Subnet field if non-nil, zero value otherwise.
 
-### GetTimeZoneOk
+### GetSubnetOk
 
-`func (o *InlineResponse200116) GetTimeZoneOk() (*string, bool)`
+`func (o *InlineResponse200116) GetSubnetOk() (*InlineResponse200116Subnet, bool)`
 
-GetTimeZoneOk returns a tuple with the TimeZone field if it's non-nil, zero value otherwise
+GetSubnetOk returns a tuple with the Subnet field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTimeZone
+### SetSubnet
 
-`func (o *InlineResponse200116) SetTimeZone(v string)`
+`func (o *InlineResponse200116) SetSubnet(v InlineResponse200116Subnet)`
 
-SetTimeZone sets TimeZone field to given value.
+SetSubnet sets Subnet field to given value.
 
-### HasTimeZone
+### HasSubnet
 
-`func (o *InlineResponse200116) HasTimeZone() bool`
+`func (o *InlineResponse200116) HasSubnet() bool`
 
-HasTimeZone returns a boolean if a field has been set.
+HasSubnet returns a boolean if a field has been set.
 
-### GetTags
+### GetHostTranslations
 
-`func (o *InlineResponse200116) GetTags() []string`
+`func (o *InlineResponse200116) GetHostTranslations() []InlineResponse200116HostTranslations`
 
-GetTags returns the Tags field if non-nil, zero value otherwise.
+GetHostTranslations returns the HostTranslations field if non-nil, zero value otherwise.
 
-### GetTagsOk
+### GetHostTranslationsOk
 
-`func (o *InlineResponse200116) GetTagsOk() (*[]string, bool)`
+`func (o *InlineResponse200116) GetHostTranslationsOk() (*[]InlineResponse200116HostTranslations, bool)`
 
-GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
+GetHostTranslationsOk returns a tuple with the HostTranslations field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTags
+### SetHostTranslations
 
-`func (o *InlineResponse200116) SetTags(v []string)`
+`func (o *InlineResponse200116) SetHostTranslations(v []InlineResponse200116HostTranslations)`
 
-SetTags sets Tags field to given value.
+SetHostTranslations sets HostTranslations field to given value.
 
-### HasTags
+### HasHostTranslations
 
-`func (o *InlineResponse200116) HasTags() bool`
+`func (o *InlineResponse200116) HasHostTranslations() bool`
 
-HasTags returns a boolean if a field has been set.
+HasHostTranslations returns a boolean if a field has been set.
 
-### GetEnrollmentString
+### GetNatTraversal
 
-`func (o *InlineResponse200116) GetEnrollmentString() string`
+`func (o *InlineResponse200116) GetNatTraversal() InlineResponse200116NatTraversal`
 
-GetEnrollmentString returns the EnrollmentString field if non-nil, zero value otherwise.
+GetNatTraversal returns the NatTraversal field if non-nil, zero value otherwise.
 
-### GetEnrollmentStringOk
+### GetNatTraversalOk
 
-`func (o *InlineResponse200116) GetEnrollmentStringOk() (*string, bool)`
+`func (o *InlineResponse200116) GetNatTraversalOk() (*InlineResponse200116NatTraversal, bool)`
 
-GetEnrollmentStringOk returns a tuple with the EnrollmentString field if it's non-nil, zero value otherwise
+GetNatTraversalOk returns a tuple with the NatTraversal field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnrollmentString
+### SetNatTraversal
 
-`func (o *InlineResponse200116) SetEnrollmentString(v string)`
+`func (o *InlineResponse200116) SetNatTraversal(v InlineResponse200116NatTraversal)`
 
-SetEnrollmentString sets EnrollmentString field to given value.
+SetNatTraversal sets NatTraversal field to given value.
 
-### HasEnrollmentString
+### HasNatTraversal
 
-`func (o *InlineResponse200116) HasEnrollmentString() bool`
+`func (o *InlineResponse200116) HasNatTraversal() bool`
 
-HasEnrollmentString returns a boolean if a field has been set.
-
-### GetUrl
-
-`func (o *InlineResponse200116) GetUrl() string`
-
-GetUrl returns the Url field if non-nil, zero value otherwise.
-
-### GetUrlOk
-
-`func (o *InlineResponse200116) GetUrlOk() (*string, bool)`
-
-GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUrl
-
-`func (o *InlineResponse200116) SetUrl(v string)`
-
-SetUrl sets Url field to given value.
-
-### HasUrl
-
-`func (o *InlineResponse200116) HasUrl() bool`
-
-HasUrl returns a boolean if a field has been set.
-
-### GetNotes
-
-`func (o *InlineResponse200116) GetNotes() string`
-
-GetNotes returns the Notes field if non-nil, zero value otherwise.
-
-### GetNotesOk
-
-`func (o *InlineResponse200116) GetNotesOk() (*string, bool)`
-
-GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNotes
-
-`func (o *InlineResponse200116) SetNotes(v string)`
-
-SetNotes sets Notes field to given value.
-
-### HasNotes
-
-`func (o *InlineResponse200116) HasNotes() bool`
-
-HasNotes returns a boolean if a field has been set.
-
-### GetIsBoundToConfigTemplate
-
-`func (o *InlineResponse200116) GetIsBoundToConfigTemplate() bool`
-
-GetIsBoundToConfigTemplate returns the IsBoundToConfigTemplate field if non-nil, zero value otherwise.
-
-### GetIsBoundToConfigTemplateOk
-
-`func (o *InlineResponse200116) GetIsBoundToConfigTemplateOk() (*bool, bool)`
-
-GetIsBoundToConfigTemplateOk returns a tuple with the IsBoundToConfigTemplate field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIsBoundToConfigTemplate
-
-`func (o *InlineResponse200116) SetIsBoundToConfigTemplate(v bool)`
-
-SetIsBoundToConfigTemplate sets IsBoundToConfigTemplate field to given value.
-
-### HasIsBoundToConfigTemplate
-
-`func (o *InlineResponse200116) HasIsBoundToConfigTemplate() bool`
-
-HasIsBoundToConfigTemplate returns a boolean if a field has been set.
-
-### GetConfigTemplateId
-
-`func (o *InlineResponse200116) GetConfigTemplateId() string`
-
-GetConfigTemplateId returns the ConfigTemplateId field if non-nil, zero value otherwise.
-
-### GetConfigTemplateIdOk
-
-`func (o *InlineResponse200116) GetConfigTemplateIdOk() (*string, bool)`
-
-GetConfigTemplateIdOk returns a tuple with the ConfigTemplateId field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetConfigTemplateId
-
-`func (o *InlineResponse200116) SetConfigTemplateId(v string)`
-
-SetConfigTemplateId sets ConfigTemplateId field to given value.
-
-### HasConfigTemplateId
-
-`func (o *InlineResponse200116) HasConfigTemplateId() bool`
-
-HasConfigTemplateId returns a boolean if a field has been set.
+HasNatTraversal returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,17 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | Wireless LAN controller cloud ID | [optional] 
-**Mode** | Pointer to **string** | Wireless LAN controller redundancy SSO (stateful switchover) | [optional] 
-**Enabled** | Pointer to **bool** | Wireless LAN controller redundancy enablement | [optional] 
-**Failover** | Pointer to [**InlineResponse200548Failover**](InlineResponse200548Failover.md) |  | [optional] 
-**MobilityMac** | Pointer to **string** | Wireless LAN controller redundancy mobility mac  | [optional] 
+**Network** | [**InlineResponse200382Network**](InlineResponse200382Network.md) |  | 
+**Ssid** | [**InlineResponse200548Ssid**](InlineResponse200548Ssid.md) |  | 
+**Clients** | [**InlineResponse200548Clients**](InlineResponse200548Clients.md) |  | 
+**Devices** | [**InlineResponse200548Devices**](InlineResponse200548Devices.md) |  | 
+**Usage** | [**InlineResponse200548Usage**](InlineResponse200548Usage.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200548Items
 
-`func NewInlineResponse200548Items() *InlineResponse200548Items`
+`func NewInlineResponse200548Items(network InlineResponse200382Network, ssid InlineResponse200548Ssid, clients InlineResponse200548Clients, devices InlineResponse200548Devices, usage InlineResponse200548Usage, ) *InlineResponse200548Items`
 
 NewInlineResponse200548Items instantiates a new InlineResponse200548Items object
 This constructor will assign default values to properties that have it defined,
@@ -29,130 +29,105 @@ NewInlineResponse200548ItemsWithDefaults instantiates a new InlineResponse200548
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSerial
+### GetNetwork
 
-`func (o *InlineResponse200548Items) GetSerial() string`
+`func (o *InlineResponse200548Items) GetNetwork() InlineResponse200382Network`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetNetworkOk
 
-`func (o *InlineResponse200548Items) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200548Items) GetNetworkOk() (*InlineResponse200382Network, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetNetwork
 
-`func (o *InlineResponse200548Items) SetSerial(v string)`
+`func (o *InlineResponse200548Items) SetNetwork(v InlineResponse200382Network)`
 
-SetSerial sets Serial field to given value.
+SetNetwork sets Network field to given value.
 
-### HasSerial
 
-`func (o *InlineResponse200548Items) HasSerial() bool`
+### GetSsid
 
-HasSerial returns a boolean if a field has been set.
+`func (o *InlineResponse200548Items) GetSsid() InlineResponse200548Ssid`
 
-### GetMode
+GetSsid returns the Ssid field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200548Items) GetMode() string`
+### GetSsidOk
 
-GetMode returns the Mode field if non-nil, zero value otherwise.
+`func (o *InlineResponse200548Items) GetSsidOk() (*InlineResponse200548Ssid, bool)`
 
-### GetModeOk
-
-`func (o *InlineResponse200548Items) GetModeOk() (*string, bool)`
-
-GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
+GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMode
+### SetSsid
 
-`func (o *InlineResponse200548Items) SetMode(v string)`
+`func (o *InlineResponse200548Items) SetSsid(v InlineResponse200548Ssid)`
 
-SetMode sets Mode field to given value.
+SetSsid sets Ssid field to given value.
 
-### HasMode
 
-`func (o *InlineResponse200548Items) HasMode() bool`
+### GetClients
 
-HasMode returns a boolean if a field has been set.
+`func (o *InlineResponse200548Items) GetClients() InlineResponse200548Clients`
 
-### GetEnabled
+GetClients returns the Clients field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200548Items) GetEnabled() bool`
+### GetClientsOk
 
-GetEnabled returns the Enabled field if non-nil, zero value otherwise.
+`func (o *InlineResponse200548Items) GetClientsOk() (*InlineResponse200548Clients, bool)`
 
-### GetEnabledOk
-
-`func (o *InlineResponse200548Items) GetEnabledOk() (*bool, bool)`
-
-GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnabled
+### SetClients
 
-`func (o *InlineResponse200548Items) SetEnabled(v bool)`
+`func (o *InlineResponse200548Items) SetClients(v InlineResponse200548Clients)`
 
-SetEnabled sets Enabled field to given value.
+SetClients sets Clients field to given value.
 
-### HasEnabled
 
-`func (o *InlineResponse200548Items) HasEnabled() bool`
+### GetDevices
 
-HasEnabled returns a boolean if a field has been set.
+`func (o *InlineResponse200548Items) GetDevices() InlineResponse200548Devices`
 
-### GetFailover
+GetDevices returns the Devices field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200548Items) GetFailover() InlineResponse200548Failover`
+### GetDevicesOk
 
-GetFailover returns the Failover field if non-nil, zero value otherwise.
+`func (o *InlineResponse200548Items) GetDevicesOk() (*InlineResponse200548Devices, bool)`
 
-### GetFailoverOk
-
-`func (o *InlineResponse200548Items) GetFailoverOk() (*InlineResponse200548Failover, bool)`
-
-GetFailoverOk returns a tuple with the Failover field if it's non-nil, zero value otherwise
+GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFailover
+### SetDevices
 
-`func (o *InlineResponse200548Items) SetFailover(v InlineResponse200548Failover)`
+`func (o *InlineResponse200548Items) SetDevices(v InlineResponse200548Devices)`
 
-SetFailover sets Failover field to given value.
+SetDevices sets Devices field to given value.
 
-### HasFailover
 
-`func (o *InlineResponse200548Items) HasFailover() bool`
+### GetUsage
 
-HasFailover returns a boolean if a field has been set.
+`func (o *InlineResponse200548Items) GetUsage() InlineResponse200548Usage`
 
-### GetMobilityMac
+GetUsage returns the Usage field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200548Items) GetMobilityMac() string`
+### GetUsageOk
 
-GetMobilityMac returns the MobilityMac field if non-nil, zero value otherwise.
+`func (o *InlineResponse200548Items) GetUsageOk() (*InlineResponse200548Usage, bool)`
 
-### GetMobilityMacOk
-
-`func (o *InlineResponse200548Items) GetMobilityMacOk() (*string, bool)`
-
-GetMobilityMacOk returns a tuple with the MobilityMac field if it's non-nil, zero value otherwise
+GetUsageOk returns a tuple with the Usage field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMobilityMac
+### SetUsage
 
-`func (o *InlineResponse200548Items) SetMobilityMac(v string)`
+`func (o *InlineResponse200548Items) SetUsage(v InlineResponse200548Usage)`
 
-SetMobilityMac sets MobilityMac field to given value.
+SetUsage sets Usage field to given value.
 
-### HasMobilityMac
-
-`func (o *InlineResponse200548Items) HasMobilityMac() bool`
-
-HasMobilityMac returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

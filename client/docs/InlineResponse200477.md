@@ -4,11 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Application** | Pointer to **string** | Name of the Application | [optional] 
-**Total** | Pointer to **float32** | Total usage of the Application, in megabytes | [optional] 
-**Downstream** | Pointer to **float32** | Downstream usage of the Application, in megabytes | [optional] 
-**Upstream** | Pointer to **float32** | Upstream usage of the Application, in megabytes | [optional] 
-**Percentage** | Pointer to **float32** | Percent usage of the Application | [optional] 
+**Id** | Pointer to **string** | Unique identifier for the application category | [optional] 
+**Name** | Pointer to **string** | Name of the application category | [optional] 
+**Applications** | Pointer to [**[]OrganizationsOrganizationIdPoliciesGlobalFirewallApplicationCategoriesApplications**](OrganizationsOrganizationIdPoliciesGlobalFirewallApplicationCategoriesApplications.md) | List of applications in this category | [optional] 
 
 ## Methods
 
@@ -29,130 +27,80 @@ NewInlineResponse200477WithDefaults instantiates a new InlineResponse200477 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetApplication
+### GetId
 
-`func (o *InlineResponse200477) GetApplication() string`
+`func (o *InlineResponse200477) GetId() string`
 
-GetApplication returns the Application field if non-nil, zero value otherwise.
+GetId returns the Id field if non-nil, zero value otherwise.
 
-### GetApplicationOk
+### GetIdOk
 
-`func (o *InlineResponse200477) GetApplicationOk() (*string, bool)`
+`func (o *InlineResponse200477) GetIdOk() (*string, bool)`
 
-GetApplicationOk returns a tuple with the Application field if it's non-nil, zero value otherwise
+GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetApplication
+### SetId
 
-`func (o *InlineResponse200477) SetApplication(v string)`
+`func (o *InlineResponse200477) SetId(v string)`
 
-SetApplication sets Application field to given value.
+SetId sets Id field to given value.
 
-### HasApplication
+### HasId
 
-`func (o *InlineResponse200477) HasApplication() bool`
+`func (o *InlineResponse200477) HasId() bool`
 
-HasApplication returns a boolean if a field has been set.
+HasId returns a boolean if a field has been set.
 
-### GetTotal
+### GetName
 
-`func (o *InlineResponse200477) GetTotal() float32`
+`func (o *InlineResponse200477) GetName() string`
 
-GetTotal returns the Total field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetTotalOk
+### GetNameOk
 
-`func (o *InlineResponse200477) GetTotalOk() (*float32, bool)`
+`func (o *InlineResponse200477) GetNameOk() (*string, bool)`
 
-GetTotalOk returns a tuple with the Total field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTotal
+### SetName
 
-`func (o *InlineResponse200477) SetTotal(v float32)`
+`func (o *InlineResponse200477) SetName(v string)`
 
-SetTotal sets Total field to given value.
+SetName sets Name field to given value.
 
-### HasTotal
+### HasName
 
-`func (o *InlineResponse200477) HasTotal() bool`
+`func (o *InlineResponse200477) HasName() bool`
 
-HasTotal returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetDownstream
+### GetApplications
 
-`func (o *InlineResponse200477) GetDownstream() float32`
+`func (o *InlineResponse200477) GetApplications() []OrganizationsOrganizationIdPoliciesGlobalFirewallApplicationCategoriesApplications`
 
-GetDownstream returns the Downstream field if non-nil, zero value otherwise.
+GetApplications returns the Applications field if non-nil, zero value otherwise.
 
-### GetDownstreamOk
+### GetApplicationsOk
 
-`func (o *InlineResponse200477) GetDownstreamOk() (*float32, bool)`
+`func (o *InlineResponse200477) GetApplicationsOk() (*[]OrganizationsOrganizationIdPoliciesGlobalFirewallApplicationCategoriesApplications, bool)`
 
-GetDownstreamOk returns a tuple with the Downstream field if it's non-nil, zero value otherwise
+GetApplicationsOk returns a tuple with the Applications field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDownstream
+### SetApplications
 
-`func (o *InlineResponse200477) SetDownstream(v float32)`
+`func (o *InlineResponse200477) SetApplications(v []OrganizationsOrganizationIdPoliciesGlobalFirewallApplicationCategoriesApplications)`
 
-SetDownstream sets Downstream field to given value.
+SetApplications sets Applications field to given value.
 
-### HasDownstream
+### HasApplications
 
-`func (o *InlineResponse200477) HasDownstream() bool`
+`func (o *InlineResponse200477) HasApplications() bool`
 
-HasDownstream returns a boolean if a field has been set.
-
-### GetUpstream
-
-`func (o *InlineResponse200477) GetUpstream() float32`
-
-GetUpstream returns the Upstream field if non-nil, zero value otherwise.
-
-### GetUpstreamOk
-
-`func (o *InlineResponse200477) GetUpstreamOk() (*float32, bool)`
-
-GetUpstreamOk returns a tuple with the Upstream field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUpstream
-
-`func (o *InlineResponse200477) SetUpstream(v float32)`
-
-SetUpstream sets Upstream field to given value.
-
-### HasUpstream
-
-`func (o *InlineResponse200477) HasUpstream() bool`
-
-HasUpstream returns a boolean if a field has been set.
-
-### GetPercentage
-
-`func (o *InlineResponse200477) GetPercentage() float32`
-
-GetPercentage returns the Percentage field if non-nil, zero value otherwise.
-
-### GetPercentageOk
-
-`func (o *InlineResponse200477) GetPercentageOk() (*float32, bool)`
-
-GetPercentageOk returns a tuple with the Percentage field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPercentage
-
-`func (o *InlineResponse200477) SetPercentage(v float32)`
-
-SetPercentage sets Percentage field to given value.
-
-### HasPercentage
-
-`func (o *InlineResponse200477) HasPercentage() bool`
-
-HasPercentage returns a boolean if a field has been set.
+HasApplications returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

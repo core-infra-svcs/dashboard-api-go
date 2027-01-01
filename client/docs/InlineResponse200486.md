@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**SourceSerial** | Pointer to **string** | Serial number of the source switch (must be on a network not bound to a template) | [optional] 
-**TargetSerials** | Pointer to **[]string** | Array of serial numbers of one or more target switches (must be on a network not bound to a template) | [optional] 
+**Items** | Pointer to [**[]InlineResponse200486Items**](InlineResponse200486Items.md) | List of available network enforcement targets according to the provided filters. Maximum 100 items per page. | [optional] 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200486WithDefaults instantiates a new InlineResponse200486 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSourceSerial
+### GetItems
 
-`func (o *InlineResponse200486) GetSourceSerial() string`
+`func (o *InlineResponse200486) GetItems() []InlineResponse200486Items`
 
-GetSourceSerial returns the SourceSerial field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetSourceSerialOk
+### GetItemsOk
 
-`func (o *InlineResponse200486) GetSourceSerialOk() (*string, bool)`
+`func (o *InlineResponse200486) GetItemsOk() (*[]InlineResponse200486Items, bool)`
 
-GetSourceSerialOk returns a tuple with the SourceSerial field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSourceSerial
+### SetItems
 
-`func (o *InlineResponse200486) SetSourceSerial(v string)`
+`func (o *InlineResponse200486) SetItems(v []InlineResponse200486Items)`
 
-SetSourceSerial sets SourceSerial field to given value.
+SetItems sets Items field to given value.
 
-### HasSourceSerial
+### HasItems
 
-`func (o *InlineResponse200486) HasSourceSerial() bool`
+`func (o *InlineResponse200486) HasItems() bool`
 
-HasSourceSerial returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
-### GetTargetSerials
+### GetMeta
 
-`func (o *InlineResponse200486) GetTargetSerials() []string`
+`func (o *InlineResponse200486) GetMeta() InlineResponse200288Meta`
 
-GetTargetSerials returns the TargetSerials field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetTargetSerialsOk
+### GetMetaOk
 
-`func (o *InlineResponse200486) GetTargetSerialsOk() (*[]string, bool)`
+`func (o *InlineResponse200486) GetMetaOk() (*InlineResponse200288Meta, bool)`
 
-GetTargetSerialsOk returns a tuple with the TargetSerials field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTargetSerials
+### SetMeta
 
-`func (o *InlineResponse200486) SetTargetSerials(v []string)`
+`func (o *InlineResponse200486) SetMeta(v InlineResponse200288Meta)`
 
-SetTargetSerials sets TargetSerials field to given value.
+SetMeta sets Meta field to given value.
 
-### HasTargetSerials
+### HasMeta
 
-`func (o *InlineResponse200486) HasTargetSerials() bool`
+`func (o *InlineResponse200486) HasMeta() bool`
 
-HasTargetSerials returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

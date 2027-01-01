@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**WanTrafficUplinkPreferences** | Pointer to [**[]InlineResponse20090WanTrafficUplinkPreferences**](InlineResponse20090WanTrafficUplinkPreferences.md) | policies with respective traffic filters for an MX network | [optional] 
+**Assigned** | Pointer to [**[]InlineResponse20090Assigned**](InlineResponse20090Assigned.md) | RF Profiles | [optional] 
 
 ## Methods
 
@@ -25,30 +25,30 @@ NewInlineResponse20090WithDefaults instantiates a new InlineResponse20090 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetWanTrafficUplinkPreferences
+### GetAssigned
 
-`func (o *InlineResponse20090) GetWanTrafficUplinkPreferences() []InlineResponse20090WanTrafficUplinkPreferences`
+`func (o *InlineResponse20090) GetAssigned() []InlineResponse20090Assigned`
 
-GetWanTrafficUplinkPreferences returns the WanTrafficUplinkPreferences field if non-nil, zero value otherwise.
+GetAssigned returns the Assigned field if non-nil, zero value otherwise.
 
-### GetWanTrafficUplinkPreferencesOk
+### GetAssignedOk
 
-`func (o *InlineResponse20090) GetWanTrafficUplinkPreferencesOk() (*[]InlineResponse20090WanTrafficUplinkPreferences, bool)`
+`func (o *InlineResponse20090) GetAssignedOk() (*[]InlineResponse20090Assigned, bool)`
 
-GetWanTrafficUplinkPreferencesOk returns a tuple with the WanTrafficUplinkPreferences field if it's non-nil, zero value otherwise
+GetAssignedOk returns a tuple with the Assigned field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetWanTrafficUplinkPreferences
+### SetAssigned
 
-`func (o *InlineResponse20090) SetWanTrafficUplinkPreferences(v []InlineResponse20090WanTrafficUplinkPreferences)`
+`func (o *InlineResponse20090) SetAssigned(v []InlineResponse20090Assigned)`
 
-SetWanTrafficUplinkPreferences sets WanTrafficUplinkPreferences field to given value.
+SetAssigned sets Assigned field to given value.
 
-### HasWanTrafficUplinkPreferences
+### HasAssigned
 
-`func (o *InlineResponse20090) HasWanTrafficUplinkPreferences() bool`
+`func (o *InlineResponse20090) HasAssigned() bool`
 
-HasWanTrafficUplinkPreferences returns a boolean if a field has been set.
+HasAssigned returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

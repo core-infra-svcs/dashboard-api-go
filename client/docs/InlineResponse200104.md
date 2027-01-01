@@ -4,16 +4,18 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkId** | **string** | ID of the network whose VPN exclusion rules are returned. | 
-**NetworkName** | **string** | Name of the network whose VPN exclusion rules are returned. | 
-**Custom** | [**[]InlineResponse200104Custom**](InlineResponse200104Custom.md) | Custom VPN exclusion rules. | 
-**MajorApplications** | [**[]InlineResponse200104MajorApplications**](InlineResponse200104MajorApplications.md) | Major Application based VPN exclusion rules. | 
+**ActiveActiveAutoVpnEnabled** | Pointer to **bool** | Whether active-active AutoVPN is enabled | [optional] 
+**DefaultUplink** | Pointer to **string** | The default uplink. Must be a WAN interface &#39;wanX&#39; | [optional] 
+**LoadBalancingEnabled** | Pointer to **bool** | Whether load balancing is enabled | [optional] 
+**FailoverAndFailback** | Pointer to [**InlineResponse200104FailoverAndFailback**](InlineResponse200104FailoverAndFailback.md) |  | [optional] 
+**WanTrafficUplinkPreferences** | Pointer to [**[]InlineResponse200104WanTrafficUplinkPreferences**](InlineResponse200104WanTrafficUplinkPreferences.md) | Uplink preference rules for WAN traffic | [optional] 
+**VpnTrafficUplinkPreferences** | Pointer to [**[]InlineResponse200104VpnTrafficUplinkPreferences**](InlineResponse200104VpnTrafficUplinkPreferences.md) | Uplink preference rules for VPN traffic | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200104
 
-`func NewInlineResponse200104(networkId string, networkName string, custom []InlineResponse200104Custom, majorApplications []InlineResponse200104MajorApplications, ) *InlineResponse200104`
+`func NewInlineResponse200104() *InlineResponse200104`
 
 NewInlineResponse200104 instantiates a new InlineResponse200104 object
 This constructor will assign default values to properties that have it defined,
@@ -28,85 +30,155 @@ NewInlineResponse200104WithDefaults instantiates a new InlineResponse200104 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkId
+### GetActiveActiveAutoVpnEnabled
 
-`func (o *InlineResponse200104) GetNetworkId() string`
+`func (o *InlineResponse200104) GetActiveActiveAutoVpnEnabled() bool`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetActiveActiveAutoVpnEnabled returns the ActiveActiveAutoVpnEnabled field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetActiveActiveAutoVpnEnabledOk
 
-`func (o *InlineResponse200104) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200104) GetActiveActiveAutoVpnEnabledOk() (*bool, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetActiveActiveAutoVpnEnabledOk returns a tuple with the ActiveActiveAutoVpnEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetActiveActiveAutoVpnEnabled
 
-`func (o *InlineResponse200104) SetNetworkId(v string)`
+`func (o *InlineResponse200104) SetActiveActiveAutoVpnEnabled(v bool)`
 
-SetNetworkId sets NetworkId field to given value.
+SetActiveActiveAutoVpnEnabled sets ActiveActiveAutoVpnEnabled field to given value.
 
+### HasActiveActiveAutoVpnEnabled
 
-### GetNetworkName
+`func (o *InlineResponse200104) HasActiveActiveAutoVpnEnabled() bool`
 
-`func (o *InlineResponse200104) GetNetworkName() string`
+HasActiveActiveAutoVpnEnabled returns a boolean if a field has been set.
 
-GetNetworkName returns the NetworkName field if non-nil, zero value otherwise.
+### GetDefaultUplink
 
-### GetNetworkNameOk
+`func (o *InlineResponse200104) GetDefaultUplink() string`
 
-`func (o *InlineResponse200104) GetNetworkNameOk() (*string, bool)`
+GetDefaultUplink returns the DefaultUplink field if non-nil, zero value otherwise.
 
-GetNetworkNameOk returns a tuple with the NetworkName field if it's non-nil, zero value otherwise
+### GetDefaultUplinkOk
+
+`func (o *InlineResponse200104) GetDefaultUplinkOk() (*string, bool)`
+
+GetDefaultUplinkOk returns a tuple with the DefaultUplink field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkName
+### SetDefaultUplink
 
-`func (o *InlineResponse200104) SetNetworkName(v string)`
+`func (o *InlineResponse200104) SetDefaultUplink(v string)`
 
-SetNetworkName sets NetworkName field to given value.
+SetDefaultUplink sets DefaultUplink field to given value.
 
+### HasDefaultUplink
 
-### GetCustom
+`func (o *InlineResponse200104) HasDefaultUplink() bool`
 
-`func (o *InlineResponse200104) GetCustom() []InlineResponse200104Custom`
+HasDefaultUplink returns a boolean if a field has been set.
 
-GetCustom returns the Custom field if non-nil, zero value otherwise.
+### GetLoadBalancingEnabled
 
-### GetCustomOk
+`func (o *InlineResponse200104) GetLoadBalancingEnabled() bool`
 
-`func (o *InlineResponse200104) GetCustomOk() (*[]InlineResponse200104Custom, bool)`
+GetLoadBalancingEnabled returns the LoadBalancingEnabled field if non-nil, zero value otherwise.
 
-GetCustomOk returns a tuple with the Custom field if it's non-nil, zero value otherwise
+### GetLoadBalancingEnabledOk
+
+`func (o *InlineResponse200104) GetLoadBalancingEnabledOk() (*bool, bool)`
+
+GetLoadBalancingEnabledOk returns a tuple with the LoadBalancingEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCustom
+### SetLoadBalancingEnabled
 
-`func (o *InlineResponse200104) SetCustom(v []InlineResponse200104Custom)`
+`func (o *InlineResponse200104) SetLoadBalancingEnabled(v bool)`
 
-SetCustom sets Custom field to given value.
+SetLoadBalancingEnabled sets LoadBalancingEnabled field to given value.
 
+### HasLoadBalancingEnabled
 
-### GetMajorApplications
+`func (o *InlineResponse200104) HasLoadBalancingEnabled() bool`
 
-`func (o *InlineResponse200104) GetMajorApplications() []InlineResponse200104MajorApplications`
+HasLoadBalancingEnabled returns a boolean if a field has been set.
 
-GetMajorApplications returns the MajorApplications field if non-nil, zero value otherwise.
+### GetFailoverAndFailback
 
-### GetMajorApplicationsOk
+`func (o *InlineResponse200104) GetFailoverAndFailback() InlineResponse200104FailoverAndFailback`
 
-`func (o *InlineResponse200104) GetMajorApplicationsOk() (*[]InlineResponse200104MajorApplications, bool)`
+GetFailoverAndFailback returns the FailoverAndFailback field if non-nil, zero value otherwise.
 
-GetMajorApplicationsOk returns a tuple with the MajorApplications field if it's non-nil, zero value otherwise
+### GetFailoverAndFailbackOk
+
+`func (o *InlineResponse200104) GetFailoverAndFailbackOk() (*InlineResponse200104FailoverAndFailback, bool)`
+
+GetFailoverAndFailbackOk returns a tuple with the FailoverAndFailback field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMajorApplications
+### SetFailoverAndFailback
 
-`func (o *InlineResponse200104) SetMajorApplications(v []InlineResponse200104MajorApplications)`
+`func (o *InlineResponse200104) SetFailoverAndFailback(v InlineResponse200104FailoverAndFailback)`
 
-SetMajorApplications sets MajorApplications field to given value.
+SetFailoverAndFailback sets FailoverAndFailback field to given value.
 
+### HasFailoverAndFailback
+
+`func (o *InlineResponse200104) HasFailoverAndFailback() bool`
+
+HasFailoverAndFailback returns a boolean if a field has been set.
+
+### GetWanTrafficUplinkPreferences
+
+`func (o *InlineResponse200104) GetWanTrafficUplinkPreferences() []InlineResponse200104WanTrafficUplinkPreferences`
+
+GetWanTrafficUplinkPreferences returns the WanTrafficUplinkPreferences field if non-nil, zero value otherwise.
+
+### GetWanTrafficUplinkPreferencesOk
+
+`func (o *InlineResponse200104) GetWanTrafficUplinkPreferencesOk() (*[]InlineResponse200104WanTrafficUplinkPreferences, bool)`
+
+GetWanTrafficUplinkPreferencesOk returns a tuple with the WanTrafficUplinkPreferences field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWanTrafficUplinkPreferences
+
+`func (o *InlineResponse200104) SetWanTrafficUplinkPreferences(v []InlineResponse200104WanTrafficUplinkPreferences)`
+
+SetWanTrafficUplinkPreferences sets WanTrafficUplinkPreferences field to given value.
+
+### HasWanTrafficUplinkPreferences
+
+`func (o *InlineResponse200104) HasWanTrafficUplinkPreferences() bool`
+
+HasWanTrafficUplinkPreferences returns a boolean if a field has been set.
+
+### GetVpnTrafficUplinkPreferences
+
+`func (o *InlineResponse200104) GetVpnTrafficUplinkPreferences() []InlineResponse200104VpnTrafficUplinkPreferences`
+
+GetVpnTrafficUplinkPreferences returns the VpnTrafficUplinkPreferences field if non-nil, zero value otherwise.
+
+### GetVpnTrafficUplinkPreferencesOk
+
+`func (o *InlineResponse200104) GetVpnTrafficUplinkPreferencesOk() (*[]InlineResponse200104VpnTrafficUplinkPreferences, bool)`
+
+GetVpnTrafficUplinkPreferencesOk returns a tuple with the VpnTrafficUplinkPreferences field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVpnTrafficUplinkPreferences
+
+`func (o *InlineResponse200104) SetVpnTrafficUplinkPreferences(v []InlineResponse200104VpnTrafficUplinkPreferences)`
+
+SetVpnTrafficUplinkPreferences sets VpnTrafficUplinkPreferences field to given value.
+
+### HasVpnTrafficUplinkPreferences
+
+`func (o *InlineResponse200104) HasVpnTrafficUplinkPreferences() bool`
+
+HasVpnTrafficUplinkPreferences returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

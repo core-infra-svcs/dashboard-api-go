@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Domains** | Pointer to **[]string** | Domain names currently excluded from Umbrella DNS routing | [optional] 
+**Umbrella** | Pointer to [**InlineResponse200106Umbrella**](InlineResponse200106Umbrella.md) |  | [optional] 
 
 ## Methods
 
@@ -25,30 +25,30 @@ NewInlineResponse200106WithDefaults instantiates a new InlineResponse200106 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDomains
+### GetUmbrella
 
-`func (o *InlineResponse200106) GetDomains() []string`
+`func (o *InlineResponse200106) GetUmbrella() InlineResponse200106Umbrella`
 
-GetDomains returns the Domains field if non-nil, zero value otherwise.
+GetUmbrella returns the Umbrella field if non-nil, zero value otherwise.
 
-### GetDomainsOk
+### GetUmbrellaOk
 
-`func (o *InlineResponse200106) GetDomainsOk() (*[]string, bool)`
+`func (o *InlineResponse200106) GetUmbrellaOk() (*InlineResponse200106Umbrella, bool)`
 
-GetDomainsOk returns a tuple with the Domains field if it's non-nil, zero value otherwise
+GetUmbrellaOk returns a tuple with the Umbrella field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDomains
+### SetUmbrella
 
-`func (o *InlineResponse200106) SetDomains(v []string)`
+`func (o *InlineResponse200106) SetUmbrella(v InlineResponse200106Umbrella)`
 
-SetDomains sets Domains field to given value.
+SetUmbrella sets Umbrella field to given value.
 
-### HasDomains
+### HasUmbrella
 
-`func (o *InlineResponse200106) HasDomains() bool`
+`func (o *InlineResponse200106) HasUmbrella() bool`
 
-HasDomains returns a boolean if a field has been set.
+HasUmbrella returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

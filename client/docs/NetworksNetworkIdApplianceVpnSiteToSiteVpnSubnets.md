@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **LocalSubnet** | Pointer to **string** | The CIDR notation subnet used within the VPN. Required for standalone networks. | [optional] 
 **UseVpn** | Pointer to **bool** | Indicates the presence of the subnet in the VPN | [optional] 
-**Nat** | Pointer to [**InlineResponse200114Nat**](InlineResponse200114Nat.md) |  | [optional] 
+**Nat** | Pointer to [**InlineResponse200116Nat**](InlineResponse200116Nat.md) |  | [optional] 
 
 ## Methods
 
@@ -79,20 +79,20 @@ HasUseVpn returns a boolean if a field has been set.
 
 ### GetNat
 
-`func (o *NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets) GetNat() InlineResponse200114Nat`
+`func (o *NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets) GetNat() InlineResponse200116Nat`
 
 GetNat returns the Nat field if non-nil, zero value otherwise.
 
 ### GetNatOk
 
-`func (o *NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets) GetNatOk() (*InlineResponse200114Nat, bool)`
+`func (o *NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets) GetNatOk() (*InlineResponse200116Nat, bool)`
 
 GetNatOk returns a tuple with the Nat field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNat
 
-`func (o *NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets) SetNat(v InlineResponse200114Nat)`
+`func (o *NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets) SetNat(v InlineResponse200116Nat)`
 
 SetNat sets Nat field to given value.
 

@@ -4,10 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**BackgroundTraffic** | Pointer to [**InlineResponse20065LatencyStatsBackgroundTraffic**](InlineResponse20065LatencyStatsBackgroundTraffic.md) |  | [optional] 
-**BestEffortTraffic** | Pointer to [**InlineResponse20065LatencyStatsBestEffortTraffic**](InlineResponse20065LatencyStatsBestEffortTraffic.md) |  | [optional] 
-**VideoTraffic** | Pointer to [**InlineResponse20065LatencyStatsVideoTraffic**](InlineResponse20065LatencyStatsVideoTraffic.md) |  | [optional] 
-**VoiceTraffic** | Pointer to [**InlineResponse20065LatencyStatsVoiceTraffic**](InlineResponse20065LatencyStatsVoiceTraffic.md) |  | [optional] 
+**BackgroundTraffic** | Pointer to [**InlineResponse20066LatencyStatsBackgroundTraffic**](InlineResponse20066LatencyStatsBackgroundTraffic.md) |  | [optional] 
+**BestEffortTraffic** | Pointer to [**InlineResponse20066LatencyStatsBestEffortTraffic**](InlineResponse20066LatencyStatsBestEffortTraffic.md) |  | [optional] 
+**VideoTraffic** | Pointer to [**InlineResponse20066LatencyStatsVideoTraffic**](InlineResponse20066LatencyStatsVideoTraffic.md) |  | [optional] 
+**VoiceTraffic** | Pointer to [**InlineResponse20066LatencyStatsVoiceTraffic**](InlineResponse20066LatencyStatsVoiceTraffic.md) |  | [optional] 
 
 ## Methods
 
@@ -30,20 +30,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetBackgroundTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBackgroundTraffic() InlineResponse20065LatencyStatsBackgroundTraffic`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBackgroundTraffic() InlineResponse20066LatencyStatsBackgroundTraffic`
 
 GetBackgroundTraffic returns the BackgroundTraffic field if non-nil, zero value otherwise.
 
 ### GetBackgroundTrafficOk
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBackgroundTrafficOk() (*InlineResponse20065LatencyStatsBackgroundTraffic, bool)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBackgroundTrafficOk() (*InlineResponse20066LatencyStatsBackgroundTraffic, bool)`
 
 GetBackgroundTrafficOk returns a tuple with the BackgroundTraffic field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetBackgroundTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetBackgroundTraffic(v InlineResponse20065LatencyStatsBackgroundTraffic)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetBackgroundTraffic(v InlineResponse20066LatencyStatsBackgroundTraffic)`
 
 SetBackgroundTraffic sets BackgroundTraffic field to given value.
 
@@ -55,20 +55,20 @@ HasBackgroundTraffic returns a boolean if a field has been set.
 
 ### GetBestEffortTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBestEffortTraffic() InlineResponse20065LatencyStatsBestEffortTraffic`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBestEffortTraffic() InlineResponse20066LatencyStatsBestEffortTraffic`
 
 GetBestEffortTraffic returns the BestEffortTraffic field if non-nil, zero value otherwise.
 
 ### GetBestEffortTrafficOk
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBestEffortTrafficOk() (*InlineResponse20065LatencyStatsBestEffortTraffic, bool)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetBestEffortTrafficOk() (*InlineResponse20066LatencyStatsBestEffortTraffic, bool)`
 
 GetBestEffortTrafficOk returns a tuple with the BestEffortTraffic field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetBestEffortTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetBestEffortTraffic(v InlineResponse20065LatencyStatsBestEffortTraffic)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetBestEffortTraffic(v InlineResponse20066LatencyStatsBestEffortTraffic)`
 
 SetBestEffortTraffic sets BestEffortTraffic field to given value.
 
@@ -80,20 +80,20 @@ HasBestEffortTraffic returns a boolean if a field has been set.
 
 ### GetVideoTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVideoTraffic() InlineResponse20065LatencyStatsVideoTraffic`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVideoTraffic() InlineResponse20066LatencyStatsVideoTraffic`
 
 GetVideoTraffic returns the VideoTraffic field if non-nil, zero value otherwise.
 
 ### GetVideoTrafficOk
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVideoTrafficOk() (*InlineResponse20065LatencyStatsVideoTraffic, bool)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVideoTrafficOk() (*InlineResponse20066LatencyStatsVideoTraffic, bool)`
 
 GetVideoTrafficOk returns a tuple with the VideoTraffic field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetVideoTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetVideoTraffic(v InlineResponse20065LatencyStatsVideoTraffic)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetVideoTraffic(v InlineResponse20066LatencyStatsVideoTraffic)`
 
 SetVideoTraffic sets VideoTraffic field to given value.
 
@@ -105,20 +105,20 @@ HasVideoTraffic returns a boolean if a field has been set.
 
 ### GetVoiceTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVoiceTraffic() InlineResponse20065LatencyStatsVoiceTraffic`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVoiceTraffic() InlineResponse20066LatencyStatsVoiceTraffic`
 
 GetVoiceTraffic returns the VoiceTraffic field if non-nil, zero value otherwise.
 
 ### GetVoiceTrafficOk
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVoiceTrafficOk() (*InlineResponse20065LatencyStatsVoiceTraffic, bool)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) GetVoiceTrafficOk() (*InlineResponse20066LatencyStatsVoiceTraffic, bool)`
 
 GetVoiceTrafficOk returns a tuple with the VoiceTraffic field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetVoiceTraffic
 
-`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetVoiceTraffic(v InlineResponse20065LatencyStatsVoiceTraffic)`
+`func (o *NetworksNetworkIdWirelessClientsLatencyStatsLatencyStats) SetVoiceTraffic(v InlineResponse20066LatencyStatsVoiceTraffic)`
 
 SetVoiceTraffic sets VoiceTraffic field to given value.
 

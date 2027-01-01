@@ -4,13 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Mode** | Pointer to **string** | The site-to-site VPN mode. | [optional] 
-**Hubs** | Pointer to [**[]InlineResponse200114Hubs**](InlineResponse200114Hubs.md) | The list of VPN hubs, in order of preference. | [optional] 
-**Subnets** | Pointer to [**[]InlineResponse200114Subnets**](InlineResponse200114Subnets.md) | The list of local VPN subnets and their VPN presence. VLAN entries include vlanId and subnetting where applicable. When the corresponding NFO is enabled, NAT settings are returned for every VLAN; non-VLAN entries omit vlanId, subnetting, and nat.legacy. | [optional] 
-**Sgt** | Pointer to [**InlineResponse200114Sgt**](InlineResponse200114Sgt.md) |  | [optional] 
-**Subnet** | Pointer to [**InlineResponse200114Subnet**](InlineResponse200114Subnet.md) |  | [optional] 
-**HostTranslations** | Pointer to [**[]InlineResponse200114HostTranslations**](InlineResponse200114HostTranslations.md) | The list of VPN host translations. Host translations are supported starting from MX firmware version 26.1.2 | [optional] 
-**NatTraversal** | Pointer to [**InlineResponse200114NatTraversal**](InlineResponse200114NatTraversal.md) |  | [optional] 
+**Enabled** | Pointer to **bool** | Whether BGP is enabled on the appliance | [optional] 
+**AsNumber** | Pointer to **int32** | Organization-specific number of the Autonomous System to which the appliance belongs | [optional] 
+**IbgpHoldTimer** | Pointer to **int32** | The iBGP hold time in seconds | [optional] 
+**Ipv6** | Pointer to [**InlineResponse200114Ipv6**](InlineResponse200114Ipv6.md) |  | [optional] 
+**TunnelDownTermination** | Pointer to [**InlineResponse200114TunnelDownTermination**](InlineResponse200114TunnelDownTermination.md) |  | [optional] 
+**LocalAsNumber** | Pointer to **NullableInt32** | Network-specific local Autonomous System Number (ASN) to which the appliance belongs. | [optional] 
+**PriorityRoute** | Pointer to **NullableString** | Sets the priority route between eBGP and Auto VPN. | [optional] 
+**RouterId** | Pointer to **string** | The router ID of the appliance | [optional] 
+**Neighbors** | Pointer to [**[]InlineResponse200114Neighbors**](InlineResponse200114Neighbors.md) | List of eBGP neighbor configurations | [optional] 
 
 ## Methods
 
@@ -31,180 +33,250 @@ NewInlineResponse200114WithDefaults instantiates a new InlineResponse200114 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetMode
+### GetEnabled
 
-`func (o *InlineResponse200114) GetMode() string`
+`func (o *InlineResponse200114) GetEnabled() bool`
 
-GetMode returns the Mode field if non-nil, zero value otherwise.
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-### GetModeOk
+### GetEnabledOk
 
-`func (o *InlineResponse200114) GetModeOk() (*string, bool)`
+`func (o *InlineResponse200114) GetEnabledOk() (*bool, bool)`
 
-GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMode
+### SetEnabled
 
-`func (o *InlineResponse200114) SetMode(v string)`
+`func (o *InlineResponse200114) SetEnabled(v bool)`
 
-SetMode sets Mode field to given value.
+SetEnabled sets Enabled field to given value.
 
-### HasMode
+### HasEnabled
 
-`func (o *InlineResponse200114) HasMode() bool`
+`func (o *InlineResponse200114) HasEnabled() bool`
 
-HasMode returns a boolean if a field has been set.
+HasEnabled returns a boolean if a field has been set.
 
-### GetHubs
+### GetAsNumber
 
-`func (o *InlineResponse200114) GetHubs() []InlineResponse200114Hubs`
+`func (o *InlineResponse200114) GetAsNumber() int32`
 
-GetHubs returns the Hubs field if non-nil, zero value otherwise.
+GetAsNumber returns the AsNumber field if non-nil, zero value otherwise.
 
-### GetHubsOk
+### GetAsNumberOk
 
-`func (o *InlineResponse200114) GetHubsOk() (*[]InlineResponse200114Hubs, bool)`
+`func (o *InlineResponse200114) GetAsNumberOk() (*int32, bool)`
 
-GetHubsOk returns a tuple with the Hubs field if it's non-nil, zero value otherwise
+GetAsNumberOk returns a tuple with the AsNumber field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetHubs
+### SetAsNumber
 
-`func (o *InlineResponse200114) SetHubs(v []InlineResponse200114Hubs)`
+`func (o *InlineResponse200114) SetAsNumber(v int32)`
 
-SetHubs sets Hubs field to given value.
+SetAsNumber sets AsNumber field to given value.
 
-### HasHubs
+### HasAsNumber
 
-`func (o *InlineResponse200114) HasHubs() bool`
+`func (o *InlineResponse200114) HasAsNumber() bool`
 
-HasHubs returns a boolean if a field has been set.
+HasAsNumber returns a boolean if a field has been set.
 
-### GetSubnets
+### GetIbgpHoldTimer
 
-`func (o *InlineResponse200114) GetSubnets() []InlineResponse200114Subnets`
+`func (o *InlineResponse200114) GetIbgpHoldTimer() int32`
 
-GetSubnets returns the Subnets field if non-nil, zero value otherwise.
+GetIbgpHoldTimer returns the IbgpHoldTimer field if non-nil, zero value otherwise.
 
-### GetSubnetsOk
+### GetIbgpHoldTimerOk
 
-`func (o *InlineResponse200114) GetSubnetsOk() (*[]InlineResponse200114Subnets, bool)`
+`func (o *InlineResponse200114) GetIbgpHoldTimerOk() (*int32, bool)`
 
-GetSubnetsOk returns a tuple with the Subnets field if it's non-nil, zero value otherwise
+GetIbgpHoldTimerOk returns a tuple with the IbgpHoldTimer field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSubnets
+### SetIbgpHoldTimer
 
-`func (o *InlineResponse200114) SetSubnets(v []InlineResponse200114Subnets)`
+`func (o *InlineResponse200114) SetIbgpHoldTimer(v int32)`
 
-SetSubnets sets Subnets field to given value.
+SetIbgpHoldTimer sets IbgpHoldTimer field to given value.
 
-### HasSubnets
+### HasIbgpHoldTimer
 
-`func (o *InlineResponse200114) HasSubnets() bool`
+`func (o *InlineResponse200114) HasIbgpHoldTimer() bool`
 
-HasSubnets returns a boolean if a field has been set.
+HasIbgpHoldTimer returns a boolean if a field has been set.
 
-### GetSgt
+### GetIpv6
 
-`func (o *InlineResponse200114) GetSgt() InlineResponse200114Sgt`
+`func (o *InlineResponse200114) GetIpv6() InlineResponse200114Ipv6`
 
-GetSgt returns the Sgt field if non-nil, zero value otherwise.
+GetIpv6 returns the Ipv6 field if non-nil, zero value otherwise.
 
-### GetSgtOk
+### GetIpv6Ok
 
-`func (o *InlineResponse200114) GetSgtOk() (*InlineResponse200114Sgt, bool)`
+`func (o *InlineResponse200114) GetIpv6Ok() (*InlineResponse200114Ipv6, bool)`
 
-GetSgtOk returns a tuple with the Sgt field if it's non-nil, zero value otherwise
+GetIpv6Ok returns a tuple with the Ipv6 field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSgt
+### SetIpv6
 
-`func (o *InlineResponse200114) SetSgt(v InlineResponse200114Sgt)`
+`func (o *InlineResponse200114) SetIpv6(v InlineResponse200114Ipv6)`
 
-SetSgt sets Sgt field to given value.
+SetIpv6 sets Ipv6 field to given value.
 
-### HasSgt
+### HasIpv6
 
-`func (o *InlineResponse200114) HasSgt() bool`
+`func (o *InlineResponse200114) HasIpv6() bool`
 
-HasSgt returns a boolean if a field has been set.
+HasIpv6 returns a boolean if a field has been set.
 
-### GetSubnet
+### GetTunnelDownTermination
 
-`func (o *InlineResponse200114) GetSubnet() InlineResponse200114Subnet`
+`func (o *InlineResponse200114) GetTunnelDownTermination() InlineResponse200114TunnelDownTermination`
 
-GetSubnet returns the Subnet field if non-nil, zero value otherwise.
+GetTunnelDownTermination returns the TunnelDownTermination field if non-nil, zero value otherwise.
 
-### GetSubnetOk
+### GetTunnelDownTerminationOk
 
-`func (o *InlineResponse200114) GetSubnetOk() (*InlineResponse200114Subnet, bool)`
+`func (o *InlineResponse200114) GetTunnelDownTerminationOk() (*InlineResponse200114TunnelDownTermination, bool)`
 
-GetSubnetOk returns a tuple with the Subnet field if it's non-nil, zero value otherwise
+GetTunnelDownTerminationOk returns a tuple with the TunnelDownTermination field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSubnet
+### SetTunnelDownTermination
 
-`func (o *InlineResponse200114) SetSubnet(v InlineResponse200114Subnet)`
+`func (o *InlineResponse200114) SetTunnelDownTermination(v InlineResponse200114TunnelDownTermination)`
 
-SetSubnet sets Subnet field to given value.
+SetTunnelDownTermination sets TunnelDownTermination field to given value.
 
-### HasSubnet
+### HasTunnelDownTermination
 
-`func (o *InlineResponse200114) HasSubnet() bool`
+`func (o *InlineResponse200114) HasTunnelDownTermination() bool`
 
-HasSubnet returns a boolean if a field has been set.
+HasTunnelDownTermination returns a boolean if a field has been set.
 
-### GetHostTranslations
+### GetLocalAsNumber
 
-`func (o *InlineResponse200114) GetHostTranslations() []InlineResponse200114HostTranslations`
+`func (o *InlineResponse200114) GetLocalAsNumber() int32`
 
-GetHostTranslations returns the HostTranslations field if non-nil, zero value otherwise.
+GetLocalAsNumber returns the LocalAsNumber field if non-nil, zero value otherwise.
 
-### GetHostTranslationsOk
+### GetLocalAsNumberOk
 
-`func (o *InlineResponse200114) GetHostTranslationsOk() (*[]InlineResponse200114HostTranslations, bool)`
+`func (o *InlineResponse200114) GetLocalAsNumberOk() (*int32, bool)`
 
-GetHostTranslationsOk returns a tuple with the HostTranslations field if it's non-nil, zero value otherwise
+GetLocalAsNumberOk returns a tuple with the LocalAsNumber field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetHostTranslations
+### SetLocalAsNumber
 
-`func (o *InlineResponse200114) SetHostTranslations(v []InlineResponse200114HostTranslations)`
+`func (o *InlineResponse200114) SetLocalAsNumber(v int32)`
 
-SetHostTranslations sets HostTranslations field to given value.
+SetLocalAsNumber sets LocalAsNumber field to given value.
 
-### HasHostTranslations
+### HasLocalAsNumber
 
-`func (o *InlineResponse200114) HasHostTranslations() bool`
+`func (o *InlineResponse200114) HasLocalAsNumber() bool`
 
-HasHostTranslations returns a boolean if a field has been set.
+HasLocalAsNumber returns a boolean if a field has been set.
 
-### GetNatTraversal
+### SetLocalAsNumberNil
 
-`func (o *InlineResponse200114) GetNatTraversal() InlineResponse200114NatTraversal`
+`func (o *InlineResponse200114) SetLocalAsNumberNil(b bool)`
 
-GetNatTraversal returns the NatTraversal field if non-nil, zero value otherwise.
+ SetLocalAsNumberNil sets the value for LocalAsNumber to be an explicit nil
 
-### GetNatTraversalOk
+### UnsetLocalAsNumber
+`func (o *InlineResponse200114) UnsetLocalAsNumber()`
 
-`func (o *InlineResponse200114) GetNatTraversalOk() (*InlineResponse200114NatTraversal, bool)`
+UnsetLocalAsNumber ensures that no value is present for LocalAsNumber, not even an explicit nil
+### GetPriorityRoute
 
-GetNatTraversalOk returns a tuple with the NatTraversal field if it's non-nil, zero value otherwise
+`func (o *InlineResponse200114) GetPriorityRoute() string`
+
+GetPriorityRoute returns the PriorityRoute field if non-nil, zero value otherwise.
+
+### GetPriorityRouteOk
+
+`func (o *InlineResponse200114) GetPriorityRouteOk() (*string, bool)`
+
+GetPriorityRouteOk returns a tuple with the PriorityRoute field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNatTraversal
+### SetPriorityRoute
 
-`func (o *InlineResponse200114) SetNatTraversal(v InlineResponse200114NatTraversal)`
+`func (o *InlineResponse200114) SetPriorityRoute(v string)`
 
-SetNatTraversal sets NatTraversal field to given value.
+SetPriorityRoute sets PriorityRoute field to given value.
 
-### HasNatTraversal
+### HasPriorityRoute
 
-`func (o *InlineResponse200114) HasNatTraversal() bool`
+`func (o *InlineResponse200114) HasPriorityRoute() bool`
 
-HasNatTraversal returns a boolean if a field has been set.
+HasPriorityRoute returns a boolean if a field has been set.
+
+### SetPriorityRouteNil
+
+`func (o *InlineResponse200114) SetPriorityRouteNil(b bool)`
+
+ SetPriorityRouteNil sets the value for PriorityRoute to be an explicit nil
+
+### UnsetPriorityRoute
+`func (o *InlineResponse200114) UnsetPriorityRoute()`
+
+UnsetPriorityRoute ensures that no value is present for PriorityRoute, not even an explicit nil
+### GetRouterId
+
+`func (o *InlineResponse200114) GetRouterId() string`
+
+GetRouterId returns the RouterId field if non-nil, zero value otherwise.
+
+### GetRouterIdOk
+
+`func (o *InlineResponse200114) GetRouterIdOk() (*string, bool)`
+
+GetRouterIdOk returns a tuple with the RouterId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRouterId
+
+`func (o *InlineResponse200114) SetRouterId(v string)`
+
+SetRouterId sets RouterId field to given value.
+
+### HasRouterId
+
+`func (o *InlineResponse200114) HasRouterId() bool`
+
+HasRouterId returns a boolean if a field has been set.
+
+### GetNeighbors
+
+`func (o *InlineResponse200114) GetNeighbors() []InlineResponse200114Neighbors`
+
+GetNeighbors returns the Neighbors field if non-nil, zero value otherwise.
+
+### GetNeighborsOk
+
+`func (o *InlineResponse200114) GetNeighborsOk() (*[]InlineResponse200114Neighbors, bool)`
+
+GetNeighborsOk returns a tuple with the Neighbors field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNeighbors
+
+`func (o *InlineResponse200114) SetNeighbors(v []InlineResponse200114Neighbors)`
+
+SetNeighbors sets Neighbors field to given value.
+
+### HasNeighbors
+
+`func (o *InlineResponse200114) HasNeighbors() bool`
+
+HasNeighbors returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

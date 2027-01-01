@@ -4,15 +4,16 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | A name for easy reference to the HTTP server | [optional] 
-**SharedSecret** | Pointer to **string** | A shared secret that will be included in POSTs sent to the HTTP server. This secret can be used to verify that the request was sent by Meraki. | [optional] 
-**PayloadTemplate** | Pointer to [**NetworksNetworkIdWebhooksHttpServersHttpServerIdPayloadTemplate**](NetworksNetworkIdWebhooksHttpServersHttpServerIdPayloadTemplate.md) |  | [optional] 
+**Name** | **string** | Name of the profile, string length must be from 1 to 255 characters | 
+**ActiveVlans** | Pointer to **string** | The active VLANs for the VLAN profile. Only applicable to trunk ports. The given range must be inclusive of all named VLANs. | [optional] 
+**VlanNames** | [**[]NetworksNetworkIdVlanProfilesVlanNames1**](NetworksNetworkIdVlanProfilesVlanNames1.md) | An array of named VLANs | 
+**VlanGroups** | [**[]NetworksNetworkIdVlanProfilesVlanGroups1**](NetworksNetworkIdVlanProfilesVlanGroups1.md) | An array of VLAN groups | 
 
 ## Methods
 
 ### NewInlineObject201
 
-`func NewInlineObject201() *InlineObject201`
+`func NewInlineObject201(name string, vlanNames []NetworksNetworkIdVlanProfilesVlanNames1, vlanGroups []NetworksNetworkIdVlanProfilesVlanGroups1, ) *InlineObject201`
 
 NewInlineObject201 instantiates a new InlineObject201 object
 This constructor will assign default values to properties that have it defined,
@@ -46,61 +47,71 @@ and a boolean to check if the value has been set.
 
 SetName sets Name field to given value.
 
-### HasName
 
-`func (o *InlineObject201) HasName() bool`
+### GetActiveVlans
 
-HasName returns a boolean if a field has been set.
+`func (o *InlineObject201) GetActiveVlans() string`
 
-### GetSharedSecret
+GetActiveVlans returns the ActiveVlans field if non-nil, zero value otherwise.
 
-`func (o *InlineObject201) GetSharedSecret() string`
+### GetActiveVlansOk
 
-GetSharedSecret returns the SharedSecret field if non-nil, zero value otherwise.
+`func (o *InlineObject201) GetActiveVlansOk() (*string, bool)`
 
-### GetSharedSecretOk
-
-`func (o *InlineObject201) GetSharedSecretOk() (*string, bool)`
-
-GetSharedSecretOk returns a tuple with the SharedSecret field if it's non-nil, zero value otherwise
+GetActiveVlansOk returns a tuple with the ActiveVlans field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSharedSecret
+### SetActiveVlans
 
-`func (o *InlineObject201) SetSharedSecret(v string)`
+`func (o *InlineObject201) SetActiveVlans(v string)`
 
-SetSharedSecret sets SharedSecret field to given value.
+SetActiveVlans sets ActiveVlans field to given value.
 
-### HasSharedSecret
+### HasActiveVlans
 
-`func (o *InlineObject201) HasSharedSecret() bool`
+`func (o *InlineObject201) HasActiveVlans() bool`
 
-HasSharedSecret returns a boolean if a field has been set.
+HasActiveVlans returns a boolean if a field has been set.
 
-### GetPayloadTemplate
+### GetVlanNames
 
-`func (o *InlineObject201) GetPayloadTemplate() NetworksNetworkIdWebhooksHttpServersHttpServerIdPayloadTemplate`
+`func (o *InlineObject201) GetVlanNames() []NetworksNetworkIdVlanProfilesVlanNames1`
 
-GetPayloadTemplate returns the PayloadTemplate field if non-nil, zero value otherwise.
+GetVlanNames returns the VlanNames field if non-nil, zero value otherwise.
 
-### GetPayloadTemplateOk
+### GetVlanNamesOk
 
-`func (o *InlineObject201) GetPayloadTemplateOk() (*NetworksNetworkIdWebhooksHttpServersHttpServerIdPayloadTemplate, bool)`
+`func (o *InlineObject201) GetVlanNamesOk() (*[]NetworksNetworkIdVlanProfilesVlanNames1, bool)`
 
-GetPayloadTemplateOk returns a tuple with the PayloadTemplate field if it's non-nil, zero value otherwise
+GetVlanNamesOk returns a tuple with the VlanNames field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPayloadTemplate
+### SetVlanNames
 
-`func (o *InlineObject201) SetPayloadTemplate(v NetworksNetworkIdWebhooksHttpServersHttpServerIdPayloadTemplate)`
+`func (o *InlineObject201) SetVlanNames(v []NetworksNetworkIdVlanProfilesVlanNames1)`
 
-SetPayloadTemplate sets PayloadTemplate field to given value.
+SetVlanNames sets VlanNames field to given value.
 
-### HasPayloadTemplate
 
-`func (o *InlineObject201) HasPayloadTemplate() bool`
+### GetVlanGroups
 
-HasPayloadTemplate returns a boolean if a field has been set.
+`func (o *InlineObject201) GetVlanGroups() []NetworksNetworkIdVlanProfilesVlanGroups1`
+
+GetVlanGroups returns the VlanGroups field if non-nil, zero value otherwise.
+
+### GetVlanGroupsOk
+
+`func (o *InlineObject201) GetVlanGroupsOk() (*[]NetworksNetworkIdVlanProfilesVlanGroups1, bool)`
+
+GetVlanGroupsOk returns a tuple with the VlanGroups field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVlanGroups
+
+`func (o *InlineObject201) SetVlanGroups(v []NetworksNetworkIdVlanProfilesVlanGroups1)`
+
+SetVlanGroups sets VlanGroups field to given value.
+
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

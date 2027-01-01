@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200136**](InlineResponse200136.md) | Outer container to hold the different syslog server configurations per network | [optional] 
+**Items** | Pointer to [**[]InlineResponse200395Items**](InlineResponse200395Items.md) | List of eSIM Devices | [optional] 
 **Meta** | Pointer to [**InlineResponse200395Meta**](InlineResponse200395Meta.md) |  | [optional] 
 
 ## Methods
@@ -28,20 +28,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetItems
 
-`func (o *InlineResponse200395) GetItems() []InlineResponse200136`
+`func (o *InlineResponse200395) GetItems() []InlineResponse200395Items`
 
 GetItems returns the Items field if non-nil, zero value otherwise.
 
 ### GetItemsOk
 
-`func (o *InlineResponse200395) GetItemsOk() (*[]InlineResponse200136, bool)`
+`func (o *InlineResponse200395) GetItemsOk() (*[]InlineResponse200395Items, bool)`
 
 GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetItems
 
-`func (o *InlineResponse200395) SetItems(v []InlineResponse200136)`
+`func (o *InlineResponse200395) SetItems(v []InlineResponse200395Items)`
 
 SetItems sets Items field to given value.
 

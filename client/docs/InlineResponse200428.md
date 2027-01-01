@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200428Items**](InlineResponse200428Items.md) | List the network group summaries in an organization | [optional] 
+**Items** | Pointer to [**[]InlineResponse200428Items**](InlineResponse200428Items.md) | Device certificates | [optional] 
 **Meta** | Pointer to [**InlineResponse200428Meta**](InlineResponse200428Meta.md) |  | [optional] 
 
 ## Methods

@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Uplinks** | Pointer to [**[]InlineResponse200109Uplinks**](InlineResponse200109Uplinks.md) | Per-uplink NAT exception configuration on the network. | [optional] 
+**Umbrella** | Pointer to [**InlineResponse200109Umbrella**](InlineResponse200109Umbrella.md) |  | [optional] 
+**Enabled** | Pointer to **bool** | Whether Umbrella protection is enabled | [optional] 
 
 ## Methods
 
@@ -25,30 +26,55 @@ NewInlineResponse200109WithDefaults instantiates a new InlineResponse200109 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetUplinks
+### GetUmbrella
 
-`func (o *InlineResponse200109) GetUplinks() []InlineResponse200109Uplinks`
+`func (o *InlineResponse200109) GetUmbrella() InlineResponse200109Umbrella`
 
-GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
+GetUmbrella returns the Umbrella field if non-nil, zero value otherwise.
 
-### GetUplinksOk
+### GetUmbrellaOk
 
-`func (o *InlineResponse200109) GetUplinksOk() (*[]InlineResponse200109Uplinks, bool)`
+`func (o *InlineResponse200109) GetUmbrellaOk() (*InlineResponse200109Umbrella, bool)`
 
-GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
+GetUmbrellaOk returns a tuple with the Umbrella field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUplinks
+### SetUmbrella
 
-`func (o *InlineResponse200109) SetUplinks(v []InlineResponse200109Uplinks)`
+`func (o *InlineResponse200109) SetUmbrella(v InlineResponse200109Umbrella)`
 
-SetUplinks sets Uplinks field to given value.
+SetUmbrella sets Umbrella field to given value.
 
-### HasUplinks
+### HasUmbrella
 
-`func (o *InlineResponse200109) HasUplinks() bool`
+`func (o *InlineResponse200109) HasUmbrella() bool`
 
-HasUplinks returns a boolean if a field has been set.
+HasUmbrella returns a boolean if a field has been set.
+
+### GetEnabled
+
+`func (o *InlineResponse200109) GetEnabled() bool`
+
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
+
+### GetEnabledOk
+
+`func (o *InlineResponse200109) GetEnabledOk() (*bool, bool)`
+
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetEnabled
+
+`func (o *InlineResponse200109) SetEnabled(v bool)`
+
+SetEnabled sets Enabled field to given value.
+
+### HasEnabled
+
+`func (o *InlineResponse200109) HasEnabled() bool`
+
+HasEnabled returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

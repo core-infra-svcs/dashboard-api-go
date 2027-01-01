@@ -4,12 +4,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**JobId** | Pointer to **string** | ID of the route details request. Used to check the status of the request. | [optional] 
-**Url** | Pointer to **string** | GET this URL to check the status of your route details request. | [optional] 
+**ReadFileId** | Pointer to **string** | ID of the read file request. Used to check the status of the request. | [optional] 
+**Url** | Pointer to **string** | GET this URL to check the status of your read file request. | [optional] 
 **Request** | Pointer to [**InlineResponse20111Request**](InlineResponse20111Request.md) |  | [optional] 
-**Status** | Pointer to **string** | Status of the route details request. | [optional] 
-**Results** | Pointer to [**InlineResponse20043Results**](InlineResponse20043Results.md) |  | [optional] 
-**Errors** | Pointer to **[]string** | Any errors encountered while retrieving route details. | [optional] 
+**Status** | Pointer to **string** | Status of the read file request. | [optional] 
+**Contents** | Pointer to **string** | Raw content returned by the device. | [optional] 
+**Errors** | Pointer to **[]string** | Errors encountered while reading the file or Click handler. | [optional] 
 
 ## Methods
 
@@ -30,30 +30,30 @@ NewInlineResponse20043WithDefaults instantiates a new InlineResponse20043 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetJobId
+### GetReadFileId
 
-`func (o *InlineResponse20043) GetJobId() string`
+`func (o *InlineResponse20043) GetReadFileId() string`
 
-GetJobId returns the JobId field if non-nil, zero value otherwise.
+GetReadFileId returns the ReadFileId field if non-nil, zero value otherwise.
 
-### GetJobIdOk
+### GetReadFileIdOk
 
-`func (o *InlineResponse20043) GetJobIdOk() (*string, bool)`
+`func (o *InlineResponse20043) GetReadFileIdOk() (*string, bool)`
 
-GetJobIdOk returns a tuple with the JobId field if it's non-nil, zero value otherwise
+GetReadFileIdOk returns a tuple with the ReadFileId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetJobId
+### SetReadFileId
 
-`func (o *InlineResponse20043) SetJobId(v string)`
+`func (o *InlineResponse20043) SetReadFileId(v string)`
 
-SetJobId sets JobId field to given value.
+SetReadFileId sets ReadFileId field to given value.
 
-### HasJobId
+### HasReadFileId
 
-`func (o *InlineResponse20043) HasJobId() bool`
+`func (o *InlineResponse20043) HasReadFileId() bool`
 
-HasJobId returns a boolean if a field has been set.
+HasReadFileId returns a boolean if a field has been set.
 
 ### GetUrl
 
@@ -130,30 +130,30 @@ SetStatus sets Status field to given value.
 
 HasStatus returns a boolean if a field has been set.
 
-### GetResults
+### GetContents
 
-`func (o *InlineResponse20043) GetResults() InlineResponse20043Results`
+`func (o *InlineResponse20043) GetContents() string`
 
-GetResults returns the Results field if non-nil, zero value otherwise.
+GetContents returns the Contents field if non-nil, zero value otherwise.
 
-### GetResultsOk
+### GetContentsOk
 
-`func (o *InlineResponse20043) GetResultsOk() (*InlineResponse20043Results, bool)`
+`func (o *InlineResponse20043) GetContentsOk() (*string, bool)`
 
-GetResultsOk returns a tuple with the Results field if it's non-nil, zero value otherwise
+GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetResults
+### SetContents
 
-`func (o *InlineResponse20043) SetResults(v InlineResponse20043Results)`
+`func (o *InlineResponse20043) SetContents(v string)`
 
-SetResults sets Results field to given value.
+SetContents sets Contents field to given value.
 
-### HasResults
+### HasContents
 
-`func (o *InlineResponse20043) HasResults() bool`
+`func (o *InlineResponse20043) HasContents() bool`
 
-HasResults returns a boolean if a field has been set.
+HasContents returns a boolean if a field has been set.
 
 ### GetErrors
 

@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | [**[]InlineResponse200323Items**](InlineResponse200323Items.md) | Profiles for this organization | 
+**Items** | [**[]InlineResponse200323Items**](InlineResponse200323Items.md) | Alert Counts by Network | 
 **Meta** | [**InlineResponse200323Meta**](InlineResponse200323Meta.md) |  | 
 
 ## Methods

@@ -4,11 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Network ID | [optional] 
-**Name** | Pointer to **string** | Network name | [optional] 
-**Group** | Pointer to [**InlineResponse200531Group**](InlineResponse200531Group.md) |  | [optional] 
-**ClientsUrl** | Pointer to **string** | URL to the network&#39;s clients page in Dashboard | [optional] 
-**Assignments** | Pointer to [**[]InlineResponse200531Assignments**](InlineResponse200531Assignments.md) | The SSID profile assignments for the network | [optional] 
+**SourceSerial** | Pointer to **string** | Serial number of the source switch (must be on a network not bound to a template) | [optional] 
+**TargetSerials** | Pointer to **[]string** | Array of serial numbers of one or more target switches (must be on a network not bound to a template) | [optional] 
 
 ## Methods
 
@@ -29,130 +26,55 @@ NewInlineResponse200531WithDefaults instantiates a new InlineResponse200531 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetSourceSerial
 
-`func (o *InlineResponse200531) GetId() string`
+`func (o *InlineResponse200531) GetSourceSerial() string`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetSourceSerial returns the SourceSerial field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetSourceSerialOk
 
-`func (o *InlineResponse200531) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200531) GetSourceSerialOk() (*string, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetSourceSerialOk returns a tuple with the SourceSerial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetSourceSerial
 
-`func (o *InlineResponse200531) SetId(v string)`
+`func (o *InlineResponse200531) SetSourceSerial(v string)`
 
-SetId sets Id field to given value.
+SetSourceSerial sets SourceSerial field to given value.
 
-### HasId
+### HasSourceSerial
 
-`func (o *InlineResponse200531) HasId() bool`
+`func (o *InlineResponse200531) HasSourceSerial() bool`
 
-HasId returns a boolean if a field has been set.
+HasSourceSerial returns a boolean if a field has been set.
 
-### GetName
+### GetTargetSerials
 
-`func (o *InlineResponse200531) GetName() string`
+`func (o *InlineResponse200531) GetTargetSerials() []string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetTargetSerials returns the TargetSerials field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetTargetSerialsOk
 
-`func (o *InlineResponse200531) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200531) GetTargetSerialsOk() (*[]string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetTargetSerialsOk returns a tuple with the TargetSerials field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetTargetSerials
 
-`func (o *InlineResponse200531) SetName(v string)`
+`func (o *InlineResponse200531) SetTargetSerials(v []string)`
 
-SetName sets Name field to given value.
+SetTargetSerials sets TargetSerials field to given value.
 
-### HasName
+### HasTargetSerials
 
-`func (o *InlineResponse200531) HasName() bool`
+`func (o *InlineResponse200531) HasTargetSerials() bool`
 
-HasName returns a boolean if a field has been set.
-
-### GetGroup
-
-`func (o *InlineResponse200531) GetGroup() InlineResponse200531Group`
-
-GetGroup returns the Group field if non-nil, zero value otherwise.
-
-### GetGroupOk
-
-`func (o *InlineResponse200531) GetGroupOk() (*InlineResponse200531Group, bool)`
-
-GetGroupOk returns a tuple with the Group field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetGroup
-
-`func (o *InlineResponse200531) SetGroup(v InlineResponse200531Group)`
-
-SetGroup sets Group field to given value.
-
-### HasGroup
-
-`func (o *InlineResponse200531) HasGroup() bool`
-
-HasGroup returns a boolean if a field has been set.
-
-### GetClientsUrl
-
-`func (o *InlineResponse200531) GetClientsUrl() string`
-
-GetClientsUrl returns the ClientsUrl field if non-nil, zero value otherwise.
-
-### GetClientsUrlOk
-
-`func (o *InlineResponse200531) GetClientsUrlOk() (*string, bool)`
-
-GetClientsUrlOk returns a tuple with the ClientsUrl field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetClientsUrl
-
-`func (o *InlineResponse200531) SetClientsUrl(v string)`
-
-SetClientsUrl sets ClientsUrl field to given value.
-
-### HasClientsUrl
-
-`func (o *InlineResponse200531) HasClientsUrl() bool`
-
-HasClientsUrl returns a boolean if a field has been set.
-
-### GetAssignments
-
-`func (o *InlineResponse200531) GetAssignments() []InlineResponse200531Assignments`
-
-GetAssignments returns the Assignments field if non-nil, zero value otherwise.
-
-### GetAssignmentsOk
-
-`func (o *InlineResponse200531) GetAssignmentsOk() (*[]InlineResponse200531Assignments, bool)`
-
-GetAssignmentsOk returns a tuple with the Assignments field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAssignments
-
-`func (o *InlineResponse200531) SetAssignments(v []InlineResponse200531Assignments)`
-
-SetAssignments sets Assignments field to given value.
-
-### HasAssignments
-
-`func (o *InlineResponse200531) HasAssignments() bool`
-
-HasAssignments returns a boolean if a field has been set.
+HasTargetSerials returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,13 +4,16 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Policy object ID | [optional] 
-**Name** | Pointer to **string** | Name of the Policy object group. | [optional] 
-**Category** | Pointer to **string** | Type of object groups. (NetworkObjectGroup, GeoLocationGroup, PortObjectGroup, ApplicationGroup) | [optional] 
-**CreatedAt** | Pointer to **time.Time** | Time Stamp of policy object creation. | [optional] 
-**UpdatedAt** | Pointer to **time.Time** | Time Stamp of policy object updation. | [optional] 
-**ObjectIds** | Pointer to **[]int32** | Policy objects associated with Network Object Group or Port Object Group | [optional] 
-**NetworkIds** | Pointer to **[]string** | Network ID&#39;s associated with the policy objects. | [optional] 
+**ShortName** | Pointer to **string** | Short name of the early access feature | [optional] 
+**Name** | Pointer to **string** | Name of the early access feature | [optional] 
+**Descriptions** | Pointer to [**OrganizationsOrganizationIdEarlyAccessFeaturesDescriptions**](OrganizationsOrganizationIdEarlyAccessFeaturesDescriptions.md) |  | [optional] 
+**Topic** | Pointer to **string** | Topic of the early access feature | [optional] 
+**IsOrgScopedOnly** | Pointer to **bool** | If this early access feature can only be opted in for the entire organization | [optional] 
+**DocumentationLink** | Pointer to **string** | Link to the documentation of this early access feature | [optional] 
+**SupportLink** | Pointer to **string** | Link to get support for this early access feature | [optional] 
+**PrivacyLink** | Pointer to **string** | Link to the privacy policy for this early access feature | [optional] 
+**Advantage** | Pointer to **bool** | If this early access feature requires an Advantage license | [optional] 
+**AdvantageTrial** | Pointer to **bool** | If this Advantage early access feature offers an introductory trial | [optional] 
 
 ## Methods
 
@@ -31,30 +34,30 @@ NewInlineResponse200445WithDefaults instantiates a new InlineResponse200445 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetShortName
 
-`func (o *InlineResponse200445) GetId() string`
+`func (o *InlineResponse200445) GetShortName() string`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetShortName returns the ShortName field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetShortNameOk
 
-`func (o *InlineResponse200445) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200445) GetShortNameOk() (*string, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetShortNameOk returns a tuple with the ShortName field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetShortName
 
-`func (o *InlineResponse200445) SetId(v string)`
+`func (o *InlineResponse200445) SetShortName(v string)`
 
-SetId sets Id field to given value.
+SetShortName sets ShortName field to given value.
 
-### HasId
+### HasShortName
 
-`func (o *InlineResponse200445) HasId() bool`
+`func (o *InlineResponse200445) HasShortName() bool`
 
-HasId returns a boolean if a field has been set.
+HasShortName returns a boolean if a field has been set.
 
 ### GetName
 
@@ -81,130 +84,205 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetCategory
+### GetDescriptions
 
-`func (o *InlineResponse200445) GetCategory() string`
+`func (o *InlineResponse200445) GetDescriptions() OrganizationsOrganizationIdEarlyAccessFeaturesDescriptions`
 
-GetCategory returns the Category field if non-nil, zero value otherwise.
+GetDescriptions returns the Descriptions field if non-nil, zero value otherwise.
 
-### GetCategoryOk
+### GetDescriptionsOk
 
-`func (o *InlineResponse200445) GetCategoryOk() (*string, bool)`
+`func (o *InlineResponse200445) GetDescriptionsOk() (*OrganizationsOrganizationIdEarlyAccessFeaturesDescriptions, bool)`
 
-GetCategoryOk returns a tuple with the Category field if it's non-nil, zero value otherwise
+GetDescriptionsOk returns a tuple with the Descriptions field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCategory
+### SetDescriptions
 
-`func (o *InlineResponse200445) SetCategory(v string)`
+`func (o *InlineResponse200445) SetDescriptions(v OrganizationsOrganizationIdEarlyAccessFeaturesDescriptions)`
 
-SetCategory sets Category field to given value.
+SetDescriptions sets Descriptions field to given value.
 
-### HasCategory
+### HasDescriptions
 
-`func (o *InlineResponse200445) HasCategory() bool`
+`func (o *InlineResponse200445) HasDescriptions() bool`
 
-HasCategory returns a boolean if a field has been set.
+HasDescriptions returns a boolean if a field has been set.
 
-### GetCreatedAt
+### GetTopic
 
-`func (o *InlineResponse200445) GetCreatedAt() time.Time`
+`func (o *InlineResponse200445) GetTopic() string`
 
-GetCreatedAt returns the CreatedAt field if non-nil, zero value otherwise.
+GetTopic returns the Topic field if non-nil, zero value otherwise.
 
-### GetCreatedAtOk
+### GetTopicOk
 
-`func (o *InlineResponse200445) GetCreatedAtOk() (*time.Time, bool)`
+`func (o *InlineResponse200445) GetTopicOk() (*string, bool)`
 
-GetCreatedAtOk returns a tuple with the CreatedAt field if it's non-nil, zero value otherwise
+GetTopicOk returns a tuple with the Topic field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCreatedAt
+### SetTopic
 
-`func (o *InlineResponse200445) SetCreatedAt(v time.Time)`
+`func (o *InlineResponse200445) SetTopic(v string)`
 
-SetCreatedAt sets CreatedAt field to given value.
+SetTopic sets Topic field to given value.
 
-### HasCreatedAt
+### HasTopic
 
-`func (o *InlineResponse200445) HasCreatedAt() bool`
+`func (o *InlineResponse200445) HasTopic() bool`
 
-HasCreatedAt returns a boolean if a field has been set.
+HasTopic returns a boolean if a field has been set.
 
-### GetUpdatedAt
+### GetIsOrgScopedOnly
 
-`func (o *InlineResponse200445) GetUpdatedAt() time.Time`
+`func (o *InlineResponse200445) GetIsOrgScopedOnly() bool`
 
-GetUpdatedAt returns the UpdatedAt field if non-nil, zero value otherwise.
+GetIsOrgScopedOnly returns the IsOrgScopedOnly field if non-nil, zero value otherwise.
 
-### GetUpdatedAtOk
+### GetIsOrgScopedOnlyOk
 
-`func (o *InlineResponse200445) GetUpdatedAtOk() (*time.Time, bool)`
+`func (o *InlineResponse200445) GetIsOrgScopedOnlyOk() (*bool, bool)`
 
-GetUpdatedAtOk returns a tuple with the UpdatedAt field if it's non-nil, zero value otherwise
+GetIsOrgScopedOnlyOk returns a tuple with the IsOrgScopedOnly field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUpdatedAt
+### SetIsOrgScopedOnly
 
-`func (o *InlineResponse200445) SetUpdatedAt(v time.Time)`
+`func (o *InlineResponse200445) SetIsOrgScopedOnly(v bool)`
 
-SetUpdatedAt sets UpdatedAt field to given value.
+SetIsOrgScopedOnly sets IsOrgScopedOnly field to given value.
 
-### HasUpdatedAt
+### HasIsOrgScopedOnly
 
-`func (o *InlineResponse200445) HasUpdatedAt() bool`
+`func (o *InlineResponse200445) HasIsOrgScopedOnly() bool`
 
-HasUpdatedAt returns a boolean if a field has been set.
+HasIsOrgScopedOnly returns a boolean if a field has been set.
 
-### GetObjectIds
+### GetDocumentationLink
 
-`func (o *InlineResponse200445) GetObjectIds() []int32`
+`func (o *InlineResponse200445) GetDocumentationLink() string`
 
-GetObjectIds returns the ObjectIds field if non-nil, zero value otherwise.
+GetDocumentationLink returns the DocumentationLink field if non-nil, zero value otherwise.
 
-### GetObjectIdsOk
+### GetDocumentationLinkOk
 
-`func (o *InlineResponse200445) GetObjectIdsOk() (*[]int32, bool)`
+`func (o *InlineResponse200445) GetDocumentationLinkOk() (*string, bool)`
 
-GetObjectIdsOk returns a tuple with the ObjectIds field if it's non-nil, zero value otherwise
+GetDocumentationLinkOk returns a tuple with the DocumentationLink field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetObjectIds
+### SetDocumentationLink
 
-`func (o *InlineResponse200445) SetObjectIds(v []int32)`
+`func (o *InlineResponse200445) SetDocumentationLink(v string)`
 
-SetObjectIds sets ObjectIds field to given value.
+SetDocumentationLink sets DocumentationLink field to given value.
 
-### HasObjectIds
+### HasDocumentationLink
 
-`func (o *InlineResponse200445) HasObjectIds() bool`
+`func (o *InlineResponse200445) HasDocumentationLink() bool`
 
-HasObjectIds returns a boolean if a field has been set.
+HasDocumentationLink returns a boolean if a field has been set.
 
-### GetNetworkIds
+### GetSupportLink
 
-`func (o *InlineResponse200445) GetNetworkIds() []string`
+`func (o *InlineResponse200445) GetSupportLink() string`
 
-GetNetworkIds returns the NetworkIds field if non-nil, zero value otherwise.
+GetSupportLink returns the SupportLink field if non-nil, zero value otherwise.
 
-### GetNetworkIdsOk
+### GetSupportLinkOk
 
-`func (o *InlineResponse200445) GetNetworkIdsOk() (*[]string, bool)`
+`func (o *InlineResponse200445) GetSupportLinkOk() (*string, bool)`
 
-GetNetworkIdsOk returns a tuple with the NetworkIds field if it's non-nil, zero value otherwise
+GetSupportLinkOk returns a tuple with the SupportLink field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkIds
+### SetSupportLink
 
-`func (o *InlineResponse200445) SetNetworkIds(v []string)`
+`func (o *InlineResponse200445) SetSupportLink(v string)`
 
-SetNetworkIds sets NetworkIds field to given value.
+SetSupportLink sets SupportLink field to given value.
 
-### HasNetworkIds
+### HasSupportLink
 
-`func (o *InlineResponse200445) HasNetworkIds() bool`
+`func (o *InlineResponse200445) HasSupportLink() bool`
 
-HasNetworkIds returns a boolean if a field has been set.
+HasSupportLink returns a boolean if a field has been set.
+
+### GetPrivacyLink
+
+`func (o *InlineResponse200445) GetPrivacyLink() string`
+
+GetPrivacyLink returns the PrivacyLink field if non-nil, zero value otherwise.
+
+### GetPrivacyLinkOk
+
+`func (o *InlineResponse200445) GetPrivacyLinkOk() (*string, bool)`
+
+GetPrivacyLinkOk returns a tuple with the PrivacyLink field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPrivacyLink
+
+`func (o *InlineResponse200445) SetPrivacyLink(v string)`
+
+SetPrivacyLink sets PrivacyLink field to given value.
+
+### HasPrivacyLink
+
+`func (o *InlineResponse200445) HasPrivacyLink() bool`
+
+HasPrivacyLink returns a boolean if a field has been set.
+
+### GetAdvantage
+
+`func (o *InlineResponse200445) GetAdvantage() bool`
+
+GetAdvantage returns the Advantage field if non-nil, zero value otherwise.
+
+### GetAdvantageOk
+
+`func (o *InlineResponse200445) GetAdvantageOk() (*bool, bool)`
+
+GetAdvantageOk returns a tuple with the Advantage field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAdvantage
+
+`func (o *InlineResponse200445) SetAdvantage(v bool)`
+
+SetAdvantage sets Advantage field to given value.
+
+### HasAdvantage
+
+`func (o *InlineResponse200445) HasAdvantage() bool`
+
+HasAdvantage returns a boolean if a field has been set.
+
+### GetAdvantageTrial
+
+`func (o *InlineResponse200445) GetAdvantageTrial() bool`
+
+GetAdvantageTrial returns the AdvantageTrial field if non-nil, zero value otherwise.
+
+### GetAdvantageTrialOk
+
+`func (o *InlineResponse200445) GetAdvantageTrialOk() (*bool, bool)`
+
+GetAdvantageTrialOk returns a tuple with the AdvantageTrial field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAdvantageTrial
+
+`func (o *InlineResponse200445) SetAdvantageTrial(v bool)`
+
+SetAdvantageTrial sets AdvantageTrial field to given value.
+
+### HasAdvantageTrial
+
+`func (o *InlineResponse200445) HasAdvantageTrial() bool`
+
+HasAdvantageTrial returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

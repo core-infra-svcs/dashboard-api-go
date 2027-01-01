@@ -4,15 +4,19 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**InterfaceIp** | **string** | The IP address of the interface where the RP needs to be created. | 
-**MulticastGroup** | **string** | &#39;Any&#39;, or the IP address of a multicast group | 
-**Vrf** | Pointer to [**NetworksNetworkIdSwitchRoutingMulticastRendezvousPointsVrf**](NetworksNetworkIdSwitchRoutingMulticastRendezvousPointsVrf.md) |  | [optional] 
+**Vlan** | Pointer to **NullableInt32** | The VLAN of the incoming packet. A null value will match any VLAN. | [optional] 
+**Protocol** | Pointer to **string** | The protocol of the incoming packet. Default value is \&quot;ANY\&quot; | [optional] 
+**SrcPort** | Pointer to **NullableInt32** | The source port of the incoming packet. Applicable only if protocol is TCP or UDP. | [optional] 
+**SrcPortRange** | Pointer to **string** | The source port range of the incoming packet. Applicable only if protocol is set to TCP or UDP. | [optional] 
+**DstPort** | Pointer to **NullableInt32** | The destination port of the incoming packet. Applicable only if protocol is TCP or UDP. | [optional] 
+**DstPortRange** | Pointer to **string** | The destination port range of the incoming packet. Applicable only if protocol is set to TCP or UDP. | [optional] 
+**Dscp** | Pointer to **int32** | DSCP tag that should be assigned to incoming packet. Set this to -1 to trust incoming DSCP. Default value is 0 | [optional] 
 
 ## Methods
 
 ### NewInlineObject179
 
-`func NewInlineObject179(interfaceIp string, multicastGroup string, ) *InlineObject179`
+`func NewInlineObject179() *InlineObject179`
 
 NewInlineObject179 instantiates a new InlineObject179 object
 This constructor will assign default values to properties that have it defined,
@@ -27,70 +31,210 @@ NewInlineObject179WithDefaults instantiates a new InlineObject179 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetInterfaceIp
+### GetVlan
 
-`func (o *InlineObject179) GetInterfaceIp() string`
+`func (o *InlineObject179) GetVlan() int32`
 
-GetInterfaceIp returns the InterfaceIp field if non-nil, zero value otherwise.
+GetVlan returns the Vlan field if non-nil, zero value otherwise.
 
-### GetInterfaceIpOk
+### GetVlanOk
 
-`func (o *InlineObject179) GetInterfaceIpOk() (*string, bool)`
+`func (o *InlineObject179) GetVlanOk() (*int32, bool)`
 
-GetInterfaceIpOk returns a tuple with the InterfaceIp field if it's non-nil, zero value otherwise
+GetVlanOk returns a tuple with the Vlan field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetInterfaceIp
+### SetVlan
 
-`func (o *InlineObject179) SetInterfaceIp(v string)`
+`func (o *InlineObject179) SetVlan(v int32)`
 
-SetInterfaceIp sets InterfaceIp field to given value.
+SetVlan sets Vlan field to given value.
 
+### HasVlan
 
-### GetMulticastGroup
+`func (o *InlineObject179) HasVlan() bool`
 
-`func (o *InlineObject179) GetMulticastGroup() string`
+HasVlan returns a boolean if a field has been set.
 
-GetMulticastGroup returns the MulticastGroup field if non-nil, zero value otherwise.
+### SetVlanNil
 
-### GetMulticastGroupOk
+`func (o *InlineObject179) SetVlanNil(b bool)`
 
-`func (o *InlineObject179) GetMulticastGroupOk() (*string, bool)`
+ SetVlanNil sets the value for Vlan to be an explicit nil
 
-GetMulticastGroupOk returns a tuple with the MulticastGroup field if it's non-nil, zero value otherwise
+### UnsetVlan
+`func (o *InlineObject179) UnsetVlan()`
+
+UnsetVlan ensures that no value is present for Vlan, not even an explicit nil
+### GetProtocol
+
+`func (o *InlineObject179) GetProtocol() string`
+
+GetProtocol returns the Protocol field if non-nil, zero value otherwise.
+
+### GetProtocolOk
+
+`func (o *InlineObject179) GetProtocolOk() (*string, bool)`
+
+GetProtocolOk returns a tuple with the Protocol field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMulticastGroup
+### SetProtocol
 
-`func (o *InlineObject179) SetMulticastGroup(v string)`
+`func (o *InlineObject179) SetProtocol(v string)`
 
-SetMulticastGroup sets MulticastGroup field to given value.
+SetProtocol sets Protocol field to given value.
 
+### HasProtocol
 
-### GetVrf
+`func (o *InlineObject179) HasProtocol() bool`
 
-`func (o *InlineObject179) GetVrf() NetworksNetworkIdSwitchRoutingMulticastRendezvousPointsVrf`
+HasProtocol returns a boolean if a field has been set.
 
-GetVrf returns the Vrf field if non-nil, zero value otherwise.
+### GetSrcPort
 
-### GetVrfOk
+`func (o *InlineObject179) GetSrcPort() int32`
 
-`func (o *InlineObject179) GetVrfOk() (*NetworksNetworkIdSwitchRoutingMulticastRendezvousPointsVrf, bool)`
+GetSrcPort returns the SrcPort field if non-nil, zero value otherwise.
 
-GetVrfOk returns a tuple with the Vrf field if it's non-nil, zero value otherwise
+### GetSrcPortOk
+
+`func (o *InlineObject179) GetSrcPortOk() (*int32, bool)`
+
+GetSrcPortOk returns a tuple with the SrcPort field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVrf
+### SetSrcPort
 
-`func (o *InlineObject179) SetVrf(v NetworksNetworkIdSwitchRoutingMulticastRendezvousPointsVrf)`
+`func (o *InlineObject179) SetSrcPort(v int32)`
 
-SetVrf sets Vrf field to given value.
+SetSrcPort sets SrcPort field to given value.
 
-### HasVrf
+### HasSrcPort
 
-`func (o *InlineObject179) HasVrf() bool`
+`func (o *InlineObject179) HasSrcPort() bool`
 
-HasVrf returns a boolean if a field has been set.
+HasSrcPort returns a boolean if a field has been set.
+
+### SetSrcPortNil
+
+`func (o *InlineObject179) SetSrcPortNil(b bool)`
+
+ SetSrcPortNil sets the value for SrcPort to be an explicit nil
+
+### UnsetSrcPort
+`func (o *InlineObject179) UnsetSrcPort()`
+
+UnsetSrcPort ensures that no value is present for SrcPort, not even an explicit nil
+### GetSrcPortRange
+
+`func (o *InlineObject179) GetSrcPortRange() string`
+
+GetSrcPortRange returns the SrcPortRange field if non-nil, zero value otherwise.
+
+### GetSrcPortRangeOk
+
+`func (o *InlineObject179) GetSrcPortRangeOk() (*string, bool)`
+
+GetSrcPortRangeOk returns a tuple with the SrcPortRange field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSrcPortRange
+
+`func (o *InlineObject179) SetSrcPortRange(v string)`
+
+SetSrcPortRange sets SrcPortRange field to given value.
+
+### HasSrcPortRange
+
+`func (o *InlineObject179) HasSrcPortRange() bool`
+
+HasSrcPortRange returns a boolean if a field has been set.
+
+### GetDstPort
+
+`func (o *InlineObject179) GetDstPort() int32`
+
+GetDstPort returns the DstPort field if non-nil, zero value otherwise.
+
+### GetDstPortOk
+
+`func (o *InlineObject179) GetDstPortOk() (*int32, bool)`
+
+GetDstPortOk returns a tuple with the DstPort field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDstPort
+
+`func (o *InlineObject179) SetDstPort(v int32)`
+
+SetDstPort sets DstPort field to given value.
+
+### HasDstPort
+
+`func (o *InlineObject179) HasDstPort() bool`
+
+HasDstPort returns a boolean if a field has been set.
+
+### SetDstPortNil
+
+`func (o *InlineObject179) SetDstPortNil(b bool)`
+
+ SetDstPortNil sets the value for DstPort to be an explicit nil
+
+### UnsetDstPort
+`func (o *InlineObject179) UnsetDstPort()`
+
+UnsetDstPort ensures that no value is present for DstPort, not even an explicit nil
+### GetDstPortRange
+
+`func (o *InlineObject179) GetDstPortRange() string`
+
+GetDstPortRange returns the DstPortRange field if non-nil, zero value otherwise.
+
+### GetDstPortRangeOk
+
+`func (o *InlineObject179) GetDstPortRangeOk() (*string, bool)`
+
+GetDstPortRangeOk returns a tuple with the DstPortRange field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDstPortRange
+
+`func (o *InlineObject179) SetDstPortRange(v string)`
+
+SetDstPortRange sets DstPortRange field to given value.
+
+### HasDstPortRange
+
+`func (o *InlineObject179) HasDstPortRange() bool`
+
+HasDstPortRange returns a boolean if a field has been set.
+
+### GetDscp
+
+`func (o *InlineObject179) GetDscp() int32`
+
+GetDscp returns the Dscp field if non-nil, zero value otherwise.
+
+### GetDscpOk
+
+`func (o *InlineObject179) GetDscpOk() (*int32, bool)`
+
+GetDscpOk returns a tuple with the Dscp field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDscp
+
+`func (o *InlineObject179) SetDscp(v int32)`
+
+SetDscp sets Dscp field to given value.
+
+### HasDscp
+
+`func (o *InlineObject179) HasDscp() bool`
+
+HasDscp returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

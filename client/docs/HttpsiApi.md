@@ -10,7 +10,7 @@ Method | HTTP request | Description
 
 ## CertificatesOrganizationApplianceSecurityHttpsi
 
-> InlineResponse200297 CertificatesOrganizationApplianceSecurityHttpsi(ctx, organizationId).CertificatesOrganizationApplianceSecurityHttpsi(certificatesOrganizationApplianceSecurityHttpsi).Execute()
+> InlineResponse200299 CertificatesOrganizationApplianceSecurityHttpsi(ctx, organizationId).CertificatesOrganizationApplianceSecurityHttpsi(certificatesOrganizationApplianceSecurityHttpsi).Execute()
 
 Upload an HTTPS Inspection certificate to MX devices in the same organization
 
@@ -30,7 +30,7 @@ import (
 
 func main() {
     organizationId := "organizationId_example" // string | Organization ID
-    certificatesOrganizationApplianceSecurityHttpsi := *openapiclient.NewInlineObject264("Contents_example", []string{"Serials_example"}) // InlineObject264 | 
+    certificatesOrganizationApplianceSecurityHttpsi := *openapiclient.NewInlineObject266("Contents_example", []string{"Serials_example"}) // InlineObject266 | 
 
     configuration := openapiclient.NewConfiguration()
     apiClient := openapiclient.NewAPIClient(configuration)
@@ -39,7 +39,7 @@ func main() {
         fmt.Fprintf(os.Stderr, "Error when calling `HttpsiApi.CertificatesOrganizationApplianceSecurityHttpsi``: %v\n", err)
         fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
     }
-    // response from `CertificatesOrganizationApplianceSecurityHttpsi`: InlineResponse200297
+    // response from `CertificatesOrganizationApplianceSecurityHttpsi`: InlineResponse200299
     fmt.Fprintf(os.Stdout, "Response from `HttpsiApi.CertificatesOrganizationApplianceSecurityHttpsi`: %v\n", resp)
 }
 ```
@@ -60,11 +60,11 @@ Other parameters are passed through a pointer to a apiCertificatesOrganizationAp
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
- **certificatesOrganizationApplianceSecurityHttpsi** | [**InlineObject264**](InlineObject264.md) |  | 
+ **certificatesOrganizationApplianceSecurityHttpsi** | [**InlineObject266**](InlineObject266.md) |  | 
 
 ### Return type
 
-[**InlineResponse200297**](InlineResponse200297.md)
+[**InlineResponse200299**](InlineResponse200299.md)
 
 ### Authorization
 

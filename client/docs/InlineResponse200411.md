@@ -4,7 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Networks** | Pointer to [**[]InlineResponse200411Networks**](InlineResponse200411Networks.md) | List of networks that have XDR disabled | [optional] 
+**SwitchProfileId** | Pointer to **string** | Switch template id | [optional] 
+**Name** | Pointer to **string** | Switch template name | [optional] 
+**Model** | Pointer to **string** | Switch model | [optional] 
 
 ## Methods
 
@@ -25,30 +27,80 @@ NewInlineResponse200411WithDefaults instantiates a new InlineResponse200411 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworks
+### GetSwitchProfileId
 
-`func (o *InlineResponse200411) GetNetworks() []InlineResponse200411Networks`
+`func (o *InlineResponse200411) GetSwitchProfileId() string`
 
-GetNetworks returns the Networks field if non-nil, zero value otherwise.
+GetSwitchProfileId returns the SwitchProfileId field if non-nil, zero value otherwise.
 
-### GetNetworksOk
+### GetSwitchProfileIdOk
 
-`func (o *InlineResponse200411) GetNetworksOk() (*[]InlineResponse200411Networks, bool)`
+`func (o *InlineResponse200411) GetSwitchProfileIdOk() (*string, bool)`
 
-GetNetworksOk returns a tuple with the Networks field if it's non-nil, zero value otherwise
+GetSwitchProfileIdOk returns a tuple with the SwitchProfileId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworks
+### SetSwitchProfileId
 
-`func (o *InlineResponse200411) SetNetworks(v []InlineResponse200411Networks)`
+`func (o *InlineResponse200411) SetSwitchProfileId(v string)`
 
-SetNetworks sets Networks field to given value.
+SetSwitchProfileId sets SwitchProfileId field to given value.
 
-### HasNetworks
+### HasSwitchProfileId
 
-`func (o *InlineResponse200411) HasNetworks() bool`
+`func (o *InlineResponse200411) HasSwitchProfileId() bool`
 
-HasNetworks returns a boolean if a field has been set.
+HasSwitchProfileId returns a boolean if a field has been set.
+
+### GetName
+
+`func (o *InlineResponse200411) GetName() string`
+
+GetName returns the Name field if non-nil, zero value otherwise.
+
+### GetNameOk
+
+`func (o *InlineResponse200411) GetNameOk() (*string, bool)`
+
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetName
+
+`func (o *InlineResponse200411) SetName(v string)`
+
+SetName sets Name field to given value.
+
+### HasName
+
+`func (o *InlineResponse200411) HasName() bool`
+
+HasName returns a boolean if a field has been set.
+
+### GetModel
+
+`func (o *InlineResponse200411) GetModel() string`
+
+GetModel returns the Model field if non-nil, zero value otherwise.
+
+### GetModelOk
+
+`func (o *InlineResponse200411) GetModelOk() (*string, bool)`
+
+GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetModel
+
+`func (o *InlineResponse200411) SetModel(v string)`
+
+SetModel sets Model field to given value.
+
+### HasModel
+
+`func (o *InlineResponse200411) HasModel() bool`
+
+HasModel returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

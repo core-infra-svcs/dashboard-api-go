@@ -4,13 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | [**[]InlineResponse200345Items**](InlineResponse200345Items.md) | Dashboard settings configured between MCG clusters and networks | 
+**Meta** | Pointer to [**InlineResponse200338Meta**](InlineResponse200338Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200345Items**](InlineResponse200345Items.md) | Wireless post-connection capacity successes and failures by network. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200345
 
-`func NewInlineResponse200345(items []InlineResponse200345Items, ) *InlineResponse200345`
+`func NewInlineResponse200345() *InlineResponse200345`
 
 NewInlineResponse200345 instantiates a new InlineResponse200345 object
 This constructor will assign default values to properties that have it defined,
@@ -24,6 +25,31 @@ will change when the set of required properties is changed
 NewInlineResponse200345WithDefaults instantiates a new InlineResponse200345 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetMeta
+
+`func (o *InlineResponse200345) GetMeta() InlineResponse200338Meta`
+
+GetMeta returns the Meta field if non-nil, zero value otherwise.
+
+### GetMetaOk
+
+`func (o *InlineResponse200345) GetMetaOk() (*InlineResponse200338Meta, bool)`
+
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMeta
+
+`func (o *InlineResponse200345) SetMeta(v InlineResponse200338Meta)`
+
+SetMeta sets Meta field to given value.
+
+### HasMeta
+
+`func (o *InlineResponse200345) HasMeta() bool`
+
+HasMeta returns a boolean if a field has been set.
 
 ### GetItems
 
@@ -44,6 +70,11 @@ and a boolean to check if the value has been set.
 
 SetItems sets Items field to given value.
 
+### HasItems
+
+`func (o *InlineResponse200345) HasItems() bool`
+
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

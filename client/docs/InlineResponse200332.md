@@ -4,10 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ArtifactId** | Pointer to **string** | Custom analytics artifact ID | [optional] 
-**OrganizationId** | Pointer to **string** | Organization ID | [optional] 
-**Name** | Pointer to **string** | Custom analytics artifact name | [optional] 
-**Status** | Pointer to [**OrganizationsOrganizationIdCameraCustomAnalyticsArtifactsStatus**](OrganizationsOrganizationIdCameraCustomAnalyticsArtifactsStatus.md) |  | [optional] 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsItems**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsItems.md) | Wired connection successes and failures by network. | [optional] 
 
 ## Methods
 
@@ -28,105 +26,55 @@ NewInlineResponse200332WithDefaults instantiates a new InlineResponse200332 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetArtifactId
+### GetMeta
 
-`func (o *InlineResponse200332) GetArtifactId() string`
+`func (o *InlineResponse200332) GetMeta() InlineResponse200288Meta`
 
-GetArtifactId returns the ArtifactId field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetArtifactIdOk
+### GetMetaOk
 
-`func (o *InlineResponse200332) GetArtifactIdOk() (*string, bool)`
+`func (o *InlineResponse200332) GetMetaOk() (*InlineResponse200288Meta, bool)`
 
-GetArtifactIdOk returns a tuple with the ArtifactId field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetArtifactId
+### SetMeta
 
-`func (o *InlineResponse200332) SetArtifactId(v string)`
+`func (o *InlineResponse200332) SetMeta(v InlineResponse200288Meta)`
 
-SetArtifactId sets ArtifactId field to given value.
+SetMeta sets Meta field to given value.
 
-### HasArtifactId
+### HasMeta
 
-`func (o *InlineResponse200332) HasArtifactId() bool`
+`func (o *InlineResponse200332) HasMeta() bool`
 
-HasArtifactId returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetOrganizationId
+### GetItems
 
-`func (o *InlineResponse200332) GetOrganizationId() string`
+`func (o *InlineResponse200332) GetItems() []OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsItems`
 
-GetOrganizationId returns the OrganizationId field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetOrganizationIdOk
+### GetItemsOk
 
-`func (o *InlineResponse200332) GetOrganizationIdOk() (*string, bool)`
+`func (o *InlineResponse200332) GetItemsOk() (*[]OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsItems, bool)`
 
-GetOrganizationIdOk returns a tuple with the OrganizationId field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrganizationId
+### SetItems
 
-`func (o *InlineResponse200332) SetOrganizationId(v string)`
+`func (o *InlineResponse200332) SetItems(v []OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsItems)`
 
-SetOrganizationId sets OrganizationId field to given value.
+SetItems sets Items field to given value.
 
-### HasOrganizationId
+### HasItems
 
-`func (o *InlineResponse200332) HasOrganizationId() bool`
+`func (o *InlineResponse200332) HasItems() bool`
 
-HasOrganizationId returns a boolean if a field has been set.
-
-### GetName
-
-`func (o *InlineResponse200332) GetName() string`
-
-GetName returns the Name field if non-nil, zero value otherwise.
-
-### GetNameOk
-
-`func (o *InlineResponse200332) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetName
-
-`func (o *InlineResponse200332) SetName(v string)`
-
-SetName sets Name field to given value.
-
-### HasName
-
-`func (o *InlineResponse200332) HasName() bool`
-
-HasName returns a boolean if a field has been set.
-
-### GetStatus
-
-`func (o *InlineResponse200332) GetStatus() OrganizationsOrganizationIdCameraCustomAnalyticsArtifactsStatus`
-
-GetStatus returns the Status field if non-nil, zero value otherwise.
-
-### GetStatusOk
-
-`func (o *InlineResponse200332) GetStatusOk() (*OrganizationsOrganizationIdCameraCustomAnalyticsArtifactsStatus, bool)`
-
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetStatus
-
-`func (o *InlineResponse200332) SetStatus(v OrganizationsOrganizationIdCameraCustomAnalyticsArtifactsStatus)`
-
-SetStatus sets Status field to given value.
-
-### HasStatus
-
-`func (o *InlineResponse200332) HasStatus() bool`
-
-HasStatus returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

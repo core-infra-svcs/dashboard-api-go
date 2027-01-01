@@ -4,15 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**MeshingEnabled** | Pointer to **bool** | Toggle for enabling or disabling meshing in a network | [optional] 
-**Ipv6BridgeEnabled** | Pointer to **bool** | Toggle for enabling or disabling IPv6 bridging in a network (Note: if enabled, SSIDs must also be configured to use bridge mode) | [optional] 
-**LocationAnalyticsEnabled** | Pointer to **bool** | Toggle for enabling or disabling location analytics for your network | [optional] 
-**UpgradeStrategy** | Pointer to **string** | The default strategy that network devices will use to perform an upgrade. Requires firmware version MR 26.8 or higher. | [optional] 
-**Upgrade** | Pointer to [**InlineResponse200248Upgrade**](InlineResponse200248Upgrade.md) |  | [optional] 
-**LedLightsOn** | Pointer to **bool** | Toggle for enabling or disabling LED lights on all APs in the network (making them run dark) | [optional] 
-**MulticastToUnicastConversion** | Pointer to [**InlineResponse200248MulticastToUnicastConversion**](InlineResponse200248MulticastToUnicastConversion.md) |  | [optional] 
-**NamedVlans** | Pointer to [**InlineResponse200248NamedVlans**](InlineResponse200248NamedVlans.md) |  | [optional] 
-**RegulatoryDomain** | Pointer to [**InlineResponse200248RegulatoryDomain**](InlineResponse200248RegulatoryDomain.md) |  | [optional] 
+**NetworkId** | Pointer to **string** | Id of the network | [optional] 
+**Name** | Pointer to **string** | Name of the network | [optional] 
+**TimeZone** | Pointer to **string** | Time zone of the network | [optional] 
+**BusyHour** | Pointer to [**InlineResponse200248BusyHour**](InlineResponse200248BusyHour.md) |  | [optional] 
+**Channel** | Pointer to [**InlineResponse200248Channel**](InlineResponse200248Channel.md) |  | [optional] 
+**Fra** | Pointer to [**NetworksNetworkIdWirelessRadioRrmFra**](NetworksNetworkIdWirelessRadioRrmFra.md) |  | [optional] 
+**Ai** | Pointer to [**InlineResponse200248Ai**](InlineResponse200248Ai.md) |  | [optional] 
 
 ## Methods
 
@@ -33,230 +31,180 @@ NewInlineResponse200248WithDefaults instantiates a new InlineResponse200248 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetMeshingEnabled
+### GetNetworkId
 
-`func (o *InlineResponse200248) GetMeshingEnabled() bool`
+`func (o *InlineResponse200248) GetNetworkId() string`
 
-GetMeshingEnabled returns the MeshingEnabled field if non-nil, zero value otherwise.
+GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
 
-### GetMeshingEnabledOk
+### GetNetworkIdOk
 
-`func (o *InlineResponse200248) GetMeshingEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200248) GetNetworkIdOk() (*string, bool)`
 
-GetMeshingEnabledOk returns a tuple with the MeshingEnabled field if it's non-nil, zero value otherwise
+GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeshingEnabled
+### SetNetworkId
 
-`func (o *InlineResponse200248) SetMeshingEnabled(v bool)`
+`func (o *InlineResponse200248) SetNetworkId(v string)`
 
-SetMeshingEnabled sets MeshingEnabled field to given value.
+SetNetworkId sets NetworkId field to given value.
 
-### HasMeshingEnabled
+### HasNetworkId
 
-`func (o *InlineResponse200248) HasMeshingEnabled() bool`
+`func (o *InlineResponse200248) HasNetworkId() bool`
 
-HasMeshingEnabled returns a boolean if a field has been set.
+HasNetworkId returns a boolean if a field has been set.
 
-### GetIpv6BridgeEnabled
+### GetName
 
-`func (o *InlineResponse200248) GetIpv6BridgeEnabled() bool`
+`func (o *InlineResponse200248) GetName() string`
 
-GetIpv6BridgeEnabled returns the Ipv6BridgeEnabled field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetIpv6BridgeEnabledOk
+### GetNameOk
 
-`func (o *InlineResponse200248) GetIpv6BridgeEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200248) GetNameOk() (*string, bool)`
 
-GetIpv6BridgeEnabledOk returns a tuple with the Ipv6BridgeEnabled field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIpv6BridgeEnabled
+### SetName
 
-`func (o *InlineResponse200248) SetIpv6BridgeEnabled(v bool)`
+`func (o *InlineResponse200248) SetName(v string)`
 
-SetIpv6BridgeEnabled sets Ipv6BridgeEnabled field to given value.
+SetName sets Name field to given value.
 
-### HasIpv6BridgeEnabled
+### HasName
 
-`func (o *InlineResponse200248) HasIpv6BridgeEnabled() bool`
+`func (o *InlineResponse200248) HasName() bool`
 
-HasIpv6BridgeEnabled returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetLocationAnalyticsEnabled
+### GetTimeZone
 
-`func (o *InlineResponse200248) GetLocationAnalyticsEnabled() bool`
+`func (o *InlineResponse200248) GetTimeZone() string`
 
-GetLocationAnalyticsEnabled returns the LocationAnalyticsEnabled field if non-nil, zero value otherwise.
+GetTimeZone returns the TimeZone field if non-nil, zero value otherwise.
 
-### GetLocationAnalyticsEnabledOk
+### GetTimeZoneOk
 
-`func (o *InlineResponse200248) GetLocationAnalyticsEnabledOk() (*bool, bool)`
+`func (o *InlineResponse200248) GetTimeZoneOk() (*string, bool)`
 
-GetLocationAnalyticsEnabledOk returns a tuple with the LocationAnalyticsEnabled field if it's non-nil, zero value otherwise
+GetTimeZoneOk returns a tuple with the TimeZone field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLocationAnalyticsEnabled
+### SetTimeZone
 
-`func (o *InlineResponse200248) SetLocationAnalyticsEnabled(v bool)`
+`func (o *InlineResponse200248) SetTimeZone(v string)`
 
-SetLocationAnalyticsEnabled sets LocationAnalyticsEnabled field to given value.
+SetTimeZone sets TimeZone field to given value.
 
-### HasLocationAnalyticsEnabled
+### HasTimeZone
 
-`func (o *InlineResponse200248) HasLocationAnalyticsEnabled() bool`
+`func (o *InlineResponse200248) HasTimeZone() bool`
 
-HasLocationAnalyticsEnabled returns a boolean if a field has been set.
+HasTimeZone returns a boolean if a field has been set.
 
-### GetUpgradeStrategy
+### GetBusyHour
 
-`func (o *InlineResponse200248) GetUpgradeStrategy() string`
+`func (o *InlineResponse200248) GetBusyHour() InlineResponse200248BusyHour`
 
-GetUpgradeStrategy returns the UpgradeStrategy field if non-nil, zero value otherwise.
+GetBusyHour returns the BusyHour field if non-nil, zero value otherwise.
 
-### GetUpgradeStrategyOk
+### GetBusyHourOk
 
-`func (o *InlineResponse200248) GetUpgradeStrategyOk() (*string, bool)`
+`func (o *InlineResponse200248) GetBusyHourOk() (*InlineResponse200248BusyHour, bool)`
 
-GetUpgradeStrategyOk returns a tuple with the UpgradeStrategy field if it's non-nil, zero value otherwise
+GetBusyHourOk returns a tuple with the BusyHour field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUpgradeStrategy
+### SetBusyHour
 
-`func (o *InlineResponse200248) SetUpgradeStrategy(v string)`
+`func (o *InlineResponse200248) SetBusyHour(v InlineResponse200248BusyHour)`
 
-SetUpgradeStrategy sets UpgradeStrategy field to given value.
+SetBusyHour sets BusyHour field to given value.
 
-### HasUpgradeStrategy
+### HasBusyHour
 
-`func (o *InlineResponse200248) HasUpgradeStrategy() bool`
+`func (o *InlineResponse200248) HasBusyHour() bool`
 
-HasUpgradeStrategy returns a boolean if a field has been set.
+HasBusyHour returns a boolean if a field has been set.
 
-### GetUpgrade
+### GetChannel
 
-`func (o *InlineResponse200248) GetUpgrade() InlineResponse200248Upgrade`
+`func (o *InlineResponse200248) GetChannel() InlineResponse200248Channel`
 
-GetUpgrade returns the Upgrade field if non-nil, zero value otherwise.
+GetChannel returns the Channel field if non-nil, zero value otherwise.
 
-### GetUpgradeOk
+### GetChannelOk
 
-`func (o *InlineResponse200248) GetUpgradeOk() (*InlineResponse200248Upgrade, bool)`
+`func (o *InlineResponse200248) GetChannelOk() (*InlineResponse200248Channel, bool)`
 
-GetUpgradeOk returns a tuple with the Upgrade field if it's non-nil, zero value otherwise
+GetChannelOk returns a tuple with the Channel field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUpgrade
+### SetChannel
 
-`func (o *InlineResponse200248) SetUpgrade(v InlineResponse200248Upgrade)`
+`func (o *InlineResponse200248) SetChannel(v InlineResponse200248Channel)`
 
-SetUpgrade sets Upgrade field to given value.
+SetChannel sets Channel field to given value.
 
-### HasUpgrade
+### HasChannel
 
-`func (o *InlineResponse200248) HasUpgrade() bool`
+`func (o *InlineResponse200248) HasChannel() bool`
 
-HasUpgrade returns a boolean if a field has been set.
+HasChannel returns a boolean if a field has been set.
 
-### GetLedLightsOn
+### GetFra
 
-`func (o *InlineResponse200248) GetLedLightsOn() bool`
+`func (o *InlineResponse200248) GetFra() NetworksNetworkIdWirelessRadioRrmFra`
 
-GetLedLightsOn returns the LedLightsOn field if non-nil, zero value otherwise.
+GetFra returns the Fra field if non-nil, zero value otherwise.
 
-### GetLedLightsOnOk
+### GetFraOk
 
-`func (o *InlineResponse200248) GetLedLightsOnOk() (*bool, bool)`
+`func (o *InlineResponse200248) GetFraOk() (*NetworksNetworkIdWirelessRadioRrmFra, bool)`
 
-GetLedLightsOnOk returns a tuple with the LedLightsOn field if it's non-nil, zero value otherwise
+GetFraOk returns a tuple with the Fra field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLedLightsOn
+### SetFra
 
-`func (o *InlineResponse200248) SetLedLightsOn(v bool)`
+`func (o *InlineResponse200248) SetFra(v NetworksNetworkIdWirelessRadioRrmFra)`
 
-SetLedLightsOn sets LedLightsOn field to given value.
+SetFra sets Fra field to given value.
 
-### HasLedLightsOn
+### HasFra
 
-`func (o *InlineResponse200248) HasLedLightsOn() bool`
+`func (o *InlineResponse200248) HasFra() bool`
 
-HasLedLightsOn returns a boolean if a field has been set.
+HasFra returns a boolean if a field has been set.
 
-### GetMulticastToUnicastConversion
+### GetAi
 
-`func (o *InlineResponse200248) GetMulticastToUnicastConversion() InlineResponse200248MulticastToUnicastConversion`
+`func (o *InlineResponse200248) GetAi() InlineResponse200248Ai`
 
-GetMulticastToUnicastConversion returns the MulticastToUnicastConversion field if non-nil, zero value otherwise.
+GetAi returns the Ai field if non-nil, zero value otherwise.
 
-### GetMulticastToUnicastConversionOk
+### GetAiOk
 
-`func (o *InlineResponse200248) GetMulticastToUnicastConversionOk() (*InlineResponse200248MulticastToUnicastConversion, bool)`
+`func (o *InlineResponse200248) GetAiOk() (*InlineResponse200248Ai, bool)`
 
-GetMulticastToUnicastConversionOk returns a tuple with the MulticastToUnicastConversion field if it's non-nil, zero value otherwise
+GetAiOk returns a tuple with the Ai field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMulticastToUnicastConversion
+### SetAi
 
-`func (o *InlineResponse200248) SetMulticastToUnicastConversion(v InlineResponse200248MulticastToUnicastConversion)`
+`func (o *InlineResponse200248) SetAi(v InlineResponse200248Ai)`
 
-SetMulticastToUnicastConversion sets MulticastToUnicastConversion field to given value.
+SetAi sets Ai field to given value.
 
-### HasMulticastToUnicastConversion
+### HasAi
 
-`func (o *InlineResponse200248) HasMulticastToUnicastConversion() bool`
+`func (o *InlineResponse200248) HasAi() bool`
 
-HasMulticastToUnicastConversion returns a boolean if a field has been set.
-
-### GetNamedVlans
-
-`func (o *InlineResponse200248) GetNamedVlans() InlineResponse200248NamedVlans`
-
-GetNamedVlans returns the NamedVlans field if non-nil, zero value otherwise.
-
-### GetNamedVlansOk
-
-`func (o *InlineResponse200248) GetNamedVlansOk() (*InlineResponse200248NamedVlans, bool)`
-
-GetNamedVlansOk returns a tuple with the NamedVlans field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNamedVlans
-
-`func (o *InlineResponse200248) SetNamedVlans(v InlineResponse200248NamedVlans)`
-
-SetNamedVlans sets NamedVlans field to given value.
-
-### HasNamedVlans
-
-`func (o *InlineResponse200248) HasNamedVlans() bool`
-
-HasNamedVlans returns a boolean if a field has been set.
-
-### GetRegulatoryDomain
-
-`func (o *InlineResponse200248) GetRegulatoryDomain() InlineResponse200248RegulatoryDomain`
-
-GetRegulatoryDomain returns the RegulatoryDomain field if non-nil, zero value otherwise.
-
-### GetRegulatoryDomainOk
-
-`func (o *InlineResponse200248) GetRegulatoryDomainOk() (*InlineResponse200248RegulatoryDomain, bool)`
-
-GetRegulatoryDomainOk returns a tuple with the RegulatoryDomain field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRegulatoryDomain
-
-`func (o *InlineResponse200248) SetRegulatoryDomain(v InlineResponse200248RegulatoryDomain)`
-
-SetRegulatoryDomain sets RegulatoryDomain field to given value.
-
-### HasRegulatoryDomain
-
-`func (o *InlineResponse200248) HasRegulatoryDomain() bool`
-
-HasRegulatoryDomain returns a boolean if a field has been set.
+HasAi returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

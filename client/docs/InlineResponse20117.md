@@ -4,9 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**InterfaceId** | Pointer to **string** | Interface ID | [optional] 
-**Ipv4** | Pointer to [**InlineResponse20117Ipv4**](InlineResponse20117Ipv4.md) |  | [optional] 
-**Port** | Pointer to [**InlineResponse20117Port**](InlineResponse20117Port.md) |  | [optional] 
+**EnrollmentId** | Pointer to **string** | Id to check the status of your enrollment | [optional] 
+**Url** | Pointer to **string** | Url to check the status of your enrollment | [optional] 
+**Request** | Pointer to [**InlineResponse20117Request**](InlineResponse20117Request.md) |  | [optional] 
+**Status** | Pointer to **string** | Status of the enrollment | [optional] 
 
 ## Methods
 
@@ -27,80 +28,105 @@ NewInlineResponse20117WithDefaults instantiates a new InlineResponse20117 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetInterfaceId
+### GetEnrollmentId
 
-`func (o *InlineResponse20117) GetInterfaceId() string`
+`func (o *InlineResponse20117) GetEnrollmentId() string`
 
-GetInterfaceId returns the InterfaceId field if non-nil, zero value otherwise.
+GetEnrollmentId returns the EnrollmentId field if non-nil, zero value otherwise.
 
-### GetInterfaceIdOk
+### GetEnrollmentIdOk
 
-`func (o *InlineResponse20117) GetInterfaceIdOk() (*string, bool)`
+`func (o *InlineResponse20117) GetEnrollmentIdOk() (*string, bool)`
 
-GetInterfaceIdOk returns a tuple with the InterfaceId field if it's non-nil, zero value otherwise
+GetEnrollmentIdOk returns a tuple with the EnrollmentId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetInterfaceId
+### SetEnrollmentId
 
-`func (o *InlineResponse20117) SetInterfaceId(v string)`
+`func (o *InlineResponse20117) SetEnrollmentId(v string)`
 
-SetInterfaceId sets InterfaceId field to given value.
+SetEnrollmentId sets EnrollmentId field to given value.
 
-### HasInterfaceId
+### HasEnrollmentId
 
-`func (o *InlineResponse20117) HasInterfaceId() bool`
+`func (o *InlineResponse20117) HasEnrollmentId() bool`
 
-HasInterfaceId returns a boolean if a field has been set.
+HasEnrollmentId returns a boolean if a field has been set.
 
-### GetIpv4
+### GetUrl
 
-`func (o *InlineResponse20117) GetIpv4() InlineResponse20117Ipv4`
+`func (o *InlineResponse20117) GetUrl() string`
 
-GetIpv4 returns the Ipv4 field if non-nil, zero value otherwise.
+GetUrl returns the Url field if non-nil, zero value otherwise.
 
-### GetIpv4Ok
+### GetUrlOk
 
-`func (o *InlineResponse20117) GetIpv4Ok() (*InlineResponse20117Ipv4, bool)`
+`func (o *InlineResponse20117) GetUrlOk() (*string, bool)`
 
-GetIpv4Ok returns a tuple with the Ipv4 field if it's non-nil, zero value otherwise
+GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIpv4
+### SetUrl
 
-`func (o *InlineResponse20117) SetIpv4(v InlineResponse20117Ipv4)`
+`func (o *InlineResponse20117) SetUrl(v string)`
 
-SetIpv4 sets Ipv4 field to given value.
+SetUrl sets Url field to given value.
 
-### HasIpv4
+### HasUrl
 
-`func (o *InlineResponse20117) HasIpv4() bool`
+`func (o *InlineResponse20117) HasUrl() bool`
 
-HasIpv4 returns a boolean if a field has been set.
+HasUrl returns a boolean if a field has been set.
 
-### GetPort
+### GetRequest
 
-`func (o *InlineResponse20117) GetPort() InlineResponse20117Port`
+`func (o *InlineResponse20117) GetRequest() InlineResponse20117Request`
 
-GetPort returns the Port field if non-nil, zero value otherwise.
+GetRequest returns the Request field if non-nil, zero value otherwise.
 
-### GetPortOk
+### GetRequestOk
 
-`func (o *InlineResponse20117) GetPortOk() (*InlineResponse20117Port, bool)`
+`func (o *InlineResponse20117) GetRequestOk() (*InlineResponse20117Request, bool)`
 
-GetPortOk returns a tuple with the Port field if it's non-nil, zero value otherwise
+GetRequestOk returns a tuple with the Request field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPort
+### SetRequest
 
-`func (o *InlineResponse20117) SetPort(v InlineResponse20117Port)`
+`func (o *InlineResponse20117) SetRequest(v InlineResponse20117Request)`
 
-SetPort sets Port field to given value.
+SetRequest sets Request field to given value.
 
-### HasPort
+### HasRequest
 
-`func (o *InlineResponse20117) HasPort() bool`
+`func (o *InlineResponse20117) HasRequest() bool`
 
-HasPort returns a boolean if a field has been set.
+HasRequest returns a boolean if a field has been set.
+
+### GetStatus
+
+`func (o *InlineResponse20117) GetStatus() string`
+
+GetStatus returns the Status field if non-nil, zero value otherwise.
+
+### GetStatusOk
+
+`func (o *InlineResponse20117) GetStatusOk() (*string, bool)`
+
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetStatus
+
+`func (o *InlineResponse20117) SetStatus(v string)`
+
+SetStatus sets Status field to given value.
+
+### HasStatus
+
+`func (o *InlineResponse20117) HasStatus() bool`
+
+HasStatus returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

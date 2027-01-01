@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200396Items**](InlineResponse200396Items.md) | Outer container to hold the different syslog server roles per network | [optional] 
-**Meta** | Pointer to [**InlineResponse200395Meta**](InlineResponse200395Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200396Items**](InlineResponse200396Items.md) | List Cellular Service Providers | [optional] 
+**Meta** | Pointer to [**InlineResponse200396Meta**](InlineResponse200396Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200396) GetMeta() InlineResponse200395Meta`
+`func (o *InlineResponse200396) GetMeta() InlineResponse200396Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200396) GetMetaOk() (*InlineResponse200395Meta, bool)`
+`func (o *InlineResponse200396) GetMetaOk() (*InlineResponse200396Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200396) SetMeta(v InlineResponse200395Meta)`
+`func (o *InlineResponse200396) SetMeta(v InlineResponse200396Meta)`
 
 SetMeta sets Meta field to given value.
 

@@ -4,10 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | The device serial | [optional] 
-**Network** | Pointer to [**InlineResponse20066Network**](InlineResponse20066Network.md) |  | [optional] 
-**RfProfile** | Pointer to [**InlineResponse20066RfProfile**](InlineResponse20066RfProfile.md) |  | [optional] 
-**Radios** | Pointer to [**[]InlineResponse20066Radios**](InlineResponse20066Radios.md) | Individual radios on the device | [optional] 
+**Serial** | Pointer to **string** | The serial number for the device | [optional] 
+**LatencyStats** | Pointer to [**InlineResponse20066LatencyStats**](InlineResponse20066LatencyStats.md) |  | [optional] 
 
 ## Methods
 
@@ -53,80 +51,30 @@ SetSerial sets Serial field to given value.
 
 HasSerial returns a boolean if a field has been set.
 
-### GetNetwork
+### GetLatencyStats
 
-`func (o *InlineResponse20066) GetNetwork() InlineResponse20066Network`
+`func (o *InlineResponse20066) GetLatencyStats() InlineResponse20066LatencyStats`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetLatencyStats returns the LatencyStats field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetLatencyStatsOk
 
-`func (o *InlineResponse20066) GetNetworkOk() (*InlineResponse20066Network, bool)`
+`func (o *InlineResponse20066) GetLatencyStatsOk() (*InlineResponse20066LatencyStats, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetLatencyStatsOk returns a tuple with the LatencyStats field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetLatencyStats
 
-`func (o *InlineResponse20066) SetNetwork(v InlineResponse20066Network)`
+`func (o *InlineResponse20066) SetLatencyStats(v InlineResponse20066LatencyStats)`
 
-SetNetwork sets Network field to given value.
+SetLatencyStats sets LatencyStats field to given value.
 
-### HasNetwork
+### HasLatencyStats
 
-`func (o *InlineResponse20066) HasNetwork() bool`
+`func (o *InlineResponse20066) HasLatencyStats() bool`
 
-HasNetwork returns a boolean if a field has been set.
-
-### GetRfProfile
-
-`func (o *InlineResponse20066) GetRfProfile() InlineResponse20066RfProfile`
-
-GetRfProfile returns the RfProfile field if non-nil, zero value otherwise.
-
-### GetRfProfileOk
-
-`func (o *InlineResponse20066) GetRfProfileOk() (*InlineResponse20066RfProfile, bool)`
-
-GetRfProfileOk returns a tuple with the RfProfile field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRfProfile
-
-`func (o *InlineResponse20066) SetRfProfile(v InlineResponse20066RfProfile)`
-
-SetRfProfile sets RfProfile field to given value.
-
-### HasRfProfile
-
-`func (o *InlineResponse20066) HasRfProfile() bool`
-
-HasRfProfile returns a boolean if a field has been set.
-
-### GetRadios
-
-`func (o *InlineResponse20066) GetRadios() []InlineResponse20066Radios`
-
-GetRadios returns the Radios field if non-nil, zero value otherwise.
-
-### GetRadiosOk
-
-`func (o *InlineResponse20066) GetRadiosOk() (*[]InlineResponse20066Radios, bool)`
-
-GetRadiosOk returns a tuple with the Radios field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRadios
-
-`func (o *InlineResponse20066) SetRadios(v []InlineResponse20066Radios)`
-
-SetRadios sets Radios field to given value.
-
-### HasRadios
-
-`func (o *InlineResponse20066) HasRadios() bool`
-
-HasRadios returns a boolean if a field has been set.
+HasLatencyStats returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

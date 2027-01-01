@@ -4,13 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enabled** | Pointer to **bool** | The status of the port | [optional] 
-**DropUntaggedTraffic** | Pointer to **bool** | Trunk port can Drop all Untagged traffic. When true, no VLAN is required. Access ports cannot have dropUntaggedTraffic set to true. | [optional] 
-**Type** | Pointer to **string** | The type of the port: &#39;access&#39; or &#39;trunk&#39;. | [optional] 
-**Vlan** | Pointer to **int32** | Native VLAN when the port is in Trunk mode. Access VLAN when the port is in Access mode. | [optional] 
-**AllowedVlans** | Pointer to **string** | Comma-delimited list of VLAN IDs (e.g. &#39;2,15&#39;) for all devices. Secure Routers also support VLAN ranges (e.g. &#39;2-10,15&#39;). Use &#39;all&#39; to permit all VLANs on the port. | [optional] 
-**AccessPolicy** | Pointer to **string** | The name of the policy. Only applicable to Access ports. Valid values are: &#39;open&#39;, &#39;8021x-radius&#39;, &#39;mac-radius&#39;, &#39;hybrid-radius&#39;, &#39;access-manager&#39; for MX64 or Z3 or any MX supporting the per port authentication feature. Otherwise, &#39;open&#39; is the only valid value and &#39;open&#39; is the default value if the field is missing. | [optional] 
-**Sgt** | Pointer to [**NetworksNetworkIdAppliancePortsSgt**](NetworksNetworkIdAppliancePortsSgt.md) |  | [optional] 
+**Name** | Pointer to **NullableString** | User-friendly name for the L3 interface | [optional] 
+**Port** | Pointer to [**NullableNetworksNetworkIdApplianceInterfacesL3InterfaceIdPort**](NetworksNetworkIdApplianceInterfacesL3InterfaceIdPort.md) |  | [optional] 
+**Ipv4** | Pointer to [**InlineResponse20118Ipv4**](InlineResponse20118Ipv4.md) |  | [optional] 
 
 ## Methods
 
@@ -31,180 +27,100 @@ NewInlineObject70WithDefaults instantiates a new InlineObject70 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetEnabled
+### GetName
 
-`func (o *InlineObject70) GetEnabled() bool`
+`func (o *InlineObject70) GetName() string`
 
-GetEnabled returns the Enabled field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetEnabledOk
+### GetNameOk
 
-`func (o *InlineObject70) GetEnabledOk() (*bool, bool)`
+`func (o *InlineObject70) GetNameOk() (*string, bool)`
 
-GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnabled
+### SetName
 
-`func (o *InlineObject70) SetEnabled(v bool)`
+`func (o *InlineObject70) SetName(v string)`
 
-SetEnabled sets Enabled field to given value.
+SetName sets Name field to given value.
 
-### HasEnabled
+### HasName
 
-`func (o *InlineObject70) HasEnabled() bool`
+`func (o *InlineObject70) HasName() bool`
 
-HasEnabled returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetDropUntaggedTraffic
+### SetNameNil
 
-`func (o *InlineObject70) GetDropUntaggedTraffic() bool`
+`func (o *InlineObject70) SetNameNil(b bool)`
 
-GetDropUntaggedTraffic returns the DropUntaggedTraffic field if non-nil, zero value otherwise.
+ SetNameNil sets the value for Name to be an explicit nil
 
-### GetDropUntaggedTrafficOk
+### UnsetName
+`func (o *InlineObject70) UnsetName()`
 
-`func (o *InlineObject70) GetDropUntaggedTrafficOk() (*bool, bool)`
+UnsetName ensures that no value is present for Name, not even an explicit nil
+### GetPort
 
-GetDropUntaggedTrafficOk returns a tuple with the DropUntaggedTraffic field if it's non-nil, zero value otherwise
+`func (o *InlineObject70) GetPort() NetworksNetworkIdApplianceInterfacesL3InterfaceIdPort`
+
+GetPort returns the Port field if non-nil, zero value otherwise.
+
+### GetPortOk
+
+`func (o *InlineObject70) GetPortOk() (*NetworksNetworkIdApplianceInterfacesL3InterfaceIdPort, bool)`
+
+GetPortOk returns a tuple with the Port field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDropUntaggedTraffic
+### SetPort
 
-`func (o *InlineObject70) SetDropUntaggedTraffic(v bool)`
+`func (o *InlineObject70) SetPort(v NetworksNetworkIdApplianceInterfacesL3InterfaceIdPort)`
 
-SetDropUntaggedTraffic sets DropUntaggedTraffic field to given value.
+SetPort sets Port field to given value.
 
-### HasDropUntaggedTraffic
+### HasPort
 
-`func (o *InlineObject70) HasDropUntaggedTraffic() bool`
+`func (o *InlineObject70) HasPort() bool`
 
-HasDropUntaggedTraffic returns a boolean if a field has been set.
+HasPort returns a boolean if a field has been set.
 
-### GetType
+### SetPortNil
 
-`func (o *InlineObject70) GetType() string`
+`func (o *InlineObject70) SetPortNil(b bool)`
 
-GetType returns the Type field if non-nil, zero value otherwise.
+ SetPortNil sets the value for Port to be an explicit nil
 
-### GetTypeOk
+### UnsetPort
+`func (o *InlineObject70) UnsetPort()`
 
-`func (o *InlineObject70) GetTypeOk() (*string, bool)`
+UnsetPort ensures that no value is present for Port, not even an explicit nil
+### GetIpv4
 
-GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+`func (o *InlineObject70) GetIpv4() InlineResponse20118Ipv4`
+
+GetIpv4 returns the Ipv4 field if non-nil, zero value otherwise.
+
+### GetIpv4Ok
+
+`func (o *InlineObject70) GetIpv4Ok() (*InlineResponse20118Ipv4, bool)`
+
+GetIpv4Ok returns a tuple with the Ipv4 field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetType
+### SetIpv4
 
-`func (o *InlineObject70) SetType(v string)`
+`func (o *InlineObject70) SetIpv4(v InlineResponse20118Ipv4)`
 
-SetType sets Type field to given value.
+SetIpv4 sets Ipv4 field to given value.
 
-### HasType
+### HasIpv4
 
-`func (o *InlineObject70) HasType() bool`
+`func (o *InlineObject70) HasIpv4() bool`
 
-HasType returns a boolean if a field has been set.
-
-### GetVlan
-
-`func (o *InlineObject70) GetVlan() int32`
-
-GetVlan returns the Vlan field if non-nil, zero value otherwise.
-
-### GetVlanOk
-
-`func (o *InlineObject70) GetVlanOk() (*int32, bool)`
-
-GetVlanOk returns a tuple with the Vlan field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVlan
-
-`func (o *InlineObject70) SetVlan(v int32)`
-
-SetVlan sets Vlan field to given value.
-
-### HasVlan
-
-`func (o *InlineObject70) HasVlan() bool`
-
-HasVlan returns a boolean if a field has been set.
-
-### GetAllowedVlans
-
-`func (o *InlineObject70) GetAllowedVlans() string`
-
-GetAllowedVlans returns the AllowedVlans field if non-nil, zero value otherwise.
-
-### GetAllowedVlansOk
-
-`func (o *InlineObject70) GetAllowedVlansOk() (*string, bool)`
-
-GetAllowedVlansOk returns a tuple with the AllowedVlans field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAllowedVlans
-
-`func (o *InlineObject70) SetAllowedVlans(v string)`
-
-SetAllowedVlans sets AllowedVlans field to given value.
-
-### HasAllowedVlans
-
-`func (o *InlineObject70) HasAllowedVlans() bool`
-
-HasAllowedVlans returns a boolean if a field has been set.
-
-### GetAccessPolicy
-
-`func (o *InlineObject70) GetAccessPolicy() string`
-
-GetAccessPolicy returns the AccessPolicy field if non-nil, zero value otherwise.
-
-### GetAccessPolicyOk
-
-`func (o *InlineObject70) GetAccessPolicyOk() (*string, bool)`
-
-GetAccessPolicyOk returns a tuple with the AccessPolicy field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAccessPolicy
-
-`func (o *InlineObject70) SetAccessPolicy(v string)`
-
-SetAccessPolicy sets AccessPolicy field to given value.
-
-### HasAccessPolicy
-
-`func (o *InlineObject70) HasAccessPolicy() bool`
-
-HasAccessPolicy returns a boolean if a field has been set.
-
-### GetSgt
-
-`func (o *InlineObject70) GetSgt() NetworksNetworkIdAppliancePortsSgt`
-
-GetSgt returns the Sgt field if non-nil, zero value otherwise.
-
-### GetSgtOk
-
-`func (o *InlineObject70) GetSgtOk() (*NetworksNetworkIdAppliancePortsSgt, bool)`
-
-GetSgtOk returns a tuple with the Sgt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSgt
-
-`func (o *InlineObject70) SetSgt(v NetworksNetworkIdAppliancePortsSgt)`
-
-SetSgt sets Sgt field to given value.
-
-### HasSgt
-
-`func (o *InlineObject70) HasSgt() bool`
-
-HasSgt returns a boolean if a field has been set.
+HasIpv4 returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

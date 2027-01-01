@@ -4,19 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | Name of the new cluster | 
-**Uplinks** | [**[]NetworksNetworkIdCampusGatewayClustersUplinks**](NetworksNetworkIdCampusGatewayClustersUplinks.md) | Uplink interface settings of the cluster | 
-**Tunnels** | [**[]NetworksNetworkIdCampusGatewayClustersTunnels**](NetworksNetworkIdCampusGatewayClustersTunnels.md) | Tunnel interface settings of the cluster: Reuse uplink or specify tunnel interface | 
-**Nameservers** | [**NetworksNetworkIdCampusGatewayClustersNameservers**](NetworksNetworkIdCampusGatewayClustersNameservers.md) |  | 
-**PortChannels** | [**[]NetworksNetworkIdCampusGatewayClustersPortChannels**](NetworksNetworkIdCampusGatewayClustersPortChannels.md) | Port channel settings of the cluster | 
-**Devices** | Pointer to [**[]NetworksNetworkIdCampusGatewayClustersDevices**](NetworksNetworkIdCampusGatewayClustersDevices.md) | Devices to be added to the cluster | [optional] 
-**Notes** | Pointer to **string** | Notes about cluster with max size of 511 characters allowed | [optional] 
+**Name** | **string** | The name of the camera wireless profile. This parameter is required. | 
+**Ssid** | [**NetworksNetworkIdCameraWirelessProfilesSsid1**](NetworksNetworkIdCameraWirelessProfilesSsid1.md) |  | 
+**Identity** | Pointer to [**NetworksNetworkIdCameraWirelessProfilesIdentity**](NetworksNetworkIdCameraWirelessProfilesIdentity.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineObject108
 
-`func NewInlineObject108(name string, uplinks []NetworksNetworkIdCampusGatewayClustersUplinks, tunnels []NetworksNetworkIdCampusGatewayClustersTunnels, nameservers NetworksNetworkIdCampusGatewayClustersNameservers, portChannels []NetworksNetworkIdCampusGatewayClustersPortChannels, ) *InlineObject108`
+`func NewInlineObject108(name string, ssid NetworksNetworkIdCameraWirelessProfilesSsid1, ) *InlineObject108`
 
 NewInlineObject108 instantiates a new InlineObject108 object
 This constructor will assign default values to properties that have it defined,
@@ -51,135 +47,50 @@ and a boolean to check if the value has been set.
 SetName sets Name field to given value.
 
 
-### GetUplinks
+### GetSsid
 
-`func (o *InlineObject108) GetUplinks() []NetworksNetworkIdCampusGatewayClustersUplinks`
+`func (o *InlineObject108) GetSsid() NetworksNetworkIdCameraWirelessProfilesSsid1`
 
-GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
+GetSsid returns the Ssid field if non-nil, zero value otherwise.
 
-### GetUplinksOk
+### GetSsidOk
 
-`func (o *InlineObject108) GetUplinksOk() (*[]NetworksNetworkIdCampusGatewayClustersUplinks, bool)`
+`func (o *InlineObject108) GetSsidOk() (*NetworksNetworkIdCameraWirelessProfilesSsid1, bool)`
 
-GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
+GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUplinks
+### SetSsid
 
-`func (o *InlineObject108) SetUplinks(v []NetworksNetworkIdCampusGatewayClustersUplinks)`
+`func (o *InlineObject108) SetSsid(v NetworksNetworkIdCameraWirelessProfilesSsid1)`
 
-SetUplinks sets Uplinks field to given value.
+SetSsid sets Ssid field to given value.
 
 
-### GetTunnels
+### GetIdentity
 
-`func (o *InlineObject108) GetTunnels() []NetworksNetworkIdCampusGatewayClustersTunnels`
+`func (o *InlineObject108) GetIdentity() NetworksNetworkIdCameraWirelessProfilesIdentity`
 
-GetTunnels returns the Tunnels field if non-nil, zero value otherwise.
+GetIdentity returns the Identity field if non-nil, zero value otherwise.
 
-### GetTunnelsOk
+### GetIdentityOk
 
-`func (o *InlineObject108) GetTunnelsOk() (*[]NetworksNetworkIdCampusGatewayClustersTunnels, bool)`
+`func (o *InlineObject108) GetIdentityOk() (*NetworksNetworkIdCameraWirelessProfilesIdentity, bool)`
 
-GetTunnelsOk returns a tuple with the Tunnels field if it's non-nil, zero value otherwise
+GetIdentityOk returns a tuple with the Identity field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTunnels
+### SetIdentity
 
-`func (o *InlineObject108) SetTunnels(v []NetworksNetworkIdCampusGatewayClustersTunnels)`
+`func (o *InlineObject108) SetIdentity(v NetworksNetworkIdCameraWirelessProfilesIdentity)`
 
-SetTunnels sets Tunnels field to given value.
+SetIdentity sets Identity field to given value.
 
+### HasIdentity
 
-### GetNameservers
+`func (o *InlineObject108) HasIdentity() bool`
 
-`func (o *InlineObject108) GetNameservers() NetworksNetworkIdCampusGatewayClustersNameservers`
-
-GetNameservers returns the Nameservers field if non-nil, zero value otherwise.
-
-### GetNameserversOk
-
-`func (o *InlineObject108) GetNameserversOk() (*NetworksNetworkIdCampusGatewayClustersNameservers, bool)`
-
-GetNameserversOk returns a tuple with the Nameservers field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNameservers
-
-`func (o *InlineObject108) SetNameservers(v NetworksNetworkIdCampusGatewayClustersNameservers)`
-
-SetNameservers sets Nameservers field to given value.
-
-
-### GetPortChannels
-
-`func (o *InlineObject108) GetPortChannels() []NetworksNetworkIdCampusGatewayClustersPortChannels`
-
-GetPortChannels returns the PortChannels field if non-nil, zero value otherwise.
-
-### GetPortChannelsOk
-
-`func (o *InlineObject108) GetPortChannelsOk() (*[]NetworksNetworkIdCampusGatewayClustersPortChannels, bool)`
-
-GetPortChannelsOk returns a tuple with the PortChannels field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPortChannels
-
-`func (o *InlineObject108) SetPortChannels(v []NetworksNetworkIdCampusGatewayClustersPortChannels)`
-
-SetPortChannels sets PortChannels field to given value.
-
-
-### GetDevices
-
-`func (o *InlineObject108) GetDevices() []NetworksNetworkIdCampusGatewayClustersDevices`
-
-GetDevices returns the Devices field if non-nil, zero value otherwise.
-
-### GetDevicesOk
-
-`func (o *InlineObject108) GetDevicesOk() (*[]NetworksNetworkIdCampusGatewayClustersDevices, bool)`
-
-GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDevices
-
-`func (o *InlineObject108) SetDevices(v []NetworksNetworkIdCampusGatewayClustersDevices)`
-
-SetDevices sets Devices field to given value.
-
-### HasDevices
-
-`func (o *InlineObject108) HasDevices() bool`
-
-HasDevices returns a boolean if a field has been set.
-
-### GetNotes
-
-`func (o *InlineObject108) GetNotes() string`
-
-GetNotes returns the Notes field if non-nil, zero value otherwise.
-
-### GetNotesOk
-
-`func (o *InlineObject108) GetNotesOk() (*string, bool)`
-
-GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNotes
-
-`func (o *InlineObject108) SetNotes(v string)`
-
-SetNotes sets Notes field to given value.
-
-### HasNotes
-
-`func (o *InlineObject108) HasNotes() bool`
-
-HasNotes returns a boolean if a field has been set.
+HasIdentity returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

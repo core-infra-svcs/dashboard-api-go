@@ -4,12 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ClaimId** | Pointer to **string** | The secure unique order claim number | [optional] 
-**TrialId** | Pointer to **NullableString** | Trial identifier associated with the Unified Order | [optional] 
-**Resolution** | Pointer to [**InlineResponse200416Resolution**](InlineResponse200416Resolution.md) |  | [optional] 
-**Number** | Pointer to **string** | Order Number | [optional] 
-**Shipping** | Pointer to [**InlineResponse200416Shipping**](InlineResponse200416Shipping.md) |  | [optional] 
-**Subscriptions** | Pointer to [**[]InlineResponse200415Subscriptions**](InlineResponse200415Subscriptions.md) | All subscriptions contained in this order | [optional] 
+**Ts** | Pointer to **time.Time** | Timestamp, in iso8601 format, at which the event happened | [optional] 
+**Device** | Pointer to [**OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDevice**](OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDevice.md) |  | [optional] 
+**Details** | Pointer to [**OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDetails**](OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDetails.md) |  | [optional] 
+**Network** | Pointer to [**OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryNetwork**](OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryNetwork.md) |  | [optional] 
 
 ## Methods
 
@@ -30,165 +28,105 @@ NewInlineResponse200416WithDefaults instantiates a new InlineResponse200416 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClaimId
+### GetTs
 
-`func (o *InlineResponse200416) GetClaimId() string`
+`func (o *InlineResponse200416) GetTs() time.Time`
 
-GetClaimId returns the ClaimId field if non-nil, zero value otherwise.
+GetTs returns the Ts field if non-nil, zero value otherwise.
 
-### GetClaimIdOk
+### GetTsOk
 
-`func (o *InlineResponse200416) GetClaimIdOk() (*string, bool)`
+`func (o *InlineResponse200416) GetTsOk() (*time.Time, bool)`
 
-GetClaimIdOk returns a tuple with the ClaimId field if it's non-nil, zero value otherwise
+GetTsOk returns a tuple with the Ts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClaimId
+### SetTs
 
-`func (o *InlineResponse200416) SetClaimId(v string)`
+`func (o *InlineResponse200416) SetTs(v time.Time)`
 
-SetClaimId sets ClaimId field to given value.
+SetTs sets Ts field to given value.
 
-### HasClaimId
+### HasTs
 
-`func (o *InlineResponse200416) HasClaimId() bool`
+`func (o *InlineResponse200416) HasTs() bool`
 
-HasClaimId returns a boolean if a field has been set.
+HasTs returns a boolean if a field has been set.
 
-### GetTrialId
+### GetDevice
 
-`func (o *InlineResponse200416) GetTrialId() string`
+`func (o *InlineResponse200416) GetDevice() OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDevice`
 
-GetTrialId returns the TrialId field if non-nil, zero value otherwise.
+GetDevice returns the Device field if non-nil, zero value otherwise.
 
-### GetTrialIdOk
+### GetDeviceOk
 
-`func (o *InlineResponse200416) GetTrialIdOk() (*string, bool)`
+`func (o *InlineResponse200416) GetDeviceOk() (*OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDevice, bool)`
 
-GetTrialIdOk returns a tuple with the TrialId field if it's non-nil, zero value otherwise
+GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTrialId
+### SetDevice
 
-`func (o *InlineResponse200416) SetTrialId(v string)`
+`func (o *InlineResponse200416) SetDevice(v OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDevice)`
 
-SetTrialId sets TrialId field to given value.
+SetDevice sets Device field to given value.
 
-### HasTrialId
+### HasDevice
 
-`func (o *InlineResponse200416) HasTrialId() bool`
+`func (o *InlineResponse200416) HasDevice() bool`
 
-HasTrialId returns a boolean if a field has been set.
+HasDevice returns a boolean if a field has been set.
 
-### SetTrialIdNil
+### GetDetails
 
-`func (o *InlineResponse200416) SetTrialIdNil(b bool)`
+`func (o *InlineResponse200416) GetDetails() OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDetails`
 
- SetTrialIdNil sets the value for TrialId to be an explicit nil
+GetDetails returns the Details field if non-nil, zero value otherwise.
 
-### UnsetTrialId
-`func (o *InlineResponse200416) UnsetTrialId()`
+### GetDetailsOk
 
-UnsetTrialId ensures that no value is present for TrialId, not even an explicit nil
-### GetResolution
+`func (o *InlineResponse200416) GetDetailsOk() (*OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDetails, bool)`
 
-`func (o *InlineResponse200416) GetResolution() InlineResponse200416Resolution`
-
-GetResolution returns the Resolution field if non-nil, zero value otherwise.
-
-### GetResolutionOk
-
-`func (o *InlineResponse200416) GetResolutionOk() (*InlineResponse200416Resolution, bool)`
-
-GetResolutionOk returns a tuple with the Resolution field if it's non-nil, zero value otherwise
+GetDetailsOk returns a tuple with the Details field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetResolution
+### SetDetails
 
-`func (o *InlineResponse200416) SetResolution(v InlineResponse200416Resolution)`
+`func (o *InlineResponse200416) SetDetails(v OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryDetails)`
 
-SetResolution sets Resolution field to given value.
+SetDetails sets Details field to given value.
 
-### HasResolution
+### HasDetails
 
-`func (o *InlineResponse200416) HasResolution() bool`
+`func (o *InlineResponse200416) HasDetails() bool`
 
-HasResolution returns a boolean if a field has been set.
+HasDetails returns a boolean if a field has been set.
 
-### GetNumber
+### GetNetwork
 
-`func (o *InlineResponse200416) GetNumber() string`
+`func (o *InlineResponse200416) GetNetwork() OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryNetwork`
 
-GetNumber returns the Number field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetNumberOk
+### GetNetworkOk
 
-`func (o *InlineResponse200416) GetNumberOk() (*string, bool)`
+`func (o *InlineResponse200416) GetNetworkOk() (*OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryNetwork, bool)`
 
-GetNumberOk returns a tuple with the Number field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNumber
+### SetNetwork
 
-`func (o *InlineResponse200416) SetNumber(v string)`
+`func (o *InlineResponse200416) SetNetwork(v OrganizationsOrganizationIdDevicesAvailabilitiesChangeHistoryNetwork)`
 
-SetNumber sets Number field to given value.
+SetNetwork sets Network field to given value.
 
-### HasNumber
+### HasNetwork
 
-`func (o *InlineResponse200416) HasNumber() bool`
+`func (o *InlineResponse200416) HasNetwork() bool`
 
-HasNumber returns a boolean if a field has been set.
-
-### GetShipping
-
-`func (o *InlineResponse200416) GetShipping() InlineResponse200416Shipping`
-
-GetShipping returns the Shipping field if non-nil, zero value otherwise.
-
-### GetShippingOk
-
-`func (o *InlineResponse200416) GetShippingOk() (*InlineResponse200416Shipping, bool)`
-
-GetShippingOk returns a tuple with the Shipping field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetShipping
-
-`func (o *InlineResponse200416) SetShipping(v InlineResponse200416Shipping)`
-
-SetShipping sets Shipping field to given value.
-
-### HasShipping
-
-`func (o *InlineResponse200416) HasShipping() bool`
-
-HasShipping returns a boolean if a field has been set.
-
-### GetSubscriptions
-
-`func (o *InlineResponse200416) GetSubscriptions() []InlineResponse200415Subscriptions`
-
-GetSubscriptions returns the Subscriptions field if non-nil, zero value otherwise.
-
-### GetSubscriptionsOk
-
-`func (o *InlineResponse200416) GetSubscriptionsOk() (*[]InlineResponse200415Subscriptions, bool)`
-
-GetSubscriptionsOk returns a tuple with the Subscriptions field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSubscriptions
-
-`func (o *InlineResponse200416) SetSubscriptions(v []InlineResponse200415Subscriptions)`
-
-SetSubscriptions sets Subscriptions field to given value.
-
-### HasSubscriptions
-
-`func (o *InlineResponse200416) HasSubscriptions() bool`
-
-HasSubscriptions returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

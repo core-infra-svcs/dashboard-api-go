@@ -4,8 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**CertificateAuthorityId** | Pointer to **string** | The ID of the certificate authority | [optional] 
-**Crl** | Pointer to **string** | The PEM-encoded CRL for the certificate authority | [optional] 
+**Network** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork.md) |  | [optional] 
+**Server** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByServerServer**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByServerServer.md) |  | [optional] 
+**FailureContribution** | Pointer to [**InlineResponse200361FailureContribution**](InlineResponse200361FailureContribution.md) |  | [optional] 
+**Successes** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses.md) |  | [optional] 
+**Failures** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures.md) |  | [optional] 
+**ClientFailureContribution** | Pointer to [**InlineResponse200355ClientFailureContribution**](InlineResponse200355ClientFailureContribution.md) |  | [optional] 
+**Clients** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients.md) |  | [optional] 
+**ByContributor** | Pointer to [**[]InlineResponse200355ByContributor**](InlineResponse200355ByContributor.md) | Categories of failure that degraded the given experience objective. | [optional] 
 
 ## Methods
 
@@ -26,55 +32,205 @@ NewInlineResponse200361ItemsWithDefaults instantiates a new InlineResponse200361
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetCertificateAuthorityId
+### GetNetwork
 
-`func (o *InlineResponse200361Items) GetCertificateAuthorityId() string`
+`func (o *InlineResponse200361Items) GetNetwork() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork`
 
-GetCertificateAuthorityId returns the CertificateAuthorityId field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetCertificateAuthorityIdOk
+### GetNetworkOk
 
-`func (o *InlineResponse200361Items) GetCertificateAuthorityIdOk() (*string, bool)`
+`func (o *InlineResponse200361Items) GetNetworkOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork, bool)`
 
-GetCertificateAuthorityIdOk returns a tuple with the CertificateAuthorityId field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCertificateAuthorityId
+### SetNetwork
 
-`func (o *InlineResponse200361Items) SetCertificateAuthorityId(v string)`
+`func (o *InlineResponse200361Items) SetNetwork(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkNetwork)`
 
-SetCertificateAuthorityId sets CertificateAuthorityId field to given value.
+SetNetwork sets Network field to given value.
 
-### HasCertificateAuthorityId
+### HasNetwork
 
-`func (o *InlineResponse200361Items) HasCertificateAuthorityId() bool`
+`func (o *InlineResponse200361Items) HasNetwork() bool`
 
-HasCertificateAuthorityId returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetCrl
+### GetServer
 
-`func (o *InlineResponse200361Items) GetCrl() string`
+`func (o *InlineResponse200361Items) GetServer() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByServerServer`
 
-GetCrl returns the Crl field if non-nil, zero value otherwise.
+GetServer returns the Server field if non-nil, zero value otherwise.
 
-### GetCrlOk
+### GetServerOk
 
-`func (o *InlineResponse200361Items) GetCrlOk() (*string, bool)`
+`func (o *InlineResponse200361Items) GetServerOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByServerServer, bool)`
 
-GetCrlOk returns a tuple with the Crl field if it's non-nil, zero value otherwise
+GetServerOk returns a tuple with the Server field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCrl
+### SetServer
 
-`func (o *InlineResponse200361Items) SetCrl(v string)`
+`func (o *InlineResponse200361Items) SetServer(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByServerServer)`
 
-SetCrl sets Crl field to given value.
+SetServer sets Server field to given value.
 
-### HasCrl
+### HasServer
 
-`func (o *InlineResponse200361Items) HasCrl() bool`
+`func (o *InlineResponse200361Items) HasServer() bool`
 
-HasCrl returns a boolean if a field has been set.
+HasServer returns a boolean if a field has been set.
+
+### GetFailureContribution
+
+`func (o *InlineResponse200361Items) GetFailureContribution() InlineResponse200361FailureContribution`
+
+GetFailureContribution returns the FailureContribution field if non-nil, zero value otherwise.
+
+### GetFailureContributionOk
+
+`func (o *InlineResponse200361Items) GetFailureContributionOk() (*InlineResponse200361FailureContribution, bool)`
+
+GetFailureContributionOk returns a tuple with the FailureContribution field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailureContribution
+
+`func (o *InlineResponse200361Items) SetFailureContribution(v InlineResponse200361FailureContribution)`
+
+SetFailureContribution sets FailureContribution field to given value.
+
+### HasFailureContribution
+
+`func (o *InlineResponse200361Items) HasFailureContribution() bool`
+
+HasFailureContribution returns a boolean if a field has been set.
+
+### GetSuccesses
+
+`func (o *InlineResponse200361Items) GetSuccesses() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses`
+
+GetSuccesses returns the Successes field if non-nil, zero value otherwise.
+
+### GetSuccessesOk
+
+`func (o *InlineResponse200361Items) GetSuccessesOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses, bool)`
+
+GetSuccessesOk returns a tuple with the Successes field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSuccesses
+
+`func (o *InlineResponse200361Items) SetSuccesses(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkSuccesses)`
+
+SetSuccesses sets Successes field to given value.
+
+### HasSuccesses
+
+`func (o *InlineResponse200361Items) HasSuccesses() bool`
+
+HasSuccesses returns a boolean if a field has been set.
+
+### GetFailures
+
+`func (o *InlineResponse200361Items) GetFailures() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures`
+
+GetFailures returns the Failures field if non-nil, zero value otherwise.
+
+### GetFailuresOk
+
+`func (o *InlineResponse200361Items) GetFailuresOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures, bool)`
+
+GetFailuresOk returns a tuple with the Failures field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailures
+
+`func (o *InlineResponse200361Items) SetFailures(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkFailures)`
+
+SetFailures sets Failures field to given value.
+
+### HasFailures
+
+`func (o *InlineResponse200361Items) HasFailures() bool`
+
+HasFailures returns a boolean if a field has been set.
+
+### GetClientFailureContribution
+
+`func (o *InlineResponse200361Items) GetClientFailureContribution() InlineResponse200355ClientFailureContribution`
+
+GetClientFailureContribution returns the ClientFailureContribution field if non-nil, zero value otherwise.
+
+### GetClientFailureContributionOk
+
+`func (o *InlineResponse200361Items) GetClientFailureContributionOk() (*InlineResponse200355ClientFailureContribution, bool)`
+
+GetClientFailureContributionOk returns a tuple with the ClientFailureContribution field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClientFailureContribution
+
+`func (o *InlineResponse200361Items) SetClientFailureContribution(v InlineResponse200355ClientFailureContribution)`
+
+SetClientFailureContribution sets ClientFailureContribution field to given value.
+
+### HasClientFailureContribution
+
+`func (o *InlineResponse200361Items) HasClientFailureContribution() bool`
+
+HasClientFailureContribution returns a boolean if a field has been set.
+
+### GetClients
+
+`func (o *InlineResponse200361Items) GetClients() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients`
+
+GetClients returns the Clients field if non-nil, zero value otherwise.
+
+### GetClientsOk
+
+`func (o *InlineResponse200361Items) GetClientsOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients, bool)`
+
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClients
+
+`func (o *InlineResponse200361Items) SetClients(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkClients)`
+
+SetClients sets Clients field to given value.
+
+### HasClients
+
+`func (o *InlineResponse200361Items) HasClients() bool`
+
+HasClients returns a boolean if a field has been set.
+
+### GetByContributor
+
+`func (o *InlineResponse200361Items) GetByContributor() []InlineResponse200355ByContributor`
+
+GetByContributor returns the ByContributor field if non-nil, zero value otherwise.
+
+### GetByContributorOk
+
+`func (o *InlineResponse200361Items) GetByContributorOk() (*[]InlineResponse200355ByContributor, bool)`
+
+GetByContributorOk returns a tuple with the ByContributor field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetByContributor
+
+`func (o *InlineResponse200361Items) SetByContributor(v []InlineResponse200355ByContributor)`
+
+SetByContributor sets ByContributor field to given value.
+
+### HasByContributor
+
+`func (o *InlineResponse200361Items) HasByContributor() bool`
+
+HasByContributor returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

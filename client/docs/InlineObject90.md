@@ -4,9 +4,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Custom** | Pointer to [**[]NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom**](NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom.md) | Custom VPN exclusion rules. Pass an empty array to clear existing rules. | [optional] 
-**MajorApplications** | Pointer to [**[]NetworksNetworkIdApplianceTrafficShapingVpnExclusionsMajorApplications**](NetworksNetworkIdApplianceTrafficShapingVpnExclusionsMajorApplications.md) | Major Application based VPN exclusion rules. Pass an empty array to clear existing rules. | [optional] 
-**ApplicationCategoryMapping** | Pointer to [**NetworksNetworkIdApplianceTrafficShapingVpnExclusionsApplicationCategoryMapping**](NetworksNetworkIdApplianceTrafficShapingVpnExclusionsApplicationCategoryMapping.md) |  | [optional] 
+**ActiveActiveAutoVpnEnabled** | Pointer to **bool** | Toggle for enabling or disabling active-active AutoVPN | [optional] 
+**DefaultUplink** | Pointer to **string** | The default uplink. Must be a WAN interface &#39;wanX&#39; | [optional] 
+**LoadBalancingEnabled** | Pointer to **bool** | Toggle for enabling or disabling load balancing | [optional] 
+**FailoverAndFailback** | Pointer to [**NetworksNetworkIdApplianceTrafficShapingUplinkSelectionFailoverAndFailback**](NetworksNetworkIdApplianceTrafficShapingUplinkSelectionFailoverAndFailback.md) |  | [optional] 
+**WanTrafficUplinkPreferences** | Pointer to [**[]NetworksNetworkIdApplianceTrafficShapingUplinkSelectionWanTrafficUplinkPreferences**](NetworksNetworkIdApplianceTrafficShapingUplinkSelectionWanTrafficUplinkPreferences.md) | Array of uplink preference rules for WAN traffic | [optional] 
+**VpnTrafficUplinkPreferences** | Pointer to [**[]NetworksNetworkIdApplianceTrafficShapingUplinkSelectionVpnTrafficUplinkPreferences**](NetworksNetworkIdApplianceTrafficShapingUplinkSelectionVpnTrafficUplinkPreferences.md) | Array of uplink preference rules for VPN traffic. Replaces the existing rules in the specified order. Pass an empty array to clear existing rules. | [optional] 
 
 ## Methods
 
@@ -27,80 +30,155 @@ NewInlineObject90WithDefaults instantiates a new InlineObject90 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetCustom
+### GetActiveActiveAutoVpnEnabled
 
-`func (o *InlineObject90) GetCustom() []NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom`
+`func (o *InlineObject90) GetActiveActiveAutoVpnEnabled() bool`
 
-GetCustom returns the Custom field if non-nil, zero value otherwise.
+GetActiveActiveAutoVpnEnabled returns the ActiveActiveAutoVpnEnabled field if non-nil, zero value otherwise.
 
-### GetCustomOk
+### GetActiveActiveAutoVpnEnabledOk
 
-`func (o *InlineObject90) GetCustomOk() (*[]NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom, bool)`
+`func (o *InlineObject90) GetActiveActiveAutoVpnEnabledOk() (*bool, bool)`
 
-GetCustomOk returns a tuple with the Custom field if it's non-nil, zero value otherwise
+GetActiveActiveAutoVpnEnabledOk returns a tuple with the ActiveActiveAutoVpnEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCustom
+### SetActiveActiveAutoVpnEnabled
 
-`func (o *InlineObject90) SetCustom(v []NetworksNetworkIdApplianceTrafficShapingVpnExclusionsCustom)`
+`func (o *InlineObject90) SetActiveActiveAutoVpnEnabled(v bool)`
 
-SetCustom sets Custom field to given value.
+SetActiveActiveAutoVpnEnabled sets ActiveActiveAutoVpnEnabled field to given value.
 
-### HasCustom
+### HasActiveActiveAutoVpnEnabled
 
-`func (o *InlineObject90) HasCustom() bool`
+`func (o *InlineObject90) HasActiveActiveAutoVpnEnabled() bool`
 
-HasCustom returns a boolean if a field has been set.
+HasActiveActiveAutoVpnEnabled returns a boolean if a field has been set.
 
-### GetMajorApplications
+### GetDefaultUplink
 
-`func (o *InlineObject90) GetMajorApplications() []NetworksNetworkIdApplianceTrafficShapingVpnExclusionsMajorApplications`
+`func (o *InlineObject90) GetDefaultUplink() string`
 
-GetMajorApplications returns the MajorApplications field if non-nil, zero value otherwise.
+GetDefaultUplink returns the DefaultUplink field if non-nil, zero value otherwise.
 
-### GetMajorApplicationsOk
+### GetDefaultUplinkOk
 
-`func (o *InlineObject90) GetMajorApplicationsOk() (*[]NetworksNetworkIdApplianceTrafficShapingVpnExclusionsMajorApplications, bool)`
+`func (o *InlineObject90) GetDefaultUplinkOk() (*string, bool)`
 
-GetMajorApplicationsOk returns a tuple with the MajorApplications field if it's non-nil, zero value otherwise
+GetDefaultUplinkOk returns a tuple with the DefaultUplink field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMajorApplications
+### SetDefaultUplink
 
-`func (o *InlineObject90) SetMajorApplications(v []NetworksNetworkIdApplianceTrafficShapingVpnExclusionsMajorApplications)`
+`func (o *InlineObject90) SetDefaultUplink(v string)`
 
-SetMajorApplications sets MajorApplications field to given value.
+SetDefaultUplink sets DefaultUplink field to given value.
 
-### HasMajorApplications
+### HasDefaultUplink
 
-`func (o *InlineObject90) HasMajorApplications() bool`
+`func (o *InlineObject90) HasDefaultUplink() bool`
 
-HasMajorApplications returns a boolean if a field has been set.
+HasDefaultUplink returns a boolean if a field has been set.
 
-### GetApplicationCategoryMapping
+### GetLoadBalancingEnabled
 
-`func (o *InlineObject90) GetApplicationCategoryMapping() NetworksNetworkIdApplianceTrafficShapingVpnExclusionsApplicationCategoryMapping`
+`func (o *InlineObject90) GetLoadBalancingEnabled() bool`
 
-GetApplicationCategoryMapping returns the ApplicationCategoryMapping field if non-nil, zero value otherwise.
+GetLoadBalancingEnabled returns the LoadBalancingEnabled field if non-nil, zero value otherwise.
 
-### GetApplicationCategoryMappingOk
+### GetLoadBalancingEnabledOk
 
-`func (o *InlineObject90) GetApplicationCategoryMappingOk() (*NetworksNetworkIdApplianceTrafficShapingVpnExclusionsApplicationCategoryMapping, bool)`
+`func (o *InlineObject90) GetLoadBalancingEnabledOk() (*bool, bool)`
 
-GetApplicationCategoryMappingOk returns a tuple with the ApplicationCategoryMapping field if it's non-nil, zero value otherwise
+GetLoadBalancingEnabledOk returns a tuple with the LoadBalancingEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetApplicationCategoryMapping
+### SetLoadBalancingEnabled
 
-`func (o *InlineObject90) SetApplicationCategoryMapping(v NetworksNetworkIdApplianceTrafficShapingVpnExclusionsApplicationCategoryMapping)`
+`func (o *InlineObject90) SetLoadBalancingEnabled(v bool)`
 
-SetApplicationCategoryMapping sets ApplicationCategoryMapping field to given value.
+SetLoadBalancingEnabled sets LoadBalancingEnabled field to given value.
 
-### HasApplicationCategoryMapping
+### HasLoadBalancingEnabled
 
-`func (o *InlineObject90) HasApplicationCategoryMapping() bool`
+`func (o *InlineObject90) HasLoadBalancingEnabled() bool`
 
-HasApplicationCategoryMapping returns a boolean if a field has been set.
+HasLoadBalancingEnabled returns a boolean if a field has been set.
+
+### GetFailoverAndFailback
+
+`func (o *InlineObject90) GetFailoverAndFailback() NetworksNetworkIdApplianceTrafficShapingUplinkSelectionFailoverAndFailback`
+
+GetFailoverAndFailback returns the FailoverAndFailback field if non-nil, zero value otherwise.
+
+### GetFailoverAndFailbackOk
+
+`func (o *InlineObject90) GetFailoverAndFailbackOk() (*NetworksNetworkIdApplianceTrafficShapingUplinkSelectionFailoverAndFailback, bool)`
+
+GetFailoverAndFailbackOk returns a tuple with the FailoverAndFailback field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailoverAndFailback
+
+`func (o *InlineObject90) SetFailoverAndFailback(v NetworksNetworkIdApplianceTrafficShapingUplinkSelectionFailoverAndFailback)`
+
+SetFailoverAndFailback sets FailoverAndFailback field to given value.
+
+### HasFailoverAndFailback
+
+`func (o *InlineObject90) HasFailoverAndFailback() bool`
+
+HasFailoverAndFailback returns a boolean if a field has been set.
+
+### GetWanTrafficUplinkPreferences
+
+`func (o *InlineObject90) GetWanTrafficUplinkPreferences() []NetworksNetworkIdApplianceTrafficShapingUplinkSelectionWanTrafficUplinkPreferences`
+
+GetWanTrafficUplinkPreferences returns the WanTrafficUplinkPreferences field if non-nil, zero value otherwise.
+
+### GetWanTrafficUplinkPreferencesOk
+
+`func (o *InlineObject90) GetWanTrafficUplinkPreferencesOk() (*[]NetworksNetworkIdApplianceTrafficShapingUplinkSelectionWanTrafficUplinkPreferences, bool)`
+
+GetWanTrafficUplinkPreferencesOk returns a tuple with the WanTrafficUplinkPreferences field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWanTrafficUplinkPreferences
+
+`func (o *InlineObject90) SetWanTrafficUplinkPreferences(v []NetworksNetworkIdApplianceTrafficShapingUplinkSelectionWanTrafficUplinkPreferences)`
+
+SetWanTrafficUplinkPreferences sets WanTrafficUplinkPreferences field to given value.
+
+### HasWanTrafficUplinkPreferences
+
+`func (o *InlineObject90) HasWanTrafficUplinkPreferences() bool`
+
+HasWanTrafficUplinkPreferences returns a boolean if a field has been set.
+
+### GetVpnTrafficUplinkPreferences
+
+`func (o *InlineObject90) GetVpnTrafficUplinkPreferences() []NetworksNetworkIdApplianceTrafficShapingUplinkSelectionVpnTrafficUplinkPreferences`
+
+GetVpnTrafficUplinkPreferences returns the VpnTrafficUplinkPreferences field if non-nil, zero value otherwise.
+
+### GetVpnTrafficUplinkPreferencesOk
+
+`func (o *InlineObject90) GetVpnTrafficUplinkPreferencesOk() (*[]NetworksNetworkIdApplianceTrafficShapingUplinkSelectionVpnTrafficUplinkPreferences, bool)`
+
+GetVpnTrafficUplinkPreferencesOk returns a tuple with the VpnTrafficUplinkPreferences field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVpnTrafficUplinkPreferences
+
+`func (o *InlineObject90) SetVpnTrafficUplinkPreferences(v []NetworksNetworkIdApplianceTrafficShapingUplinkSelectionVpnTrafficUplinkPreferences)`
+
+SetVpnTrafficUplinkPreferences sets VpnTrafficUplinkPreferences field to given value.
+
+### HasVpnTrafficUplinkPreferences
+
+`func (o *InlineObject90) HasVpnTrafficUplinkPreferences() bool`
+
+HasVpnTrafficUplinkPreferences returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

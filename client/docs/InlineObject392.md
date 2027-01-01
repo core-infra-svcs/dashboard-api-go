@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**DoorLockIds** | Pointer to **[]string** | A list of Meraki door lock ids to disenroll from the device | [optional] 
+**Name** | Pointer to **string** | Name of the SSID profile | [optional] 
+**Ssid** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid**](OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid.md) |  | [optional] 
 
 ## Methods
 
@@ -25,30 +26,55 @@ NewInlineObject392WithDefaults instantiates a new InlineObject392 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDoorLockIds
+### GetName
 
-`func (o *InlineObject392) GetDoorLockIds() []string`
+`func (o *InlineObject392) GetName() string`
 
-GetDoorLockIds returns the DoorLockIds field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetDoorLockIdsOk
+### GetNameOk
 
-`func (o *InlineObject392) GetDoorLockIdsOk() (*[]string, bool)`
+`func (o *InlineObject392) GetNameOk() (*string, bool)`
 
-GetDoorLockIdsOk returns a tuple with the DoorLockIds field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDoorLockIds
+### SetName
 
-`func (o *InlineObject392) SetDoorLockIds(v []string)`
+`func (o *InlineObject392) SetName(v string)`
 
-SetDoorLockIds sets DoorLockIds field to given value.
+SetName sets Name field to given value.
 
-### HasDoorLockIds
+### HasName
 
-`func (o *InlineObject392) HasDoorLockIds() bool`
+`func (o *InlineObject392) HasName() bool`
 
-HasDoorLockIds returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
+
+### GetSsid
+
+`func (o *InlineObject392) GetSsid() OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid`
+
+GetSsid returns the Ssid field if non-nil, zero value otherwise.
+
+### GetSsidOk
+
+`func (o *InlineObject392) GetSsidOk() (*OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid, bool)`
+
+GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSsid
+
+`func (o *InlineObject392) SetSsid(v OrganizationsOrganizationIdWirelessSsidsProfilesIdSsid)`
+
+SetSsid sets Ssid field to given value.
+
+### HasSsid
+
+`func (o *InlineObject392) HasSsid() bool`
+
+HasSsid returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

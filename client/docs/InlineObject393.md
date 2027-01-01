@@ -4,13 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | Door lock name to update | [optional] 
+**Enrolled** | **bool** | Parameter to enroll or unenroll the zigbee devices | 
+**Channel** | Pointer to **string** | The new channel for the zigbee device | [optional] 
 
 ## Methods
 
 ### NewInlineObject393
 
-`func NewInlineObject393() *InlineObject393`
+`func NewInlineObject393(enrolled bool, ) *InlineObject393`
 
 NewInlineObject393 instantiates a new InlineObject393 object
 This constructor will assign default values to properties that have it defined,
@@ -25,30 +26,50 @@ NewInlineObject393WithDefaults instantiates a new InlineObject393 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetEnrolled
 
-`func (o *InlineObject393) GetName() string`
+`func (o *InlineObject393) GetEnrolled() bool`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetEnrolled returns the Enrolled field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetEnrolledOk
 
-`func (o *InlineObject393) GetNameOk() (*string, bool)`
+`func (o *InlineObject393) GetEnrolledOk() (*bool, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetEnrolledOk returns a tuple with the Enrolled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetEnrolled
 
-`func (o *InlineObject393) SetName(v string)`
+`func (o *InlineObject393) SetEnrolled(v bool)`
 
-SetName sets Name field to given value.
+SetEnrolled sets Enrolled field to given value.
 
-### HasName
 
-`func (o *InlineObject393) HasName() bool`
+### GetChannel
 
-HasName returns a boolean if a field has been set.
+`func (o *InlineObject393) GetChannel() string`
+
+GetChannel returns the Channel field if non-nil, zero value otherwise.
+
+### GetChannelOk
+
+`func (o *InlineObject393) GetChannelOk() (*string, bool)`
+
+GetChannelOk returns a tuple with the Channel field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetChannel
+
+`func (o *InlineObject393) SetChannel(v string)`
+
+SetChannel sets Channel field to given value.
+
+### HasChannel
+
+`func (o *InlineObject393) HasChannel() bool`
+
+HasChannel returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

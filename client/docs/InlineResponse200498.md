@@ -4,8 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200226**](InlineResponse200226.md) | List of settings | [optional] 
-**Meta** | Pointer to [**InlineResponse200498Meta**](InlineResponse200498Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200498Items**](InlineResponse200498Items.md) | Collection of site connectivity payloads | [optional] 
 
 ## Methods
 
@@ -28,20 +27,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetItems
 
-`func (o *InlineResponse200498) GetItems() []InlineResponse200226`
+`func (o *InlineResponse200498) GetItems() []InlineResponse200498Items`
 
 GetItems returns the Items field if non-nil, zero value otherwise.
 
 ### GetItemsOk
 
-`func (o *InlineResponse200498) GetItemsOk() (*[]InlineResponse200226, bool)`
+`func (o *InlineResponse200498) GetItemsOk() (*[]InlineResponse200498Items, bool)`
 
 GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetItems
 
-`func (o *InlineResponse200498) SetItems(v []InlineResponse200226)`
+`func (o *InlineResponse200498) SetItems(v []InlineResponse200498Items)`
 
 SetItems sets Items field to given value.
 
@@ -50,31 +49,6 @@ SetItems sets Items field to given value.
 `func (o *InlineResponse200498) HasItems() bool`
 
 HasItems returns a boolean if a field has been set.
-
-### GetMeta
-
-`func (o *InlineResponse200498) GetMeta() InlineResponse200498Meta`
-
-GetMeta returns the Meta field if non-nil, zero value otherwise.
-
-### GetMetaOk
-
-`func (o *InlineResponse200498) GetMetaOk() (*InlineResponse200498Meta, bool)`
-
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMeta
-
-`func (o *InlineResponse200498) SetMeta(v InlineResponse200498Meta)`
-
-SetMeta sets Meta field to given value.
-
-### HasMeta
-
-`func (o *InlineResponse200498) HasMeta() bool`
-
-HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

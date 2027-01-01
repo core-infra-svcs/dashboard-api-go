@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkIds** | Pointer to **[]string** | The network IDs that were added to the network group | [optional] 
+**Items** | Pointer to [**[]InlineResponse200429Items**](InlineResponse200429Items.md) | List of migrations for the specified devices | [optional] 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -25,30 +26,55 @@ NewInlineResponse200429WithDefaults instantiates a new InlineResponse200429 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkIds
+### GetItems
 
-`func (o *InlineResponse200429) GetNetworkIds() []string`
+`func (o *InlineResponse200429) GetItems() []InlineResponse200429Items`
 
-GetNetworkIds returns the NetworkIds field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNetworkIdsOk
+### GetItemsOk
 
-`func (o *InlineResponse200429) GetNetworkIdsOk() (*[]string, bool)`
+`func (o *InlineResponse200429) GetItemsOk() (*[]InlineResponse200429Items, bool)`
 
-GetNetworkIdsOk returns a tuple with the NetworkIds field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkIds
+### SetItems
 
-`func (o *InlineResponse200429) SetNetworkIds(v []string)`
+`func (o *InlineResponse200429) SetItems(v []InlineResponse200429Items)`
 
-SetNetworkIds sets NetworkIds field to given value.
+SetItems sets Items field to given value.
 
-### HasNetworkIds
+### HasItems
 
-`func (o *InlineResponse200429) HasNetworkIds() bool`
+`func (o *InlineResponse200429) HasItems() bool`
 
-HasNetworkIds returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
+
+### GetMeta
+
+`func (o *InlineResponse200429) GetMeta() InlineResponse200288Meta`
+
+GetMeta returns the Meta field if non-nil, zero value otherwise.
+
+### GetMetaOk
+
+`func (o *InlineResponse200429) GetMetaOk() (*InlineResponse200288Meta, bool)`
+
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMeta
+
+`func (o *InlineResponse200429) SetMeta(v InlineResponse200288Meta)`
+
+SetMeta sets Meta field to given value.
+
+### HasMeta
+
+`func (o *InlineResponse200429) HasMeta() bool`
+
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

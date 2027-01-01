@@ -10,7 +10,7 @@ Method | HTTP request | Description
 
 ## GetOrganizationCertificatesRevocationLists
 
-> InlineResponse200361 GetOrganizationCertificatesRevocationLists(ctx, organizationId).CertificateAuthorityIds(certificateAuthorityIds).Execute()
+> InlineResponse200405 GetOrganizationCertificatesRevocationLists(ctx, organizationId).CertificateAuthorityIds(certificateAuthorityIds).Execute()
 
 Return full certificate revocation lists (CRLs) for the organization's certificate authorities
 
@@ -39,7 +39,7 @@ func main() {
         fmt.Fprintf(os.Stderr, "Error when calling `RevocationListsApi.GetOrganizationCertificatesRevocationLists``: %v\n", err)
         fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
     }
-    // response from `GetOrganizationCertificatesRevocationLists`: InlineResponse200361
+    // response from `GetOrganizationCertificatesRevocationLists`: InlineResponse200405
     fmt.Fprintf(os.Stdout, "Response from `RevocationListsApi.GetOrganizationCertificatesRevocationLists`: %v\n", resp)
 }
 ```
@@ -64,7 +64,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**InlineResponse200361**](InlineResponse200361.md)
+[**InlineResponse200405**](InlineResponse200405.md)
 
 ### Authorization
 

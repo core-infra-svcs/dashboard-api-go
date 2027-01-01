@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | The name of the Limited Access Role | [optional] 
-**Scope** | Pointer to **string** | The scope of the Limited Access Role | [optional] 
-**Tags** | Pointer to **[]string** | The tags of the Limited Access Role | [optional] 
+**SiteId** | Pointer to **string** | Site ID of the site to update | [optional] 
+**Routing** | Pointer to [**OrganizationsOrganizationIdSaseSitesSiteIdRouting**](OrganizationsOrganizationIdSaseSitesSiteIdRouting.md) |  | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineObject372WithDefaults instantiates a new InlineObject372 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetSiteId
 
-`func (o *InlineObject372) GetName() string`
+`func (o *InlineObject372) GetSiteId() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetSiteId returns the SiteId field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetSiteIdOk
 
-`func (o *InlineObject372) GetNameOk() (*string, bool)`
+`func (o *InlineObject372) GetSiteIdOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetSiteIdOk returns a tuple with the SiteId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetSiteId
 
-`func (o *InlineObject372) SetName(v string)`
+`func (o *InlineObject372) SetSiteId(v string)`
 
-SetName sets Name field to given value.
+SetSiteId sets SiteId field to given value.
 
-### HasName
+### HasSiteId
 
-`func (o *InlineObject372) HasName() bool`
+`func (o *InlineObject372) HasSiteId() bool`
 
-HasName returns a boolean if a field has been set.
+HasSiteId returns a boolean if a field has been set.
 
-### GetScope
+### GetRouting
 
-`func (o *InlineObject372) GetScope() string`
+`func (o *InlineObject372) GetRouting() OrganizationsOrganizationIdSaseSitesSiteIdRouting`
 
-GetScope returns the Scope field if non-nil, zero value otherwise.
+GetRouting returns the Routing field if non-nil, zero value otherwise.
 
-### GetScopeOk
+### GetRoutingOk
 
-`func (o *InlineObject372) GetScopeOk() (*string, bool)`
+`func (o *InlineObject372) GetRoutingOk() (*OrganizationsOrganizationIdSaseSitesSiteIdRouting, bool)`
 
-GetScopeOk returns a tuple with the Scope field if it's non-nil, zero value otherwise
+GetRoutingOk returns a tuple with the Routing field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetScope
+### SetRouting
 
-`func (o *InlineObject372) SetScope(v string)`
+`func (o *InlineObject372) SetRouting(v OrganizationsOrganizationIdSaseSitesSiteIdRouting)`
 
-SetScope sets Scope field to given value.
+SetRouting sets Routing field to given value.
 
-### HasScope
+### HasRouting
 
-`func (o *InlineObject372) HasScope() bool`
+`func (o *InlineObject372) HasRouting() bool`
 
-HasScope returns a boolean if a field has been set.
-
-### GetTags
-
-`func (o *InlineObject372) GetTags() []string`
-
-GetTags returns the Tags field if non-nil, zero value otherwise.
-
-### GetTagsOk
-
-`func (o *InlineObject372) GetTagsOk() (*[]string, bool)`
-
-GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetTags
-
-`func (o *InlineObject372) SetTags(v []string)`
-
-SetTags sets Tags field to given value.
-
-### HasTags
-
-`func (o *InlineObject372) HasTags() bool`
-
-HasTags returns a boolean if a field has been set.
+HasRouting returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

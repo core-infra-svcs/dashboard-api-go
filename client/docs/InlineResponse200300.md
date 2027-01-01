@@ -4,8 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200300Items**](InlineResponse200300Items.md) | Combined list of intrusion and base policy counts | [optional] 
-**Meta** | Pointer to [**InlineResponse200299Meta**](InlineResponse200299Meta.md) |  | [optional] 
+**AllowedRules** | Pointer to [**[]InlineResponse200300AllowedRules**](InlineResponse200300AllowedRules.md) | Sets a list of specific SNORT signatures to allow | [optional] 
 
 ## Methods
 
@@ -26,55 +25,30 @@ NewInlineResponse200300WithDefaults instantiates a new InlineResponse200300 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetAllowedRules
 
-`func (o *InlineResponse200300) GetItems() []InlineResponse200300Items`
+`func (o *InlineResponse200300) GetAllowedRules() []InlineResponse200300AllowedRules`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetAllowedRules returns the AllowedRules field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetAllowedRulesOk
 
-`func (o *InlineResponse200300) GetItemsOk() (*[]InlineResponse200300Items, bool)`
+`func (o *InlineResponse200300) GetAllowedRulesOk() (*[]InlineResponse200300AllowedRules, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetAllowedRulesOk returns a tuple with the AllowedRules field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetAllowedRules
 
-`func (o *InlineResponse200300) SetItems(v []InlineResponse200300Items)`
+`func (o *InlineResponse200300) SetAllowedRules(v []InlineResponse200300AllowedRules)`
 
-SetItems sets Items field to given value.
+SetAllowedRules sets AllowedRules field to given value.
 
-### HasItems
+### HasAllowedRules
 
-`func (o *InlineResponse200300) HasItems() bool`
+`func (o *InlineResponse200300) HasAllowedRules() bool`
 
-HasItems returns a boolean if a field has been set.
-
-### GetMeta
-
-`func (o *InlineResponse200300) GetMeta() InlineResponse200299Meta`
-
-GetMeta returns the Meta field if non-nil, zero value otherwise.
-
-### GetMetaOk
-
-`func (o *InlineResponse200300) GetMetaOk() (*InlineResponse200299Meta, bool)`
-
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMeta
-
-`func (o *InlineResponse200300) SetMeta(v InlineResponse200299Meta)`
-
-SetMeta sets Meta field to given value.
-
-### HasMeta
-
-`func (o *InlineResponse200300) HasMeta() bool`
-
-HasMeta returns a boolean if a field has been set.
+HasAllowedRules returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

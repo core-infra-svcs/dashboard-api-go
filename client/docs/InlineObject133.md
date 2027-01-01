@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Devices** | Pointer to [**[]NetworksNetworkIdFloorPlansAutoLocateJobsJobIdRecalculateDevices**](NetworksNetworkIdFloorPlansAutoLocateJobsJobIdRecalculateDevices.md) | The list of devices to update anchor positions for | [optional] 
+**Jobs** | [**[]NetworksNetworkIdFloorPlansAutoLocateJobsBatchJobs**](NetworksNetworkIdFloorPlansAutoLocateJobsBatchJobs.md) | The list of auto locate jobs to be scheduled. Up to 100 jobs can be provided in a request. | 
 
 ## Methods
 
 ### NewInlineObject133
 
-`func NewInlineObject133() *InlineObject133`
+`func NewInlineObject133(jobs []NetworksNetworkIdFloorPlansAutoLocateJobsBatchJobs, ) *InlineObject133`
 
 NewInlineObject133 instantiates a new InlineObject133 object
 This constructor will assign default values to properties that have it defined,
@@ -25,30 +25,25 @@ NewInlineObject133WithDefaults instantiates a new InlineObject133 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDevices
+### GetJobs
 
-`func (o *InlineObject133) GetDevices() []NetworksNetworkIdFloorPlansAutoLocateJobsJobIdRecalculateDevices`
+`func (o *InlineObject133) GetJobs() []NetworksNetworkIdFloorPlansAutoLocateJobsBatchJobs`
 
-GetDevices returns the Devices field if non-nil, zero value otherwise.
+GetJobs returns the Jobs field if non-nil, zero value otherwise.
 
-### GetDevicesOk
+### GetJobsOk
 
-`func (o *InlineObject133) GetDevicesOk() (*[]NetworksNetworkIdFloorPlansAutoLocateJobsJobIdRecalculateDevices, bool)`
+`func (o *InlineObject133) GetJobsOk() (*[]NetworksNetworkIdFloorPlansAutoLocateJobsBatchJobs, bool)`
 
-GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
+GetJobsOk returns a tuple with the Jobs field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevices
+### SetJobs
 
-`func (o *InlineObject133) SetDevices(v []NetworksNetworkIdFloorPlansAutoLocateJobsJobIdRecalculateDevices)`
+`func (o *InlineObject133) SetJobs(v []NetworksNetworkIdFloorPlansAutoLocateJobsBatchJobs)`
 
-SetDevices sets Devices field to given value.
+SetJobs sets Jobs field to given value.
 
-### HasDevices
-
-`func (o *InlineObject133) HasDevices() bool`
-
-HasDevices returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

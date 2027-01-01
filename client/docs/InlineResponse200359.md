@@ -4,10 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Authority** | Pointer to [**InlineResponse200358Authority**](InlineResponse200358Authority.md) |  | [optional] 
-**Feature** | Pointer to [**InlineResponse200358Feature**](InlineResponse200358Feature.md) |  | [optional] 
-**Status** | Pointer to **string** | Feature certificate authority lifecycle state: untrusted (new), trusted (in use), revoked, or pending_revoked (revocation in progress). | [optional] 
-**Contents** | Pointer to **string** | PEM encoded certificate authority contents with newlines as \\n; null if not generated | [optional] 
+**Meta** | Pointer to [**InlineResponse200354Meta**](InlineResponse200354Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200359Items**](InlineResponse200359Items.md) | Wireless connection counts by network. | [optional] 
 
 ## Methods
 
@@ -28,105 +26,55 @@ NewInlineResponse200359WithDefaults instantiates a new InlineResponse200359 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAuthority
+### GetMeta
 
-`func (o *InlineResponse200359) GetAuthority() InlineResponse200358Authority`
+`func (o *InlineResponse200359) GetMeta() InlineResponse200354Meta`
 
-GetAuthority returns the Authority field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetAuthorityOk
+### GetMetaOk
 
-`func (o *InlineResponse200359) GetAuthorityOk() (*InlineResponse200358Authority, bool)`
+`func (o *InlineResponse200359) GetMetaOk() (*InlineResponse200354Meta, bool)`
 
-GetAuthorityOk returns a tuple with the Authority field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAuthority
+### SetMeta
 
-`func (o *InlineResponse200359) SetAuthority(v InlineResponse200358Authority)`
+`func (o *InlineResponse200359) SetMeta(v InlineResponse200354Meta)`
 
-SetAuthority sets Authority field to given value.
+SetMeta sets Meta field to given value.
 
-### HasAuthority
+### HasMeta
 
-`func (o *InlineResponse200359) HasAuthority() bool`
+`func (o *InlineResponse200359) HasMeta() bool`
 
-HasAuthority returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetFeature
+### GetItems
 
-`func (o *InlineResponse200359) GetFeature() InlineResponse200358Feature`
+`func (o *InlineResponse200359) GetItems() []InlineResponse200359Items`
 
-GetFeature returns the Feature field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetFeatureOk
+### GetItemsOk
 
-`func (o *InlineResponse200359) GetFeatureOk() (*InlineResponse200358Feature, bool)`
+`func (o *InlineResponse200359) GetItemsOk() (*[]InlineResponse200359Items, bool)`
 
-GetFeatureOk returns a tuple with the Feature field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFeature
+### SetItems
 
-`func (o *InlineResponse200359) SetFeature(v InlineResponse200358Feature)`
+`func (o *InlineResponse200359) SetItems(v []InlineResponse200359Items)`
 
-SetFeature sets Feature field to given value.
+SetItems sets Items field to given value.
 
-### HasFeature
+### HasItems
 
-`func (o *InlineResponse200359) HasFeature() bool`
+`func (o *InlineResponse200359) HasItems() bool`
 
-HasFeature returns a boolean if a field has been set.
-
-### GetStatus
-
-`func (o *InlineResponse200359) GetStatus() string`
-
-GetStatus returns the Status field if non-nil, zero value otherwise.
-
-### GetStatusOk
-
-`func (o *InlineResponse200359) GetStatusOk() (*string, bool)`
-
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetStatus
-
-`func (o *InlineResponse200359) SetStatus(v string)`
-
-SetStatus sets Status field to given value.
-
-### HasStatus
-
-`func (o *InlineResponse200359) HasStatus() bool`
-
-HasStatus returns a boolean if a field has been set.
-
-### GetContents
-
-`func (o *InlineResponse200359) GetContents() string`
-
-GetContents returns the Contents field if non-nil, zero value otherwise.
-
-### GetContentsOk
-
-`func (o *InlineResponse200359) GetContentsOk() (*string, bool)`
-
-GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetContents
-
-`func (o *InlineResponse200359) SetContents(v string)`
-
-SetContents sets Contents field to given value.
-
-### HasContents
-
-`func (o *InlineResponse200359) HasContents() bool`
-
-HasContents returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

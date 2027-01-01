@@ -4,11 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ProfileId** | Pointer to **string** | ID of the profile. | [optional] 
-**LastUpdatedAt** | Pointer to **string** | Time the profile was last updated in ISO8601Z. | [optional] 
-**Name** | Pointer to **string** | Name of the profile (names should be unique for all profiles defined for the org). | [optional] 
-**Description** | Pointer to **string** | The description of the profile that was set when it was created. | [optional] 
-**Rules** | Pointer to [**[]InlineResponse200374Rules**](InlineResponse200374Rules.md) | The rules associated with this profile. At least one rule and no more than two rules may be defined for a profile. | [optional] 
+**NetworkId** | Pointer to **string** | The network id of the camera | [optional] 
+**Serial** | Pointer to **string** | The serial number of the camera | [optional] 
+**Boundaries** | Pointer to [**OrganizationsOrganizationIdCameraBoundariesAreasByDeviceBoundaries**](OrganizationsOrganizationIdCameraBoundariesAreasByDeviceBoundaries.md) |  | [optional] 
 
 ## Methods
 
@@ -29,130 +27,80 @@ NewInlineResponse200374WithDefaults instantiates a new InlineResponse200374 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetProfileId
+### GetNetworkId
 
-`func (o *InlineResponse200374) GetProfileId() string`
+`func (o *InlineResponse200374) GetNetworkId() string`
 
-GetProfileId returns the ProfileId field if non-nil, zero value otherwise.
+GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
 
-### GetProfileIdOk
+### GetNetworkIdOk
 
-`func (o *InlineResponse200374) GetProfileIdOk() (*string, bool)`
+`func (o *InlineResponse200374) GetNetworkIdOk() (*string, bool)`
 
-GetProfileIdOk returns a tuple with the ProfileId field if it's non-nil, zero value otherwise
+GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetProfileId
+### SetNetworkId
 
-`func (o *InlineResponse200374) SetProfileId(v string)`
+`func (o *InlineResponse200374) SetNetworkId(v string)`
 
-SetProfileId sets ProfileId field to given value.
+SetNetworkId sets NetworkId field to given value.
 
-### HasProfileId
+### HasNetworkId
 
-`func (o *InlineResponse200374) HasProfileId() bool`
+`func (o *InlineResponse200374) HasNetworkId() bool`
 
-HasProfileId returns a boolean if a field has been set.
+HasNetworkId returns a boolean if a field has been set.
 
-### GetLastUpdatedAt
+### GetSerial
 
-`func (o *InlineResponse200374) GetLastUpdatedAt() string`
+`func (o *InlineResponse200374) GetSerial() string`
 
-GetLastUpdatedAt returns the LastUpdatedAt field if non-nil, zero value otherwise.
+GetSerial returns the Serial field if non-nil, zero value otherwise.
 
-### GetLastUpdatedAtOk
+### GetSerialOk
 
-`func (o *InlineResponse200374) GetLastUpdatedAtOk() (*string, bool)`
+`func (o *InlineResponse200374) GetSerialOk() (*string, bool)`
 
-GetLastUpdatedAtOk returns a tuple with the LastUpdatedAt field if it's non-nil, zero value otherwise
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLastUpdatedAt
+### SetSerial
 
-`func (o *InlineResponse200374) SetLastUpdatedAt(v string)`
+`func (o *InlineResponse200374) SetSerial(v string)`
 
-SetLastUpdatedAt sets LastUpdatedAt field to given value.
+SetSerial sets Serial field to given value.
 
-### HasLastUpdatedAt
+### HasSerial
 
-`func (o *InlineResponse200374) HasLastUpdatedAt() bool`
+`func (o *InlineResponse200374) HasSerial() bool`
 
-HasLastUpdatedAt returns a boolean if a field has been set.
+HasSerial returns a boolean if a field has been set.
 
-### GetName
+### GetBoundaries
 
-`func (o *InlineResponse200374) GetName() string`
+`func (o *InlineResponse200374) GetBoundaries() OrganizationsOrganizationIdCameraBoundariesAreasByDeviceBoundaries`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetBoundaries returns the Boundaries field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetBoundariesOk
 
-`func (o *InlineResponse200374) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200374) GetBoundariesOk() (*OrganizationsOrganizationIdCameraBoundariesAreasByDeviceBoundaries, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetBoundariesOk returns a tuple with the Boundaries field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetBoundaries
 
-`func (o *InlineResponse200374) SetName(v string)`
+`func (o *InlineResponse200374) SetBoundaries(v OrganizationsOrganizationIdCameraBoundariesAreasByDeviceBoundaries)`
 
-SetName sets Name field to given value.
+SetBoundaries sets Boundaries field to given value.
 
-### HasName
+### HasBoundaries
 
-`func (o *InlineResponse200374) HasName() bool`
+`func (o *InlineResponse200374) HasBoundaries() bool`
 
-HasName returns a boolean if a field has been set.
-
-### GetDescription
-
-`func (o *InlineResponse200374) GetDescription() string`
-
-GetDescription returns the Description field if non-nil, zero value otherwise.
-
-### GetDescriptionOk
-
-`func (o *InlineResponse200374) GetDescriptionOk() (*string, bool)`
-
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDescription
-
-`func (o *InlineResponse200374) SetDescription(v string)`
-
-SetDescription sets Description field to given value.
-
-### HasDescription
-
-`func (o *InlineResponse200374) HasDescription() bool`
-
-HasDescription returns a boolean if a field has been set.
-
-### GetRules
-
-`func (o *InlineResponse200374) GetRules() []InlineResponse200374Rules`
-
-GetRules returns the Rules field if non-nil, zero value otherwise.
-
-### GetRulesOk
-
-`func (o *InlineResponse200374) GetRulesOk() (*[]InlineResponse200374Rules, bool)`
-
-GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRules
-
-`func (o *InlineResponse200374) SetRules(v []InlineResponse200374Rules)`
-
-SetRules sets Rules field to given value.
-
-### HasRules
-
-`func (o *InlineResponse200374) HasRules() bool`
-
-HasRules returns a boolean if a field has been set.
+HasBoundaries returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

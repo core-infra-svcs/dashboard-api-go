@@ -4,10 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Downstream** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream.md) |  | [optional] 
-**Upstream** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream.md) |  | [optional] 
-**Network** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork.md) |  | [optional] 
-**Device** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByDeviceDevice**](OrganizationsOrganizationIdWirelessDevicesPacketLossByDeviceDevice.md) |  | [optional] 
+**Status** | Pointer to **bool** | The success or failure status of the API | [optional] 
+**States** | Pointer to **[]string** | The set of different states on the spaces integration process | [optional] 
+**Email** | Pointer to **string** | The meraki user who attempts the spaces integration | [optional] 
+**AccountName** | Pointer to **string** | The spaces dashboard account name created in spaces integration | [optional] 
+**AccountType** | Pointer to **string** | The spaces dashboard account type created in spaces integration | [optional] 
 
 ## Methods
 
@@ -28,105 +29,130 @@ NewInlineResponse200510WithDefaults instantiates a new InlineResponse200510 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDownstream
+### GetStatus
 
-`func (o *InlineResponse200510) GetDownstream() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream`
+`func (o *InlineResponse200510) GetStatus() bool`
 
-GetDownstream returns the Downstream field if non-nil, zero value otherwise.
+GetStatus returns the Status field if non-nil, zero value otherwise.
 
-### GetDownstreamOk
+### GetStatusOk
 
-`func (o *InlineResponse200510) GetDownstreamOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream, bool)`
+`func (o *InlineResponse200510) GetStatusOk() (*bool, bool)`
 
-GetDownstreamOk returns a tuple with the Downstream field if it's non-nil, zero value otherwise
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDownstream
+### SetStatus
 
-`func (o *InlineResponse200510) SetDownstream(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream)`
+`func (o *InlineResponse200510) SetStatus(v bool)`
 
-SetDownstream sets Downstream field to given value.
+SetStatus sets Status field to given value.
 
-### HasDownstream
+### HasStatus
 
-`func (o *InlineResponse200510) HasDownstream() bool`
+`func (o *InlineResponse200510) HasStatus() bool`
 
-HasDownstream returns a boolean if a field has been set.
+HasStatus returns a boolean if a field has been set.
 
-### GetUpstream
+### GetStates
 
-`func (o *InlineResponse200510) GetUpstream() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream`
+`func (o *InlineResponse200510) GetStates() []string`
 
-GetUpstream returns the Upstream field if non-nil, zero value otherwise.
+GetStates returns the States field if non-nil, zero value otherwise.
 
-### GetUpstreamOk
+### GetStatesOk
 
-`func (o *InlineResponse200510) GetUpstreamOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream, bool)`
+`func (o *InlineResponse200510) GetStatesOk() (*[]string, bool)`
 
-GetUpstreamOk returns a tuple with the Upstream field if it's non-nil, zero value otherwise
+GetStatesOk returns a tuple with the States field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUpstream
+### SetStates
 
-`func (o *InlineResponse200510) SetUpstream(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream)`
+`func (o *InlineResponse200510) SetStates(v []string)`
 
-SetUpstream sets Upstream field to given value.
+SetStates sets States field to given value.
 
-### HasUpstream
+### HasStates
 
-`func (o *InlineResponse200510) HasUpstream() bool`
+`func (o *InlineResponse200510) HasStates() bool`
 
-HasUpstream returns a boolean if a field has been set.
+HasStates returns a boolean if a field has been set.
 
-### GetNetwork
+### GetEmail
 
-`func (o *InlineResponse200510) GetNetwork() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork`
+`func (o *InlineResponse200510) GetEmail() string`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetEmail returns the Email field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetEmailOk
 
-`func (o *InlineResponse200510) GetNetworkOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork, bool)`
+`func (o *InlineResponse200510) GetEmailOk() (*string, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetEmailOk returns a tuple with the Email field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetEmail
 
-`func (o *InlineResponse200510) SetNetwork(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork)`
+`func (o *InlineResponse200510) SetEmail(v string)`
 
-SetNetwork sets Network field to given value.
+SetEmail sets Email field to given value.
 
-### HasNetwork
+### HasEmail
 
-`func (o *InlineResponse200510) HasNetwork() bool`
+`func (o *InlineResponse200510) HasEmail() bool`
 
-HasNetwork returns a boolean if a field has been set.
+HasEmail returns a boolean if a field has been set.
 
-### GetDevice
+### GetAccountName
 
-`func (o *InlineResponse200510) GetDevice() OrganizationsOrganizationIdWirelessDevicesPacketLossByDeviceDevice`
+`func (o *InlineResponse200510) GetAccountName() string`
 
-GetDevice returns the Device field if non-nil, zero value otherwise.
+GetAccountName returns the AccountName field if non-nil, zero value otherwise.
 
-### GetDeviceOk
+### GetAccountNameOk
 
-`func (o *InlineResponse200510) GetDeviceOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByDeviceDevice, bool)`
+`func (o *InlineResponse200510) GetAccountNameOk() (*string, bool)`
 
-GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
+GetAccountNameOk returns a tuple with the AccountName field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevice
+### SetAccountName
 
-`func (o *InlineResponse200510) SetDevice(v OrganizationsOrganizationIdWirelessDevicesPacketLossByDeviceDevice)`
+`func (o *InlineResponse200510) SetAccountName(v string)`
 
-SetDevice sets Device field to given value.
+SetAccountName sets AccountName field to given value.
 
-### HasDevice
+### HasAccountName
 
-`func (o *InlineResponse200510) HasDevice() bool`
+`func (o *InlineResponse200510) HasAccountName() bool`
 
-HasDevice returns a boolean if a field has been set.
+HasAccountName returns a boolean if a field has been set.
+
+### GetAccountType
+
+`func (o *InlineResponse200510) GetAccountType() string`
+
+GetAccountType returns the AccountType field if non-nil, zero value otherwise.
+
+### GetAccountTypeOk
+
+`func (o *InlineResponse200510) GetAccountTypeOk() (*string, bool)`
+
+GetAccountTypeOk returns a tuple with the AccountType field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAccountType
+
+`func (o *InlineResponse200510) SetAccountType(v string)`
+
+SetAccountType sets AccountType field to given value.
+
+### HasAccountType
+
+`func (o *InlineResponse200510) HasAccountType() bool`
+
+HasAccountType returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

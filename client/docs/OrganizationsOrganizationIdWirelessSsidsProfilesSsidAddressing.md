@@ -6,8 +6,8 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Mode** | Pointer to **string** | Addressing mode | [optional] 
 **BonjourForwarding** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressingBonjourForwarding**](OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressingBonjourForwarding.md) |  | [optional] 
-**Mdns** | Pointer to [**InlineResponse200529SsidAddressingMdns**](InlineResponse200529SsidAddressingMdns.md) |  | [optional] 
-**Radius** | Pointer to [**InlineResponse200529SsidAddressingRadius**](InlineResponse200529SsidAddressingRadius.md) |  | [optional] 
+**Mdns** | Pointer to [**InlineResponse200575SsidAddressingMdns**](InlineResponse200575SsidAddressingMdns.md) |  | [optional] 
+**Radius** | Pointer to [**InlineResponse200575SsidAddressingRadius**](InlineResponse200575SsidAddressingRadius.md) |  | [optional] 
 
 ## Methods
 
@@ -80,20 +80,20 @@ HasBonjourForwarding returns a boolean if a field has been set.
 
 ### GetMdns
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetMdns() InlineResponse200529SsidAddressingMdns`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetMdns() InlineResponse200575SsidAddressingMdns`
 
 GetMdns returns the Mdns field if non-nil, zero value otherwise.
 
 ### GetMdnsOk
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetMdnsOk() (*InlineResponse200529SsidAddressingMdns, bool)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetMdnsOk() (*InlineResponse200575SsidAddressingMdns, bool)`
 
 GetMdnsOk returns a tuple with the Mdns field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMdns
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) SetMdns(v InlineResponse200529SsidAddressingMdns)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) SetMdns(v InlineResponse200575SsidAddressingMdns)`
 
 SetMdns sets Mdns field to given value.
 
@@ -105,20 +105,20 @@ HasMdns returns a boolean if a field has been set.
 
 ### GetRadius
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetRadius() InlineResponse200529SsidAddressingRadius`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetRadius() InlineResponse200575SsidAddressingRadius`
 
 GetRadius returns the Radius field if non-nil, zero value otherwise.
 
 ### GetRadiusOk
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetRadiusOk() (*InlineResponse200529SsidAddressingRadius, bool)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) GetRadiusOk() (*InlineResponse200575SsidAddressingRadius, bool)`
 
 GetRadiusOk returns a tuple with the Radius field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetRadius
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) SetRadius(v InlineResponse200529SsidAddressingRadius)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidAddressing) SetRadius(v InlineResponse200575SsidAddressingRadius)`
 
 SetRadius sets Radius field to given value.
 

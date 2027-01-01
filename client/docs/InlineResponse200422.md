@@ -4,13 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Status** | Pointer to **string** | License status (Co-termination licensing only) | [optional] 
-**ExpirationDate** | Pointer to **string** | License expiration date (Co-termination licensing only) | [optional] 
-**LicensedDeviceCounts** | Pointer to **map[string]int32** | License counts (Co-termination licensing only) | [optional] 
-**LicenseCount** | Pointer to **int32** | Total number of licenses (Per-device licensing only) | [optional] 
-**States** | Pointer to [**InlineResponse200422States**](InlineResponse200422States.md) |  | [optional] 
-**LicenseTypes** | Pointer to [**[]InlineResponse200422LicenseTypes**](InlineResponse200422LicenseTypes.md) | Data by license type (Per-device licensing only) | [optional] 
-**SystemsManager** | Pointer to [**InlineResponse200422SystemsManager**](InlineResponse200422SystemsManager.md) |  | [optional] 
+**ProfileId** | Pointer to **string** | ID of the profile. | [optional] 
+**LastUpdatedAt** | Pointer to **string** | Time the profile was last updated in ISO8601Z. | [optional] 
+**Name** | Pointer to **string** | Name of the profile (names should be unique for all profiles defined for the org). | [optional] 
+**Description** | Pointer to **string** | The description of the profile. | [optional] 
+**Rules** | Pointer to [**[]InlineResponse200419Rules**](InlineResponse200419Rules.md) | The rules associated with this profile. At least one rule and no more than two rules may be defined for a profile. | [optional] 
 
 ## Methods
 
@@ -31,180 +29,130 @@ NewInlineResponse200422WithDefaults instantiates a new InlineResponse200422 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetStatus
+### GetProfileId
 
-`func (o *InlineResponse200422) GetStatus() string`
+`func (o *InlineResponse200422) GetProfileId() string`
 
-GetStatus returns the Status field if non-nil, zero value otherwise.
+GetProfileId returns the ProfileId field if non-nil, zero value otherwise.
 
-### GetStatusOk
+### GetProfileIdOk
 
-`func (o *InlineResponse200422) GetStatusOk() (*string, bool)`
+`func (o *InlineResponse200422) GetProfileIdOk() (*string, bool)`
 
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+GetProfileIdOk returns a tuple with the ProfileId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStatus
+### SetProfileId
 
-`func (o *InlineResponse200422) SetStatus(v string)`
+`func (o *InlineResponse200422) SetProfileId(v string)`
 
-SetStatus sets Status field to given value.
+SetProfileId sets ProfileId field to given value.
 
-### HasStatus
+### HasProfileId
 
-`func (o *InlineResponse200422) HasStatus() bool`
+`func (o *InlineResponse200422) HasProfileId() bool`
 
-HasStatus returns a boolean if a field has been set.
+HasProfileId returns a boolean if a field has been set.
 
-### GetExpirationDate
+### GetLastUpdatedAt
 
-`func (o *InlineResponse200422) GetExpirationDate() string`
+`func (o *InlineResponse200422) GetLastUpdatedAt() string`
 
-GetExpirationDate returns the ExpirationDate field if non-nil, zero value otherwise.
+GetLastUpdatedAt returns the LastUpdatedAt field if non-nil, zero value otherwise.
 
-### GetExpirationDateOk
+### GetLastUpdatedAtOk
 
-`func (o *InlineResponse200422) GetExpirationDateOk() (*string, bool)`
+`func (o *InlineResponse200422) GetLastUpdatedAtOk() (*string, bool)`
 
-GetExpirationDateOk returns a tuple with the ExpirationDate field if it's non-nil, zero value otherwise
+GetLastUpdatedAtOk returns a tuple with the LastUpdatedAt field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetExpirationDate
+### SetLastUpdatedAt
 
-`func (o *InlineResponse200422) SetExpirationDate(v string)`
+`func (o *InlineResponse200422) SetLastUpdatedAt(v string)`
 
-SetExpirationDate sets ExpirationDate field to given value.
+SetLastUpdatedAt sets LastUpdatedAt field to given value.
 
-### HasExpirationDate
+### HasLastUpdatedAt
 
-`func (o *InlineResponse200422) HasExpirationDate() bool`
+`func (o *InlineResponse200422) HasLastUpdatedAt() bool`
 
-HasExpirationDate returns a boolean if a field has been set.
+HasLastUpdatedAt returns a boolean if a field has been set.
 
-### GetLicensedDeviceCounts
+### GetName
 
-`func (o *InlineResponse200422) GetLicensedDeviceCounts() map[string]int32`
+`func (o *InlineResponse200422) GetName() string`
 
-GetLicensedDeviceCounts returns the LicensedDeviceCounts field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetLicensedDeviceCountsOk
+### GetNameOk
 
-`func (o *InlineResponse200422) GetLicensedDeviceCountsOk() (*map[string]int32, bool)`
+`func (o *InlineResponse200422) GetNameOk() (*string, bool)`
 
-GetLicensedDeviceCountsOk returns a tuple with the LicensedDeviceCounts field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLicensedDeviceCounts
+### SetName
 
-`func (o *InlineResponse200422) SetLicensedDeviceCounts(v map[string]int32)`
+`func (o *InlineResponse200422) SetName(v string)`
 
-SetLicensedDeviceCounts sets LicensedDeviceCounts field to given value.
+SetName sets Name field to given value.
 
-### HasLicensedDeviceCounts
+### HasName
 
-`func (o *InlineResponse200422) HasLicensedDeviceCounts() bool`
+`func (o *InlineResponse200422) HasName() bool`
 
-HasLicensedDeviceCounts returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetLicenseCount
+### GetDescription
 
-`func (o *InlineResponse200422) GetLicenseCount() int32`
+`func (o *InlineResponse200422) GetDescription() string`
 
-GetLicenseCount returns the LicenseCount field if non-nil, zero value otherwise.
+GetDescription returns the Description field if non-nil, zero value otherwise.
 
-### GetLicenseCountOk
+### GetDescriptionOk
 
-`func (o *InlineResponse200422) GetLicenseCountOk() (*int32, bool)`
+`func (o *InlineResponse200422) GetDescriptionOk() (*string, bool)`
 
-GetLicenseCountOk returns a tuple with the LicenseCount field if it's non-nil, zero value otherwise
+GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLicenseCount
+### SetDescription
 
-`func (o *InlineResponse200422) SetLicenseCount(v int32)`
+`func (o *InlineResponse200422) SetDescription(v string)`
 
-SetLicenseCount sets LicenseCount field to given value.
+SetDescription sets Description field to given value.
 
-### HasLicenseCount
+### HasDescription
 
-`func (o *InlineResponse200422) HasLicenseCount() bool`
+`func (o *InlineResponse200422) HasDescription() bool`
 
-HasLicenseCount returns a boolean if a field has been set.
+HasDescription returns a boolean if a field has been set.
 
-### GetStates
+### GetRules
 
-`func (o *InlineResponse200422) GetStates() InlineResponse200422States`
+`func (o *InlineResponse200422) GetRules() []InlineResponse200419Rules`
 
-GetStates returns the States field if non-nil, zero value otherwise.
+GetRules returns the Rules field if non-nil, zero value otherwise.
 
-### GetStatesOk
+### GetRulesOk
 
-`func (o *InlineResponse200422) GetStatesOk() (*InlineResponse200422States, bool)`
+`func (o *InlineResponse200422) GetRulesOk() (*[]InlineResponse200419Rules, bool)`
 
-GetStatesOk returns a tuple with the States field if it's non-nil, zero value otherwise
+GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStates
+### SetRules
 
-`func (o *InlineResponse200422) SetStates(v InlineResponse200422States)`
+`func (o *InlineResponse200422) SetRules(v []InlineResponse200419Rules)`
 
-SetStates sets States field to given value.
+SetRules sets Rules field to given value.
 
-### HasStates
+### HasRules
 
-`func (o *InlineResponse200422) HasStates() bool`
+`func (o *InlineResponse200422) HasRules() bool`
 
-HasStates returns a boolean if a field has been set.
-
-### GetLicenseTypes
-
-`func (o *InlineResponse200422) GetLicenseTypes() []InlineResponse200422LicenseTypes`
-
-GetLicenseTypes returns the LicenseTypes field if non-nil, zero value otherwise.
-
-### GetLicenseTypesOk
-
-`func (o *InlineResponse200422) GetLicenseTypesOk() (*[]InlineResponse200422LicenseTypes, bool)`
-
-GetLicenseTypesOk returns a tuple with the LicenseTypes field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetLicenseTypes
-
-`func (o *InlineResponse200422) SetLicenseTypes(v []InlineResponse200422LicenseTypes)`
-
-SetLicenseTypes sets LicenseTypes field to given value.
-
-### HasLicenseTypes
-
-`func (o *InlineResponse200422) HasLicenseTypes() bool`
-
-HasLicenseTypes returns a boolean if a field has been set.
-
-### GetSystemsManager
-
-`func (o *InlineResponse200422) GetSystemsManager() InlineResponse200422SystemsManager`
-
-GetSystemsManager returns the SystemsManager field if non-nil, zero value otherwise.
-
-### GetSystemsManagerOk
-
-`func (o *InlineResponse200422) GetSystemsManagerOk() (*InlineResponse200422SystemsManager, bool)`
-
-GetSystemsManagerOk returns a tuple with the SystemsManager field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSystemsManager
-
-`func (o *InlineResponse200422) SetSystemsManager(v InlineResponse200422SystemsManager)`
-
-SetSystemsManager sets SystemsManager field to given value.
-
-### HasSystemsManager
-
-`func (o *InlineResponse200422) HasSystemsManager() bool`
-
-HasSystemsManager returns a boolean if a field has been set.
+HasRules returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

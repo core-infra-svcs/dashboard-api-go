@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ClusterId** | Pointer to **string** | ID of the primary cluster | [optional] 
-**Network** | Pointer to [**InlineResponse200339Network**](InlineResponse200339Network.md) |  | [optional] 
-**Failover** | Pointer to [**OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover**](OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover.md) |  | [optional] 
+**Meta** | Pointer to [**InlineResponse200338Meta**](InlineResponse200338Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200340Items**](InlineResponse200340Items.md) | Wireless post-connection capacity successes and failures by network. | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200340WithDefaults instantiates a new InlineResponse200340 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClusterId
+### GetMeta
 
-`func (o *InlineResponse200340) GetClusterId() string`
+`func (o *InlineResponse200340) GetMeta() InlineResponse200338Meta`
 
-GetClusterId returns the ClusterId field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetClusterIdOk
+### GetMetaOk
 
-`func (o *InlineResponse200340) GetClusterIdOk() (*string, bool)`
+`func (o *InlineResponse200340) GetMetaOk() (*InlineResponse200338Meta, bool)`
 
-GetClusterIdOk returns a tuple with the ClusterId field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClusterId
+### SetMeta
 
-`func (o *InlineResponse200340) SetClusterId(v string)`
+`func (o *InlineResponse200340) SetMeta(v InlineResponse200338Meta)`
 
-SetClusterId sets ClusterId field to given value.
+SetMeta sets Meta field to given value.
 
-### HasClusterId
+### HasMeta
 
-`func (o *InlineResponse200340) HasClusterId() bool`
+`func (o *InlineResponse200340) HasMeta() bool`
 
-HasClusterId returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetNetwork
+### GetItems
 
-`func (o *InlineResponse200340) GetNetwork() InlineResponse200339Network`
+`func (o *InlineResponse200340) GetItems() []InlineResponse200340Items`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetItemsOk
 
-`func (o *InlineResponse200340) GetNetworkOk() (*InlineResponse200339Network, bool)`
+`func (o *InlineResponse200340) GetItemsOk() (*[]InlineResponse200340Items, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetItems
 
-`func (o *InlineResponse200340) SetNetwork(v InlineResponse200339Network)`
+`func (o *InlineResponse200340) SetItems(v []InlineResponse200340Items)`
 
-SetNetwork sets Network field to given value.
+SetItems sets Items field to given value.
 
-### HasNetwork
+### HasItems
 
-`func (o *InlineResponse200340) HasNetwork() bool`
+`func (o *InlineResponse200340) HasItems() bool`
 
-HasNetwork returns a boolean if a field has been set.
-
-### GetFailover
-
-`func (o *InlineResponse200340) GetFailover() OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover`
-
-GetFailover returns the Failover field if non-nil, zero value otherwise.
-
-### GetFailoverOk
-
-`func (o *InlineResponse200340) GetFailoverOk() (*OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover, bool)`
-
-GetFailoverOk returns a tuple with the Failover field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetFailover
-
-`func (o *InlineResponse200340) SetFailover(v OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover)`
-
-SetFailover sets Failover field to given value.
-
-### HasFailover
-
-`func (o *InlineResponse200340) HasFailover() bool`
-
-HasFailover returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

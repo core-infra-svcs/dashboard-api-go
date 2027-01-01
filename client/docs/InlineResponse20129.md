@@ -4,10 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Integrated** | Pointer to [**InlineResponse20129Integrated**](InlineResponse20129Integrated.md) |  | [optional] 
-**LastUsedAt** | Pointer to **string** | ISO8601Z timestamp when integration was last used | [optional] 
-**External** | Pointer to [**InlineResponse20129External**](InlineResponse20129External.md) |  | [optional] 
-**Status** | Pointer to **string** | Integration status | [optional] 
+**Items** | Pointer to [**[]InlineResponse200432Items**](InlineResponse200432Items.md) | List of packet capture files | [optional] 
 
 ## Methods
 
@@ -28,105 +25,30 @@ NewInlineResponse20129WithDefaults instantiates a new InlineResponse20129 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetIntegrated
+### GetItems
 
-`func (o *InlineResponse20129) GetIntegrated() InlineResponse20129Integrated`
+`func (o *InlineResponse20129) GetItems() []InlineResponse200432Items`
 
-GetIntegrated returns the Integrated field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetIntegratedOk
+### GetItemsOk
 
-`func (o *InlineResponse20129) GetIntegratedOk() (*InlineResponse20129Integrated, bool)`
+`func (o *InlineResponse20129) GetItemsOk() (*[]InlineResponse200432Items, bool)`
 
-GetIntegratedOk returns a tuple with the Integrated field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIntegrated
+### SetItems
 
-`func (o *InlineResponse20129) SetIntegrated(v InlineResponse20129Integrated)`
+`func (o *InlineResponse20129) SetItems(v []InlineResponse200432Items)`
 
-SetIntegrated sets Integrated field to given value.
+SetItems sets Items field to given value.
 
-### HasIntegrated
+### HasItems
 
-`func (o *InlineResponse20129) HasIntegrated() bool`
+`func (o *InlineResponse20129) HasItems() bool`
 
-HasIntegrated returns a boolean if a field has been set.
-
-### GetLastUsedAt
-
-`func (o *InlineResponse20129) GetLastUsedAt() string`
-
-GetLastUsedAt returns the LastUsedAt field if non-nil, zero value otherwise.
-
-### GetLastUsedAtOk
-
-`func (o *InlineResponse20129) GetLastUsedAtOk() (*string, bool)`
-
-GetLastUsedAtOk returns a tuple with the LastUsedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetLastUsedAt
-
-`func (o *InlineResponse20129) SetLastUsedAt(v string)`
-
-SetLastUsedAt sets LastUsedAt field to given value.
-
-### HasLastUsedAt
-
-`func (o *InlineResponse20129) HasLastUsedAt() bool`
-
-HasLastUsedAt returns a boolean if a field has been set.
-
-### GetExternal
-
-`func (o *InlineResponse20129) GetExternal() InlineResponse20129External`
-
-GetExternal returns the External field if non-nil, zero value otherwise.
-
-### GetExternalOk
-
-`func (o *InlineResponse20129) GetExternalOk() (*InlineResponse20129External, bool)`
-
-GetExternalOk returns a tuple with the External field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetExternal
-
-`func (o *InlineResponse20129) SetExternal(v InlineResponse20129External)`
-
-SetExternal sets External field to given value.
-
-### HasExternal
-
-`func (o *InlineResponse20129) HasExternal() bool`
-
-HasExternal returns a boolean if a field has been set.
-
-### GetStatus
-
-`func (o *InlineResponse20129) GetStatus() string`
-
-GetStatus returns the Status field if non-nil, zero value otherwise.
-
-### GetStatusOk
-
-`func (o *InlineResponse20129) GetStatusOk() (*string, bool)`
-
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetStatus
-
-`func (o *InlineResponse20129) SetStatus(v string)`
-
-SetStatus sets Status field to given value.
-
-### HasStatus
-
-`func (o *InlineResponse20129) HasStatus() bool`
-
-HasStatus returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,10 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**OverrideId** | Pointer to **string** | Identifier for the rule override resource. | [optional] 
-**Policy** | Pointer to [**InlineResponse200301Policy**](InlineResponse200301Policy.md) |  | [optional] 
-**Rule** | Pointer to [**InlineResponse200302Rule**](InlineResponse200302Rule.md) |  | [optional] 
-**Action** | Pointer to **NullableString** | Action override applied to the rule. | [optional] 
+**PolicyId** | Pointer to **NullableString** | Identifier for the policy (present for default base policies). | [optional] 
+**Counts** | Pointer to [**InlineResponse200302Counts**](InlineResponse200302Counts.md) |  | [optional] 
 
 ## Methods
 
@@ -28,116 +26,66 @@ NewInlineResponse200302ItemsWithDefaults instantiates a new InlineResponse200302
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetOverrideId
+### GetPolicyId
 
-`func (o *InlineResponse200302Items) GetOverrideId() string`
+`func (o *InlineResponse200302Items) GetPolicyId() string`
 
-GetOverrideId returns the OverrideId field if non-nil, zero value otherwise.
+GetPolicyId returns the PolicyId field if non-nil, zero value otherwise.
 
-### GetOverrideIdOk
+### GetPolicyIdOk
 
-`func (o *InlineResponse200302Items) GetOverrideIdOk() (*string, bool)`
+`func (o *InlineResponse200302Items) GetPolicyIdOk() (*string, bool)`
 
-GetOverrideIdOk returns a tuple with the OverrideId field if it's non-nil, zero value otherwise
+GetPolicyIdOk returns a tuple with the PolicyId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOverrideId
+### SetPolicyId
 
-`func (o *InlineResponse200302Items) SetOverrideId(v string)`
+`func (o *InlineResponse200302Items) SetPolicyId(v string)`
 
-SetOverrideId sets OverrideId field to given value.
+SetPolicyId sets PolicyId field to given value.
 
-### HasOverrideId
+### HasPolicyId
 
-`func (o *InlineResponse200302Items) HasOverrideId() bool`
+`func (o *InlineResponse200302Items) HasPolicyId() bool`
 
-HasOverrideId returns a boolean if a field has been set.
+HasPolicyId returns a boolean if a field has been set.
 
-### GetPolicy
+### SetPolicyIdNil
 
-`func (o *InlineResponse200302Items) GetPolicy() InlineResponse200301Policy`
+`func (o *InlineResponse200302Items) SetPolicyIdNil(b bool)`
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+ SetPolicyIdNil sets the value for PolicyId to be an explicit nil
 
-### GetPolicyOk
+### UnsetPolicyId
+`func (o *InlineResponse200302Items) UnsetPolicyId()`
 
-`func (o *InlineResponse200302Items) GetPolicyOk() (*InlineResponse200301Policy, bool)`
+UnsetPolicyId ensures that no value is present for PolicyId, not even an explicit nil
+### GetCounts
 
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+`func (o *InlineResponse200302Items) GetCounts() InlineResponse200302Counts`
+
+GetCounts returns the Counts field if non-nil, zero value otherwise.
+
+### GetCountsOk
+
+`func (o *InlineResponse200302Items) GetCountsOk() (*InlineResponse200302Counts, bool)`
+
+GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetCounts
 
-`func (o *InlineResponse200302Items) SetPolicy(v InlineResponse200301Policy)`
+`func (o *InlineResponse200302Items) SetCounts(v InlineResponse200302Counts)`
 
-SetPolicy sets Policy field to given value.
+SetCounts sets Counts field to given value.
 
-### HasPolicy
+### HasCounts
 
-`func (o *InlineResponse200302Items) HasPolicy() bool`
+`func (o *InlineResponse200302Items) HasCounts() bool`
 
-HasPolicy returns a boolean if a field has been set.
+HasCounts returns a boolean if a field has been set.
 
-### GetRule
-
-`func (o *InlineResponse200302Items) GetRule() InlineResponse200302Rule`
-
-GetRule returns the Rule field if non-nil, zero value otherwise.
-
-### GetRuleOk
-
-`func (o *InlineResponse200302Items) GetRuleOk() (*InlineResponse200302Rule, bool)`
-
-GetRuleOk returns a tuple with the Rule field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetRule
-
-`func (o *InlineResponse200302Items) SetRule(v InlineResponse200302Rule)`
-
-SetRule sets Rule field to given value.
-
-### HasRule
-
-`func (o *InlineResponse200302Items) HasRule() bool`
-
-HasRule returns a boolean if a field has been set.
-
-### GetAction
-
-`func (o *InlineResponse200302Items) GetAction() string`
-
-GetAction returns the Action field if non-nil, zero value otherwise.
-
-### GetActionOk
-
-`func (o *InlineResponse200302Items) GetActionOk() (*string, bool)`
-
-GetActionOk returns a tuple with the Action field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAction
-
-`func (o *InlineResponse200302Items) SetAction(v string)`
-
-SetAction sets Action field to given value.
-
-### HasAction
-
-`func (o *InlineResponse200302Items) HasAction() bool`
-
-HasAction returns a boolean if a field has been set.
-
-### SetActionNil
-
-`func (o *InlineResponse200302Items) SetActionNil(b bool)`
-
- SetActionNil sets the value for Action to be an explicit nil
-
-### UnsetAction
-`func (o *InlineResponse200302Items) UnsetAction()`
-
-UnsetAction ensures that no value is present for Action, not even an explicit nil
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

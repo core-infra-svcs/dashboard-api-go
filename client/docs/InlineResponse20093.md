@@ -6,8 +6,8 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Mode** | Pointer to **string** | Intrusion detection mode | [optional] 
 **IdsRulesets** | Pointer to **string** | Intrusion detection ruleset | [optional] 
-**Policy** | Pointer to [**NullableInlineResponse20092Policy**](InlineResponse20092Policy.md) |  | [optional] 
-**ProtectedNetworks** | Pointer to [**InlineResponse20092ProtectedNetworks**](InlineResponse20092ProtectedNetworks.md) |  | [optional] 
+**Policy** | Pointer to [**NullableInlineResponse20093Policy**](InlineResponse20093Policy.md) |  | [optional] 
+**ProtectedNetworks** | Pointer to [**InlineResponse20093ProtectedNetworks**](InlineResponse20093ProtectedNetworks.md) |  | [optional] 
 
 ## Methods
 
@@ -80,20 +80,20 @@ HasIdsRulesets returns a boolean if a field has been set.
 
 ### GetPolicy
 
-`func (o *InlineResponse20093) GetPolicy() InlineResponse20092Policy`
+`func (o *InlineResponse20093) GetPolicy() InlineResponse20093Policy`
 
 GetPolicy returns the Policy field if non-nil, zero value otherwise.
 
 ### GetPolicyOk
 
-`func (o *InlineResponse20093) GetPolicyOk() (*InlineResponse20092Policy, bool)`
+`func (o *InlineResponse20093) GetPolicyOk() (*InlineResponse20093Policy, bool)`
 
 GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetPolicy
 
-`func (o *InlineResponse20093) SetPolicy(v InlineResponse20092Policy)`
+`func (o *InlineResponse20093) SetPolicy(v InlineResponse20093Policy)`
 
 SetPolicy sets Policy field to given value.
 
@@ -115,20 +115,20 @@ HasPolicy returns a boolean if a field has been set.
 UnsetPolicy ensures that no value is present for Policy, not even an explicit nil
 ### GetProtectedNetworks
 
-`func (o *InlineResponse20093) GetProtectedNetworks() InlineResponse20092ProtectedNetworks`
+`func (o *InlineResponse20093) GetProtectedNetworks() InlineResponse20093ProtectedNetworks`
 
 GetProtectedNetworks returns the ProtectedNetworks field if non-nil, zero value otherwise.
 
 ### GetProtectedNetworksOk
 
-`func (o *InlineResponse20093) GetProtectedNetworksOk() (*InlineResponse20092ProtectedNetworks, bool)`
+`func (o *InlineResponse20093) GetProtectedNetworksOk() (*InlineResponse20093ProtectedNetworks, bool)`
 
 GetProtectedNetworksOk returns a tuple with the ProtectedNetworks field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetProtectedNetworks
 
-`func (o *InlineResponse20093) SetProtectedNetworks(v InlineResponse20092ProtectedNetworks)`
+`func (o *InlineResponse20093) SetProtectedNetworks(v InlineResponse20093ProtectedNetworks)`
 
 SetProtectedNetworks sets ProtectedNetworks field to given value.
 

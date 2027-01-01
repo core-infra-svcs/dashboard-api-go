@@ -4,9 +4,26 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Concentrator** | Pointer to [**InlineResponse200264Concentrator**](InlineResponse200264Concentrator.md) |  | [optional] 
-**Failover** | Pointer to [**InlineResponse200264Failover**](InlineResponse200264Failover.md) |  | [optional] 
-**SplitTunnel** | Pointer to [**InlineResponse200264SplitTunnel**](InlineResponse200264SplitTunnel.md) |  | [optional] 
+**SsidNumber** | Pointer to **int32** | SSID number | [optional] 
+**SplashPage** | Pointer to **string** | The type of splash page for this SSID | [optional] 
+**UseSplashUrl** | Pointer to **bool** | Boolean indicating whether the users will be redirected to the custom splash url | [optional] 
+**SplashUrl** | Pointer to **string** | The custom splash URL of the click-through splash page. | [optional] 
+**SplashTimeout** | Pointer to **int32** | Splash timeout in minutes. | [optional] 
+**RedirectUrl** | Pointer to **string** | The custom redirect URL where the users will go after the splash page. | [optional] 
+**UseRedirectUrl** | Pointer to **bool** | The Boolean indicating whether the the user will be redirected to the custom redirect URL after the splash page. | [optional] 
+**WelcomeMessage** | Pointer to **string** | The welcome message for the users on the splash page. | [optional] 
+**UserConsent** | Pointer to [**InlineResponse200264UserConsent**](InlineResponse200264UserConsent.md) |  | [optional] 
+**ThemeId** | Pointer to **string** | The id of the selected splash theme. | [optional] 
+**SplashLogo** | Pointer to [**InlineResponse200264SplashLogo**](InlineResponse200264SplashLogo.md) |  | [optional] 
+**SplashImage** | Pointer to [**InlineResponse200264SplashImage**](InlineResponse200264SplashImage.md) |  | [optional] 
+**SplashPrepaidFront** | Pointer to [**InlineResponse200264SplashPrepaidFront**](InlineResponse200264SplashPrepaidFront.md) |  | [optional] 
+**GuestSponsorship** | Pointer to [**InlineResponse200264GuestSponsorship**](InlineResponse200264GuestSponsorship.md) |  | [optional] 
+**BlockAllTrafficBeforeSignOn** | Pointer to **bool** | How restricted allowing traffic should be. If true, all traffic types are blocked until the splash page is acknowledged. If false, all non-HTTP traffic is allowed before the splash page is acknowledged. | [optional] 
+**ControllerDisconnectionBehavior** | Pointer to **string** | How login attempts should be handled when the controller is unreachable. | [optional] 
+**AllowSimultaneousLogins** | Pointer to **bool** | Whether or not to allow simultaneous logins from different devices. | [optional] 
+**Billing** | Pointer to [**InlineResponse200264Billing**](InlineResponse200264Billing.md) |  | [optional] 
+**SentryEnrollment** | Pointer to [**InlineResponse200264SentryEnrollment**](InlineResponse200264SentryEnrollment.md) |  | [optional] 
+**SelfRegistration** | Pointer to [**InlineResponse200264SelfRegistration**](InlineResponse200264SelfRegistration.md) |  | [optional] 
 
 ## Methods
 
@@ -27,80 +44,505 @@ NewInlineResponse200264WithDefaults instantiates a new InlineResponse200264 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetConcentrator
+### GetSsidNumber
 
-`func (o *InlineResponse200264) GetConcentrator() InlineResponse200264Concentrator`
+`func (o *InlineResponse200264) GetSsidNumber() int32`
 
-GetConcentrator returns the Concentrator field if non-nil, zero value otherwise.
+GetSsidNumber returns the SsidNumber field if non-nil, zero value otherwise.
 
-### GetConcentratorOk
+### GetSsidNumberOk
 
-`func (o *InlineResponse200264) GetConcentratorOk() (*InlineResponse200264Concentrator, bool)`
+`func (o *InlineResponse200264) GetSsidNumberOk() (*int32, bool)`
 
-GetConcentratorOk returns a tuple with the Concentrator field if it's non-nil, zero value otherwise
+GetSsidNumberOk returns a tuple with the SsidNumber field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetConcentrator
+### SetSsidNumber
 
-`func (o *InlineResponse200264) SetConcentrator(v InlineResponse200264Concentrator)`
+`func (o *InlineResponse200264) SetSsidNumber(v int32)`
 
-SetConcentrator sets Concentrator field to given value.
+SetSsidNumber sets SsidNumber field to given value.
 
-### HasConcentrator
+### HasSsidNumber
 
-`func (o *InlineResponse200264) HasConcentrator() bool`
+`func (o *InlineResponse200264) HasSsidNumber() bool`
 
-HasConcentrator returns a boolean if a field has been set.
+HasSsidNumber returns a boolean if a field has been set.
 
-### GetFailover
+### GetSplashPage
 
-`func (o *InlineResponse200264) GetFailover() InlineResponse200264Failover`
+`func (o *InlineResponse200264) GetSplashPage() string`
 
-GetFailover returns the Failover field if non-nil, zero value otherwise.
+GetSplashPage returns the SplashPage field if non-nil, zero value otherwise.
 
-### GetFailoverOk
+### GetSplashPageOk
 
-`func (o *InlineResponse200264) GetFailoverOk() (*InlineResponse200264Failover, bool)`
+`func (o *InlineResponse200264) GetSplashPageOk() (*string, bool)`
 
-GetFailoverOk returns a tuple with the Failover field if it's non-nil, zero value otherwise
+GetSplashPageOk returns a tuple with the SplashPage field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFailover
+### SetSplashPage
 
-`func (o *InlineResponse200264) SetFailover(v InlineResponse200264Failover)`
+`func (o *InlineResponse200264) SetSplashPage(v string)`
 
-SetFailover sets Failover field to given value.
+SetSplashPage sets SplashPage field to given value.
 
-### HasFailover
+### HasSplashPage
 
-`func (o *InlineResponse200264) HasFailover() bool`
+`func (o *InlineResponse200264) HasSplashPage() bool`
 
-HasFailover returns a boolean if a field has been set.
+HasSplashPage returns a boolean if a field has been set.
 
-### GetSplitTunnel
+### GetUseSplashUrl
 
-`func (o *InlineResponse200264) GetSplitTunnel() InlineResponse200264SplitTunnel`
+`func (o *InlineResponse200264) GetUseSplashUrl() bool`
 
-GetSplitTunnel returns the SplitTunnel field if non-nil, zero value otherwise.
+GetUseSplashUrl returns the UseSplashUrl field if non-nil, zero value otherwise.
 
-### GetSplitTunnelOk
+### GetUseSplashUrlOk
 
-`func (o *InlineResponse200264) GetSplitTunnelOk() (*InlineResponse200264SplitTunnel, bool)`
+`func (o *InlineResponse200264) GetUseSplashUrlOk() (*bool, bool)`
 
-GetSplitTunnelOk returns a tuple with the SplitTunnel field if it's non-nil, zero value otherwise
+GetUseSplashUrlOk returns a tuple with the UseSplashUrl field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSplitTunnel
+### SetUseSplashUrl
 
-`func (o *InlineResponse200264) SetSplitTunnel(v InlineResponse200264SplitTunnel)`
+`func (o *InlineResponse200264) SetUseSplashUrl(v bool)`
 
-SetSplitTunnel sets SplitTunnel field to given value.
+SetUseSplashUrl sets UseSplashUrl field to given value.
 
-### HasSplitTunnel
+### HasUseSplashUrl
 
-`func (o *InlineResponse200264) HasSplitTunnel() bool`
+`func (o *InlineResponse200264) HasUseSplashUrl() bool`
 
-HasSplitTunnel returns a boolean if a field has been set.
+HasUseSplashUrl returns a boolean if a field has been set.
+
+### GetSplashUrl
+
+`func (o *InlineResponse200264) GetSplashUrl() string`
+
+GetSplashUrl returns the SplashUrl field if non-nil, zero value otherwise.
+
+### GetSplashUrlOk
+
+`func (o *InlineResponse200264) GetSplashUrlOk() (*string, bool)`
+
+GetSplashUrlOk returns a tuple with the SplashUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSplashUrl
+
+`func (o *InlineResponse200264) SetSplashUrl(v string)`
+
+SetSplashUrl sets SplashUrl field to given value.
+
+### HasSplashUrl
+
+`func (o *InlineResponse200264) HasSplashUrl() bool`
+
+HasSplashUrl returns a boolean if a field has been set.
+
+### GetSplashTimeout
+
+`func (o *InlineResponse200264) GetSplashTimeout() int32`
+
+GetSplashTimeout returns the SplashTimeout field if non-nil, zero value otherwise.
+
+### GetSplashTimeoutOk
+
+`func (o *InlineResponse200264) GetSplashTimeoutOk() (*int32, bool)`
+
+GetSplashTimeoutOk returns a tuple with the SplashTimeout field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSplashTimeout
+
+`func (o *InlineResponse200264) SetSplashTimeout(v int32)`
+
+SetSplashTimeout sets SplashTimeout field to given value.
+
+### HasSplashTimeout
+
+`func (o *InlineResponse200264) HasSplashTimeout() bool`
+
+HasSplashTimeout returns a boolean if a field has been set.
+
+### GetRedirectUrl
+
+`func (o *InlineResponse200264) GetRedirectUrl() string`
+
+GetRedirectUrl returns the RedirectUrl field if non-nil, zero value otherwise.
+
+### GetRedirectUrlOk
+
+`func (o *InlineResponse200264) GetRedirectUrlOk() (*string, bool)`
+
+GetRedirectUrlOk returns a tuple with the RedirectUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRedirectUrl
+
+`func (o *InlineResponse200264) SetRedirectUrl(v string)`
+
+SetRedirectUrl sets RedirectUrl field to given value.
+
+### HasRedirectUrl
+
+`func (o *InlineResponse200264) HasRedirectUrl() bool`
+
+HasRedirectUrl returns a boolean if a field has been set.
+
+### GetUseRedirectUrl
+
+`func (o *InlineResponse200264) GetUseRedirectUrl() bool`
+
+GetUseRedirectUrl returns the UseRedirectUrl field if non-nil, zero value otherwise.
+
+### GetUseRedirectUrlOk
+
+`func (o *InlineResponse200264) GetUseRedirectUrlOk() (*bool, bool)`
+
+GetUseRedirectUrlOk returns a tuple with the UseRedirectUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUseRedirectUrl
+
+`func (o *InlineResponse200264) SetUseRedirectUrl(v bool)`
+
+SetUseRedirectUrl sets UseRedirectUrl field to given value.
+
+### HasUseRedirectUrl
+
+`func (o *InlineResponse200264) HasUseRedirectUrl() bool`
+
+HasUseRedirectUrl returns a boolean if a field has been set.
+
+### GetWelcomeMessage
+
+`func (o *InlineResponse200264) GetWelcomeMessage() string`
+
+GetWelcomeMessage returns the WelcomeMessage field if non-nil, zero value otherwise.
+
+### GetWelcomeMessageOk
+
+`func (o *InlineResponse200264) GetWelcomeMessageOk() (*string, bool)`
+
+GetWelcomeMessageOk returns a tuple with the WelcomeMessage field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetWelcomeMessage
+
+`func (o *InlineResponse200264) SetWelcomeMessage(v string)`
+
+SetWelcomeMessage sets WelcomeMessage field to given value.
+
+### HasWelcomeMessage
+
+`func (o *InlineResponse200264) HasWelcomeMessage() bool`
+
+HasWelcomeMessage returns a boolean if a field has been set.
+
+### GetUserConsent
+
+`func (o *InlineResponse200264) GetUserConsent() InlineResponse200264UserConsent`
+
+GetUserConsent returns the UserConsent field if non-nil, zero value otherwise.
+
+### GetUserConsentOk
+
+`func (o *InlineResponse200264) GetUserConsentOk() (*InlineResponse200264UserConsent, bool)`
+
+GetUserConsentOk returns a tuple with the UserConsent field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUserConsent
+
+`func (o *InlineResponse200264) SetUserConsent(v InlineResponse200264UserConsent)`
+
+SetUserConsent sets UserConsent field to given value.
+
+### HasUserConsent
+
+`func (o *InlineResponse200264) HasUserConsent() bool`
+
+HasUserConsent returns a boolean if a field has been set.
+
+### GetThemeId
+
+`func (o *InlineResponse200264) GetThemeId() string`
+
+GetThemeId returns the ThemeId field if non-nil, zero value otherwise.
+
+### GetThemeIdOk
+
+`func (o *InlineResponse200264) GetThemeIdOk() (*string, bool)`
+
+GetThemeIdOk returns a tuple with the ThemeId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetThemeId
+
+`func (o *InlineResponse200264) SetThemeId(v string)`
+
+SetThemeId sets ThemeId field to given value.
+
+### HasThemeId
+
+`func (o *InlineResponse200264) HasThemeId() bool`
+
+HasThemeId returns a boolean if a field has been set.
+
+### GetSplashLogo
+
+`func (o *InlineResponse200264) GetSplashLogo() InlineResponse200264SplashLogo`
+
+GetSplashLogo returns the SplashLogo field if non-nil, zero value otherwise.
+
+### GetSplashLogoOk
+
+`func (o *InlineResponse200264) GetSplashLogoOk() (*InlineResponse200264SplashLogo, bool)`
+
+GetSplashLogoOk returns a tuple with the SplashLogo field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSplashLogo
+
+`func (o *InlineResponse200264) SetSplashLogo(v InlineResponse200264SplashLogo)`
+
+SetSplashLogo sets SplashLogo field to given value.
+
+### HasSplashLogo
+
+`func (o *InlineResponse200264) HasSplashLogo() bool`
+
+HasSplashLogo returns a boolean if a field has been set.
+
+### GetSplashImage
+
+`func (o *InlineResponse200264) GetSplashImage() InlineResponse200264SplashImage`
+
+GetSplashImage returns the SplashImage field if non-nil, zero value otherwise.
+
+### GetSplashImageOk
+
+`func (o *InlineResponse200264) GetSplashImageOk() (*InlineResponse200264SplashImage, bool)`
+
+GetSplashImageOk returns a tuple with the SplashImage field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSplashImage
+
+`func (o *InlineResponse200264) SetSplashImage(v InlineResponse200264SplashImage)`
+
+SetSplashImage sets SplashImage field to given value.
+
+### HasSplashImage
+
+`func (o *InlineResponse200264) HasSplashImage() bool`
+
+HasSplashImage returns a boolean if a field has been set.
+
+### GetSplashPrepaidFront
+
+`func (o *InlineResponse200264) GetSplashPrepaidFront() InlineResponse200264SplashPrepaidFront`
+
+GetSplashPrepaidFront returns the SplashPrepaidFront field if non-nil, zero value otherwise.
+
+### GetSplashPrepaidFrontOk
+
+`func (o *InlineResponse200264) GetSplashPrepaidFrontOk() (*InlineResponse200264SplashPrepaidFront, bool)`
+
+GetSplashPrepaidFrontOk returns a tuple with the SplashPrepaidFront field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSplashPrepaidFront
+
+`func (o *InlineResponse200264) SetSplashPrepaidFront(v InlineResponse200264SplashPrepaidFront)`
+
+SetSplashPrepaidFront sets SplashPrepaidFront field to given value.
+
+### HasSplashPrepaidFront
+
+`func (o *InlineResponse200264) HasSplashPrepaidFront() bool`
+
+HasSplashPrepaidFront returns a boolean if a field has been set.
+
+### GetGuestSponsorship
+
+`func (o *InlineResponse200264) GetGuestSponsorship() InlineResponse200264GuestSponsorship`
+
+GetGuestSponsorship returns the GuestSponsorship field if non-nil, zero value otherwise.
+
+### GetGuestSponsorshipOk
+
+`func (o *InlineResponse200264) GetGuestSponsorshipOk() (*InlineResponse200264GuestSponsorship, bool)`
+
+GetGuestSponsorshipOk returns a tuple with the GuestSponsorship field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetGuestSponsorship
+
+`func (o *InlineResponse200264) SetGuestSponsorship(v InlineResponse200264GuestSponsorship)`
+
+SetGuestSponsorship sets GuestSponsorship field to given value.
+
+### HasGuestSponsorship
+
+`func (o *InlineResponse200264) HasGuestSponsorship() bool`
+
+HasGuestSponsorship returns a boolean if a field has been set.
+
+### GetBlockAllTrafficBeforeSignOn
+
+`func (o *InlineResponse200264) GetBlockAllTrafficBeforeSignOn() bool`
+
+GetBlockAllTrafficBeforeSignOn returns the BlockAllTrafficBeforeSignOn field if non-nil, zero value otherwise.
+
+### GetBlockAllTrafficBeforeSignOnOk
+
+`func (o *InlineResponse200264) GetBlockAllTrafficBeforeSignOnOk() (*bool, bool)`
+
+GetBlockAllTrafficBeforeSignOnOk returns a tuple with the BlockAllTrafficBeforeSignOn field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetBlockAllTrafficBeforeSignOn
+
+`func (o *InlineResponse200264) SetBlockAllTrafficBeforeSignOn(v bool)`
+
+SetBlockAllTrafficBeforeSignOn sets BlockAllTrafficBeforeSignOn field to given value.
+
+### HasBlockAllTrafficBeforeSignOn
+
+`func (o *InlineResponse200264) HasBlockAllTrafficBeforeSignOn() bool`
+
+HasBlockAllTrafficBeforeSignOn returns a boolean if a field has been set.
+
+### GetControllerDisconnectionBehavior
+
+`func (o *InlineResponse200264) GetControllerDisconnectionBehavior() string`
+
+GetControllerDisconnectionBehavior returns the ControllerDisconnectionBehavior field if non-nil, zero value otherwise.
+
+### GetControllerDisconnectionBehaviorOk
+
+`func (o *InlineResponse200264) GetControllerDisconnectionBehaviorOk() (*string, bool)`
+
+GetControllerDisconnectionBehaviorOk returns a tuple with the ControllerDisconnectionBehavior field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetControllerDisconnectionBehavior
+
+`func (o *InlineResponse200264) SetControllerDisconnectionBehavior(v string)`
+
+SetControllerDisconnectionBehavior sets ControllerDisconnectionBehavior field to given value.
+
+### HasControllerDisconnectionBehavior
+
+`func (o *InlineResponse200264) HasControllerDisconnectionBehavior() bool`
+
+HasControllerDisconnectionBehavior returns a boolean if a field has been set.
+
+### GetAllowSimultaneousLogins
+
+`func (o *InlineResponse200264) GetAllowSimultaneousLogins() bool`
+
+GetAllowSimultaneousLogins returns the AllowSimultaneousLogins field if non-nil, zero value otherwise.
+
+### GetAllowSimultaneousLoginsOk
+
+`func (o *InlineResponse200264) GetAllowSimultaneousLoginsOk() (*bool, bool)`
+
+GetAllowSimultaneousLoginsOk returns a tuple with the AllowSimultaneousLogins field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetAllowSimultaneousLogins
+
+`func (o *InlineResponse200264) SetAllowSimultaneousLogins(v bool)`
+
+SetAllowSimultaneousLogins sets AllowSimultaneousLogins field to given value.
+
+### HasAllowSimultaneousLogins
+
+`func (o *InlineResponse200264) HasAllowSimultaneousLogins() bool`
+
+HasAllowSimultaneousLogins returns a boolean if a field has been set.
+
+### GetBilling
+
+`func (o *InlineResponse200264) GetBilling() InlineResponse200264Billing`
+
+GetBilling returns the Billing field if non-nil, zero value otherwise.
+
+### GetBillingOk
+
+`func (o *InlineResponse200264) GetBillingOk() (*InlineResponse200264Billing, bool)`
+
+GetBillingOk returns a tuple with the Billing field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetBilling
+
+`func (o *InlineResponse200264) SetBilling(v InlineResponse200264Billing)`
+
+SetBilling sets Billing field to given value.
+
+### HasBilling
+
+`func (o *InlineResponse200264) HasBilling() bool`
+
+HasBilling returns a boolean if a field has been set.
+
+### GetSentryEnrollment
+
+`func (o *InlineResponse200264) GetSentryEnrollment() InlineResponse200264SentryEnrollment`
+
+GetSentryEnrollment returns the SentryEnrollment field if non-nil, zero value otherwise.
+
+### GetSentryEnrollmentOk
+
+`func (o *InlineResponse200264) GetSentryEnrollmentOk() (*InlineResponse200264SentryEnrollment, bool)`
+
+GetSentryEnrollmentOk returns a tuple with the SentryEnrollment field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSentryEnrollment
+
+`func (o *InlineResponse200264) SetSentryEnrollment(v InlineResponse200264SentryEnrollment)`
+
+SetSentryEnrollment sets SentryEnrollment field to given value.
+
+### HasSentryEnrollment
+
+`func (o *InlineResponse200264) HasSentryEnrollment() bool`
+
+HasSentryEnrollment returns a boolean if a field has been set.
+
+### GetSelfRegistration
+
+`func (o *InlineResponse200264) GetSelfRegistration() InlineResponse200264SelfRegistration`
+
+GetSelfRegistration returns the SelfRegistration field if non-nil, zero value otherwise.
+
+### GetSelfRegistrationOk
+
+`func (o *InlineResponse200264) GetSelfRegistrationOk() (*InlineResponse200264SelfRegistration, bool)`
+
+GetSelfRegistrationOk returns a tuple with the SelfRegistration field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSelfRegistration
+
+`func (o *InlineResponse200264) SetSelfRegistration(v InlineResponse200264SelfRegistration)`
+
+SetSelfRegistration sets SelfRegistration field to given value.
+
+### HasSelfRegistration
+
+`func (o *InlineResponse200264) HasSelfRegistration() bool`
+
+HasSelfRegistration returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

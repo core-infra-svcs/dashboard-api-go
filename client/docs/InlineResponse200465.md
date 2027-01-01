@@ -4,11 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Status** | Pointer to **bool** | The success or failure status of the API | [optional] 
-**States** | Pointer to **[]string** | The set of different states on the spaces integration process | [optional] 
-**Email** | Pointer to **string** | The meraki user who attempts the spaces integration | [optional] 
-**AccountName** | Pointer to **string** | The spaces dashboard account name created in spaces integration | [optional] 
-**AccountType** | Pointer to **string** | The spaces dashboard account type created in spaces integration | [optional] 
+**DestOrganizationId** | Pointer to **string** | The ID of the organization to move the licenses to | [optional] 
+**LicenseIds** | Pointer to **[]string** | A list of IDs of licenses to move to the new organization | [optional] 
 
 ## Methods
 
@@ -29,130 +26,55 @@ NewInlineResponse200465WithDefaults instantiates a new InlineResponse200465 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetStatus
+### GetDestOrganizationId
 
-`func (o *InlineResponse200465) GetStatus() bool`
+`func (o *InlineResponse200465) GetDestOrganizationId() string`
 
-GetStatus returns the Status field if non-nil, zero value otherwise.
+GetDestOrganizationId returns the DestOrganizationId field if non-nil, zero value otherwise.
 
-### GetStatusOk
+### GetDestOrganizationIdOk
 
-`func (o *InlineResponse200465) GetStatusOk() (*bool, bool)`
+`func (o *InlineResponse200465) GetDestOrganizationIdOk() (*string, bool)`
 
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+GetDestOrganizationIdOk returns a tuple with the DestOrganizationId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStatus
+### SetDestOrganizationId
 
-`func (o *InlineResponse200465) SetStatus(v bool)`
+`func (o *InlineResponse200465) SetDestOrganizationId(v string)`
 
-SetStatus sets Status field to given value.
+SetDestOrganizationId sets DestOrganizationId field to given value.
 
-### HasStatus
+### HasDestOrganizationId
 
-`func (o *InlineResponse200465) HasStatus() bool`
+`func (o *InlineResponse200465) HasDestOrganizationId() bool`
 
-HasStatus returns a boolean if a field has been set.
+HasDestOrganizationId returns a boolean if a field has been set.
 
-### GetStates
+### GetLicenseIds
 
-`func (o *InlineResponse200465) GetStates() []string`
+`func (o *InlineResponse200465) GetLicenseIds() []string`
 
-GetStates returns the States field if non-nil, zero value otherwise.
+GetLicenseIds returns the LicenseIds field if non-nil, zero value otherwise.
 
-### GetStatesOk
+### GetLicenseIdsOk
 
-`func (o *InlineResponse200465) GetStatesOk() (*[]string, bool)`
+`func (o *InlineResponse200465) GetLicenseIdsOk() (*[]string, bool)`
 
-GetStatesOk returns a tuple with the States field if it's non-nil, zero value otherwise
+GetLicenseIdsOk returns a tuple with the LicenseIds field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStates
+### SetLicenseIds
 
-`func (o *InlineResponse200465) SetStates(v []string)`
+`func (o *InlineResponse200465) SetLicenseIds(v []string)`
 
-SetStates sets States field to given value.
+SetLicenseIds sets LicenseIds field to given value.
 
-### HasStates
+### HasLicenseIds
 
-`func (o *InlineResponse200465) HasStates() bool`
+`func (o *InlineResponse200465) HasLicenseIds() bool`
 
-HasStates returns a boolean if a field has been set.
-
-### GetEmail
-
-`func (o *InlineResponse200465) GetEmail() string`
-
-GetEmail returns the Email field if non-nil, zero value otherwise.
-
-### GetEmailOk
-
-`func (o *InlineResponse200465) GetEmailOk() (*string, bool)`
-
-GetEmailOk returns a tuple with the Email field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetEmail
-
-`func (o *InlineResponse200465) SetEmail(v string)`
-
-SetEmail sets Email field to given value.
-
-### HasEmail
-
-`func (o *InlineResponse200465) HasEmail() bool`
-
-HasEmail returns a boolean if a field has been set.
-
-### GetAccountName
-
-`func (o *InlineResponse200465) GetAccountName() string`
-
-GetAccountName returns the AccountName field if non-nil, zero value otherwise.
-
-### GetAccountNameOk
-
-`func (o *InlineResponse200465) GetAccountNameOk() (*string, bool)`
-
-GetAccountNameOk returns a tuple with the AccountName field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAccountName
-
-`func (o *InlineResponse200465) SetAccountName(v string)`
-
-SetAccountName sets AccountName field to given value.
-
-### HasAccountName
-
-`func (o *InlineResponse200465) HasAccountName() bool`
-
-HasAccountName returns a boolean if a field has been set.
-
-### GetAccountType
-
-`func (o *InlineResponse200465) GetAccountType() string`
-
-GetAccountType returns the AccountType field if non-nil, zero value otherwise.
-
-### GetAccountTypeOk
-
-`func (o *InlineResponse200465) GetAccountTypeOk() (*string, bool)`
-
-GetAccountTypeOk returns a tuple with the AccountType field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAccountType
-
-`func (o *InlineResponse200465) SetAccountType(v string)`
-
-SetAccountType sets AccountType field to given value.
-
-### HasAccountType
-
-`func (o *InlineResponse200465) HasAccountType() bool`
-
-HasAccountType returns a boolean if a field has been set.
+HasLicenseIds returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

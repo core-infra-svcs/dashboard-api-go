@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Policy** | [**NetworksNetworkIdApplianceUmbrellaPoliciesAddPolicy**](NetworksNetworkIdApplianceUmbrellaPoliciesAddPolicy.md) |  | 
+**Domains** | **[]string** | Domain names to exclude from Umbrella DNS routing (e.g., &#39;example.com&#39;, &#39;corp.example.org&#39;). Standard FQDNs only — wildcards are not supported. Values are lowercased before saving. Each call replaces the full exclusion list. | 
 
 ## Methods
 
 ### NewInlineObject93
 
-`func NewInlineObject93(policy NetworksNetworkIdApplianceUmbrellaPoliciesAddPolicy, ) *InlineObject93`
+`func NewInlineObject93(domains []string, ) *InlineObject93`
 
 NewInlineObject93 instantiates a new InlineObject93 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject93WithDefaults instantiates a new InlineObject93 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetPolicy
+### GetDomains
 
-`func (o *InlineObject93) GetPolicy() NetworksNetworkIdApplianceUmbrellaPoliciesAddPolicy`
+`func (o *InlineObject93) GetDomains() []string`
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+GetDomains returns the Domains field if non-nil, zero value otherwise.
 
-### GetPolicyOk
+### GetDomainsOk
 
-`func (o *InlineObject93) GetPolicyOk() (*NetworksNetworkIdApplianceUmbrellaPoliciesAddPolicy, bool)`
+`func (o *InlineObject93) GetDomainsOk() (*[]string, bool)`
 
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+GetDomainsOk returns a tuple with the Domains field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetDomains
 
-`func (o *InlineObject93) SetPolicy(v NetworksNetworkIdApplianceUmbrellaPoliciesAddPolicy)`
+`func (o *InlineObject93) SetDomains(v []string)`
 
-SetPolicy sets Policy field to given value.
+SetDomains sets Domains field to given value.
 
 
 

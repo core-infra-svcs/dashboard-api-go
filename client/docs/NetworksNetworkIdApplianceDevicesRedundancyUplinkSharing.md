@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enabled** | Pointer to **bool** | Enable uplink sharing | [optional] 
-**VlanId** | Pointer to **NullableString** | Uplink sharing VLAN ID | [optional] 
+**Enabled** | Pointer to **bool** | Enable uplink sharing; must be true for Catalyst active-active HA | [optional] 
+**VlanId** | Pointer to **NullableString** | Existing network VLAN ID used for uplink sharing on MX and Catalyst appliances. For Catalyst active-active HA, it extends the primary appliance&#39;s WAN to the secondary appliance. | [optional] 
 **ByInterface** | Pointer to [**[]NetworksNetworkIdApplianceDevicesRedundancyUplinkSharingByInterface**](NetworksNetworkIdApplianceDevicesRedundancyUplinkSharingByInterface.md) | Per-interface sharing configuration | [optional] 
 
 ## Methods

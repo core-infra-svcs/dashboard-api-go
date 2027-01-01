@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Status** | Pointer to **bool** | The success or failure status of the API | [optional] 
-**Message** | Pointer to **string** | The error message of the API | [optional] 
+**DestOrganizationId** | Pointer to **string** | The ID of the organization to move the SM seats to | [optional] 
+**LicenseId** | Pointer to **string** | The ID of the SM license to move the seats from | [optional] 
+**SeatCount** | Pointer to **int32** | The number of seats to move to the new organization. Must be less than or equal to the total number of seats of the license | [optional] 
 
 ## Methods
 
@@ -26,55 +27,80 @@ NewInlineResponse200466WithDefaults instantiates a new InlineResponse200466 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetStatus
+### GetDestOrganizationId
 
-`func (o *InlineResponse200466) GetStatus() bool`
+`func (o *InlineResponse200466) GetDestOrganizationId() string`
 
-GetStatus returns the Status field if non-nil, zero value otherwise.
+GetDestOrganizationId returns the DestOrganizationId field if non-nil, zero value otherwise.
 
-### GetStatusOk
+### GetDestOrganizationIdOk
 
-`func (o *InlineResponse200466) GetStatusOk() (*bool, bool)`
+`func (o *InlineResponse200466) GetDestOrganizationIdOk() (*string, bool)`
 
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+GetDestOrganizationIdOk returns a tuple with the DestOrganizationId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStatus
+### SetDestOrganizationId
 
-`func (o *InlineResponse200466) SetStatus(v bool)`
+`func (o *InlineResponse200466) SetDestOrganizationId(v string)`
 
-SetStatus sets Status field to given value.
+SetDestOrganizationId sets DestOrganizationId field to given value.
 
-### HasStatus
+### HasDestOrganizationId
 
-`func (o *InlineResponse200466) HasStatus() bool`
+`func (o *InlineResponse200466) HasDestOrganizationId() bool`
 
-HasStatus returns a boolean if a field has been set.
+HasDestOrganizationId returns a boolean if a field has been set.
 
-### GetMessage
+### GetLicenseId
 
-`func (o *InlineResponse200466) GetMessage() string`
+`func (o *InlineResponse200466) GetLicenseId() string`
 
-GetMessage returns the Message field if non-nil, zero value otherwise.
+GetLicenseId returns the LicenseId field if non-nil, zero value otherwise.
 
-### GetMessageOk
+### GetLicenseIdOk
 
-`func (o *InlineResponse200466) GetMessageOk() (*string, bool)`
+`func (o *InlineResponse200466) GetLicenseIdOk() (*string, bool)`
 
-GetMessageOk returns a tuple with the Message field if it's non-nil, zero value otherwise
+GetLicenseIdOk returns a tuple with the LicenseId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMessage
+### SetLicenseId
 
-`func (o *InlineResponse200466) SetMessage(v string)`
+`func (o *InlineResponse200466) SetLicenseId(v string)`
 
-SetMessage sets Message field to given value.
+SetLicenseId sets LicenseId field to given value.
 
-### HasMessage
+### HasLicenseId
 
-`func (o *InlineResponse200466) HasMessage() bool`
+`func (o *InlineResponse200466) HasLicenseId() bool`
 
-HasMessage returns a boolean if a field has been set.
+HasLicenseId returns a boolean if a field has been set.
+
+### GetSeatCount
+
+`func (o *InlineResponse200466) GetSeatCount() int32`
+
+GetSeatCount returns the SeatCount field if non-nil, zero value otherwise.
+
+### GetSeatCountOk
+
+`func (o *InlineResponse200466) GetSeatCountOk() (*int32, bool)`
+
+GetSeatCountOk returns a tuple with the SeatCount field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSeatCount
+
+`func (o *InlineResponse200466) SetSeatCount(v int32)`
+
+SetSeatCount sets SeatCount field to given value.
+
+### HasSeatCount
+
+`func (o *InlineResponse200466) HasSeatCount() bool`
+
+HasSeatCount returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

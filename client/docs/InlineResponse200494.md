@@ -4,9 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AlertTypeId** | Pointer to **string** | The type ID of Meraki alert | [optional] 
-**AlertType** | Pointer to **string** | The type of Meraki alert | [optional] 
-**Example** | Pointer to [**OrganizationsOrganizationIdWebhooksAlertTypesExample**](OrganizationsOrganizationIdWebhooksAlertTypesExample.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200494Items**](InlineResponse200494Items.md) | List of connectors | [optional] 
 
 ## Methods
 
@@ -27,80 +25,30 @@ NewInlineResponse200494WithDefaults instantiates a new InlineResponse200494 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetAlertTypeId
+### GetItems
 
-`func (o *InlineResponse200494) GetAlertTypeId() string`
+`func (o *InlineResponse200494) GetItems() []InlineResponse200494Items`
 
-GetAlertTypeId returns the AlertTypeId field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetAlertTypeIdOk
+### GetItemsOk
 
-`func (o *InlineResponse200494) GetAlertTypeIdOk() (*string, bool)`
+`func (o *InlineResponse200494) GetItemsOk() (*[]InlineResponse200494Items, bool)`
 
-GetAlertTypeIdOk returns a tuple with the AlertTypeId field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAlertTypeId
+### SetItems
 
-`func (o *InlineResponse200494) SetAlertTypeId(v string)`
+`func (o *InlineResponse200494) SetItems(v []InlineResponse200494Items)`
 
-SetAlertTypeId sets AlertTypeId field to given value.
+SetItems sets Items field to given value.
 
-### HasAlertTypeId
+### HasItems
 
-`func (o *InlineResponse200494) HasAlertTypeId() bool`
+`func (o *InlineResponse200494) HasItems() bool`
 
-HasAlertTypeId returns a boolean if a field has been set.
-
-### GetAlertType
-
-`func (o *InlineResponse200494) GetAlertType() string`
-
-GetAlertType returns the AlertType field if non-nil, zero value otherwise.
-
-### GetAlertTypeOk
-
-`func (o *InlineResponse200494) GetAlertTypeOk() (*string, bool)`
-
-GetAlertTypeOk returns a tuple with the AlertType field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAlertType
-
-`func (o *InlineResponse200494) SetAlertType(v string)`
-
-SetAlertType sets AlertType field to given value.
-
-### HasAlertType
-
-`func (o *InlineResponse200494) HasAlertType() bool`
-
-HasAlertType returns a boolean if a field has been set.
-
-### GetExample
-
-`func (o *InlineResponse200494) GetExample() OrganizationsOrganizationIdWebhooksAlertTypesExample`
-
-GetExample returns the Example field if non-nil, zero value otherwise.
-
-### GetExampleOk
-
-`func (o *InlineResponse200494) GetExampleOk() (*OrganizationsOrganizationIdWebhooksAlertTypesExample, bool)`
-
-GetExampleOk returns a tuple with the Example field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetExample
-
-`func (o *InlineResponse200494) SetExample(v OrganizationsOrganizationIdWebhooksAlertTypesExample)`
-
-SetExample sets Example field to given value.
-
-### HasExample
-
-`func (o *InlineResponse200494) HasExample() bool`
-
-HasExample returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

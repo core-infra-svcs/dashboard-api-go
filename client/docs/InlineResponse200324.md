@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Type** | **string** | Category type | 
-**Title** | **string** | Category title | 
+**Items** | [**[]InlineResponse200324Items**](InlineResponse200324Items.md) | Organization Alert counts by type | 
+**Meta** | [**InlineResponse200323Meta**](InlineResponse200323Meta.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200324
 
-`func NewInlineResponse200324(type_ string, title string, ) *InlineResponse200324`
+`func NewInlineResponse200324(items []InlineResponse200324Items, meta InlineResponse200323Meta, ) *InlineResponse200324`
 
 NewInlineResponse200324 instantiates a new InlineResponse200324 object
 This constructor will assign default values to properties that have it defined,
@@ -26,44 +26,44 @@ NewInlineResponse200324WithDefaults instantiates a new InlineResponse200324 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetType
+### GetItems
 
-`func (o *InlineResponse200324) GetType() string`
+`func (o *InlineResponse200324) GetItems() []InlineResponse200324Items`
 
-GetType returns the Type field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetTypeOk
+### GetItemsOk
 
-`func (o *InlineResponse200324) GetTypeOk() (*string, bool)`
+`func (o *InlineResponse200324) GetItemsOk() (*[]InlineResponse200324Items, bool)`
 
-GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetType
+### SetItems
 
-`func (o *InlineResponse200324) SetType(v string)`
+`func (o *InlineResponse200324) SetItems(v []InlineResponse200324Items)`
 
-SetType sets Type field to given value.
+SetItems sets Items field to given value.
 
 
-### GetTitle
+### GetMeta
 
-`func (o *InlineResponse200324) GetTitle() string`
+`func (o *InlineResponse200324) GetMeta() InlineResponse200323Meta`
 
-GetTitle returns the Title field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetTitleOk
+### GetMetaOk
 
-`func (o *InlineResponse200324) GetTitleOk() (*string, bool)`
+`func (o *InlineResponse200324) GetMetaOk() (*InlineResponse200323Meta, bool)`
 
-GetTitleOk returns a tuple with the Title field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTitle
+### SetMeta
 
-`func (o *InlineResponse200324) SetTitle(v string)`
+`func (o *InlineResponse200324) SetMeta(v InlineResponse200323Meta)`
 
-SetTitle sets Title field to given value.
+SetMeta sets Meta field to given value.
 
 
 

@@ -11,7 +11,7 @@ Method | HTTP request | Description
 
 ## GetOrganizationApplianceSecurityHttpsInspectionByNetwork
 
-> InlineResponse200295 GetOrganizationApplianceSecurityHttpsInspectionByNetwork(ctx, organizationId).PerPage(perPage).StartingAfter(startingAfter).EndingBefore(endingBefore).NetworkIds(networkIds).Execute()
+> InlineResponse200297 GetOrganizationApplianceSecurityHttpsInspectionByNetwork(ctx, organizationId).PerPage(perPage).StartingAfter(startingAfter).EndingBefore(endingBefore).NetworkIds(networkIds).Execute()
 
 List HTTPS inspection status and configuration for appliances in the organization.
 
@@ -43,7 +43,7 @@ func main() {
         fmt.Fprintf(os.Stderr, "Error when calling `HttpsInspectionApi.GetOrganizationApplianceSecurityHttpsInspectionByNetwork``: %v\n", err)
         fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
     }
-    // response from `GetOrganizationApplianceSecurityHttpsInspectionByNetwork`: InlineResponse200295
+    // response from `GetOrganizationApplianceSecurityHttpsInspectionByNetwork`: InlineResponse200297
     fmt.Fprintf(os.Stdout, "Response from `HttpsInspectionApi.GetOrganizationApplianceSecurityHttpsInspectionByNetwork`: %v\n", resp)
 }
 ```
@@ -71,7 +71,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**InlineResponse200295**](InlineResponse200295.md)
+[**InlineResponse200297**](InlineResponse200297.md)
 
 ### Authorization
 
@@ -89,7 +89,7 @@ Name | Type | Description  | Notes
 
 ## UpdateNetworkApplianceSecurityHttpsInspection
 
-> InlineResponse20091 UpdateNetworkApplianceSecurityHttpsInspection(ctx, networkId).UpdateNetworkApplianceSecurityHttpsInspection(updateNetworkApplianceSecurityHttpsInspection).Execute()
+> InlineResponse20092 UpdateNetworkApplianceSecurityHttpsInspection(ctx, networkId).UpdateNetworkApplianceSecurityHttpsInspection(updateNetworkApplianceSecurityHttpsInspection).Execute()
 
 Update HTTPS inspection configuration for a network.
 
@@ -109,7 +109,7 @@ import (
 
 func main() {
     networkId := "networkId_example" // string | Network ID
-    updateNetworkApplianceSecurityHttpsInspection := *openapiclient.NewInlineObject76(false) // InlineObject76 | 
+    updateNetworkApplianceSecurityHttpsInspection := *openapiclient.NewInlineObject77(false) // InlineObject77 | 
 
     configuration := openapiclient.NewConfiguration()
     apiClient := openapiclient.NewAPIClient(configuration)
@@ -118,7 +118,7 @@ func main() {
         fmt.Fprintf(os.Stderr, "Error when calling `HttpsInspectionApi.UpdateNetworkApplianceSecurityHttpsInspection``: %v\n", err)
         fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
     }
-    // response from `UpdateNetworkApplianceSecurityHttpsInspection`: InlineResponse20091
+    // response from `UpdateNetworkApplianceSecurityHttpsInspection`: InlineResponse20092
     fmt.Fprintf(os.Stdout, "Response from `HttpsInspectionApi.UpdateNetworkApplianceSecurityHttpsInspection`: %v\n", resp)
 }
 ```
@@ -139,11 +139,11 @@ Other parameters are passed through a pointer to a apiUpdateNetworkApplianceSecu
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
- **updateNetworkApplianceSecurityHttpsInspection** | [**InlineObject76**](InlineObject76.md) |  | 
+ **updateNetworkApplianceSecurityHttpsInspection** | [**InlineObject77**](InlineObject77.md) |  | 
 
 ### Return type
 
-[**InlineResponse20091**](InlineResponse20091.md)
+[**InlineResponse20092**](InlineResponse20092.md)
 
 ### Authorization
 

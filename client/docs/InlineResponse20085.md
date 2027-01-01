@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Rules** | Pointer to [**[]InlineResponse20085Rules**](InlineResponse20085Rules.md) | An array of port forwarding rules | [optional] 
+**Rules** | Pointer to [**[]InlineResponse20085Rules**](InlineResponse20085Rules.md) | An array of 1:1 nat rules | [optional] 
 
 ## Methods
 

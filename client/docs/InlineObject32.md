@@ -4,18 +4,17 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Type** | Pointer to **string** | The type of route defined | [optional] 
-**Destination** | Pointer to [**DevicesSerialLiveToolsRoutingTableLookupsDestination**](DevicesSerialLiveToolsRoutingTableLookupsDestination.md) |  | [optional] 
-**NextHop** | Pointer to [**DevicesSerialLiveToolsRoutingTableLookupsNextHop**](DevicesSerialLiveToolsRoutingTableLookupsNextHop.md) |  | [optional] 
-**Vpn** | Pointer to [**DevicesSerialLiveToolsRoutingTableLookupsVpn**](DevicesSerialLiveToolsRoutingTableLookupsVpn.md) |  | [optional] 
-**Vrf** | Pointer to [**DevicesSerialLiveToolsRoutingTableLookupsVrf**](DevicesSerialLiveToolsRoutingTableLookupsVrf.md) |  | [optional] 
+**Type** | **string** | The type of the route provided. The only supported value for now is &#39;BGP&#39;. | 
+**Vrf** | [**DevicesSerialLiveToolsRouteDetailsVrf**](DevicesSerialLiveToolsRouteDetailsVrf.md) |  | 
+**Destination** | [**DevicesSerialLiveToolsRouteDetailsDestination**](DevicesSerialLiveToolsRouteDetailsDestination.md) |  | 
+**NextHop** | [**DevicesSerialLiveToolsRouteDetailsNextHop**](DevicesSerialLiveToolsRouteDetailsNextHop.md) |  | 
 **Callback** | Pointer to [**DevicesSerialLiveToolsArpTableCallback**](DevicesSerialLiveToolsArpTableCallback.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineObject32
 
-`func NewInlineObject32() *InlineObject32`
+`func NewInlineObject32(type_ string, vrf DevicesSerialLiveToolsRouteDetailsVrf, destination DevicesSerialLiveToolsRouteDetailsDestination, nextHop DevicesSerialLiveToolsRouteDetailsNextHop, ) *InlineObject32`
 
 NewInlineObject32 instantiates a new InlineObject32 object
 This constructor will assign default values to properties that have it defined,
@@ -49,111 +48,66 @@ and a boolean to check if the value has been set.
 
 SetType sets Type field to given value.
 
-### HasType
-
-`func (o *InlineObject32) HasType() bool`
-
-HasType returns a boolean if a field has been set.
-
-### GetDestination
-
-`func (o *InlineObject32) GetDestination() DevicesSerialLiveToolsRoutingTableLookupsDestination`
-
-GetDestination returns the Destination field if non-nil, zero value otherwise.
-
-### GetDestinationOk
-
-`func (o *InlineObject32) GetDestinationOk() (*DevicesSerialLiveToolsRoutingTableLookupsDestination, bool)`
-
-GetDestinationOk returns a tuple with the Destination field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDestination
-
-`func (o *InlineObject32) SetDestination(v DevicesSerialLiveToolsRoutingTableLookupsDestination)`
-
-SetDestination sets Destination field to given value.
-
-### HasDestination
-
-`func (o *InlineObject32) HasDestination() bool`
-
-HasDestination returns a boolean if a field has been set.
-
-### GetNextHop
-
-`func (o *InlineObject32) GetNextHop() DevicesSerialLiveToolsRoutingTableLookupsNextHop`
-
-GetNextHop returns the NextHop field if non-nil, zero value otherwise.
-
-### GetNextHopOk
-
-`func (o *InlineObject32) GetNextHopOk() (*DevicesSerialLiveToolsRoutingTableLookupsNextHop, bool)`
-
-GetNextHopOk returns a tuple with the NextHop field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNextHop
-
-`func (o *InlineObject32) SetNextHop(v DevicesSerialLiveToolsRoutingTableLookupsNextHop)`
-
-SetNextHop sets NextHop field to given value.
-
-### HasNextHop
-
-`func (o *InlineObject32) HasNextHop() bool`
-
-HasNextHop returns a boolean if a field has been set.
-
-### GetVpn
-
-`func (o *InlineObject32) GetVpn() DevicesSerialLiveToolsRoutingTableLookupsVpn`
-
-GetVpn returns the Vpn field if non-nil, zero value otherwise.
-
-### GetVpnOk
-
-`func (o *InlineObject32) GetVpnOk() (*DevicesSerialLiveToolsRoutingTableLookupsVpn, bool)`
-
-GetVpnOk returns a tuple with the Vpn field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVpn
-
-`func (o *InlineObject32) SetVpn(v DevicesSerialLiveToolsRoutingTableLookupsVpn)`
-
-SetVpn sets Vpn field to given value.
-
-### HasVpn
-
-`func (o *InlineObject32) HasVpn() bool`
-
-HasVpn returns a boolean if a field has been set.
 
 ### GetVrf
 
-`func (o *InlineObject32) GetVrf() DevicesSerialLiveToolsRoutingTableLookupsVrf`
+`func (o *InlineObject32) GetVrf() DevicesSerialLiveToolsRouteDetailsVrf`
 
 GetVrf returns the Vrf field if non-nil, zero value otherwise.
 
 ### GetVrfOk
 
-`func (o *InlineObject32) GetVrfOk() (*DevicesSerialLiveToolsRoutingTableLookupsVrf, bool)`
+`func (o *InlineObject32) GetVrfOk() (*DevicesSerialLiveToolsRouteDetailsVrf, bool)`
 
 GetVrfOk returns a tuple with the Vrf field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetVrf
 
-`func (o *InlineObject32) SetVrf(v DevicesSerialLiveToolsRoutingTableLookupsVrf)`
+`func (o *InlineObject32) SetVrf(v DevicesSerialLiveToolsRouteDetailsVrf)`
 
 SetVrf sets Vrf field to given value.
 
-### HasVrf
 
-`func (o *InlineObject32) HasVrf() bool`
+### GetDestination
 
-HasVrf returns a boolean if a field has been set.
+`func (o *InlineObject32) GetDestination() DevicesSerialLiveToolsRouteDetailsDestination`
+
+GetDestination returns the Destination field if non-nil, zero value otherwise.
+
+### GetDestinationOk
+
+`func (o *InlineObject32) GetDestinationOk() (*DevicesSerialLiveToolsRouteDetailsDestination, bool)`
+
+GetDestinationOk returns a tuple with the Destination field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDestination
+
+`func (o *InlineObject32) SetDestination(v DevicesSerialLiveToolsRouteDetailsDestination)`
+
+SetDestination sets Destination field to given value.
+
+
+### GetNextHop
+
+`func (o *InlineObject32) GetNextHop() DevicesSerialLiveToolsRouteDetailsNextHop`
+
+GetNextHop returns the NextHop field if non-nil, zero value otherwise.
+
+### GetNextHopOk
+
+`func (o *InlineObject32) GetNextHopOk() (*DevicesSerialLiveToolsRouteDetailsNextHop, bool)`
+
+GetNextHopOk returns a tuple with the NextHop field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNextHop
+
+`func (o *InlineObject32) SetNextHop(v DevicesSerialLiveToolsRouteDetailsNextHop)`
+
+SetNextHop sets NextHop field to given value.
+
 
 ### GetCallback
 

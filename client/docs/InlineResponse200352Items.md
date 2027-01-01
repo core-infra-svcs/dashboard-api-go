@@ -4,10 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | Service provider name. | [optional] 
-**Logo** | Pointer to [**InlineResponse200352Logo**](InlineResponse200352Logo.md) |  | [optional] 
-**IsBootstrap** | Pointer to **bool** | Indicates if service provider is the bootstrap provider. | [optional] 
-**Terms** | Pointer to [**InlineResponse200352Terms**](InlineResponse200352Terms.md) |  | [optional] 
+**Network** | Pointer to [**InlineResponse200346Network**](InlineResponse200346Network.md) |  | [optional] 
+**ByInterval** | Pointer to [**[]InlineResponse200352ByInterval**](InlineResponse200352ByInterval.md) | Successes and failures, bucketed into time intervals. | [optional] 
 
 ## Methods
 
@@ -28,105 +26,55 @@ NewInlineResponse200352ItemsWithDefaults instantiates a new InlineResponse200352
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetNetwork
 
-`func (o *InlineResponse200352Items) GetName() string`
+`func (o *InlineResponse200352Items) GetNetwork() InlineResponse200346Network`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetNetworkOk
 
-`func (o *InlineResponse200352Items) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200352Items) GetNetworkOk() (*InlineResponse200346Network, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetNetwork
 
-`func (o *InlineResponse200352Items) SetName(v string)`
+`func (o *InlineResponse200352Items) SetNetwork(v InlineResponse200346Network)`
 
-SetName sets Name field to given value.
+SetNetwork sets Network field to given value.
 
-### HasName
+### HasNetwork
 
-`func (o *InlineResponse200352Items) HasName() bool`
+`func (o *InlineResponse200352Items) HasNetwork() bool`
 
-HasName returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetLogo
+### GetByInterval
 
-`func (o *InlineResponse200352Items) GetLogo() InlineResponse200352Logo`
+`func (o *InlineResponse200352Items) GetByInterval() []InlineResponse200352ByInterval`
 
-GetLogo returns the Logo field if non-nil, zero value otherwise.
+GetByInterval returns the ByInterval field if non-nil, zero value otherwise.
 
-### GetLogoOk
+### GetByIntervalOk
 
-`func (o *InlineResponse200352Items) GetLogoOk() (*InlineResponse200352Logo, bool)`
+`func (o *InlineResponse200352Items) GetByIntervalOk() (*[]InlineResponse200352ByInterval, bool)`
 
-GetLogoOk returns a tuple with the Logo field if it's non-nil, zero value otherwise
+GetByIntervalOk returns a tuple with the ByInterval field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLogo
+### SetByInterval
 
-`func (o *InlineResponse200352Items) SetLogo(v InlineResponse200352Logo)`
+`func (o *InlineResponse200352Items) SetByInterval(v []InlineResponse200352ByInterval)`
 
-SetLogo sets Logo field to given value.
+SetByInterval sets ByInterval field to given value.
 
-### HasLogo
+### HasByInterval
 
-`func (o *InlineResponse200352Items) HasLogo() bool`
+`func (o *InlineResponse200352Items) HasByInterval() bool`
 
-HasLogo returns a boolean if a field has been set.
-
-### GetIsBootstrap
-
-`func (o *InlineResponse200352Items) GetIsBootstrap() bool`
-
-GetIsBootstrap returns the IsBootstrap field if non-nil, zero value otherwise.
-
-### GetIsBootstrapOk
-
-`func (o *InlineResponse200352Items) GetIsBootstrapOk() (*bool, bool)`
-
-GetIsBootstrapOk returns a tuple with the IsBootstrap field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIsBootstrap
-
-`func (o *InlineResponse200352Items) SetIsBootstrap(v bool)`
-
-SetIsBootstrap sets IsBootstrap field to given value.
-
-### HasIsBootstrap
-
-`func (o *InlineResponse200352Items) HasIsBootstrap() bool`
-
-HasIsBootstrap returns a boolean if a field has been set.
-
-### GetTerms
-
-`func (o *InlineResponse200352Items) GetTerms() InlineResponse200352Terms`
-
-GetTerms returns the Terms field if non-nil, zero value otherwise.
-
-### GetTermsOk
-
-`func (o *InlineResponse200352Items) GetTermsOk() (*InlineResponse200352Terms, bool)`
-
-GetTermsOk returns a tuple with the Terms field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetTerms
-
-`func (o *InlineResponse200352Items) SetTerms(v InlineResponse200352Terms)`
-
-SetTerms sets Terms field to given value.
-
-### HasTerms
-
-`func (o *InlineResponse200352Items) HasTerms() bool`
-
-HasTerms returns a boolean if a field has been set.
+HasByInterval returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

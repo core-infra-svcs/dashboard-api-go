@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse20091**](InlineResponse20091.md) | Paginated list of HTTPS inspection configurations for specified networks | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200295Items**](InlineResponse200295Items.md) | Packet counter overviews per Secure Router | [optional] 
+**Meta** | Pointer to [**InlineResponse200295Meta**](InlineResponse200295Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -28,20 +28,20 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetItems
 
-`func (o *InlineResponse200295) GetItems() []InlineResponse20091`
+`func (o *InlineResponse200295) GetItems() []InlineResponse200295Items`
 
 GetItems returns the Items field if non-nil, zero value otherwise.
 
 ### GetItemsOk
 
-`func (o *InlineResponse200295) GetItemsOk() (*[]InlineResponse20091, bool)`
+`func (o *InlineResponse200295) GetItemsOk() (*[]InlineResponse200295Items, bool)`
 
 GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetItems
 
-`func (o *InlineResponse200295) SetItems(v []InlineResponse20091)`
+`func (o *InlineResponse200295) SetItems(v []InlineResponse200295Items)`
 
 SetItems sets Items field to given value.
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200295) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200295) GetMeta() InlineResponse200295Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200295) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200295) GetMetaOk() (*InlineResponse200295Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200295) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200295) SetMeta(v InlineResponse200295Meta)`
 
 SetMeta sets Meta field to given value.
 

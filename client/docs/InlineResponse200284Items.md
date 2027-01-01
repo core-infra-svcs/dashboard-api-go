@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | Unique serial number for the Catalyst appliance | [optional] 
-**Ports** | Pointer to [**[]InlineResponse200284Ports**](InlineResponse200284Ports.md) | Ports associated with the given appliance | [optional] 
-**Network** | Pointer to [**InlineResponse200284Network**](InlineResponse200284Network.md) |  | [optional] 
+**Serial** | Pointer to **string** | Appliance serial | [optional] 
+**Ports** | Pointer to [**[]InlineResponse2008**](InlineResponse2008.md) | Port configurations | [optional] 
 
 ## Methods
 
@@ -54,20 +53,20 @@ HasSerial returns a boolean if a field has been set.
 
 ### GetPorts
 
-`func (o *InlineResponse200284Items) GetPorts() []InlineResponse200284Ports`
+`func (o *InlineResponse200284Items) GetPorts() []InlineResponse2008`
 
 GetPorts returns the Ports field if non-nil, zero value otherwise.
 
 ### GetPortsOk
 
-`func (o *InlineResponse200284Items) GetPortsOk() (*[]InlineResponse200284Ports, bool)`
+`func (o *InlineResponse200284Items) GetPortsOk() (*[]InlineResponse2008, bool)`
 
 GetPortsOk returns a tuple with the Ports field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetPorts
 
-`func (o *InlineResponse200284Items) SetPorts(v []InlineResponse200284Ports)`
+`func (o *InlineResponse200284Items) SetPorts(v []InlineResponse2008)`
 
 SetPorts sets Ports field to given value.
 
@@ -76,31 +75,6 @@ SetPorts sets Ports field to given value.
 `func (o *InlineResponse200284Items) HasPorts() bool`
 
 HasPorts returns a boolean if a field has been set.
-
-### GetNetwork
-
-`func (o *InlineResponse200284Items) GetNetwork() InlineResponse200284Network`
-
-GetNetwork returns the Network field if non-nil, zero value otherwise.
-
-### GetNetworkOk
-
-`func (o *InlineResponse200284Items) GetNetworkOk() (*InlineResponse200284Network, bool)`
-
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNetwork
-
-`func (o *InlineResponse200284Items) SetNetwork(v InlineResponse200284Network)`
-
-SetNetwork sets Network field to given value.
-
-### HasNetwork
-
-`func (o *InlineResponse200284Items) HasNetwork() bool`
-
-HasNetwork returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

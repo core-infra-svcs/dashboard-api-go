@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200451Items**](InlineResponse200451Items.md) | List of regions | [optional] 
-**Meta** | Pointer to [**InlineResponse200451Meta**](InlineResponse200451Meta.md) |  | [optional] 
+**ApplicationId** | Pointer to **string** | Application identifier | [optional] 
+**Name** | Pointer to **string** | Application name | [optional] 
+**Thresholds** | Pointer to [**OrganizationsOrganizationIdInsightApplicationsThresholds**](OrganizationsOrganizationIdInsightApplicationsThresholds.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +27,80 @@ NewInlineResponse200451WithDefaults instantiates a new InlineResponse200451 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetApplicationId
 
-`func (o *InlineResponse200451) GetItems() []InlineResponse200451Items`
+`func (o *InlineResponse200451) GetApplicationId() string`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetApplicationId returns the ApplicationId field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetApplicationIdOk
 
-`func (o *InlineResponse200451) GetItemsOk() (*[]InlineResponse200451Items, bool)`
+`func (o *InlineResponse200451) GetApplicationIdOk() (*string, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetApplicationIdOk returns a tuple with the ApplicationId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetApplicationId
 
-`func (o *InlineResponse200451) SetItems(v []InlineResponse200451Items)`
+`func (o *InlineResponse200451) SetApplicationId(v string)`
 
-SetItems sets Items field to given value.
+SetApplicationId sets ApplicationId field to given value.
 
-### HasItems
+### HasApplicationId
 
-`func (o *InlineResponse200451) HasItems() bool`
+`func (o *InlineResponse200451) HasApplicationId() bool`
 
-HasItems returns a boolean if a field has been set.
+HasApplicationId returns a boolean if a field has been set.
 
-### GetMeta
+### GetName
 
-`func (o *InlineResponse200451) GetMeta() InlineResponse200451Meta`
+`func (o *InlineResponse200451) GetName() string`
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetMetaOk
+### GetNameOk
 
-`func (o *InlineResponse200451) GetMetaOk() (*InlineResponse200451Meta, bool)`
+`func (o *InlineResponse200451) GetNameOk() (*string, bool)`
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetName
 
-`func (o *InlineResponse200451) SetMeta(v InlineResponse200451Meta)`
+`func (o *InlineResponse200451) SetName(v string)`
 
-SetMeta sets Meta field to given value.
+SetName sets Name field to given value.
 
-### HasMeta
+### HasName
 
-`func (o *InlineResponse200451) HasMeta() bool`
+`func (o *InlineResponse200451) HasName() bool`
 
-HasMeta returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
+
+### GetThresholds
+
+`func (o *InlineResponse200451) GetThresholds() OrganizationsOrganizationIdInsightApplicationsThresholds`
+
+GetThresholds returns the Thresholds field if non-nil, zero value otherwise.
+
+### GetThresholdsOk
+
+`func (o *InlineResponse200451) GetThresholdsOk() (*OrganizationsOrganizationIdInsightApplicationsThresholds, bool)`
+
+GetThresholdsOk returns a tuple with the Thresholds field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetThresholds
+
+`func (o *InlineResponse200451) SetThresholds(v OrganizationsOrganizationIdInsightApplicationsThresholds)`
+
+SetThresholds sets Thresholds field to given value.
+
+### HasThresholds
+
+`func (o *InlineResponse200451) HasThresholds() bool`
+
+HasThresholds returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

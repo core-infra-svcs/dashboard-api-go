@@ -4,9 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Clients** | Pointer to [**[]InlineResponse20120Clients**](InlineResponse20120Clients.md) | The list of clients to provision | [optional] 
-**DevicePolicy** | Pointer to **string** | The name of the client&#39;s policy | [optional] 
-**GroupPolicyId** | Pointer to **string** | The group policy identifier of the client | [optional] 
+**ClusterId** | Pointer to **string** | ID of the cluster | [optional] 
+**Name** | Pointer to **string** | Name of the cluster | [optional] 
+**Uplinks** | Pointer to [**[]InlineResponse20120Uplinks**](InlineResponse20120Uplinks.md) | Uplink settings of the cluster | [optional] 
+**Tunnels** | Pointer to [**[]InlineResponse20120Tunnels**](InlineResponse20120Tunnels.md) | Tunnel settings of the cluster | [optional] 
+**Nameservers** | Pointer to [**InlineResponse20120Nameservers**](InlineResponse20120Nameservers.md) |  | [optional] 
+**PortChannels** | Pointer to [**[]InlineResponse20120PortChannels**](InlineResponse20120PortChannels.md) | Port channel settings of the cluster | [optional] 
+**Devices** | Pointer to [**[]InlineResponse20120Devices**](InlineResponse20120Devices.md) | Devices in the cluster | [optional] 
+**Notes** | Pointer to **string** | Notes about cluster | [optional] 
+**Url** | Pointer to **string** | URL to display cluster details | [optional] 
 
 ## Methods
 
@@ -27,80 +33,230 @@ NewInlineResponse20120WithDefaults instantiates a new InlineResponse20120 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetClients
+### GetClusterId
 
-`func (o *InlineResponse20120) GetClients() []InlineResponse20120Clients`
+`func (o *InlineResponse20120) GetClusterId() string`
 
-GetClients returns the Clients field if non-nil, zero value otherwise.
+GetClusterId returns the ClusterId field if non-nil, zero value otherwise.
 
-### GetClientsOk
+### GetClusterIdOk
 
-`func (o *InlineResponse20120) GetClientsOk() (*[]InlineResponse20120Clients, bool)`
+`func (o *InlineResponse20120) GetClusterIdOk() (*string, bool)`
 
-GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+GetClusterIdOk returns a tuple with the ClusterId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClients
+### SetClusterId
 
-`func (o *InlineResponse20120) SetClients(v []InlineResponse20120Clients)`
+`func (o *InlineResponse20120) SetClusterId(v string)`
 
-SetClients sets Clients field to given value.
+SetClusterId sets ClusterId field to given value.
 
-### HasClients
+### HasClusterId
 
-`func (o *InlineResponse20120) HasClients() bool`
+`func (o *InlineResponse20120) HasClusterId() bool`
 
-HasClients returns a boolean if a field has been set.
+HasClusterId returns a boolean if a field has been set.
 
-### GetDevicePolicy
+### GetName
 
-`func (o *InlineResponse20120) GetDevicePolicy() string`
+`func (o *InlineResponse20120) GetName() string`
 
-GetDevicePolicy returns the DevicePolicy field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetDevicePolicyOk
+### GetNameOk
 
-`func (o *InlineResponse20120) GetDevicePolicyOk() (*string, bool)`
+`func (o *InlineResponse20120) GetNameOk() (*string, bool)`
 
-GetDevicePolicyOk returns a tuple with the DevicePolicy field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevicePolicy
+### SetName
 
-`func (o *InlineResponse20120) SetDevicePolicy(v string)`
+`func (o *InlineResponse20120) SetName(v string)`
 
-SetDevicePolicy sets DevicePolicy field to given value.
+SetName sets Name field to given value.
 
-### HasDevicePolicy
+### HasName
 
-`func (o *InlineResponse20120) HasDevicePolicy() bool`
+`func (o *InlineResponse20120) HasName() bool`
 
-HasDevicePolicy returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetGroupPolicyId
+### GetUplinks
 
-`func (o *InlineResponse20120) GetGroupPolicyId() string`
+`func (o *InlineResponse20120) GetUplinks() []InlineResponse20120Uplinks`
 
-GetGroupPolicyId returns the GroupPolicyId field if non-nil, zero value otherwise.
+GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
 
-### GetGroupPolicyIdOk
+### GetUplinksOk
 
-`func (o *InlineResponse20120) GetGroupPolicyIdOk() (*string, bool)`
+`func (o *InlineResponse20120) GetUplinksOk() (*[]InlineResponse20120Uplinks, bool)`
 
-GetGroupPolicyIdOk returns a tuple with the GroupPolicyId field if it's non-nil, zero value otherwise
+GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroupPolicyId
+### SetUplinks
 
-`func (o *InlineResponse20120) SetGroupPolicyId(v string)`
+`func (o *InlineResponse20120) SetUplinks(v []InlineResponse20120Uplinks)`
 
-SetGroupPolicyId sets GroupPolicyId field to given value.
+SetUplinks sets Uplinks field to given value.
 
-### HasGroupPolicyId
+### HasUplinks
 
-`func (o *InlineResponse20120) HasGroupPolicyId() bool`
+`func (o *InlineResponse20120) HasUplinks() bool`
 
-HasGroupPolicyId returns a boolean if a field has been set.
+HasUplinks returns a boolean if a field has been set.
+
+### GetTunnels
+
+`func (o *InlineResponse20120) GetTunnels() []InlineResponse20120Tunnels`
+
+GetTunnels returns the Tunnels field if non-nil, zero value otherwise.
+
+### GetTunnelsOk
+
+`func (o *InlineResponse20120) GetTunnelsOk() (*[]InlineResponse20120Tunnels, bool)`
+
+GetTunnelsOk returns a tuple with the Tunnels field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTunnels
+
+`func (o *InlineResponse20120) SetTunnels(v []InlineResponse20120Tunnels)`
+
+SetTunnels sets Tunnels field to given value.
+
+### HasTunnels
+
+`func (o *InlineResponse20120) HasTunnels() bool`
+
+HasTunnels returns a boolean if a field has been set.
+
+### GetNameservers
+
+`func (o *InlineResponse20120) GetNameservers() InlineResponse20120Nameservers`
+
+GetNameservers returns the Nameservers field if non-nil, zero value otherwise.
+
+### GetNameserversOk
+
+`func (o *InlineResponse20120) GetNameserversOk() (*InlineResponse20120Nameservers, bool)`
+
+GetNameserversOk returns a tuple with the Nameservers field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNameservers
+
+`func (o *InlineResponse20120) SetNameservers(v InlineResponse20120Nameservers)`
+
+SetNameservers sets Nameservers field to given value.
+
+### HasNameservers
+
+`func (o *InlineResponse20120) HasNameservers() bool`
+
+HasNameservers returns a boolean if a field has been set.
+
+### GetPortChannels
+
+`func (o *InlineResponse20120) GetPortChannels() []InlineResponse20120PortChannels`
+
+GetPortChannels returns the PortChannels field if non-nil, zero value otherwise.
+
+### GetPortChannelsOk
+
+`func (o *InlineResponse20120) GetPortChannelsOk() (*[]InlineResponse20120PortChannels, bool)`
+
+GetPortChannelsOk returns a tuple with the PortChannels field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPortChannels
+
+`func (o *InlineResponse20120) SetPortChannels(v []InlineResponse20120PortChannels)`
+
+SetPortChannels sets PortChannels field to given value.
+
+### HasPortChannels
+
+`func (o *InlineResponse20120) HasPortChannels() bool`
+
+HasPortChannels returns a boolean if a field has been set.
+
+### GetDevices
+
+`func (o *InlineResponse20120) GetDevices() []InlineResponse20120Devices`
+
+GetDevices returns the Devices field if non-nil, zero value otherwise.
+
+### GetDevicesOk
+
+`func (o *InlineResponse20120) GetDevicesOk() (*[]InlineResponse20120Devices, bool)`
+
+GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDevices
+
+`func (o *InlineResponse20120) SetDevices(v []InlineResponse20120Devices)`
+
+SetDevices sets Devices field to given value.
+
+### HasDevices
+
+`func (o *InlineResponse20120) HasDevices() bool`
+
+HasDevices returns a boolean if a field has been set.
+
+### GetNotes
+
+`func (o *InlineResponse20120) GetNotes() string`
+
+GetNotes returns the Notes field if non-nil, zero value otherwise.
+
+### GetNotesOk
+
+`func (o *InlineResponse20120) GetNotesOk() (*string, bool)`
+
+GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNotes
+
+`func (o *InlineResponse20120) SetNotes(v string)`
+
+SetNotes sets Notes field to given value.
+
+### HasNotes
+
+`func (o *InlineResponse20120) HasNotes() bool`
+
+HasNotes returns a boolean if a field has been set.
+
+### GetUrl
+
+`func (o *InlineResponse20120) GetUrl() string`
+
+GetUrl returns the Url field if non-nil, zero value otherwise.
+
+### GetUrlOk
+
+`func (o *InlineResponse20120) GetUrlOk() (*string, bool)`
+
+GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUrl
+
+`func (o *InlineResponse20120) SetUrl(v string)`
+
+SetUrl sets Url field to given value.
+
+### HasUrl
+
+`func (o *InlineResponse20120) HasUrl() bool`
+
+HasUrl returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,16 +4,21 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | **string** | The serial number of the Campus Gateway | 
-**Network** | [**InlineResponse200349Network**](InlineResponse200349Network.md) |  | 
-**ObservedAt** | **NullableTime** | When the node_stats value was last reported | 
-**Load** | [**NullableInlineResponse200349Load**](InlineResponse200349Load.md) |  | 
+**Network** | Pointer to [**InlineResponse200346Network**](InlineResponse200346Network.md) |  | [optional] 
+**ClientOs** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsClientOs**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsClientOs.md) |  | [optional] 
+**Driver** | Pointer to [**InlineResponse200341Driver**](InlineResponse200341Driver.md) |  | [optional] 
+**Successes** | Pointer to [**InlineResponse200346Successes**](InlineResponse200346Successes.md) |  | [optional] 
+**Failures** | Pointer to [**InlineResponse200346Failures**](InlineResponse200346Failures.md) |  | [optional] 
+**FailureContribution** | Pointer to [**InlineResponse200346FailureContribution**](InlineResponse200346FailureContribution.md) |  | [optional] 
+**ClientFailureContribution** | Pointer to [**InlineResponse200346ClientFailureContribution**](InlineResponse200346ClientFailureContribution.md) |  | [optional] 
+**Clients** | Pointer to [**InlineResponse200338Clients**](InlineResponse200338Clients.md) |  | [optional] 
+**ByContributor** | Pointer to [**[]InlineResponse200346ByContributor**](InlineResponse200346ByContributor.md) | Categories of failure that degraded the coverage experience. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200349Items
 
-`func NewInlineResponse200349Items(serial string, network InlineResponse200349Network, observedAt NullableTime, load NullableInlineResponse200349Load, ) *InlineResponse200349Items`
+`func NewInlineResponse200349Items() *InlineResponse200349Items`
 
 NewInlineResponse200349Items instantiates a new InlineResponse200349Items object
 This constructor will assign default values to properties that have it defined,
@@ -28,106 +33,231 @@ NewInlineResponse200349ItemsWithDefaults instantiates a new InlineResponse200349
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSerial
-
-`func (o *InlineResponse200349Items) GetSerial() string`
-
-GetSerial returns the Serial field if non-nil, zero value otherwise.
-
-### GetSerialOk
-
-`func (o *InlineResponse200349Items) GetSerialOk() (*string, bool)`
-
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSerial
-
-`func (o *InlineResponse200349Items) SetSerial(v string)`
-
-SetSerial sets Serial field to given value.
-
-
 ### GetNetwork
 
-`func (o *InlineResponse200349Items) GetNetwork() InlineResponse200349Network`
+`func (o *InlineResponse200349Items) GetNetwork() InlineResponse200346Network`
 
 GetNetwork returns the Network field if non-nil, zero value otherwise.
 
 ### GetNetworkOk
 
-`func (o *InlineResponse200349Items) GetNetworkOk() (*InlineResponse200349Network, bool)`
+`func (o *InlineResponse200349Items) GetNetworkOk() (*InlineResponse200346Network, bool)`
 
 GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNetwork
 
-`func (o *InlineResponse200349Items) SetNetwork(v InlineResponse200349Network)`
+`func (o *InlineResponse200349Items) SetNetwork(v InlineResponse200346Network)`
 
 SetNetwork sets Network field to given value.
 
+### HasNetwork
 
-### GetObservedAt
+`func (o *InlineResponse200349Items) HasNetwork() bool`
 
-`func (o *InlineResponse200349Items) GetObservedAt() time.Time`
+HasNetwork returns a boolean if a field has been set.
 
-GetObservedAt returns the ObservedAt field if non-nil, zero value otherwise.
+### GetClientOs
 
-### GetObservedAtOk
+`func (o *InlineResponse200349Items) GetClientOs() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsClientOs`
 
-`func (o *InlineResponse200349Items) GetObservedAtOk() (*time.Time, bool)`
+GetClientOs returns the ClientOs field if non-nil, zero value otherwise.
 
-GetObservedAtOk returns a tuple with the ObservedAt field if it's non-nil, zero value otherwise
+### GetClientOsOk
+
+`func (o *InlineResponse200349Items) GetClientOsOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsClientOs, bool)`
+
+GetClientOsOk returns a tuple with the ClientOs field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetObservedAt
+### SetClientOs
 
-`func (o *InlineResponse200349Items) SetObservedAt(v time.Time)`
+`func (o *InlineResponse200349Items) SetClientOs(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientOsClientOs)`
 
-SetObservedAt sets ObservedAt field to given value.
+SetClientOs sets ClientOs field to given value.
 
+### HasClientOs
 
-### SetObservedAtNil
+`func (o *InlineResponse200349Items) HasClientOs() bool`
 
-`func (o *InlineResponse200349Items) SetObservedAtNil(b bool)`
+HasClientOs returns a boolean if a field has been set.
 
- SetObservedAtNil sets the value for ObservedAt to be an explicit nil
+### GetDriver
 
-### UnsetObservedAt
-`func (o *InlineResponse200349Items) UnsetObservedAt()`
+`func (o *InlineResponse200349Items) GetDriver() InlineResponse200341Driver`
 
-UnsetObservedAt ensures that no value is present for ObservedAt, not even an explicit nil
-### GetLoad
+GetDriver returns the Driver field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200349Items) GetLoad() InlineResponse200349Load`
+### GetDriverOk
 
-GetLoad returns the Load field if non-nil, zero value otherwise.
+`func (o *InlineResponse200349Items) GetDriverOk() (*InlineResponse200341Driver, bool)`
 
-### GetLoadOk
-
-`func (o *InlineResponse200349Items) GetLoadOk() (*InlineResponse200349Load, bool)`
-
-GetLoadOk returns a tuple with the Load field if it's non-nil, zero value otherwise
+GetDriverOk returns a tuple with the Driver field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLoad
+### SetDriver
 
-`func (o *InlineResponse200349Items) SetLoad(v InlineResponse200349Load)`
+`func (o *InlineResponse200349Items) SetDriver(v InlineResponse200341Driver)`
 
-SetLoad sets Load field to given value.
+SetDriver sets Driver field to given value.
 
+### HasDriver
 
-### SetLoadNil
+`func (o *InlineResponse200349Items) HasDriver() bool`
 
-`func (o *InlineResponse200349Items) SetLoadNil(b bool)`
+HasDriver returns a boolean if a field has been set.
 
- SetLoadNil sets the value for Load to be an explicit nil
+### GetSuccesses
 
-### UnsetLoad
-`func (o *InlineResponse200349Items) UnsetLoad()`
+`func (o *InlineResponse200349Items) GetSuccesses() InlineResponse200346Successes`
 
-UnsetLoad ensures that no value is present for Load, not even an explicit nil
+GetSuccesses returns the Successes field if non-nil, zero value otherwise.
+
+### GetSuccessesOk
+
+`func (o *InlineResponse200349Items) GetSuccessesOk() (*InlineResponse200346Successes, bool)`
+
+GetSuccessesOk returns a tuple with the Successes field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSuccesses
+
+`func (o *InlineResponse200349Items) SetSuccesses(v InlineResponse200346Successes)`
+
+SetSuccesses sets Successes field to given value.
+
+### HasSuccesses
+
+`func (o *InlineResponse200349Items) HasSuccesses() bool`
+
+HasSuccesses returns a boolean if a field has been set.
+
+### GetFailures
+
+`func (o *InlineResponse200349Items) GetFailures() InlineResponse200346Failures`
+
+GetFailures returns the Failures field if non-nil, zero value otherwise.
+
+### GetFailuresOk
+
+`func (o *InlineResponse200349Items) GetFailuresOk() (*InlineResponse200346Failures, bool)`
+
+GetFailuresOk returns a tuple with the Failures field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailures
+
+`func (o *InlineResponse200349Items) SetFailures(v InlineResponse200346Failures)`
+
+SetFailures sets Failures field to given value.
+
+### HasFailures
+
+`func (o *InlineResponse200349Items) HasFailures() bool`
+
+HasFailures returns a boolean if a field has been set.
+
+### GetFailureContribution
+
+`func (o *InlineResponse200349Items) GetFailureContribution() InlineResponse200346FailureContribution`
+
+GetFailureContribution returns the FailureContribution field if non-nil, zero value otherwise.
+
+### GetFailureContributionOk
+
+`func (o *InlineResponse200349Items) GetFailureContributionOk() (*InlineResponse200346FailureContribution, bool)`
+
+GetFailureContributionOk returns a tuple with the FailureContribution field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailureContribution
+
+`func (o *InlineResponse200349Items) SetFailureContribution(v InlineResponse200346FailureContribution)`
+
+SetFailureContribution sets FailureContribution field to given value.
+
+### HasFailureContribution
+
+`func (o *InlineResponse200349Items) HasFailureContribution() bool`
+
+HasFailureContribution returns a boolean if a field has been set.
+
+### GetClientFailureContribution
+
+`func (o *InlineResponse200349Items) GetClientFailureContribution() InlineResponse200346ClientFailureContribution`
+
+GetClientFailureContribution returns the ClientFailureContribution field if non-nil, zero value otherwise.
+
+### GetClientFailureContributionOk
+
+`func (o *InlineResponse200349Items) GetClientFailureContributionOk() (*InlineResponse200346ClientFailureContribution, bool)`
+
+GetClientFailureContributionOk returns a tuple with the ClientFailureContribution field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClientFailureContribution
+
+`func (o *InlineResponse200349Items) SetClientFailureContribution(v InlineResponse200346ClientFailureContribution)`
+
+SetClientFailureContribution sets ClientFailureContribution field to given value.
+
+### HasClientFailureContribution
+
+`func (o *InlineResponse200349Items) HasClientFailureContribution() bool`
+
+HasClientFailureContribution returns a boolean if a field has been set.
+
+### GetClients
+
+`func (o *InlineResponse200349Items) GetClients() InlineResponse200338Clients`
+
+GetClients returns the Clients field if non-nil, zero value otherwise.
+
+### GetClientsOk
+
+`func (o *InlineResponse200349Items) GetClientsOk() (*InlineResponse200338Clients, bool)`
+
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClients
+
+`func (o *InlineResponse200349Items) SetClients(v InlineResponse200338Clients)`
+
+SetClients sets Clients field to given value.
+
+### HasClients
+
+`func (o *InlineResponse200349Items) HasClients() bool`
+
+HasClients returns a boolean if a field has been set.
+
+### GetByContributor
+
+`func (o *InlineResponse200349Items) GetByContributor() []InlineResponse200346ByContributor`
+
+GetByContributor returns the ByContributor field if non-nil, zero value otherwise.
+
+### GetByContributorOk
+
+`func (o *InlineResponse200349Items) GetByContributorOk() (*[]InlineResponse200346ByContributor, bool)`
+
+GetByContributorOk returns a tuple with the ByContributor field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetByContributor
+
+`func (o *InlineResponse200349Items) SetByContributor(v []InlineResponse200346ByContributor)`
+
+SetByContributor sets ByContributor field to given value.
+
+### HasByContributor
+
+`func (o *InlineResponse200349Items) HasByContributor() bool`
+
+HasByContributor returns a boolean if a field has been set.
+
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

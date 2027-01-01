@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**SwitchProfileId** | Pointer to **string** | Switch template id | [optional] 
-**Name** | Pointer to **string** | Switch template name | [optional] 
-**Model** | Pointer to **string** | Switch model | [optional] 
+**Meta** | Pointer to [**InlineResponse200338Meta**](InlineResponse200338Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200367Items**](InlineResponse200367Items.md) | Wireless connection successes and failures by network. | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200367WithDefaults instantiates a new InlineResponse200367 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSwitchProfileId
+### GetMeta
 
-`func (o *InlineResponse200367) GetSwitchProfileId() string`
+`func (o *InlineResponse200367) GetMeta() InlineResponse200338Meta`
 
-GetSwitchProfileId returns the SwitchProfileId field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetSwitchProfileIdOk
+### GetMetaOk
 
-`func (o *InlineResponse200367) GetSwitchProfileIdOk() (*string, bool)`
+`func (o *InlineResponse200367) GetMetaOk() (*InlineResponse200338Meta, bool)`
 
-GetSwitchProfileIdOk returns a tuple with the SwitchProfileId field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSwitchProfileId
+### SetMeta
 
-`func (o *InlineResponse200367) SetSwitchProfileId(v string)`
+`func (o *InlineResponse200367) SetMeta(v InlineResponse200338Meta)`
 
-SetSwitchProfileId sets SwitchProfileId field to given value.
+SetMeta sets Meta field to given value.
 
-### HasSwitchProfileId
+### HasMeta
 
-`func (o *InlineResponse200367) HasSwitchProfileId() bool`
+`func (o *InlineResponse200367) HasMeta() bool`
 
-HasSwitchProfileId returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetName
+### GetItems
 
-`func (o *InlineResponse200367) GetName() string`
+`func (o *InlineResponse200367) GetItems() []InlineResponse200367Items`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetItemsOk
 
-`func (o *InlineResponse200367) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200367) GetItemsOk() (*[]InlineResponse200367Items, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetItems
 
-`func (o *InlineResponse200367) SetName(v string)`
+`func (o *InlineResponse200367) SetItems(v []InlineResponse200367Items)`
 
-SetName sets Name field to given value.
+SetItems sets Items field to given value.
 
-### HasName
+### HasItems
 
-`func (o *InlineResponse200367) HasName() bool`
+`func (o *InlineResponse200367) HasItems() bool`
 
-HasName returns a boolean if a field has been set.
-
-### GetModel
-
-`func (o *InlineResponse200367) GetModel() string`
-
-GetModel returns the Model field if non-nil, zero value otherwise.
-
-### GetModelOk
-
-`func (o *InlineResponse200367) GetModelOk() (*string, bool)`
-
-GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetModel
-
-`func (o *InlineResponse200367) SetModel(v string)`
-
-SetModel sets Model field to given value.
-
-### HasModel
-
-`func (o *InlineResponse200367) HasModel() bool`
-
-HasModel returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

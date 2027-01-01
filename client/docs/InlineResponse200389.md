@@ -4,14 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200389Items**](InlineResponse200389Items.md) | List of scheduled packet captures | [optional] 
-**Meta** | Pointer to [**InlineResponse200389Meta**](InlineResponse200389Meta.md) |  | [optional] 
+**Items** | [**[]InlineResponse200389Items**](InlineResponse200389Items.md) | Dashboard settings configured between MCG clusters and networks | 
 
 ## Methods
 
 ### NewInlineResponse200389
 
-`func NewInlineResponse200389() *InlineResponse200389`
+`func NewInlineResponse200389(items []InlineResponse200389Items, ) *InlineResponse200389`
 
 NewInlineResponse200389 instantiates a new InlineResponse200389 object
 This constructor will assign default values to properties that have it defined,
@@ -45,36 +44,6 @@ and a boolean to check if the value has been set.
 
 SetItems sets Items field to given value.
 
-### HasItems
-
-`func (o *InlineResponse200389) HasItems() bool`
-
-HasItems returns a boolean if a field has been set.
-
-### GetMeta
-
-`func (o *InlineResponse200389) GetMeta() InlineResponse200389Meta`
-
-GetMeta returns the Meta field if non-nil, zero value otherwise.
-
-### GetMetaOk
-
-`func (o *InlineResponse200389) GetMetaOk() (*InlineResponse200389Meta, bool)`
-
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMeta
-
-`func (o *InlineResponse200389) SetMeta(v InlineResponse200389Meta)`
-
-SetMeta sets Meta field to given value.
-
-### HasMeta
-
-`func (o *InlineResponse200389) HasMeta() bool`
-
-HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

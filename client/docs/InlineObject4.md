@@ -9,6 +9,8 @@ Name | Type | Description | Notes
 **Personality** | Pointer to [**DevicesSerialApplianceInterfacesPortsUpdatePersonality**](DevicesSerialApplianceInterfacesPortsUpdatePersonality.md) |  | [optional] 
 **Uplink** | Pointer to [**DevicesSerialApplianceInterfacesPortsUpdateUplink**](DevicesSerialApplianceInterfacesPortsUpdateUplink.md) |  | [optional] 
 **Downlink** | Pointer to [**DevicesSerialApplianceInterfacesPortsUpdateDownlink**](DevicesSerialApplianceInterfacesPortsUpdateDownlink.md) |  | [optional] 
+**Speed** | Pointer to **NullableString** | Link speed for the port, in Mbps | [optional] 
+**Duplex** | Pointer to **NullableString** | Duplex configuration for the port | [optional] 
 **Profile** | Pointer to [**DevicesSerialApplianceInterfacesPortsUpdateProfile**](DevicesSerialApplianceInterfacesPortsUpdateProfile.md) |  | [optional] 
 
 ## Methods
@@ -155,6 +157,76 @@ SetDownlink sets Downlink field to given value.
 
 HasDownlink returns a boolean if a field has been set.
 
+### GetSpeed
+
+`func (o *InlineObject4) GetSpeed() string`
+
+GetSpeed returns the Speed field if non-nil, zero value otherwise.
+
+### GetSpeedOk
+
+`func (o *InlineObject4) GetSpeedOk() (*string, bool)`
+
+GetSpeedOk returns a tuple with the Speed field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSpeed
+
+`func (o *InlineObject4) SetSpeed(v string)`
+
+SetSpeed sets Speed field to given value.
+
+### HasSpeed
+
+`func (o *InlineObject4) HasSpeed() bool`
+
+HasSpeed returns a boolean if a field has been set.
+
+### SetSpeedNil
+
+`func (o *InlineObject4) SetSpeedNil(b bool)`
+
+ SetSpeedNil sets the value for Speed to be an explicit nil
+
+### UnsetSpeed
+`func (o *InlineObject4) UnsetSpeed()`
+
+UnsetSpeed ensures that no value is present for Speed, not even an explicit nil
+### GetDuplex
+
+`func (o *InlineObject4) GetDuplex() string`
+
+GetDuplex returns the Duplex field if non-nil, zero value otherwise.
+
+### GetDuplexOk
+
+`func (o *InlineObject4) GetDuplexOk() (*string, bool)`
+
+GetDuplexOk returns a tuple with the Duplex field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDuplex
+
+`func (o *InlineObject4) SetDuplex(v string)`
+
+SetDuplex sets Duplex field to given value.
+
+### HasDuplex
+
+`func (o *InlineObject4) HasDuplex() bool`
+
+HasDuplex returns a boolean if a field has been set.
+
+### SetDuplexNil
+
+`func (o *InlineObject4) SetDuplexNil(b bool)`
+
+ SetDuplexNil sets the value for Duplex to be an explicit nil
+
+### UnsetDuplex
+`func (o *InlineObject4) UnsetDuplex()`
+
+UnsetDuplex ensures that no value is present for Duplex, not even an explicit nil
 ### GetProfile
 
 `func (o *InlineObject4) GetProfile() DevicesSerialApplianceInterfacesPortsUpdateProfile`

@@ -4,13 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Total** | **int32** | The total number of unique clients that have tunneled to the cluster over the given timespan | 
+**Total** | Pointer to **int32** | Total unique clients. | [optional] 
+**Failing** | Pointer to **int32** | Total unique failing clients. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200338Clients
 
-`func NewInlineResponse200338Clients(total int32, ) *InlineResponse200338Clients`
+`func NewInlineResponse200338Clients() *InlineResponse200338Clients`
 
 NewInlineResponse200338Clients instantiates a new InlineResponse200338Clients object
 This constructor will assign default values to properties that have it defined,
@@ -44,6 +45,36 @@ and a boolean to check if the value has been set.
 
 SetTotal sets Total field to given value.
 
+### HasTotal
+
+`func (o *InlineResponse200338Clients) HasTotal() bool`
+
+HasTotal returns a boolean if a field has been set.
+
+### GetFailing
+
+`func (o *InlineResponse200338Clients) GetFailing() int32`
+
+GetFailing returns the Failing field if non-nil, zero value otherwise.
+
+### GetFailingOk
+
+`func (o *InlineResponse200338Clients) GetFailingOk() (*int32, bool)`
+
+GetFailingOk returns a tuple with the Failing field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFailing
+
+`func (o *InlineResponse200338Clients) SetFailing(v int32)`
+
+SetFailing sets Failing field to given value.
+
+### HasFailing
+
+`func (o *InlineResponse200338Clients) HasFailing() bool`
+
+HasFailing returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

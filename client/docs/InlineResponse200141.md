@@ -4,9 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
+**UpgradeWindow** | Pointer to [**InlineResponse200141UpgradeWindow**](InlineResponse200141UpgradeWindow.md) |  | [optional] 
+**Timezone** | Pointer to **string** | The timezone for the network | [optional] 
 **Products** | Pointer to [**InlineResponse200141Products**](InlineResponse200141Products.md) |  | [optional] 
-**Stages** | Pointer to [**[]InlineResponse200141Stages**](InlineResponse200141Stages.md) | The ordered stages in the network | [optional] 
-**Reasons** | Pointer to [**[]InlineResponse200140Reasons**](InlineResponse200140Reasons.md) | Reasons for the rollback | [optional] 
 
 ## Methods
 
@@ -26,6 +26,56 @@ will change when the set of required properties is changed
 NewInlineResponse200141WithDefaults instantiates a new InlineResponse200141 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetUpgradeWindow
+
+`func (o *InlineResponse200141) GetUpgradeWindow() InlineResponse200141UpgradeWindow`
+
+GetUpgradeWindow returns the UpgradeWindow field if non-nil, zero value otherwise.
+
+### GetUpgradeWindowOk
+
+`func (o *InlineResponse200141) GetUpgradeWindowOk() (*InlineResponse200141UpgradeWindow, bool)`
+
+GetUpgradeWindowOk returns a tuple with the UpgradeWindow field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUpgradeWindow
+
+`func (o *InlineResponse200141) SetUpgradeWindow(v InlineResponse200141UpgradeWindow)`
+
+SetUpgradeWindow sets UpgradeWindow field to given value.
+
+### HasUpgradeWindow
+
+`func (o *InlineResponse200141) HasUpgradeWindow() bool`
+
+HasUpgradeWindow returns a boolean if a field has been set.
+
+### GetTimezone
+
+`func (o *InlineResponse200141) GetTimezone() string`
+
+GetTimezone returns the Timezone field if non-nil, zero value otherwise.
+
+### GetTimezoneOk
+
+`func (o *InlineResponse200141) GetTimezoneOk() (*string, bool)`
+
+GetTimezoneOk returns a tuple with the Timezone field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetTimezone
+
+`func (o *InlineResponse200141) SetTimezone(v string)`
+
+SetTimezone sets Timezone field to given value.
+
+### HasTimezone
+
+`func (o *InlineResponse200141) HasTimezone() bool`
+
+HasTimezone returns a boolean if a field has been set.
 
 ### GetProducts
 
@@ -51,56 +101,6 @@ SetProducts sets Products field to given value.
 `func (o *InlineResponse200141) HasProducts() bool`
 
 HasProducts returns a boolean if a field has been set.
-
-### GetStages
-
-`func (o *InlineResponse200141) GetStages() []InlineResponse200141Stages`
-
-GetStages returns the Stages field if non-nil, zero value otherwise.
-
-### GetStagesOk
-
-`func (o *InlineResponse200141) GetStagesOk() (*[]InlineResponse200141Stages, bool)`
-
-GetStagesOk returns a tuple with the Stages field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetStages
-
-`func (o *InlineResponse200141) SetStages(v []InlineResponse200141Stages)`
-
-SetStages sets Stages field to given value.
-
-### HasStages
-
-`func (o *InlineResponse200141) HasStages() bool`
-
-HasStages returns a boolean if a field has been set.
-
-### GetReasons
-
-`func (o *InlineResponse200141) GetReasons() []InlineResponse200140Reasons`
-
-GetReasons returns the Reasons field if non-nil, zero value otherwise.
-
-### GetReasonsOk
-
-`func (o *InlineResponse200141) GetReasonsOk() (*[]InlineResponse200140Reasons, bool)`
-
-GetReasonsOk returns a tuple with the Reasons field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetReasons
-
-`func (o *InlineResponse200141) SetReasons(v []InlineResponse200140Reasons)`
-
-SetReasons sets Reasons field to given value.
-
-### HasReasons
-
-`func (o *InlineResponse200141) HasReasons() bool`
-
-HasReasons returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

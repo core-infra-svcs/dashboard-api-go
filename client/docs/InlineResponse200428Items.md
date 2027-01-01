@@ -4,11 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**GroupId** | Pointer to **string** | Network group identifier | [optional] 
-**Name** | Pointer to **string** | Network group name | [optional] 
-**Clients** | Pointer to [**InlineResponse200428Clients**](InlineResponse200428Clients.md) |  | [optional] 
-**Statuses** | Pointer to [**InlineResponse200428Statuses**](InlineResponse200428Statuses.md) |  | [optional] 
-**ProductTypes** | Pointer to **[]string** | Product types in network group | [optional] 
+**Serial** | Pointer to **string** | Device serial number | [optional] 
+**Feature** | Pointer to [**InlineResponse20031ResultFeature**](InlineResponse20031ResultFeature.md) |  | [optional] 
+**Authority** | Pointer to [**InlineResponse200428Authority**](InlineResponse200428Authority.md) |  | [optional] 
+**Contents** | Pointer to **string** | PEM encoded device certificate with newlines as \\n | [optional] 
+**Status** | Pointer to **string** | Certificate status | [optional] 
+**ExpiresAt** | Pointer to **string** | Certificate expiry timestamp | [optional] 
+**IssuedAt** | Pointer to **string** | Certificate issuance timestamp | [optional] 
+**CertificateSerial** | Pointer to **string** | Certificate serial in hex with colons | [optional] 
 
 ## Methods
 
@@ -29,130 +32,205 @@ NewInlineResponse200428ItemsWithDefaults instantiates a new InlineResponse200428
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetGroupId
+### GetSerial
 
-`func (o *InlineResponse200428Items) GetGroupId() string`
+`func (o *InlineResponse200428Items) GetSerial() string`
 
-GetGroupId returns the GroupId field if non-nil, zero value otherwise.
+GetSerial returns the Serial field if non-nil, zero value otherwise.
 
-### GetGroupIdOk
+### GetSerialOk
 
-`func (o *InlineResponse200428Items) GetGroupIdOk() (*string, bool)`
+`func (o *InlineResponse200428Items) GetSerialOk() (*string, bool)`
 
-GetGroupIdOk returns a tuple with the GroupId field if it's non-nil, zero value otherwise
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroupId
+### SetSerial
 
-`func (o *InlineResponse200428Items) SetGroupId(v string)`
+`func (o *InlineResponse200428Items) SetSerial(v string)`
 
-SetGroupId sets GroupId field to given value.
+SetSerial sets Serial field to given value.
 
-### HasGroupId
+### HasSerial
 
-`func (o *InlineResponse200428Items) HasGroupId() bool`
+`func (o *InlineResponse200428Items) HasSerial() bool`
 
-HasGroupId returns a boolean if a field has been set.
+HasSerial returns a boolean if a field has been set.
 
-### GetName
+### GetFeature
 
-`func (o *InlineResponse200428Items) GetName() string`
+`func (o *InlineResponse200428Items) GetFeature() InlineResponse20031ResultFeature`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetFeature returns the Feature field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetFeatureOk
 
-`func (o *InlineResponse200428Items) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200428Items) GetFeatureOk() (*InlineResponse20031ResultFeature, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetFeatureOk returns a tuple with the Feature field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetFeature
 
-`func (o *InlineResponse200428Items) SetName(v string)`
+`func (o *InlineResponse200428Items) SetFeature(v InlineResponse20031ResultFeature)`
 
-SetName sets Name field to given value.
+SetFeature sets Feature field to given value.
 
-### HasName
+### HasFeature
 
-`func (o *InlineResponse200428Items) HasName() bool`
+`func (o *InlineResponse200428Items) HasFeature() bool`
 
-HasName returns a boolean if a field has been set.
+HasFeature returns a boolean if a field has been set.
 
-### GetClients
+### GetAuthority
 
-`func (o *InlineResponse200428Items) GetClients() InlineResponse200428Clients`
+`func (o *InlineResponse200428Items) GetAuthority() InlineResponse200428Authority`
 
-GetClients returns the Clients field if non-nil, zero value otherwise.
+GetAuthority returns the Authority field if non-nil, zero value otherwise.
 
-### GetClientsOk
+### GetAuthorityOk
 
-`func (o *InlineResponse200428Items) GetClientsOk() (*InlineResponse200428Clients, bool)`
+`func (o *InlineResponse200428Items) GetAuthorityOk() (*InlineResponse200428Authority, bool)`
 
-GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+GetAuthorityOk returns a tuple with the Authority field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClients
+### SetAuthority
 
-`func (o *InlineResponse200428Items) SetClients(v InlineResponse200428Clients)`
+`func (o *InlineResponse200428Items) SetAuthority(v InlineResponse200428Authority)`
 
-SetClients sets Clients field to given value.
+SetAuthority sets Authority field to given value.
 
-### HasClients
+### HasAuthority
 
-`func (o *InlineResponse200428Items) HasClients() bool`
+`func (o *InlineResponse200428Items) HasAuthority() bool`
 
-HasClients returns a boolean if a field has been set.
+HasAuthority returns a boolean if a field has been set.
 
-### GetStatuses
+### GetContents
 
-`func (o *InlineResponse200428Items) GetStatuses() InlineResponse200428Statuses`
+`func (o *InlineResponse200428Items) GetContents() string`
 
-GetStatuses returns the Statuses field if non-nil, zero value otherwise.
+GetContents returns the Contents field if non-nil, zero value otherwise.
 
-### GetStatusesOk
+### GetContentsOk
 
-`func (o *InlineResponse200428Items) GetStatusesOk() (*InlineResponse200428Statuses, bool)`
+`func (o *InlineResponse200428Items) GetContentsOk() (*string, bool)`
 
-GetStatusesOk returns a tuple with the Statuses field if it's non-nil, zero value otherwise
+GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStatuses
+### SetContents
 
-`func (o *InlineResponse200428Items) SetStatuses(v InlineResponse200428Statuses)`
+`func (o *InlineResponse200428Items) SetContents(v string)`
 
-SetStatuses sets Statuses field to given value.
+SetContents sets Contents field to given value.
 
-### HasStatuses
+### HasContents
 
-`func (o *InlineResponse200428Items) HasStatuses() bool`
+`func (o *InlineResponse200428Items) HasContents() bool`
 
-HasStatuses returns a boolean if a field has been set.
+HasContents returns a boolean if a field has been set.
 
-### GetProductTypes
+### GetStatus
 
-`func (o *InlineResponse200428Items) GetProductTypes() []string`
+`func (o *InlineResponse200428Items) GetStatus() string`
 
-GetProductTypes returns the ProductTypes field if non-nil, zero value otherwise.
+GetStatus returns the Status field if non-nil, zero value otherwise.
 
-### GetProductTypesOk
+### GetStatusOk
 
-`func (o *InlineResponse200428Items) GetProductTypesOk() (*[]string, bool)`
+`func (o *InlineResponse200428Items) GetStatusOk() (*string, bool)`
 
-GetProductTypesOk returns a tuple with the ProductTypes field if it's non-nil, zero value otherwise
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetProductTypes
+### SetStatus
 
-`func (o *InlineResponse200428Items) SetProductTypes(v []string)`
+`func (o *InlineResponse200428Items) SetStatus(v string)`
 
-SetProductTypes sets ProductTypes field to given value.
+SetStatus sets Status field to given value.
 
-### HasProductTypes
+### HasStatus
 
-`func (o *InlineResponse200428Items) HasProductTypes() bool`
+`func (o *InlineResponse200428Items) HasStatus() bool`
 
-HasProductTypes returns a boolean if a field has been set.
+HasStatus returns a boolean if a field has been set.
+
+### GetExpiresAt
+
+`func (o *InlineResponse200428Items) GetExpiresAt() string`
+
+GetExpiresAt returns the ExpiresAt field if non-nil, zero value otherwise.
+
+### GetExpiresAtOk
+
+`func (o *InlineResponse200428Items) GetExpiresAtOk() (*string, bool)`
+
+GetExpiresAtOk returns a tuple with the ExpiresAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetExpiresAt
+
+`func (o *InlineResponse200428Items) SetExpiresAt(v string)`
+
+SetExpiresAt sets ExpiresAt field to given value.
+
+### HasExpiresAt
+
+`func (o *InlineResponse200428Items) HasExpiresAt() bool`
+
+HasExpiresAt returns a boolean if a field has been set.
+
+### GetIssuedAt
+
+`func (o *InlineResponse200428Items) GetIssuedAt() string`
+
+GetIssuedAt returns the IssuedAt field if non-nil, zero value otherwise.
+
+### GetIssuedAtOk
+
+`func (o *InlineResponse200428Items) GetIssuedAtOk() (*string, bool)`
+
+GetIssuedAtOk returns a tuple with the IssuedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIssuedAt
+
+`func (o *InlineResponse200428Items) SetIssuedAt(v string)`
+
+SetIssuedAt sets IssuedAt field to given value.
+
+### HasIssuedAt
+
+`func (o *InlineResponse200428Items) HasIssuedAt() bool`
+
+HasIssuedAt returns a boolean if a field has been set.
+
+### GetCertificateSerial
+
+`func (o *InlineResponse200428Items) GetCertificateSerial() string`
+
+GetCertificateSerial returns the CertificateSerial field if non-nil, zero value otherwise.
+
+### GetCertificateSerialOk
+
+`func (o *InlineResponse200428Items) GetCertificateSerialOk() (*string, bool)`
+
+GetCertificateSerialOk returns a tuple with the CertificateSerial field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCertificateSerial
+
+`func (o *InlineResponse200428Items) SetCertificateSerial(v string)`
+
+SetCertificateSerial sets CertificateSerial field to given value.
+
+### HasCertificateSerial
+
+`func (o *InlineResponse200428Items) HasCertificateSerial() bool`
+
+HasCertificateSerial returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

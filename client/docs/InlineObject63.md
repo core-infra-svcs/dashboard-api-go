@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Rules** | [**[]NetworksNetworkIdApplianceFirewallMulticastForwardingRules**](NetworksNetworkIdApplianceFirewallMulticastForwardingRules.md) | Static multicast forwarding rules. Pass an empty array to clear all rules. | 
+**Rules** | Pointer to [**[]InlineResponse20081Rules**](InlineResponse20081Rules.md) | An ordered array of the MX L7 firewall rules. Each rule is an object with &#39;policy&#39;, &#39;type&#39;, and &#39;value&#39;. The &#39;value&#39; shape depends on &#39;type&#39;: object for application/applicationCategory, string for host/port/ipRange, and an array of 2-letter ISO 3166-1 alpha-2 country codes for allowedCountries/blockedCountries. For backward compatibility, request types also accept whitelistedCountries/blacklistedCountries. | [optional] 
 
 ## Methods
 
 ### NewInlineObject63
 
-`func NewInlineObject63(rules []NetworksNetworkIdApplianceFirewallMulticastForwardingRules, ) *InlineObject63`
+`func NewInlineObject63() *InlineObject63`
 
 NewInlineObject63 instantiates a new InlineObject63 object
 This constructor will assign default values to properties that have it defined,
@@ -27,23 +27,28 @@ but it doesn't guarantee that properties required by API are set
 
 ### GetRules
 
-`func (o *InlineObject63) GetRules() []NetworksNetworkIdApplianceFirewallMulticastForwardingRules`
+`func (o *InlineObject63) GetRules() []InlineResponse20081Rules`
 
 GetRules returns the Rules field if non-nil, zero value otherwise.
 
 ### GetRulesOk
 
-`func (o *InlineObject63) GetRulesOk() (*[]NetworksNetworkIdApplianceFirewallMulticastForwardingRules, bool)`
+`func (o *InlineObject63) GetRulesOk() (*[]InlineResponse20081Rules, bool)`
 
 GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetRules
 
-`func (o *InlineObject63) SetRules(v []NetworksNetworkIdApplianceFirewallMulticastForwardingRules)`
+`func (o *InlineObject63) SetRules(v []InlineResponse20081Rules)`
 
 SetRules sets Rules field to given value.
 
+### HasRules
+
+`func (o *InlineObject63) HasRules() bool`
+
+HasRules returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,14 +4,16 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | [**[]OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems**](OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems.md) | List of zero touch deployments | 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Id** | Pointer to **string** | theme id | [optional] 
+**Name** | Pointer to **string** | theme name | [optional] 
+**IsSystemTheme** | Pointer to **bool** | is a Meraki provided theme | [optional] 
+**ThemeAssets** | Pointer to [**[]OrganizationsOrganizationIdSplashThemesThemeAssets**](OrganizationsOrganizationIdSplashThemesThemeAssets.md) | list of theme assets | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200513
 
-`func NewInlineResponse200513(items []OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems, ) *InlineResponse200513`
+`func NewInlineResponse200513() *InlineResponse200513`
 
 NewInlineResponse200513 instantiates a new InlineResponse200513 object
 This constructor will assign default values to properties that have it defined,
@@ -26,50 +28,105 @@ NewInlineResponse200513WithDefaults instantiates a new InlineResponse200513 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetId
 
-`func (o *InlineResponse200513) GetItems() []OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems`
+`func (o *InlineResponse200513) GetId() string`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetId returns the Id field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetIdOk
 
-`func (o *InlineResponse200513) GetItemsOk() (*[]OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems, bool)`
+`func (o *InlineResponse200513) GetIdOk() (*string, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetId
 
-`func (o *InlineResponse200513) SetItems(v []OrganizationsOrganizationIdWirelessDevicesProvisioningDeploymentsItems)`
+`func (o *InlineResponse200513) SetId(v string)`
 
-SetItems sets Items field to given value.
+SetId sets Id field to given value.
 
+### HasId
 
-### GetMeta
+`func (o *InlineResponse200513) HasId() bool`
 
-`func (o *InlineResponse200513) GetMeta() InlineResponse200286Meta`
+HasId returns a boolean if a field has been set.
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+### GetName
 
-### GetMetaOk
+`func (o *InlineResponse200513) GetName() string`
 
-`func (o *InlineResponse200513) GetMetaOk() (*InlineResponse200286Meta, bool)`
+GetName returns the Name field if non-nil, zero value otherwise.
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+### GetNameOk
+
+`func (o *InlineResponse200513) GetNameOk() (*string, bool)`
+
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetName
 
-`func (o *InlineResponse200513) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200513) SetName(v string)`
 
-SetMeta sets Meta field to given value.
+SetName sets Name field to given value.
 
-### HasMeta
+### HasName
 
-`func (o *InlineResponse200513) HasMeta() bool`
+`func (o *InlineResponse200513) HasName() bool`
 
-HasMeta returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
+
+### GetIsSystemTheme
+
+`func (o *InlineResponse200513) GetIsSystemTheme() bool`
+
+GetIsSystemTheme returns the IsSystemTheme field if non-nil, zero value otherwise.
+
+### GetIsSystemThemeOk
+
+`func (o *InlineResponse200513) GetIsSystemThemeOk() (*bool, bool)`
+
+GetIsSystemThemeOk returns a tuple with the IsSystemTheme field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsSystemTheme
+
+`func (o *InlineResponse200513) SetIsSystemTheme(v bool)`
+
+SetIsSystemTheme sets IsSystemTheme field to given value.
+
+### HasIsSystemTheme
+
+`func (o *InlineResponse200513) HasIsSystemTheme() bool`
+
+HasIsSystemTheme returns a boolean if a field has been set.
+
+### GetThemeAssets
+
+`func (o *InlineResponse200513) GetThemeAssets() []OrganizationsOrganizationIdSplashThemesThemeAssets`
+
+GetThemeAssets returns the ThemeAssets field if non-nil, zero value otherwise.
+
+### GetThemeAssetsOk
+
+`func (o *InlineResponse200513) GetThemeAssetsOk() (*[]OrganizationsOrganizationIdSplashThemesThemeAssets, bool)`
+
+GetThemeAssetsOk returns a tuple with the ThemeAssets field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetThemeAssets
+
+`func (o *InlineResponse200513) SetThemeAssets(v []OrganizationsOrganizationIdSplashThemesThemeAssets)`
+
+SetThemeAssets sets ThemeAssets field to given value.
+
+### HasThemeAssets
+
+`func (o *InlineResponse200513) HasThemeAssets() bool`
+
+HasThemeAssets returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

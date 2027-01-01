@@ -4,18 +4,21 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**RuleId** | Pointer to **string** | ID of the firewall rule | [optional] 
-**Name** | Pointer to **string** | Name of the firewall rule | [optional] 
-**RulesetId** | Pointer to **string** | Firewall ruleset ID | [optional] 
-**Policy** | Pointer to **string** | Rule policy (allow or deny) | [optional] 
-**Enabled** | Pointer to **bool** | Whether the rule is enabled | [optional] 
-**Priority** | Pointer to **int32** | Rule priority | [optional] 
-**Description** | Pointer to **string** | Description of the firewall rule | [optional] 
-**Logging** | Pointer to [**InlineResponse200434Logging**](InlineResponse200434Logging.md) |  | [optional] 
-**Sources** | Pointer to [**InlineResponse200434Sources**](InlineResponse200434Sources.md) |  | [optional] 
-**Destinations** | Pointer to [**InlineResponse200434Destinations**](InlineResponse200434Destinations.md) |  | [optional] 
-**CreatedAt** | Pointer to **time.Time** | Rule creation time | [optional] 
-**LastUpdatedAt** | Pointer to **time.Time** | Rule last update time | [optional] 
+**ScheduleId** | Pointer to **string** | Id of scheduled packet capture | [optional] 
+**Devices** | Pointer to [**[]InlineResponse200434Devices**](InlineResponse200434Devices.md) | Devices associated to the schedule | [optional] 
+**Name** | Pointer to **string** | Name of scheduled packet capture | [optional] 
+**Admin** | Pointer to [**InlineResponse200434Admin**](InlineResponse200434Admin.md) |  | [optional] 
+**Notes** | Pointer to **string** | Reason of scheduled packet capture | [optional] 
+**Duration** | Pointer to **int32** | Duration of scheduled packet capture | [optional] 
+**FilterExpression** | Pointer to **string** | Filter expression for the packet capture | [optional] 
+**CreatedAt** | Pointer to **string** | Time of creation of scheduled packet capture | [optional] 
+**UpdatedAt** | Pointer to **string** | Time of updation of scheduled packet capture | [optional] 
+**CaptureCount** | Pointer to **int32** | The number of pcaps captured/performed | [optional] 
+**LastCaptureId** | Pointer to **string** | Pcap log id of the latest pcap from this schedule | [optional] 
+**Enabled** | Pointer to **bool** | Whether the packet capture schedule is enabled | [optional] 
+**Priority** | Pointer to **int32** | Priority of the packet capture | [optional] 
+**Schedule** | Pointer to [**InlineResponse200434Schedule**](InlineResponse200434Schedule.md) |  | [optional] 
+**Warnings** | Pointer to **[]string** | Any warnings pertaining to the schedule and it&#39;s nodes | [optional] 
 
 ## Methods
 
@@ -36,30 +39,55 @@ NewInlineResponse200434ItemsWithDefaults instantiates a new InlineResponse200434
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetRuleId
+### GetScheduleId
 
-`func (o *InlineResponse200434Items) GetRuleId() string`
+`func (o *InlineResponse200434Items) GetScheduleId() string`
 
-GetRuleId returns the RuleId field if non-nil, zero value otherwise.
+GetScheduleId returns the ScheduleId field if non-nil, zero value otherwise.
 
-### GetRuleIdOk
+### GetScheduleIdOk
 
-`func (o *InlineResponse200434Items) GetRuleIdOk() (*string, bool)`
+`func (o *InlineResponse200434Items) GetScheduleIdOk() (*string, bool)`
 
-GetRuleIdOk returns a tuple with the RuleId field if it's non-nil, zero value otherwise
+GetScheduleIdOk returns a tuple with the ScheduleId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRuleId
+### SetScheduleId
 
-`func (o *InlineResponse200434Items) SetRuleId(v string)`
+`func (o *InlineResponse200434Items) SetScheduleId(v string)`
 
-SetRuleId sets RuleId field to given value.
+SetScheduleId sets ScheduleId field to given value.
 
-### HasRuleId
+### HasScheduleId
 
-`func (o *InlineResponse200434Items) HasRuleId() bool`
+`func (o *InlineResponse200434Items) HasScheduleId() bool`
 
-HasRuleId returns a boolean if a field has been set.
+HasScheduleId returns a boolean if a field has been set.
+
+### GetDevices
+
+`func (o *InlineResponse200434Items) GetDevices() []InlineResponse200434Devices`
+
+GetDevices returns the Devices field if non-nil, zero value otherwise.
+
+### GetDevicesOk
+
+`func (o *InlineResponse200434Items) GetDevicesOk() (*[]InlineResponse200434Devices, bool)`
+
+GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDevices
+
+`func (o *InlineResponse200434Items) SetDevices(v []InlineResponse200434Devices)`
+
+SetDevices sets Devices field to given value.
+
+### HasDevices
+
+`func (o *InlineResponse200434Items) HasDevices() bool`
+
+HasDevices returns a boolean if a field has been set.
 
 ### GetName
 
@@ -86,55 +114,205 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetRulesetId
+### GetAdmin
 
-`func (o *InlineResponse200434Items) GetRulesetId() string`
+`func (o *InlineResponse200434Items) GetAdmin() InlineResponse200434Admin`
 
-GetRulesetId returns the RulesetId field if non-nil, zero value otherwise.
+GetAdmin returns the Admin field if non-nil, zero value otherwise.
 
-### GetRulesetIdOk
+### GetAdminOk
 
-`func (o *InlineResponse200434Items) GetRulesetIdOk() (*string, bool)`
+`func (o *InlineResponse200434Items) GetAdminOk() (*InlineResponse200434Admin, bool)`
 
-GetRulesetIdOk returns a tuple with the RulesetId field if it's non-nil, zero value otherwise
+GetAdminOk returns a tuple with the Admin field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRulesetId
+### SetAdmin
 
-`func (o *InlineResponse200434Items) SetRulesetId(v string)`
+`func (o *InlineResponse200434Items) SetAdmin(v InlineResponse200434Admin)`
 
-SetRulesetId sets RulesetId field to given value.
+SetAdmin sets Admin field to given value.
 
-### HasRulesetId
+### HasAdmin
 
-`func (o *InlineResponse200434Items) HasRulesetId() bool`
+`func (o *InlineResponse200434Items) HasAdmin() bool`
 
-HasRulesetId returns a boolean if a field has been set.
+HasAdmin returns a boolean if a field has been set.
 
-### GetPolicy
+### GetNotes
 
-`func (o *InlineResponse200434Items) GetPolicy() string`
+`func (o *InlineResponse200434Items) GetNotes() string`
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+GetNotes returns the Notes field if non-nil, zero value otherwise.
 
-### GetPolicyOk
+### GetNotesOk
 
-`func (o *InlineResponse200434Items) GetPolicyOk() (*string, bool)`
+`func (o *InlineResponse200434Items) GetNotesOk() (*string, bool)`
 
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetNotes
 
-`func (o *InlineResponse200434Items) SetPolicy(v string)`
+`func (o *InlineResponse200434Items) SetNotes(v string)`
 
-SetPolicy sets Policy field to given value.
+SetNotes sets Notes field to given value.
 
-### HasPolicy
+### HasNotes
 
-`func (o *InlineResponse200434Items) HasPolicy() bool`
+`func (o *InlineResponse200434Items) HasNotes() bool`
 
-HasPolicy returns a boolean if a field has been set.
+HasNotes returns a boolean if a field has been set.
+
+### GetDuration
+
+`func (o *InlineResponse200434Items) GetDuration() int32`
+
+GetDuration returns the Duration field if non-nil, zero value otherwise.
+
+### GetDurationOk
+
+`func (o *InlineResponse200434Items) GetDurationOk() (*int32, bool)`
+
+GetDurationOk returns a tuple with the Duration field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetDuration
+
+`func (o *InlineResponse200434Items) SetDuration(v int32)`
+
+SetDuration sets Duration field to given value.
+
+### HasDuration
+
+`func (o *InlineResponse200434Items) HasDuration() bool`
+
+HasDuration returns a boolean if a field has been set.
+
+### GetFilterExpression
+
+`func (o *InlineResponse200434Items) GetFilterExpression() string`
+
+GetFilterExpression returns the FilterExpression field if non-nil, zero value otherwise.
+
+### GetFilterExpressionOk
+
+`func (o *InlineResponse200434Items) GetFilterExpressionOk() (*string, bool)`
+
+GetFilterExpressionOk returns a tuple with the FilterExpression field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetFilterExpression
+
+`func (o *InlineResponse200434Items) SetFilterExpression(v string)`
+
+SetFilterExpression sets FilterExpression field to given value.
+
+### HasFilterExpression
+
+`func (o *InlineResponse200434Items) HasFilterExpression() bool`
+
+HasFilterExpression returns a boolean if a field has been set.
+
+### GetCreatedAt
+
+`func (o *InlineResponse200434Items) GetCreatedAt() string`
+
+GetCreatedAt returns the CreatedAt field if non-nil, zero value otherwise.
+
+### GetCreatedAtOk
+
+`func (o *InlineResponse200434Items) GetCreatedAtOk() (*string, bool)`
+
+GetCreatedAtOk returns a tuple with the CreatedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCreatedAt
+
+`func (o *InlineResponse200434Items) SetCreatedAt(v string)`
+
+SetCreatedAt sets CreatedAt field to given value.
+
+### HasCreatedAt
+
+`func (o *InlineResponse200434Items) HasCreatedAt() bool`
+
+HasCreatedAt returns a boolean if a field has been set.
+
+### GetUpdatedAt
+
+`func (o *InlineResponse200434Items) GetUpdatedAt() string`
+
+GetUpdatedAt returns the UpdatedAt field if non-nil, zero value otherwise.
+
+### GetUpdatedAtOk
+
+`func (o *InlineResponse200434Items) GetUpdatedAtOk() (*string, bool)`
+
+GetUpdatedAtOk returns a tuple with the UpdatedAt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUpdatedAt
+
+`func (o *InlineResponse200434Items) SetUpdatedAt(v string)`
+
+SetUpdatedAt sets UpdatedAt field to given value.
+
+### HasUpdatedAt
+
+`func (o *InlineResponse200434Items) HasUpdatedAt() bool`
+
+HasUpdatedAt returns a boolean if a field has been set.
+
+### GetCaptureCount
+
+`func (o *InlineResponse200434Items) GetCaptureCount() int32`
+
+GetCaptureCount returns the CaptureCount field if non-nil, zero value otherwise.
+
+### GetCaptureCountOk
+
+`func (o *InlineResponse200434Items) GetCaptureCountOk() (*int32, bool)`
+
+GetCaptureCountOk returns a tuple with the CaptureCount field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCaptureCount
+
+`func (o *InlineResponse200434Items) SetCaptureCount(v int32)`
+
+SetCaptureCount sets CaptureCount field to given value.
+
+### HasCaptureCount
+
+`func (o *InlineResponse200434Items) HasCaptureCount() bool`
+
+HasCaptureCount returns a boolean if a field has been set.
+
+### GetLastCaptureId
+
+`func (o *InlineResponse200434Items) GetLastCaptureId() string`
+
+GetLastCaptureId returns the LastCaptureId field if non-nil, zero value otherwise.
+
+### GetLastCaptureIdOk
+
+`func (o *InlineResponse200434Items) GetLastCaptureIdOk() (*string, bool)`
+
+GetLastCaptureIdOk returns a tuple with the LastCaptureId field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLastCaptureId
+
+`func (o *InlineResponse200434Items) SetLastCaptureId(v string)`
+
+SetLastCaptureId sets LastCaptureId field to given value.
+
+### HasLastCaptureId
+
+`func (o *InlineResponse200434Items) HasLastCaptureId() bool`
+
+HasLastCaptureId returns a boolean if a field has been set.
 
 ### GetEnabled
 
@@ -186,155 +364,55 @@ SetPriority sets Priority field to given value.
 
 HasPriority returns a boolean if a field has been set.
 
-### GetDescription
+### GetSchedule
 
-`func (o *InlineResponse200434Items) GetDescription() string`
+`func (o *InlineResponse200434Items) GetSchedule() InlineResponse200434Schedule`
 
-GetDescription returns the Description field if non-nil, zero value otherwise.
+GetSchedule returns the Schedule field if non-nil, zero value otherwise.
 
-### GetDescriptionOk
+### GetScheduleOk
 
-`func (o *InlineResponse200434Items) GetDescriptionOk() (*string, bool)`
+`func (o *InlineResponse200434Items) GetScheduleOk() (*InlineResponse200434Schedule, bool)`
 
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
+GetScheduleOk returns a tuple with the Schedule field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDescription
+### SetSchedule
 
-`func (o *InlineResponse200434Items) SetDescription(v string)`
+`func (o *InlineResponse200434Items) SetSchedule(v InlineResponse200434Schedule)`
 
-SetDescription sets Description field to given value.
+SetSchedule sets Schedule field to given value.
 
-### HasDescription
+### HasSchedule
 
-`func (o *InlineResponse200434Items) HasDescription() bool`
+`func (o *InlineResponse200434Items) HasSchedule() bool`
 
-HasDescription returns a boolean if a field has been set.
+HasSchedule returns a boolean if a field has been set.
 
-### GetLogging
+### GetWarnings
 
-`func (o *InlineResponse200434Items) GetLogging() InlineResponse200434Logging`
+`func (o *InlineResponse200434Items) GetWarnings() []string`
 
-GetLogging returns the Logging field if non-nil, zero value otherwise.
+GetWarnings returns the Warnings field if non-nil, zero value otherwise.
 
-### GetLoggingOk
+### GetWarningsOk
 
-`func (o *InlineResponse200434Items) GetLoggingOk() (*InlineResponse200434Logging, bool)`
+`func (o *InlineResponse200434Items) GetWarningsOk() (*[]string, bool)`
 
-GetLoggingOk returns a tuple with the Logging field if it's non-nil, zero value otherwise
+GetWarningsOk returns a tuple with the Warnings field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLogging
+### SetWarnings
 
-`func (o *InlineResponse200434Items) SetLogging(v InlineResponse200434Logging)`
+`func (o *InlineResponse200434Items) SetWarnings(v []string)`
 
-SetLogging sets Logging field to given value.
+SetWarnings sets Warnings field to given value.
 
-### HasLogging
+### HasWarnings
 
-`func (o *InlineResponse200434Items) HasLogging() bool`
+`func (o *InlineResponse200434Items) HasWarnings() bool`
 
-HasLogging returns a boolean if a field has been set.
-
-### GetSources
-
-`func (o *InlineResponse200434Items) GetSources() InlineResponse200434Sources`
-
-GetSources returns the Sources field if non-nil, zero value otherwise.
-
-### GetSourcesOk
-
-`func (o *InlineResponse200434Items) GetSourcesOk() (*InlineResponse200434Sources, bool)`
-
-GetSourcesOk returns a tuple with the Sources field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSources
-
-`func (o *InlineResponse200434Items) SetSources(v InlineResponse200434Sources)`
-
-SetSources sets Sources field to given value.
-
-### HasSources
-
-`func (o *InlineResponse200434Items) HasSources() bool`
-
-HasSources returns a boolean if a field has been set.
-
-### GetDestinations
-
-`func (o *InlineResponse200434Items) GetDestinations() InlineResponse200434Destinations`
-
-GetDestinations returns the Destinations field if non-nil, zero value otherwise.
-
-### GetDestinationsOk
-
-`func (o *InlineResponse200434Items) GetDestinationsOk() (*InlineResponse200434Destinations, bool)`
-
-GetDestinationsOk returns a tuple with the Destinations field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDestinations
-
-`func (o *InlineResponse200434Items) SetDestinations(v InlineResponse200434Destinations)`
-
-SetDestinations sets Destinations field to given value.
-
-### HasDestinations
-
-`func (o *InlineResponse200434Items) HasDestinations() bool`
-
-HasDestinations returns a boolean if a field has been set.
-
-### GetCreatedAt
-
-`func (o *InlineResponse200434Items) GetCreatedAt() time.Time`
-
-GetCreatedAt returns the CreatedAt field if non-nil, zero value otherwise.
-
-### GetCreatedAtOk
-
-`func (o *InlineResponse200434Items) GetCreatedAtOk() (*time.Time, bool)`
-
-GetCreatedAtOk returns a tuple with the CreatedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetCreatedAt
-
-`func (o *InlineResponse200434Items) SetCreatedAt(v time.Time)`
-
-SetCreatedAt sets CreatedAt field to given value.
-
-### HasCreatedAt
-
-`func (o *InlineResponse200434Items) HasCreatedAt() bool`
-
-HasCreatedAt returns a boolean if a field has been set.
-
-### GetLastUpdatedAt
-
-`func (o *InlineResponse200434Items) GetLastUpdatedAt() time.Time`
-
-GetLastUpdatedAt returns the LastUpdatedAt field if non-nil, zero value otherwise.
-
-### GetLastUpdatedAtOk
-
-`func (o *InlineResponse200434Items) GetLastUpdatedAtOk() (*time.Time, bool)`
-
-GetLastUpdatedAtOk returns a tuple with the LastUpdatedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetLastUpdatedAt
-
-`func (o *InlineResponse200434Items) SetLastUpdatedAt(v time.Time)`
-
-SetLastUpdatedAt sets LastUpdatedAt field to given value.
-
-### HasLastUpdatedAt
-
-`func (o *InlineResponse200434Items) HasLastUpdatedAt() bool`
-
-HasLastUpdatedAt returns a boolean if a field has been set.
+HasWarnings returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

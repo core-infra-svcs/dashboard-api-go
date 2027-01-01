@@ -4,14 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Enabled** | **bool** | Whether HTTPS inspection is enabled. | 
-**AllowLists** | Pointer to [**NetworksNetworkIdApplianceSecurityHttpsInspectionAllowLists**](NetworksNetworkIdApplianceSecurityHttpsInspectionAllowLists.md) |  | [optional] 
+**WanTrafficUplinkPreferences** | Pointer to [**[]NetworksNetworkIdApplianceSdwanInternetPoliciesWanTrafficUplinkPreferences**](NetworksNetworkIdApplianceSdwanInternetPoliciesWanTrafficUplinkPreferences.md) | policies with respective traffic filters for an MX network | [optional] 
 
 ## Methods
 
 ### NewInlineObject76
 
-`func NewInlineObject76(enabled bool, ) *InlineObject76`
+`func NewInlineObject76() *InlineObject76`
 
 NewInlineObject76 instantiates a new InlineObject76 object
 This constructor will assign default values to properties that have it defined,
@@ -26,50 +25,30 @@ NewInlineObject76WithDefaults instantiates a new InlineObject76 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetEnabled
+### GetWanTrafficUplinkPreferences
 
-`func (o *InlineObject76) GetEnabled() bool`
+`func (o *InlineObject76) GetWanTrafficUplinkPreferences() []NetworksNetworkIdApplianceSdwanInternetPoliciesWanTrafficUplinkPreferences`
 
-GetEnabled returns the Enabled field if non-nil, zero value otherwise.
+GetWanTrafficUplinkPreferences returns the WanTrafficUplinkPreferences field if non-nil, zero value otherwise.
 
-### GetEnabledOk
+### GetWanTrafficUplinkPreferencesOk
 
-`func (o *InlineObject76) GetEnabledOk() (*bool, bool)`
+`func (o *InlineObject76) GetWanTrafficUplinkPreferencesOk() (*[]NetworksNetworkIdApplianceSdwanInternetPoliciesWanTrafficUplinkPreferences, bool)`
 
-GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
+GetWanTrafficUplinkPreferencesOk returns a tuple with the WanTrafficUplinkPreferences field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetEnabled
+### SetWanTrafficUplinkPreferences
 
-`func (o *InlineObject76) SetEnabled(v bool)`
+`func (o *InlineObject76) SetWanTrafficUplinkPreferences(v []NetworksNetworkIdApplianceSdwanInternetPoliciesWanTrafficUplinkPreferences)`
 
-SetEnabled sets Enabled field to given value.
+SetWanTrafficUplinkPreferences sets WanTrafficUplinkPreferences field to given value.
 
+### HasWanTrafficUplinkPreferences
 
-### GetAllowLists
+`func (o *InlineObject76) HasWanTrafficUplinkPreferences() bool`
 
-`func (o *InlineObject76) GetAllowLists() NetworksNetworkIdApplianceSecurityHttpsInspectionAllowLists`
-
-GetAllowLists returns the AllowLists field if non-nil, zero value otherwise.
-
-### GetAllowListsOk
-
-`func (o *InlineObject76) GetAllowListsOk() (*NetworksNetworkIdApplianceSecurityHttpsInspectionAllowLists, bool)`
-
-GetAllowListsOk returns a tuple with the AllowLists field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetAllowLists
-
-`func (o *InlineObject76) SetAllowLists(v NetworksNetworkIdApplianceSecurityHttpsInspectionAllowLists)`
-
-SetAllowLists sets AllowLists field to given value.
-
-### HasAllowLists
-
-`func (o *InlineObject76) HasAllowLists() bool`
-
-HasAllowLists returns a boolean if a field has been set.
+HasWanTrafficUplinkPreferences returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

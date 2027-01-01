@@ -4,10 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**SummaryId** | Pointer to **string** | Id of the route table summary request. Used to check the status of the request. | [optional] 
-**Url** | Pointer to **string** | GET this url to check the status of your routing table summary request. | [optional] 
-**Status** | Pointer to **string** | Status of the routing table summary request. | [optional] 
-**Counts** | Pointer to [**InlineResponse20045Counts**](InlineResponse20045Counts.md) |  | [optional] 
+**LookupId** | Pointer to **string** | Id of the route table lookup request. Used to check the status of the request. | [optional] 
+**Url** | Pointer to **string** | GET this url to check the status of your routing table lookup request. | [optional] 
+**Request** | Pointer to [**InlineResponse20113Request**](InlineResponse20113Request.md) |  | [optional] 
+**Status** | Pointer to **string** | Status of the routing table lookup request. | [optional] 
+**Entries** | Pointer to [**[]InlineResponse20045Entries**](InlineResponse20045Entries.md) | Routing table entries that match the search criteria | [optional] 
 **Errors** | Pointer to **[]string** | An error message for a failed execution | [optional] 
 
 ## Methods
@@ -29,30 +30,30 @@ NewInlineResponse20045WithDefaults instantiates a new InlineResponse20045 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSummaryId
+### GetLookupId
 
-`func (o *InlineResponse20045) GetSummaryId() string`
+`func (o *InlineResponse20045) GetLookupId() string`
 
-GetSummaryId returns the SummaryId field if non-nil, zero value otherwise.
+GetLookupId returns the LookupId field if non-nil, zero value otherwise.
 
-### GetSummaryIdOk
+### GetLookupIdOk
 
-`func (o *InlineResponse20045) GetSummaryIdOk() (*string, bool)`
+`func (o *InlineResponse20045) GetLookupIdOk() (*string, bool)`
 
-GetSummaryIdOk returns a tuple with the SummaryId field if it's non-nil, zero value otherwise
+GetLookupIdOk returns a tuple with the LookupId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSummaryId
+### SetLookupId
 
-`func (o *InlineResponse20045) SetSummaryId(v string)`
+`func (o *InlineResponse20045) SetLookupId(v string)`
 
-SetSummaryId sets SummaryId field to given value.
+SetLookupId sets LookupId field to given value.
 
-### HasSummaryId
+### HasLookupId
 
-`func (o *InlineResponse20045) HasSummaryId() bool`
+`func (o *InlineResponse20045) HasLookupId() bool`
 
-HasSummaryId returns a boolean if a field has been set.
+HasLookupId returns a boolean if a field has been set.
 
 ### GetUrl
 
@@ -79,6 +80,31 @@ SetUrl sets Url field to given value.
 
 HasUrl returns a boolean if a field has been set.
 
+### GetRequest
+
+`func (o *InlineResponse20045) GetRequest() InlineResponse20113Request`
+
+GetRequest returns the Request field if non-nil, zero value otherwise.
+
+### GetRequestOk
+
+`func (o *InlineResponse20045) GetRequestOk() (*InlineResponse20113Request, bool)`
+
+GetRequestOk returns a tuple with the Request field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRequest
+
+`func (o *InlineResponse20045) SetRequest(v InlineResponse20113Request)`
+
+SetRequest sets Request field to given value.
+
+### HasRequest
+
+`func (o *InlineResponse20045) HasRequest() bool`
+
+HasRequest returns a boolean if a field has been set.
+
 ### GetStatus
 
 `func (o *InlineResponse20045) GetStatus() string`
@@ -104,30 +130,30 @@ SetStatus sets Status field to given value.
 
 HasStatus returns a boolean if a field has been set.
 
-### GetCounts
+### GetEntries
 
-`func (o *InlineResponse20045) GetCounts() InlineResponse20045Counts`
+`func (o *InlineResponse20045) GetEntries() []InlineResponse20045Entries`
 
-GetCounts returns the Counts field if non-nil, zero value otherwise.
+GetEntries returns the Entries field if non-nil, zero value otherwise.
 
-### GetCountsOk
+### GetEntriesOk
 
-`func (o *InlineResponse20045) GetCountsOk() (*InlineResponse20045Counts, bool)`
+`func (o *InlineResponse20045) GetEntriesOk() (*[]InlineResponse20045Entries, bool)`
 
-GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
+GetEntriesOk returns a tuple with the Entries field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCounts
+### SetEntries
 
-`func (o *InlineResponse20045) SetCounts(v InlineResponse20045Counts)`
+`func (o *InlineResponse20045) SetEntries(v []InlineResponse20045Entries)`
 
-SetCounts sets Counts field to given value.
+SetEntries sets Entries field to given value.
 
-### HasCounts
+### HasEntries
 
-`func (o *InlineResponse20045) HasCounts() bool`
+`func (o *InlineResponse20045) HasEntries() bool`
 
-HasCounts returns a boolean if a field has been set.
+HasEntries returns a boolean if a field has been set.
 
 ### GetErrors
 

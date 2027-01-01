@@ -4,14 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | Name of the firewall ruleset | 
-**Description** | Pointer to **string** | Description of the firewall ruleset | [optional] 
+**NetworkIds** | **[]string** | A list of network IDs to remove from the network group | 
 
 ## Methods
 
 ### NewInlineObject342
 
-`func NewInlineObject342(name string, ) *InlineObject342`
+`func NewInlineObject342(networkIds []string, ) *InlineObject342`
 
 NewInlineObject342 instantiates a new InlineObject342 object
 This constructor will assign default values to properties that have it defined,
@@ -26,50 +25,25 @@ NewInlineObject342WithDefaults instantiates a new InlineObject342 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetNetworkIds
 
-`func (o *InlineObject342) GetName() string`
+`func (o *InlineObject342) GetNetworkIds() []string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetNetworkIds returns the NetworkIds field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetNetworkIdsOk
 
-`func (o *InlineObject342) GetNameOk() (*string, bool)`
+`func (o *InlineObject342) GetNetworkIdsOk() (*[]string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetNetworkIdsOk returns a tuple with the NetworkIds field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetNetworkIds
 
-`func (o *InlineObject342) SetName(v string)`
+`func (o *InlineObject342) SetNetworkIds(v []string)`
 
-SetName sets Name field to given value.
+SetNetworkIds sets NetworkIds field to given value.
 
-
-### GetDescription
-
-`func (o *InlineObject342) GetDescription() string`
-
-GetDescription returns the Description field if non-nil, zero value otherwise.
-
-### GetDescriptionOk
-
-`func (o *InlineObject342) GetDescriptionOk() (*string, bool)`
-
-GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDescription
-
-`func (o *InlineObject342) SetDescription(v string)`
-
-SetDescription sets Description field to given value.
-
-### HasDescription
-
-`func (o *InlineObject342) HasDescription() bool`
-
-HasDescription returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

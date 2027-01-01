@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | [**[]InlineResponse200346Items**](InlineResponse200346Items.md) | Dashboard settings configured between MCG clusters and networks | 
-**Meta** | [**InlineResponse200342Meta**](InlineResponse200342Meta.md) |  | 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200346Items**](InlineResponse200346Items.md) | Wireless coverage successes and failures by network. | [optional] 
 
 ## Methods
 
 ### NewInlineResponse200346
 
-`func NewInlineResponse200346(items []InlineResponse200346Items, meta InlineResponse200342Meta, ) *InlineResponse200346`
+`func NewInlineResponse200346() *InlineResponse200346`
 
 NewInlineResponse200346 instantiates a new InlineResponse200346 object
 This constructor will assign default values to properties that have it defined,
@@ -25,6 +25,31 @@ will change when the set of required properties is changed
 NewInlineResponse200346WithDefaults instantiates a new InlineResponse200346 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
+
+### GetMeta
+
+`func (o *InlineResponse200346) GetMeta() InlineResponse200288Meta`
+
+GetMeta returns the Meta field if non-nil, zero value otherwise.
+
+### GetMetaOk
+
+`func (o *InlineResponse200346) GetMetaOk() (*InlineResponse200288Meta, bool)`
+
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMeta
+
+`func (o *InlineResponse200346) SetMeta(v InlineResponse200288Meta)`
+
+SetMeta sets Meta field to given value.
+
+### HasMeta
+
+`func (o *InlineResponse200346) HasMeta() bool`
+
+HasMeta returns a boolean if a field has been set.
 
 ### GetItems
 
@@ -45,26 +70,11 @@ and a boolean to check if the value has been set.
 
 SetItems sets Items field to given value.
 
+### HasItems
 
-### GetMeta
+`func (o *InlineResponse200346) HasItems() bool`
 
-`func (o *InlineResponse200346) GetMeta() InlineResponse200342Meta`
-
-GetMeta returns the Meta field if non-nil, zero value otherwise.
-
-### GetMetaOk
-
-`func (o *InlineResponse200346) GetMetaOk() (*InlineResponse200342Meta, bool)`
-
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMeta
-
-`func (o *InlineResponse200346) SetMeta(v InlineResponse200342Meta)`
-
-SetMeta sets Meta field to given value.
-
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

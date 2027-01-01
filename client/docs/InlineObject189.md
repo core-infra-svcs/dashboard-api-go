@@ -4,25 +4,26 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**DhcpMode** | Pointer to **string** | The DHCP mode options for the switch stack interface         (&#39;dhcpDisabled&#39;, &#39;dhcpRelay&#39; or &#39;dhcpServer&#39;) | [optional] 
-**DhcpRelayServerIps** | Pointer to **[]string** | The DHCP relay server IPs to which DHCP packets would get relayed for the switch stack interface | [optional] 
-**DhcpLeaseTime** | Pointer to **string** | The DHCP lease time config for the dhcp server running on switch stack interface         (&#39;30 minutes&#39;, &#39;1 hour&#39;, &#39;4 hours&#39;, &#39;12 hours&#39;, &#39;1 day&#39; or &#39;1 week&#39;) | [optional] 
-**DnsNameserversOption** | Pointer to **string** | The DHCP name server option for the dhcp server running on the switch stack interface         (&#39;googlePublicDns&#39;, &#39;openDns&#39; or &#39;custom&#39;) | [optional] 
-**DnsCustomNameservers** | Pointer to **[]string** | The DHCP name server IPs when DHCP name server option is &#39;         custom&#39; | [optional] 
-**BootOptionsEnabled** | Pointer to **bool** | Enable DHCP boot options to provide PXE boot options configs for the dhcp server running on the switch         stack interface | [optional] 
-**BootNextServer** | Pointer to **string** | The PXE boot server IP for the DHCP server running on the switch stack interface | [optional] 
-**BootFileName** | Pointer to **string** | The PXE boot server file name for the DHCP server running on the switch stack interface | [optional] 
-**DhcpOptions** | Pointer to [**[]DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpDhcpOptions**](DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpDhcpOptions.md) | Array of DHCP options consisting of code, type and value for the DHCP server running on the         switch stack interface | [optional] 
-**ReservedIpRanges** | Pointer to [**[]DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpReservedIpRanges**](DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpReservedIpRanges.md) | Array of DHCP reserved IP assignments for the DHCP server running on the switch stack interface | [optional] 
-**FixedIpAssignments** | Pointer to [**[]DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpFixedIpAssignments**](DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpFixedIpAssignments.md) | Array of DHCP fixed IP assignments for the DHCP server running on the switch stack interface | [optional] 
-**DhcpDefaultRouterIps** | Pointer to **string** | The DHCP default router IPs for the DHCP server running on the switch stack interface | [optional] 
-**DhcpDomainName** | Pointer to **NullableString** | The DHCP domain name for the DHCP server running on the switch stack interface | [optional] 
+**Name** | **string** | A friendly name or description for the interface or VLAN (max length 128 characters). | 
+**Mode** | Pointer to **string** | L3 Interface mode, can be one of &#39;vlan&#39;, &#39;routed&#39;, &#39;loopback&#39;, or &#39;oob_management&#39;. Default is &#39;vlan&#39;. IOS XE firmware 17.18 or higher is required for &#39;routed&#39; mode; IOS XE firmware 26.1.2 or higher is required for &#39;oob_management&#39; mode. | [optional] 
+**Subnet** | Pointer to **NullableString** | The network that this L3 interface is on, in CIDR notation (ex. 10.1.1.0/24). | [optional] 
+**SwitchPortId** | Pointer to **NullableString** | Switch Port ID when in Routed mode (IOS XE firmware 17.18 or higher required) | [optional] 
+**InterfaceIp** | Pointer to **NullableString** | The IP address that will be used for Layer 3 routing on this VLAN or subnet. This cannot be the same         as the device management IP. | [optional] 
+**Mtu** | Pointer to **NullableInt32** | The interface MTU. Applies to native switch layer 3 interfaces, including VLAN and routed modes. | [optional] 
+**MulticastRouting** | Pointer to **string** | Enable multicast support if, multicast routing between VLANs is required. Options are:         &#39;disabled&#39;, &#39;enabled&#39; or &#39;IGMP snooping querier&#39;. Default is &#39;disabled&#39;. | [optional] 
+**VlanId** | Pointer to **NullableInt32** | The VLAN this L3 interface is on. VLAN must be between 1 and 4094. | [optional] 
+**DefaultGateway** | Pointer to **string** | The next hop for any traffic that isn&#39;t going to a directly connected subnet or over a static route.         This IP address must exist in a subnet with a L3 interface. Required if this is the first IPv4 interface. | [optional] 
+**OspfSettings** | Pointer to [**DevicesSerialSwitchRoutingInterfacesOspfSettings1**](DevicesSerialSwitchRoutingInterfacesOspfSettings1.md) |  | [optional] 
+**Ipv6** | Pointer to [**DevicesSerialSwitchRoutingInterfacesIpv61**](DevicesSerialSwitchRoutingInterfacesIpv61.md) |  | [optional] 
+**Vrf** | Pointer to [**DevicesSerialSwitchRoutingInterfacesVrf1**](DevicesSerialSwitchRoutingInterfacesVrf1.md) |  | [optional] 
+**Loopback** | Pointer to **map[string]interface{}** | The loopback settings of the interface. | [optional] 
+**BidirectionalForwardingDetection** | Pointer to [**DevicesSerialSwitchRoutingInterfacesBidirectionalForwardingDetection**](DevicesSerialSwitchRoutingInterfacesBidirectionalForwardingDetection.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineObject189
 
-`func NewInlineObject189() *InlineObject189`
+`func NewInlineObject189(name string, ) *InlineObject189`
 
 NewInlineObject189 instantiates a new InlineObject189 object
 This constructor will assign default values to properties that have it defined,
@@ -37,341 +38,401 @@ NewInlineObject189WithDefaults instantiates a new InlineObject189 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDhcpMode
+### GetName
 
-`func (o *InlineObject189) GetDhcpMode() string`
+`func (o *InlineObject189) GetName() string`
 
-GetDhcpMode returns the DhcpMode field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetDhcpModeOk
+### GetNameOk
 
-`func (o *InlineObject189) GetDhcpModeOk() (*string, bool)`
+`func (o *InlineObject189) GetNameOk() (*string, bool)`
 
-GetDhcpModeOk returns a tuple with the DhcpMode field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDhcpMode
+### SetName
 
-`func (o *InlineObject189) SetDhcpMode(v string)`
+`func (o *InlineObject189) SetName(v string)`
 
-SetDhcpMode sets DhcpMode field to given value.
+SetName sets Name field to given value.
 
-### HasDhcpMode
 
-`func (o *InlineObject189) HasDhcpMode() bool`
+### GetMode
 
-HasDhcpMode returns a boolean if a field has been set.
+`func (o *InlineObject189) GetMode() string`
 
-### GetDhcpRelayServerIps
+GetMode returns the Mode field if non-nil, zero value otherwise.
 
-`func (o *InlineObject189) GetDhcpRelayServerIps() []string`
+### GetModeOk
 
-GetDhcpRelayServerIps returns the DhcpRelayServerIps field if non-nil, zero value otherwise.
+`func (o *InlineObject189) GetModeOk() (*string, bool)`
 
-### GetDhcpRelayServerIpsOk
-
-`func (o *InlineObject189) GetDhcpRelayServerIpsOk() (*[]string, bool)`
-
-GetDhcpRelayServerIpsOk returns a tuple with the DhcpRelayServerIps field if it's non-nil, zero value otherwise
+GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDhcpRelayServerIps
+### SetMode
 
-`func (o *InlineObject189) SetDhcpRelayServerIps(v []string)`
+`func (o *InlineObject189) SetMode(v string)`
 
-SetDhcpRelayServerIps sets DhcpRelayServerIps field to given value.
+SetMode sets Mode field to given value.
 
-### HasDhcpRelayServerIps
+### HasMode
 
-`func (o *InlineObject189) HasDhcpRelayServerIps() bool`
+`func (o *InlineObject189) HasMode() bool`
 
-HasDhcpRelayServerIps returns a boolean if a field has been set.
+HasMode returns a boolean if a field has been set.
 
-### GetDhcpLeaseTime
+### GetSubnet
 
-`func (o *InlineObject189) GetDhcpLeaseTime() string`
+`func (o *InlineObject189) GetSubnet() string`
 
-GetDhcpLeaseTime returns the DhcpLeaseTime field if non-nil, zero value otherwise.
+GetSubnet returns the Subnet field if non-nil, zero value otherwise.
 
-### GetDhcpLeaseTimeOk
+### GetSubnetOk
 
-`func (o *InlineObject189) GetDhcpLeaseTimeOk() (*string, bool)`
+`func (o *InlineObject189) GetSubnetOk() (*string, bool)`
 
-GetDhcpLeaseTimeOk returns a tuple with the DhcpLeaseTime field if it's non-nil, zero value otherwise
+GetSubnetOk returns a tuple with the Subnet field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDhcpLeaseTime
+### SetSubnet
 
-`func (o *InlineObject189) SetDhcpLeaseTime(v string)`
+`func (o *InlineObject189) SetSubnet(v string)`
 
-SetDhcpLeaseTime sets DhcpLeaseTime field to given value.
+SetSubnet sets Subnet field to given value.
 
-### HasDhcpLeaseTime
+### HasSubnet
 
-`func (o *InlineObject189) HasDhcpLeaseTime() bool`
+`func (o *InlineObject189) HasSubnet() bool`
 
-HasDhcpLeaseTime returns a boolean if a field has been set.
+HasSubnet returns a boolean if a field has been set.
 
-### GetDnsNameserversOption
+### SetSubnetNil
 
-`func (o *InlineObject189) GetDnsNameserversOption() string`
+`func (o *InlineObject189) SetSubnetNil(b bool)`
 
-GetDnsNameserversOption returns the DnsNameserversOption field if non-nil, zero value otherwise.
+ SetSubnetNil sets the value for Subnet to be an explicit nil
 
-### GetDnsNameserversOptionOk
+### UnsetSubnet
+`func (o *InlineObject189) UnsetSubnet()`
 
-`func (o *InlineObject189) GetDnsNameserversOptionOk() (*string, bool)`
+UnsetSubnet ensures that no value is present for Subnet, not even an explicit nil
+### GetSwitchPortId
 
-GetDnsNameserversOptionOk returns a tuple with the DnsNameserversOption field if it's non-nil, zero value otherwise
+`func (o *InlineObject189) GetSwitchPortId() string`
+
+GetSwitchPortId returns the SwitchPortId field if non-nil, zero value otherwise.
+
+### GetSwitchPortIdOk
+
+`func (o *InlineObject189) GetSwitchPortIdOk() (*string, bool)`
+
+GetSwitchPortIdOk returns a tuple with the SwitchPortId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDnsNameserversOption
+### SetSwitchPortId
 
-`func (o *InlineObject189) SetDnsNameserversOption(v string)`
+`func (o *InlineObject189) SetSwitchPortId(v string)`
 
-SetDnsNameserversOption sets DnsNameserversOption field to given value.
+SetSwitchPortId sets SwitchPortId field to given value.
 
-### HasDnsNameserversOption
+### HasSwitchPortId
 
-`func (o *InlineObject189) HasDnsNameserversOption() bool`
+`func (o *InlineObject189) HasSwitchPortId() bool`
 
-HasDnsNameserversOption returns a boolean if a field has been set.
+HasSwitchPortId returns a boolean if a field has been set.
 
-### GetDnsCustomNameservers
+### SetSwitchPortIdNil
 
-`func (o *InlineObject189) GetDnsCustomNameservers() []string`
+`func (o *InlineObject189) SetSwitchPortIdNil(b bool)`
 
-GetDnsCustomNameservers returns the DnsCustomNameservers field if non-nil, zero value otherwise.
+ SetSwitchPortIdNil sets the value for SwitchPortId to be an explicit nil
 
-### GetDnsCustomNameserversOk
+### UnsetSwitchPortId
+`func (o *InlineObject189) UnsetSwitchPortId()`
 
-`func (o *InlineObject189) GetDnsCustomNameserversOk() (*[]string, bool)`
+UnsetSwitchPortId ensures that no value is present for SwitchPortId, not even an explicit nil
+### GetInterfaceIp
 
-GetDnsCustomNameserversOk returns a tuple with the DnsCustomNameservers field if it's non-nil, zero value otherwise
+`func (o *InlineObject189) GetInterfaceIp() string`
+
+GetInterfaceIp returns the InterfaceIp field if non-nil, zero value otherwise.
+
+### GetInterfaceIpOk
+
+`func (o *InlineObject189) GetInterfaceIpOk() (*string, bool)`
+
+GetInterfaceIpOk returns a tuple with the InterfaceIp field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDnsCustomNameservers
+### SetInterfaceIp
 
-`func (o *InlineObject189) SetDnsCustomNameservers(v []string)`
+`func (o *InlineObject189) SetInterfaceIp(v string)`
 
-SetDnsCustomNameservers sets DnsCustomNameservers field to given value.
+SetInterfaceIp sets InterfaceIp field to given value.
 
-### HasDnsCustomNameservers
+### HasInterfaceIp
 
-`func (o *InlineObject189) HasDnsCustomNameservers() bool`
+`func (o *InlineObject189) HasInterfaceIp() bool`
 
-HasDnsCustomNameservers returns a boolean if a field has been set.
+HasInterfaceIp returns a boolean if a field has been set.
 
-### GetBootOptionsEnabled
+### SetInterfaceIpNil
 
-`func (o *InlineObject189) GetBootOptionsEnabled() bool`
+`func (o *InlineObject189) SetInterfaceIpNil(b bool)`
 
-GetBootOptionsEnabled returns the BootOptionsEnabled field if non-nil, zero value otherwise.
+ SetInterfaceIpNil sets the value for InterfaceIp to be an explicit nil
 
-### GetBootOptionsEnabledOk
+### UnsetInterfaceIp
+`func (o *InlineObject189) UnsetInterfaceIp()`
 
-`func (o *InlineObject189) GetBootOptionsEnabledOk() (*bool, bool)`
+UnsetInterfaceIp ensures that no value is present for InterfaceIp, not even an explicit nil
+### GetMtu
 
-GetBootOptionsEnabledOk returns a tuple with the BootOptionsEnabled field if it's non-nil, zero value otherwise
+`func (o *InlineObject189) GetMtu() int32`
+
+GetMtu returns the Mtu field if non-nil, zero value otherwise.
+
+### GetMtuOk
+
+`func (o *InlineObject189) GetMtuOk() (*int32, bool)`
+
+GetMtuOk returns a tuple with the Mtu field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBootOptionsEnabled
+### SetMtu
 
-`func (o *InlineObject189) SetBootOptionsEnabled(v bool)`
+`func (o *InlineObject189) SetMtu(v int32)`
 
-SetBootOptionsEnabled sets BootOptionsEnabled field to given value.
+SetMtu sets Mtu field to given value.
 
-### HasBootOptionsEnabled
+### HasMtu
 
-`func (o *InlineObject189) HasBootOptionsEnabled() bool`
+`func (o *InlineObject189) HasMtu() bool`
 
-HasBootOptionsEnabled returns a boolean if a field has been set.
+HasMtu returns a boolean if a field has been set.
 
-### GetBootNextServer
+### SetMtuNil
 
-`func (o *InlineObject189) GetBootNextServer() string`
+`func (o *InlineObject189) SetMtuNil(b bool)`
 
-GetBootNextServer returns the BootNextServer field if non-nil, zero value otherwise.
+ SetMtuNil sets the value for Mtu to be an explicit nil
 
-### GetBootNextServerOk
+### UnsetMtu
+`func (o *InlineObject189) UnsetMtu()`
 
-`func (o *InlineObject189) GetBootNextServerOk() (*string, bool)`
+UnsetMtu ensures that no value is present for Mtu, not even an explicit nil
+### GetMulticastRouting
 
-GetBootNextServerOk returns a tuple with the BootNextServer field if it's non-nil, zero value otherwise
+`func (o *InlineObject189) GetMulticastRouting() string`
+
+GetMulticastRouting returns the MulticastRouting field if non-nil, zero value otherwise.
+
+### GetMulticastRoutingOk
+
+`func (o *InlineObject189) GetMulticastRoutingOk() (*string, bool)`
+
+GetMulticastRoutingOk returns a tuple with the MulticastRouting field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBootNextServer
+### SetMulticastRouting
 
-`func (o *InlineObject189) SetBootNextServer(v string)`
+`func (o *InlineObject189) SetMulticastRouting(v string)`
 
-SetBootNextServer sets BootNextServer field to given value.
+SetMulticastRouting sets MulticastRouting field to given value.
 
-### HasBootNextServer
+### HasMulticastRouting
 
-`func (o *InlineObject189) HasBootNextServer() bool`
+`func (o *InlineObject189) HasMulticastRouting() bool`
 
-HasBootNextServer returns a boolean if a field has been set.
+HasMulticastRouting returns a boolean if a field has been set.
 
-### GetBootFileName
+### GetVlanId
 
-`func (o *InlineObject189) GetBootFileName() string`
+`func (o *InlineObject189) GetVlanId() int32`
 
-GetBootFileName returns the BootFileName field if non-nil, zero value otherwise.
+GetVlanId returns the VlanId field if non-nil, zero value otherwise.
 
-### GetBootFileNameOk
+### GetVlanIdOk
 
-`func (o *InlineObject189) GetBootFileNameOk() (*string, bool)`
+`func (o *InlineObject189) GetVlanIdOk() (*int32, bool)`
 
-GetBootFileNameOk returns a tuple with the BootFileName field if it's non-nil, zero value otherwise
+GetVlanIdOk returns a tuple with the VlanId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBootFileName
+### SetVlanId
 
-`func (o *InlineObject189) SetBootFileName(v string)`
+`func (o *InlineObject189) SetVlanId(v int32)`
 
-SetBootFileName sets BootFileName field to given value.
+SetVlanId sets VlanId field to given value.
 
-### HasBootFileName
+### HasVlanId
 
-`func (o *InlineObject189) HasBootFileName() bool`
+`func (o *InlineObject189) HasVlanId() bool`
 
-HasBootFileName returns a boolean if a field has been set.
+HasVlanId returns a boolean if a field has been set.
 
-### GetDhcpOptions
+### SetVlanIdNil
 
-`func (o *InlineObject189) GetDhcpOptions() []DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpDhcpOptions`
+`func (o *InlineObject189) SetVlanIdNil(b bool)`
 
-GetDhcpOptions returns the DhcpOptions field if non-nil, zero value otherwise.
+ SetVlanIdNil sets the value for VlanId to be an explicit nil
 
-### GetDhcpOptionsOk
+### UnsetVlanId
+`func (o *InlineObject189) UnsetVlanId()`
 
-`func (o *InlineObject189) GetDhcpOptionsOk() (*[]DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpDhcpOptions, bool)`
+UnsetVlanId ensures that no value is present for VlanId, not even an explicit nil
+### GetDefaultGateway
 
-GetDhcpOptionsOk returns a tuple with the DhcpOptions field if it's non-nil, zero value otherwise
+`func (o *InlineObject189) GetDefaultGateway() string`
+
+GetDefaultGateway returns the DefaultGateway field if non-nil, zero value otherwise.
+
+### GetDefaultGatewayOk
+
+`func (o *InlineObject189) GetDefaultGatewayOk() (*string, bool)`
+
+GetDefaultGatewayOk returns a tuple with the DefaultGateway field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDhcpOptions
+### SetDefaultGateway
 
-`func (o *InlineObject189) SetDhcpOptions(v []DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpDhcpOptions)`
+`func (o *InlineObject189) SetDefaultGateway(v string)`
 
-SetDhcpOptions sets DhcpOptions field to given value.
+SetDefaultGateway sets DefaultGateway field to given value.
 
-### HasDhcpOptions
+### HasDefaultGateway
 
-`func (o *InlineObject189) HasDhcpOptions() bool`
+`func (o *InlineObject189) HasDefaultGateway() bool`
 
-HasDhcpOptions returns a boolean if a field has been set.
+HasDefaultGateway returns a boolean if a field has been set.
 
-### GetReservedIpRanges
+### GetOspfSettings
 
-`func (o *InlineObject189) GetReservedIpRanges() []DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpReservedIpRanges`
+`func (o *InlineObject189) GetOspfSettings() DevicesSerialSwitchRoutingInterfacesOspfSettings1`
 
-GetReservedIpRanges returns the ReservedIpRanges field if non-nil, zero value otherwise.
+GetOspfSettings returns the OspfSettings field if non-nil, zero value otherwise.
 
-### GetReservedIpRangesOk
+### GetOspfSettingsOk
 
-`func (o *InlineObject189) GetReservedIpRangesOk() (*[]DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpReservedIpRanges, bool)`
+`func (o *InlineObject189) GetOspfSettingsOk() (*DevicesSerialSwitchRoutingInterfacesOspfSettings1, bool)`
 
-GetReservedIpRangesOk returns a tuple with the ReservedIpRanges field if it's non-nil, zero value otherwise
+GetOspfSettingsOk returns a tuple with the OspfSettings field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetReservedIpRanges
+### SetOspfSettings
 
-`func (o *InlineObject189) SetReservedIpRanges(v []DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpReservedIpRanges)`
+`func (o *InlineObject189) SetOspfSettings(v DevicesSerialSwitchRoutingInterfacesOspfSettings1)`
 
-SetReservedIpRanges sets ReservedIpRanges field to given value.
+SetOspfSettings sets OspfSettings field to given value.
 
-### HasReservedIpRanges
+### HasOspfSettings
 
-`func (o *InlineObject189) HasReservedIpRanges() bool`
+`func (o *InlineObject189) HasOspfSettings() bool`
 
-HasReservedIpRanges returns a boolean if a field has been set.
+HasOspfSettings returns a boolean if a field has been set.
 
-### GetFixedIpAssignments
+### GetIpv6
 
-`func (o *InlineObject189) GetFixedIpAssignments() []DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpFixedIpAssignments`
+`func (o *InlineObject189) GetIpv6() DevicesSerialSwitchRoutingInterfacesIpv61`
 
-GetFixedIpAssignments returns the FixedIpAssignments field if non-nil, zero value otherwise.
+GetIpv6 returns the Ipv6 field if non-nil, zero value otherwise.
 
-### GetFixedIpAssignmentsOk
+### GetIpv6Ok
 
-`func (o *InlineObject189) GetFixedIpAssignmentsOk() (*[]DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpFixedIpAssignments, bool)`
+`func (o *InlineObject189) GetIpv6Ok() (*DevicesSerialSwitchRoutingInterfacesIpv61, bool)`
 
-GetFixedIpAssignmentsOk returns a tuple with the FixedIpAssignments field if it's non-nil, zero value otherwise
+GetIpv6Ok returns a tuple with the Ipv6 field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFixedIpAssignments
+### SetIpv6
 
-`func (o *InlineObject189) SetFixedIpAssignments(v []DevicesSerialSwitchRoutingInterfacesInterfaceIdDhcpFixedIpAssignments)`
+`func (o *InlineObject189) SetIpv6(v DevicesSerialSwitchRoutingInterfacesIpv61)`
 
-SetFixedIpAssignments sets FixedIpAssignments field to given value.
+SetIpv6 sets Ipv6 field to given value.
 
-### HasFixedIpAssignments
+### HasIpv6
 
-`func (o *InlineObject189) HasFixedIpAssignments() bool`
+`func (o *InlineObject189) HasIpv6() bool`
 
-HasFixedIpAssignments returns a boolean if a field has been set.
+HasIpv6 returns a boolean if a field has been set.
 
-### GetDhcpDefaultRouterIps
+### GetVrf
 
-`func (o *InlineObject189) GetDhcpDefaultRouterIps() string`
+`func (o *InlineObject189) GetVrf() DevicesSerialSwitchRoutingInterfacesVrf1`
 
-GetDhcpDefaultRouterIps returns the DhcpDefaultRouterIps field if non-nil, zero value otherwise.
+GetVrf returns the Vrf field if non-nil, zero value otherwise.
 
-### GetDhcpDefaultRouterIpsOk
+### GetVrfOk
 
-`func (o *InlineObject189) GetDhcpDefaultRouterIpsOk() (*string, bool)`
+`func (o *InlineObject189) GetVrfOk() (*DevicesSerialSwitchRoutingInterfacesVrf1, bool)`
 
-GetDhcpDefaultRouterIpsOk returns a tuple with the DhcpDefaultRouterIps field if it's non-nil, zero value otherwise
+GetVrfOk returns a tuple with the Vrf field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDhcpDefaultRouterIps
+### SetVrf
 
-`func (o *InlineObject189) SetDhcpDefaultRouterIps(v string)`
+`func (o *InlineObject189) SetVrf(v DevicesSerialSwitchRoutingInterfacesVrf1)`
 
-SetDhcpDefaultRouterIps sets DhcpDefaultRouterIps field to given value.
+SetVrf sets Vrf field to given value.
 
-### HasDhcpDefaultRouterIps
+### HasVrf
 
-`func (o *InlineObject189) HasDhcpDefaultRouterIps() bool`
+`func (o *InlineObject189) HasVrf() bool`
 
-HasDhcpDefaultRouterIps returns a boolean if a field has been set.
+HasVrf returns a boolean if a field has been set.
 
-### GetDhcpDomainName
+### GetLoopback
 
-`func (o *InlineObject189) GetDhcpDomainName() string`
+`func (o *InlineObject189) GetLoopback() map[string]interface{}`
 
-GetDhcpDomainName returns the DhcpDomainName field if non-nil, zero value otherwise.
+GetLoopback returns the Loopback field if non-nil, zero value otherwise.
 
-### GetDhcpDomainNameOk
+### GetLoopbackOk
 
-`func (o *InlineObject189) GetDhcpDomainNameOk() (*string, bool)`
+`func (o *InlineObject189) GetLoopbackOk() (*map[string]interface{}, bool)`
 
-GetDhcpDomainNameOk returns a tuple with the DhcpDomainName field if it's non-nil, zero value otherwise
+GetLoopbackOk returns a tuple with the Loopback field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDhcpDomainName
+### SetLoopback
 
-`func (o *InlineObject189) SetDhcpDomainName(v string)`
+`func (o *InlineObject189) SetLoopback(v map[string]interface{})`
 
-SetDhcpDomainName sets DhcpDomainName field to given value.
+SetLoopback sets Loopback field to given value.
 
-### HasDhcpDomainName
+### HasLoopback
 
-`func (o *InlineObject189) HasDhcpDomainName() bool`
+`func (o *InlineObject189) HasLoopback() bool`
 
-HasDhcpDomainName returns a boolean if a field has been set.
+HasLoopback returns a boolean if a field has been set.
 
-### SetDhcpDomainNameNil
+### GetBidirectionalForwardingDetection
 
-`func (o *InlineObject189) SetDhcpDomainNameNil(b bool)`
+`func (o *InlineObject189) GetBidirectionalForwardingDetection() DevicesSerialSwitchRoutingInterfacesBidirectionalForwardingDetection`
 
- SetDhcpDomainNameNil sets the value for DhcpDomainName to be an explicit nil
+GetBidirectionalForwardingDetection returns the BidirectionalForwardingDetection field if non-nil, zero value otherwise.
 
-### UnsetDhcpDomainName
-`func (o *InlineObject189) UnsetDhcpDomainName()`
+### GetBidirectionalForwardingDetectionOk
 
-UnsetDhcpDomainName ensures that no value is present for DhcpDomainName, not even an explicit nil
+`func (o *InlineObject189) GetBidirectionalForwardingDetectionOk() (*DevicesSerialSwitchRoutingInterfacesBidirectionalForwardingDetection, bool)`
+
+GetBidirectionalForwardingDetectionOk returns a tuple with the BidirectionalForwardingDetection field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetBidirectionalForwardingDetection
+
+`func (o *InlineObject189) SetBidirectionalForwardingDetection(v DevicesSerialSwitchRoutingInterfacesBidirectionalForwardingDetection)`
+
+SetBidirectionalForwardingDetection sets BidirectionalForwardingDetection field to given value.
+
+### HasBidirectionalForwardingDetection
+
+`func (o *InlineObject189) HasBidirectionalForwardingDetection() bool`
+
+HasBidirectionalForwardingDetection returns a boolean if a field has been set.
+
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
 

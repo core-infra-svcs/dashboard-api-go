@@ -4,7 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Success** | Pointer to **bool** | Whether the update succeeded | [optional] 
+**Meta** | Pointer to [**InlineResponse200288Meta**](InlineResponse200288Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200335Items**](InlineResponse200335Items.md) | Wired connection successes and failures by network. | [optional] 
 
 ## Methods
 
@@ -25,30 +26,55 @@ NewInlineResponse200335WithDefaults instantiates a new InlineResponse200335 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSuccess
+### GetMeta
 
-`func (o *InlineResponse200335) GetSuccess() bool`
+`func (o *InlineResponse200335) GetMeta() InlineResponse200288Meta`
 
-GetSuccess returns the Success field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetSuccessOk
+### GetMetaOk
 
-`func (o *InlineResponse200335) GetSuccessOk() (*bool, bool)`
+`func (o *InlineResponse200335) GetMetaOk() (*InlineResponse200288Meta, bool)`
 
-GetSuccessOk returns a tuple with the Success field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSuccess
+### SetMeta
 
-`func (o *InlineResponse200335) SetSuccess(v bool)`
+`func (o *InlineResponse200335) SetMeta(v InlineResponse200288Meta)`
 
-SetSuccess sets Success field to given value.
+SetMeta sets Meta field to given value.
 
-### HasSuccess
+### HasMeta
 
-`func (o *InlineResponse200335) HasSuccess() bool`
+`func (o *InlineResponse200335) HasMeta() bool`
 
-HasSuccess returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
+
+### GetItems
+
+`func (o *InlineResponse200335) GetItems() []InlineResponse200335Items`
+
+GetItems returns the Items field if non-nil, zero value otherwise.
+
+### GetItemsOk
+
+`func (o *InlineResponse200335) GetItemsOk() (*[]InlineResponse200335Items, bool)`
+
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetItems
+
+`func (o *InlineResponse200335) SetItems(v []InlineResponse200335Items)`
+
+SetItems sets Items field to given value.
+
+### HasItems
+
+`func (o *InlineResponse200335) HasItems() bool`
+
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

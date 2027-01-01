@@ -4,10 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | ID of the Switch stack | [optional] 
-**Name** | Pointer to **string** | The name af the new stack | [optional] 
-**Serials** | Pointer to **[]string** | An array of switch serials added to the stack | [optional] 
-**WorkflowId** | Pointer to **string** | ID of the workflow | [optional] 
+**Vlan** | Pointer to **int32** | Management VLAN | [optional] 
+**UseCombinedPower** | Pointer to **bool** | The use Combined Power as the default behavior of secondary power supplies on supported devices. | [optional] 
+**PowerExceptions** | Pointer to [**[]InlineResponse200211PowerExceptions**](InlineResponse200211PowerExceptions.md) | Exceptions on a per switch basis to \&quot;useCombinedPower\&quot; | [optional] 
+**UplinkClientSampling** | Pointer to [**InlineResponse200211UplinkClientSampling**](InlineResponse200211UplinkClientSampling.md) |  | [optional] 
+**MacBlocklist** | Pointer to [**InlineResponse200211MacBlocklist**](InlineResponse200211MacBlocklist.md) |  | [optional] 
+**ClientTracking** | Pointer to [**InlineResponse200211ClientTracking**](InlineResponse200211ClientTracking.md) |  | [optional] 
+**PortChannelFallback** | Pointer to **bool** | Enable port channel fallback on Catalyst MS switches. | [optional] 
+**UplinkSelection** | Pointer to [**InlineResponse200211UplinkSelection**](InlineResponse200211UplinkSelection.md) |  | [optional] 
 
 ## Methods
 
@@ -28,105 +32,205 @@ NewInlineResponse200211WithDefaults instantiates a new InlineResponse200211 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetVlan
 
-`func (o *InlineResponse200211) GetId() string`
+`func (o *InlineResponse200211) GetVlan() int32`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetVlan returns the Vlan field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetVlanOk
 
-`func (o *InlineResponse200211) GetIdOk() (*string, bool)`
+`func (o *InlineResponse200211) GetVlanOk() (*int32, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetVlanOk returns a tuple with the Vlan field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetVlan
 
-`func (o *InlineResponse200211) SetId(v string)`
+`func (o *InlineResponse200211) SetVlan(v int32)`
 
-SetId sets Id field to given value.
+SetVlan sets Vlan field to given value.
 
-### HasId
+### HasVlan
 
-`func (o *InlineResponse200211) HasId() bool`
+`func (o *InlineResponse200211) HasVlan() bool`
 
-HasId returns a boolean if a field has been set.
+HasVlan returns a boolean if a field has been set.
 
-### GetName
+### GetUseCombinedPower
 
-`func (o *InlineResponse200211) GetName() string`
+`func (o *InlineResponse200211) GetUseCombinedPower() bool`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetUseCombinedPower returns the UseCombinedPower field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetUseCombinedPowerOk
 
-`func (o *InlineResponse200211) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200211) GetUseCombinedPowerOk() (*bool, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetUseCombinedPowerOk returns a tuple with the UseCombinedPower field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetUseCombinedPower
 
-`func (o *InlineResponse200211) SetName(v string)`
+`func (o *InlineResponse200211) SetUseCombinedPower(v bool)`
 
-SetName sets Name field to given value.
+SetUseCombinedPower sets UseCombinedPower field to given value.
 
-### HasName
+### HasUseCombinedPower
 
-`func (o *InlineResponse200211) HasName() bool`
+`func (o *InlineResponse200211) HasUseCombinedPower() bool`
 
-HasName returns a boolean if a field has been set.
+HasUseCombinedPower returns a boolean if a field has been set.
 
-### GetSerials
+### GetPowerExceptions
 
-`func (o *InlineResponse200211) GetSerials() []string`
+`func (o *InlineResponse200211) GetPowerExceptions() []InlineResponse200211PowerExceptions`
 
-GetSerials returns the Serials field if non-nil, zero value otherwise.
+GetPowerExceptions returns the PowerExceptions field if non-nil, zero value otherwise.
 
-### GetSerialsOk
+### GetPowerExceptionsOk
 
-`func (o *InlineResponse200211) GetSerialsOk() (*[]string, bool)`
+`func (o *InlineResponse200211) GetPowerExceptionsOk() (*[]InlineResponse200211PowerExceptions, bool)`
 
-GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+GetPowerExceptionsOk returns a tuple with the PowerExceptions field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerials
+### SetPowerExceptions
 
-`func (o *InlineResponse200211) SetSerials(v []string)`
+`func (o *InlineResponse200211) SetPowerExceptions(v []InlineResponse200211PowerExceptions)`
 
-SetSerials sets Serials field to given value.
+SetPowerExceptions sets PowerExceptions field to given value.
 
-### HasSerials
+### HasPowerExceptions
 
-`func (o *InlineResponse200211) HasSerials() bool`
+`func (o *InlineResponse200211) HasPowerExceptions() bool`
 
-HasSerials returns a boolean if a field has been set.
+HasPowerExceptions returns a boolean if a field has been set.
 
-### GetWorkflowId
+### GetUplinkClientSampling
 
-`func (o *InlineResponse200211) GetWorkflowId() string`
+`func (o *InlineResponse200211) GetUplinkClientSampling() InlineResponse200211UplinkClientSampling`
 
-GetWorkflowId returns the WorkflowId field if non-nil, zero value otherwise.
+GetUplinkClientSampling returns the UplinkClientSampling field if non-nil, zero value otherwise.
 
-### GetWorkflowIdOk
+### GetUplinkClientSamplingOk
 
-`func (o *InlineResponse200211) GetWorkflowIdOk() (*string, bool)`
+`func (o *InlineResponse200211) GetUplinkClientSamplingOk() (*InlineResponse200211UplinkClientSampling, bool)`
 
-GetWorkflowIdOk returns a tuple with the WorkflowId field if it's non-nil, zero value otherwise
+GetUplinkClientSamplingOk returns a tuple with the UplinkClientSampling field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetWorkflowId
+### SetUplinkClientSampling
 
-`func (o *InlineResponse200211) SetWorkflowId(v string)`
+`func (o *InlineResponse200211) SetUplinkClientSampling(v InlineResponse200211UplinkClientSampling)`
 
-SetWorkflowId sets WorkflowId field to given value.
+SetUplinkClientSampling sets UplinkClientSampling field to given value.
 
-### HasWorkflowId
+### HasUplinkClientSampling
 
-`func (o *InlineResponse200211) HasWorkflowId() bool`
+`func (o *InlineResponse200211) HasUplinkClientSampling() bool`
 
-HasWorkflowId returns a boolean if a field has been set.
+HasUplinkClientSampling returns a boolean if a field has been set.
+
+### GetMacBlocklist
+
+`func (o *InlineResponse200211) GetMacBlocklist() InlineResponse200211MacBlocklist`
+
+GetMacBlocklist returns the MacBlocklist field if non-nil, zero value otherwise.
+
+### GetMacBlocklistOk
+
+`func (o *InlineResponse200211) GetMacBlocklistOk() (*InlineResponse200211MacBlocklist, bool)`
+
+GetMacBlocklistOk returns a tuple with the MacBlocklist field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetMacBlocklist
+
+`func (o *InlineResponse200211) SetMacBlocklist(v InlineResponse200211MacBlocklist)`
+
+SetMacBlocklist sets MacBlocklist field to given value.
+
+### HasMacBlocklist
+
+`func (o *InlineResponse200211) HasMacBlocklist() bool`
+
+HasMacBlocklist returns a boolean if a field has been set.
+
+### GetClientTracking
+
+`func (o *InlineResponse200211) GetClientTracking() InlineResponse200211ClientTracking`
+
+GetClientTracking returns the ClientTracking field if non-nil, zero value otherwise.
+
+### GetClientTrackingOk
+
+`func (o *InlineResponse200211) GetClientTrackingOk() (*InlineResponse200211ClientTracking, bool)`
+
+GetClientTrackingOk returns a tuple with the ClientTracking field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClientTracking
+
+`func (o *InlineResponse200211) SetClientTracking(v InlineResponse200211ClientTracking)`
+
+SetClientTracking sets ClientTracking field to given value.
+
+### HasClientTracking
+
+`func (o *InlineResponse200211) HasClientTracking() bool`
+
+HasClientTracking returns a boolean if a field has been set.
+
+### GetPortChannelFallback
+
+`func (o *InlineResponse200211) GetPortChannelFallback() bool`
+
+GetPortChannelFallback returns the PortChannelFallback field if non-nil, zero value otherwise.
+
+### GetPortChannelFallbackOk
+
+`func (o *InlineResponse200211) GetPortChannelFallbackOk() (*bool, bool)`
+
+GetPortChannelFallbackOk returns a tuple with the PortChannelFallback field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPortChannelFallback
+
+`func (o *InlineResponse200211) SetPortChannelFallback(v bool)`
+
+SetPortChannelFallback sets PortChannelFallback field to given value.
+
+### HasPortChannelFallback
+
+`func (o *InlineResponse200211) HasPortChannelFallback() bool`
+
+HasPortChannelFallback returns a boolean if a field has been set.
+
+### GetUplinkSelection
+
+`func (o *InlineResponse200211) GetUplinkSelection() InlineResponse200211UplinkSelection`
+
+GetUplinkSelection returns the UplinkSelection field if non-nil, zero value otherwise.
+
+### GetUplinkSelectionOk
+
+`func (o *InlineResponse200211) GetUplinkSelectionOk() (*InlineResponse200211UplinkSelection, bool)`
+
+GetUplinkSelectionOk returns a tuple with the UplinkSelection field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUplinkSelection
+
+`func (o *InlineResponse200211) SetUplinkSelection(v InlineResponse200211UplinkSelection)`
+
+SetUplinkSelection sets UplinkSelection field to given value.
+
+### HasUplinkSelection
+
+`func (o *InlineResponse200211) HasUplinkSelection() bool`
+
+HasUplinkSelection returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

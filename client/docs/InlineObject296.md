@@ -4,14 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**AuthorityId** | **string** | ID of the certificate authority to delete | 
-**Name** | **string** | Certificate authority name | 
+**AuthorityId** | **string** | ID of the certificate authority to trust. The CA must currently be untrusted. | 
 
 ## Methods
 
 ### NewInlineObject296
 
-`func NewInlineObject296(authorityId string, name string, ) *InlineObject296`
+`func NewInlineObject296(authorityId string, ) *InlineObject296`
 
 NewInlineObject296 instantiates a new InlineObject296 object
 This constructor will assign default values to properties that have it defined,
@@ -44,26 +43,6 @@ and a boolean to check if the value has been set.
 `func (o *InlineObject296) SetAuthorityId(v string)`
 
 SetAuthorityId sets AuthorityId field to given value.
-
-
-### GetName
-
-`func (o *InlineObject296) GetName() string`
-
-GetName returns the Name field if non-nil, zero value otherwise.
-
-### GetNameOk
-
-`func (o *InlineObject296) GetNameOk() (*string, bool)`
-
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetName
-
-`func (o *InlineObject296) SetName(v string)`
-
-SetName sets Name field to given value.
 
 
 

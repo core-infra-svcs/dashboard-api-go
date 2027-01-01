@@ -4,15 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Orders** | Pointer to **[]string** | The numbers of the orders that should be claimed | [optional] 
-**Serials** | Pointer to **[]string** | The serials of the devices that should be claimed | [optional] 
-**Licenses** | Pointer to [**[]OrganizationsOrganizationIdClaimLicenses**](OrganizationsOrganizationIdClaimLicenses.md) | The licenses that should be claimed | [optional] 
+**AuthorityId** | **string** | ID of the certificate authority to delete | 
+**Name** | **string** | Certificate authority name | 
 
 ## Methods
 
 ### NewInlineObject298
 
-`func NewInlineObject298() *InlineObject298`
+`func NewInlineObject298(authorityId string, name string, ) *InlineObject298`
 
 NewInlineObject298 instantiates a new InlineObject298 object
 This constructor will assign default values to properties that have it defined,
@@ -27,80 +26,45 @@ NewInlineObject298WithDefaults instantiates a new InlineObject298 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetOrders
+### GetAuthorityId
 
-`func (o *InlineObject298) GetOrders() []string`
+`func (o *InlineObject298) GetAuthorityId() string`
 
-GetOrders returns the Orders field if non-nil, zero value otherwise.
+GetAuthorityId returns the AuthorityId field if non-nil, zero value otherwise.
 
-### GetOrdersOk
+### GetAuthorityIdOk
 
-`func (o *InlineObject298) GetOrdersOk() (*[]string, bool)`
+`func (o *InlineObject298) GetAuthorityIdOk() (*string, bool)`
 
-GetOrdersOk returns a tuple with the Orders field if it's non-nil, zero value otherwise
+GetAuthorityIdOk returns a tuple with the AuthorityId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOrders
+### SetAuthorityId
 
-`func (o *InlineObject298) SetOrders(v []string)`
+`func (o *InlineObject298) SetAuthorityId(v string)`
 
-SetOrders sets Orders field to given value.
+SetAuthorityId sets AuthorityId field to given value.
 
-### HasOrders
 
-`func (o *InlineObject298) HasOrders() bool`
+### GetName
 
-HasOrders returns a boolean if a field has been set.
+`func (o *InlineObject298) GetName() string`
 
-### GetSerials
+GetName returns the Name field if non-nil, zero value otherwise.
 
-`func (o *InlineObject298) GetSerials() []string`
+### GetNameOk
 
-GetSerials returns the Serials field if non-nil, zero value otherwise.
+`func (o *InlineObject298) GetNameOk() (*string, bool)`
 
-### GetSerialsOk
-
-`func (o *InlineObject298) GetSerialsOk() (*[]string, bool)`
-
-GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerials
+### SetName
 
-`func (o *InlineObject298) SetSerials(v []string)`
+`func (o *InlineObject298) SetName(v string)`
 
-SetSerials sets Serials field to given value.
+SetName sets Name field to given value.
 
-### HasSerials
-
-`func (o *InlineObject298) HasSerials() bool`
-
-HasSerials returns a boolean if a field has been set.
-
-### GetLicenses
-
-`func (o *InlineObject298) GetLicenses() []OrganizationsOrganizationIdClaimLicenses`
-
-GetLicenses returns the Licenses field if non-nil, zero value otherwise.
-
-### GetLicensesOk
-
-`func (o *InlineObject298) GetLicensesOk() (*[]OrganizationsOrganizationIdClaimLicenses, bool)`
-
-GetLicensesOk returns a tuple with the Licenses field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetLicenses
-
-`func (o *InlineObject298) SetLicenses(v []OrganizationsOrganizationIdClaimLicenses)`
-
-SetLicenses sets Licenses field to given value.
-
-### HasLicenses
-
-`func (o *InlineObject298) HasLicenses() bool`
-
-HasLicenses returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

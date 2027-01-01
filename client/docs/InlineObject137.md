@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | The name for your group policy. | [optional] 
-**Scheduling** | Pointer to [**NetworksNetworkIdGroupPoliciesScheduling**](NetworksNetworkIdGroupPoliciesScheduling.md) |  | [optional] 
-**Bandwidth** | Pointer to [**NetworksNetworkIdGroupPoliciesBandwidth**](NetworksNetworkIdGroupPoliciesBandwidth.md) |  | [optional] 
-**FirewallAndTrafficShaping** | Pointer to [**NetworksNetworkIdGroupPoliciesFirewallAndTrafficShaping**](NetworksNetworkIdGroupPoliciesFirewallAndTrafficShaping.md) |  | [optional] 
-**ContentFiltering** | Pointer to [**NetworksNetworkIdGroupPoliciesContentFiltering**](NetworksNetworkIdGroupPoliciesContentFiltering.md) |  | [optional] 
-**SplashAuthSettings** | Pointer to **string** | Whether clients bound to your policy will bypass splash authorization or behave according to the network&#39;s rules. Can be one of &#39;network default&#39; or &#39;bypass&#39;. Only available if your network has a wireless configuration. | [optional] 
-**VlanTagging** | Pointer to [**NetworksNetworkIdGroupPoliciesVlanTagging**](NetworksNetworkIdGroupPoliciesVlanTagging.md) |  | [optional] 
-**BonjourForwarding** | Pointer to [**NetworksNetworkIdGroupPoliciesBonjourForwarding**](NetworksNetworkIdGroupPoliciesBonjourForwarding.md) |  | [optional] 
+**Name** | Pointer to **string** | The name of your floor plan. | [optional] 
+**Center** | Pointer to [**NetworksNetworkIdFloorPlansFloorPlanIdCenter**](NetworksNetworkIdFloorPlansFloorPlanIdCenter.md) |  | [optional] 
+**BottomLeftCorner** | Pointer to [**NetworksNetworkIdFloorPlansBottomLeftCorner1**](NetworksNetworkIdFloorPlansBottomLeftCorner1.md) |  | [optional] 
+**BottomRightCorner** | Pointer to [**NetworksNetworkIdFloorPlansBottomRightCorner1**](NetworksNetworkIdFloorPlansBottomRightCorner1.md) |  | [optional] 
+**TopLeftCorner** | Pointer to [**NetworksNetworkIdFloorPlansTopLeftCorner1**](NetworksNetworkIdFloorPlansTopLeftCorner1.md) |  | [optional] 
+**TopRightCorner** | Pointer to [**NetworksNetworkIdFloorPlansTopRightCorner1**](NetworksNetworkIdFloorPlansTopRightCorner1.md) |  | [optional] 
+**FloorNumber** | Pointer to **float32** | The floor number of the floors within the building | [optional] 
+**ImageContents** | Pointer to **string** | The file contents (a base 64 encoded string) of your new image. Supported formats are PNG, GIF, and JPG. Note that all images are saved as PNG files, regardless of the format they are uploaded in. If you upload a new image, and you do NOT specify any new geolocation fields (&#39;center, &#39;topLeftCorner&#39;, etc), the floor plan will be recentered with no rotation in order to maintain the aspect ratio of your new image. | [optional] 
 
 ## Methods
 
@@ -57,180 +57,180 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetScheduling
+### GetCenter
 
-`func (o *InlineObject137) GetScheduling() NetworksNetworkIdGroupPoliciesScheduling`
+`func (o *InlineObject137) GetCenter() NetworksNetworkIdFloorPlansFloorPlanIdCenter`
 
-GetScheduling returns the Scheduling field if non-nil, zero value otherwise.
+GetCenter returns the Center field if non-nil, zero value otherwise.
 
-### GetSchedulingOk
+### GetCenterOk
 
-`func (o *InlineObject137) GetSchedulingOk() (*NetworksNetworkIdGroupPoliciesScheduling, bool)`
+`func (o *InlineObject137) GetCenterOk() (*NetworksNetworkIdFloorPlansFloorPlanIdCenter, bool)`
 
-GetSchedulingOk returns a tuple with the Scheduling field if it's non-nil, zero value otherwise
+GetCenterOk returns a tuple with the Center field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetScheduling
+### SetCenter
 
-`func (o *InlineObject137) SetScheduling(v NetworksNetworkIdGroupPoliciesScheduling)`
+`func (o *InlineObject137) SetCenter(v NetworksNetworkIdFloorPlansFloorPlanIdCenter)`
 
-SetScheduling sets Scheduling field to given value.
+SetCenter sets Center field to given value.
 
-### HasScheduling
+### HasCenter
 
-`func (o *InlineObject137) HasScheduling() bool`
+`func (o *InlineObject137) HasCenter() bool`
 
-HasScheduling returns a boolean if a field has been set.
+HasCenter returns a boolean if a field has been set.
 
-### GetBandwidth
+### GetBottomLeftCorner
 
-`func (o *InlineObject137) GetBandwidth() NetworksNetworkIdGroupPoliciesBandwidth`
+`func (o *InlineObject137) GetBottomLeftCorner() NetworksNetworkIdFloorPlansBottomLeftCorner1`
 
-GetBandwidth returns the Bandwidth field if non-nil, zero value otherwise.
+GetBottomLeftCorner returns the BottomLeftCorner field if non-nil, zero value otherwise.
 
-### GetBandwidthOk
+### GetBottomLeftCornerOk
 
-`func (o *InlineObject137) GetBandwidthOk() (*NetworksNetworkIdGroupPoliciesBandwidth, bool)`
+`func (o *InlineObject137) GetBottomLeftCornerOk() (*NetworksNetworkIdFloorPlansBottomLeftCorner1, bool)`
 
-GetBandwidthOk returns a tuple with the Bandwidth field if it's non-nil, zero value otherwise
+GetBottomLeftCornerOk returns a tuple with the BottomLeftCorner field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBandwidth
+### SetBottomLeftCorner
 
-`func (o *InlineObject137) SetBandwidth(v NetworksNetworkIdGroupPoliciesBandwidth)`
+`func (o *InlineObject137) SetBottomLeftCorner(v NetworksNetworkIdFloorPlansBottomLeftCorner1)`
 
-SetBandwidth sets Bandwidth field to given value.
+SetBottomLeftCorner sets BottomLeftCorner field to given value.
 
-### HasBandwidth
+### HasBottomLeftCorner
 
-`func (o *InlineObject137) HasBandwidth() bool`
+`func (o *InlineObject137) HasBottomLeftCorner() bool`
 
-HasBandwidth returns a boolean if a field has been set.
+HasBottomLeftCorner returns a boolean if a field has been set.
 
-### GetFirewallAndTrafficShaping
+### GetBottomRightCorner
 
-`func (o *InlineObject137) GetFirewallAndTrafficShaping() NetworksNetworkIdGroupPoliciesFirewallAndTrafficShaping`
+`func (o *InlineObject137) GetBottomRightCorner() NetworksNetworkIdFloorPlansBottomRightCorner1`
 
-GetFirewallAndTrafficShaping returns the FirewallAndTrafficShaping field if non-nil, zero value otherwise.
+GetBottomRightCorner returns the BottomRightCorner field if non-nil, zero value otherwise.
 
-### GetFirewallAndTrafficShapingOk
+### GetBottomRightCornerOk
 
-`func (o *InlineObject137) GetFirewallAndTrafficShapingOk() (*NetworksNetworkIdGroupPoliciesFirewallAndTrafficShaping, bool)`
+`func (o *InlineObject137) GetBottomRightCornerOk() (*NetworksNetworkIdFloorPlansBottomRightCorner1, bool)`
 
-GetFirewallAndTrafficShapingOk returns a tuple with the FirewallAndTrafficShaping field if it's non-nil, zero value otherwise
+GetBottomRightCornerOk returns a tuple with the BottomRightCorner field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFirewallAndTrafficShaping
+### SetBottomRightCorner
 
-`func (o *InlineObject137) SetFirewallAndTrafficShaping(v NetworksNetworkIdGroupPoliciesFirewallAndTrafficShaping)`
+`func (o *InlineObject137) SetBottomRightCorner(v NetworksNetworkIdFloorPlansBottomRightCorner1)`
 
-SetFirewallAndTrafficShaping sets FirewallAndTrafficShaping field to given value.
+SetBottomRightCorner sets BottomRightCorner field to given value.
 
-### HasFirewallAndTrafficShaping
+### HasBottomRightCorner
 
-`func (o *InlineObject137) HasFirewallAndTrafficShaping() bool`
+`func (o *InlineObject137) HasBottomRightCorner() bool`
 
-HasFirewallAndTrafficShaping returns a boolean if a field has been set.
+HasBottomRightCorner returns a boolean if a field has been set.
 
-### GetContentFiltering
+### GetTopLeftCorner
 
-`func (o *InlineObject137) GetContentFiltering() NetworksNetworkIdGroupPoliciesContentFiltering`
+`func (o *InlineObject137) GetTopLeftCorner() NetworksNetworkIdFloorPlansTopLeftCorner1`
 
-GetContentFiltering returns the ContentFiltering field if non-nil, zero value otherwise.
+GetTopLeftCorner returns the TopLeftCorner field if non-nil, zero value otherwise.
 
-### GetContentFilteringOk
+### GetTopLeftCornerOk
 
-`func (o *InlineObject137) GetContentFilteringOk() (*NetworksNetworkIdGroupPoliciesContentFiltering, bool)`
+`func (o *InlineObject137) GetTopLeftCornerOk() (*NetworksNetworkIdFloorPlansTopLeftCorner1, bool)`
 
-GetContentFilteringOk returns a tuple with the ContentFiltering field if it's non-nil, zero value otherwise
+GetTopLeftCornerOk returns a tuple with the TopLeftCorner field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetContentFiltering
+### SetTopLeftCorner
 
-`func (o *InlineObject137) SetContentFiltering(v NetworksNetworkIdGroupPoliciesContentFiltering)`
+`func (o *InlineObject137) SetTopLeftCorner(v NetworksNetworkIdFloorPlansTopLeftCorner1)`
 
-SetContentFiltering sets ContentFiltering field to given value.
+SetTopLeftCorner sets TopLeftCorner field to given value.
 
-### HasContentFiltering
+### HasTopLeftCorner
 
-`func (o *InlineObject137) HasContentFiltering() bool`
+`func (o *InlineObject137) HasTopLeftCorner() bool`
 
-HasContentFiltering returns a boolean if a field has been set.
+HasTopLeftCorner returns a boolean if a field has been set.
 
-### GetSplashAuthSettings
+### GetTopRightCorner
 
-`func (o *InlineObject137) GetSplashAuthSettings() string`
+`func (o *InlineObject137) GetTopRightCorner() NetworksNetworkIdFloorPlansTopRightCorner1`
 
-GetSplashAuthSettings returns the SplashAuthSettings field if non-nil, zero value otherwise.
+GetTopRightCorner returns the TopRightCorner field if non-nil, zero value otherwise.
 
-### GetSplashAuthSettingsOk
+### GetTopRightCornerOk
 
-`func (o *InlineObject137) GetSplashAuthSettingsOk() (*string, bool)`
+`func (o *InlineObject137) GetTopRightCornerOk() (*NetworksNetworkIdFloorPlansTopRightCorner1, bool)`
 
-GetSplashAuthSettingsOk returns a tuple with the SplashAuthSettings field if it's non-nil, zero value otherwise
+GetTopRightCornerOk returns a tuple with the TopRightCorner field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSplashAuthSettings
+### SetTopRightCorner
 
-`func (o *InlineObject137) SetSplashAuthSettings(v string)`
+`func (o *InlineObject137) SetTopRightCorner(v NetworksNetworkIdFloorPlansTopRightCorner1)`
 
-SetSplashAuthSettings sets SplashAuthSettings field to given value.
+SetTopRightCorner sets TopRightCorner field to given value.
 
-### HasSplashAuthSettings
+### HasTopRightCorner
 
-`func (o *InlineObject137) HasSplashAuthSettings() bool`
+`func (o *InlineObject137) HasTopRightCorner() bool`
 
-HasSplashAuthSettings returns a boolean if a field has been set.
+HasTopRightCorner returns a boolean if a field has been set.
 
-### GetVlanTagging
+### GetFloorNumber
 
-`func (o *InlineObject137) GetVlanTagging() NetworksNetworkIdGroupPoliciesVlanTagging`
+`func (o *InlineObject137) GetFloorNumber() float32`
 
-GetVlanTagging returns the VlanTagging field if non-nil, zero value otherwise.
+GetFloorNumber returns the FloorNumber field if non-nil, zero value otherwise.
 
-### GetVlanTaggingOk
+### GetFloorNumberOk
 
-`func (o *InlineObject137) GetVlanTaggingOk() (*NetworksNetworkIdGroupPoliciesVlanTagging, bool)`
+`func (o *InlineObject137) GetFloorNumberOk() (*float32, bool)`
 
-GetVlanTaggingOk returns a tuple with the VlanTagging field if it's non-nil, zero value otherwise
+GetFloorNumberOk returns a tuple with the FloorNumber field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVlanTagging
+### SetFloorNumber
 
-`func (o *InlineObject137) SetVlanTagging(v NetworksNetworkIdGroupPoliciesVlanTagging)`
+`func (o *InlineObject137) SetFloorNumber(v float32)`
 
-SetVlanTagging sets VlanTagging field to given value.
+SetFloorNumber sets FloorNumber field to given value.
 
-### HasVlanTagging
+### HasFloorNumber
 
-`func (o *InlineObject137) HasVlanTagging() bool`
+`func (o *InlineObject137) HasFloorNumber() bool`
 
-HasVlanTagging returns a boolean if a field has been set.
+HasFloorNumber returns a boolean if a field has been set.
 
-### GetBonjourForwarding
+### GetImageContents
 
-`func (o *InlineObject137) GetBonjourForwarding() NetworksNetworkIdGroupPoliciesBonjourForwarding`
+`func (o *InlineObject137) GetImageContents() string`
 
-GetBonjourForwarding returns the BonjourForwarding field if non-nil, zero value otherwise.
+GetImageContents returns the ImageContents field if non-nil, zero value otherwise.
 
-### GetBonjourForwardingOk
+### GetImageContentsOk
 
-`func (o *InlineObject137) GetBonjourForwardingOk() (*NetworksNetworkIdGroupPoliciesBonjourForwarding, bool)`
+`func (o *InlineObject137) GetImageContentsOk() (*string, bool)`
 
-GetBonjourForwardingOk returns a tuple with the BonjourForwarding field if it's non-nil, zero value otherwise
+GetImageContentsOk returns a tuple with the ImageContents field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetBonjourForwarding
+### SetImageContents
 
-`func (o *InlineObject137) SetBonjourForwarding(v NetworksNetworkIdGroupPoliciesBonjourForwarding)`
+`func (o *InlineObject137) SetImageContents(v string)`
 
-SetBonjourForwarding sets BonjourForwarding field to given value.
+SetImageContents sets ImageContents field to given value.
 
-### HasBonjourForwarding
+### HasImageContents
 
-`func (o *InlineObject137) HasBonjourForwarding() bool`
+`func (o *InlineObject137) HasImageContents() bool`
 
-HasBonjourForwarding returns a boolean if a field has been set.
+HasImageContents returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

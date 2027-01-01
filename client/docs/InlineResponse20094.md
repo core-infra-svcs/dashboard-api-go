@@ -4,9 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Mode** | Pointer to **string** | Current status of malware prevention | [optional] 
-**AllowedUrls** | Pointer to [**[]InlineResponse20094AllowedUrls**](InlineResponse20094AllowedUrls.md) | URLs permitted by the malware detection engine | [optional] 
-**AllowedFiles** | Pointer to [**[]InlineResponse20094AllowedFiles**](InlineResponse20094AllowedFiles.md) | Sha256 digests of files permitted by the malware detection engine | [optional] 
+**Mode** | Pointer to **string** | Intrusion detection mode | [optional] 
+**IdsRulesets** | Pointer to **string** | Intrusion detection ruleset | [optional] 
+**Policy** | Pointer to [**NullableInlineResponse20093Policy**](InlineResponse20093Policy.md) |  | [optional] 
+**ProtectedNetworks** | Pointer to [**InlineResponse20093ProtectedNetworks**](InlineResponse20093ProtectedNetworks.md) |  | [optional] 
 
 ## Methods
 
@@ -52,55 +53,90 @@ SetMode sets Mode field to given value.
 
 HasMode returns a boolean if a field has been set.
 
-### GetAllowedUrls
+### GetIdsRulesets
 
-`func (o *InlineResponse20094) GetAllowedUrls() []InlineResponse20094AllowedUrls`
+`func (o *InlineResponse20094) GetIdsRulesets() string`
 
-GetAllowedUrls returns the AllowedUrls field if non-nil, zero value otherwise.
+GetIdsRulesets returns the IdsRulesets field if non-nil, zero value otherwise.
 
-### GetAllowedUrlsOk
+### GetIdsRulesetsOk
 
-`func (o *InlineResponse20094) GetAllowedUrlsOk() (*[]InlineResponse20094AllowedUrls, bool)`
+`func (o *InlineResponse20094) GetIdsRulesetsOk() (*string, bool)`
 
-GetAllowedUrlsOk returns a tuple with the AllowedUrls field if it's non-nil, zero value otherwise
+GetIdsRulesetsOk returns a tuple with the IdsRulesets field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAllowedUrls
+### SetIdsRulesets
 
-`func (o *InlineResponse20094) SetAllowedUrls(v []InlineResponse20094AllowedUrls)`
+`func (o *InlineResponse20094) SetIdsRulesets(v string)`
 
-SetAllowedUrls sets AllowedUrls field to given value.
+SetIdsRulesets sets IdsRulesets field to given value.
 
-### HasAllowedUrls
+### HasIdsRulesets
 
-`func (o *InlineResponse20094) HasAllowedUrls() bool`
+`func (o *InlineResponse20094) HasIdsRulesets() bool`
 
-HasAllowedUrls returns a boolean if a field has been set.
+HasIdsRulesets returns a boolean if a field has been set.
 
-### GetAllowedFiles
+### GetPolicy
 
-`func (o *InlineResponse20094) GetAllowedFiles() []InlineResponse20094AllowedFiles`
+`func (o *InlineResponse20094) GetPolicy() InlineResponse20093Policy`
 
-GetAllowedFiles returns the AllowedFiles field if non-nil, zero value otherwise.
+GetPolicy returns the Policy field if non-nil, zero value otherwise.
 
-### GetAllowedFilesOk
+### GetPolicyOk
 
-`func (o *InlineResponse20094) GetAllowedFilesOk() (*[]InlineResponse20094AllowedFiles, bool)`
+`func (o *InlineResponse20094) GetPolicyOk() (*InlineResponse20093Policy, bool)`
 
-GetAllowedFilesOk returns a tuple with the AllowedFiles field if it's non-nil, zero value otherwise
+GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAllowedFiles
+### SetPolicy
 
-`func (o *InlineResponse20094) SetAllowedFiles(v []InlineResponse20094AllowedFiles)`
+`func (o *InlineResponse20094) SetPolicy(v InlineResponse20093Policy)`
 
-SetAllowedFiles sets AllowedFiles field to given value.
+SetPolicy sets Policy field to given value.
 
-### HasAllowedFiles
+### HasPolicy
 
-`func (o *InlineResponse20094) HasAllowedFiles() bool`
+`func (o *InlineResponse20094) HasPolicy() bool`
 
-HasAllowedFiles returns a boolean if a field has been set.
+HasPolicy returns a boolean if a field has been set.
+
+### SetPolicyNil
+
+`func (o *InlineResponse20094) SetPolicyNil(b bool)`
+
+ SetPolicyNil sets the value for Policy to be an explicit nil
+
+### UnsetPolicy
+`func (o *InlineResponse20094) UnsetPolicy()`
+
+UnsetPolicy ensures that no value is present for Policy, not even an explicit nil
+### GetProtectedNetworks
+
+`func (o *InlineResponse20094) GetProtectedNetworks() InlineResponse20093ProtectedNetworks`
+
+GetProtectedNetworks returns the ProtectedNetworks field if non-nil, zero value otherwise.
+
+### GetProtectedNetworksOk
+
+`func (o *InlineResponse20094) GetProtectedNetworksOk() (*InlineResponse20093ProtectedNetworks, bool)`
+
+GetProtectedNetworksOk returns a tuple with the ProtectedNetworks field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetProtectedNetworks
+
+`func (o *InlineResponse20094) SetProtectedNetworks(v InlineResponse20093ProtectedNetworks)`
+
+SetProtectedNetworks sets ProtectedNetworks field to given value.
+
+### HasProtectedNetworks
+
+`func (o *InlineResponse20094) HasProtectedNetworks() bool`
+
+HasProtectedNetworks returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

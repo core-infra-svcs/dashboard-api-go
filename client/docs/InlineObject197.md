@@ -4,17 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | **string** | Name of the profile, string length must be from 1 to 255 characters | 
-**ActiveVlans** | Pointer to **string** | The active VLANs for the VLAN profile. Only applicable to trunk ports. The given range must be inclusive of all named VLANs. | [optional] 
-**VlanNames** | [**[]NetworksNetworkIdVlanProfilesVlanNames1**](NetworksNetworkIdVlanProfilesVlanNames1.md) | An array of named VLANs | 
-**VlanGroups** | [**[]NetworksNetworkIdVlanProfilesVlanGroups1**](NetworksNetworkIdVlanProfilesVlanGroups1.md) | An array of VLAN groups | 
-**Iname** | **string** | IName of the profile | 
+**Mode** | Pointer to **string** |     The traffic analysis mode for the network. Can be one of &#39;disabled&#39; (do not collect traffic types),     &#39;basic&#39; (collect generic traffic categories), or &#39;detailed&#39; (collect destination hostnames).  | [optional] 
+**CustomPieChartItems** | Pointer to [**[]InlineResponse200220CustomPieChartItems**](InlineResponse200220CustomPieChartItems.md) | The list of items that make up the custom pie chart for traffic reporting. | [optional] 
 
 ## Methods
 
 ### NewInlineObject197
 
-`func NewInlineObject197(name string, vlanNames []NetworksNetworkIdVlanProfilesVlanNames1, vlanGroups []NetworksNetworkIdVlanProfilesVlanGroups1, iname string, ) *InlineObject197`
+`func NewInlineObject197() *InlineObject197`
 
 NewInlineObject197 instantiates a new InlineObject197 object
 This constructor will assign default values to properties that have it defined,
@@ -29,110 +26,55 @@ NewInlineObject197WithDefaults instantiates a new InlineObject197 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetName
+### GetMode
 
-`func (o *InlineObject197) GetName() string`
+`func (o *InlineObject197) GetMode() string`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetMode returns the Mode field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetModeOk
 
-`func (o *InlineObject197) GetNameOk() (*string, bool)`
+`func (o *InlineObject197) GetModeOk() (*string, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetMode
 
-`func (o *InlineObject197) SetName(v string)`
+`func (o *InlineObject197) SetMode(v string)`
 
-SetName sets Name field to given value.
+SetMode sets Mode field to given value.
 
+### HasMode
 
-### GetActiveVlans
+`func (o *InlineObject197) HasMode() bool`
 
-`func (o *InlineObject197) GetActiveVlans() string`
+HasMode returns a boolean if a field has been set.
 
-GetActiveVlans returns the ActiveVlans field if non-nil, zero value otherwise.
+### GetCustomPieChartItems
 
-### GetActiveVlansOk
+`func (o *InlineObject197) GetCustomPieChartItems() []InlineResponse200220CustomPieChartItems`
 
-`func (o *InlineObject197) GetActiveVlansOk() (*string, bool)`
+GetCustomPieChartItems returns the CustomPieChartItems field if non-nil, zero value otherwise.
 
-GetActiveVlansOk returns a tuple with the ActiveVlans field if it's non-nil, zero value otherwise
+### GetCustomPieChartItemsOk
+
+`func (o *InlineObject197) GetCustomPieChartItemsOk() (*[]InlineResponse200220CustomPieChartItems, bool)`
+
+GetCustomPieChartItemsOk returns a tuple with the CustomPieChartItems field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetActiveVlans
+### SetCustomPieChartItems
 
-`func (o *InlineObject197) SetActiveVlans(v string)`
+`func (o *InlineObject197) SetCustomPieChartItems(v []InlineResponse200220CustomPieChartItems)`
 
-SetActiveVlans sets ActiveVlans field to given value.
+SetCustomPieChartItems sets CustomPieChartItems field to given value.
 
-### HasActiveVlans
+### HasCustomPieChartItems
 
-`func (o *InlineObject197) HasActiveVlans() bool`
+`func (o *InlineObject197) HasCustomPieChartItems() bool`
 
-HasActiveVlans returns a boolean if a field has been set.
-
-### GetVlanNames
-
-`func (o *InlineObject197) GetVlanNames() []NetworksNetworkIdVlanProfilesVlanNames1`
-
-GetVlanNames returns the VlanNames field if non-nil, zero value otherwise.
-
-### GetVlanNamesOk
-
-`func (o *InlineObject197) GetVlanNamesOk() (*[]NetworksNetworkIdVlanProfilesVlanNames1, bool)`
-
-GetVlanNamesOk returns a tuple with the VlanNames field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVlanNames
-
-`func (o *InlineObject197) SetVlanNames(v []NetworksNetworkIdVlanProfilesVlanNames1)`
-
-SetVlanNames sets VlanNames field to given value.
-
-
-### GetVlanGroups
-
-`func (o *InlineObject197) GetVlanGroups() []NetworksNetworkIdVlanProfilesVlanGroups1`
-
-GetVlanGroups returns the VlanGroups field if non-nil, zero value otherwise.
-
-### GetVlanGroupsOk
-
-`func (o *InlineObject197) GetVlanGroupsOk() (*[]NetworksNetworkIdVlanProfilesVlanGroups1, bool)`
-
-GetVlanGroupsOk returns a tuple with the VlanGroups field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVlanGroups
-
-`func (o *InlineObject197) SetVlanGroups(v []NetworksNetworkIdVlanProfilesVlanGroups1)`
-
-SetVlanGroups sets VlanGroups field to given value.
-
-
-### GetIname
-
-`func (o *InlineObject197) GetIname() string`
-
-GetIname returns the Iname field if non-nil, zero value otherwise.
-
-### GetInameOk
-
-`func (o *InlineObject197) GetInameOk() (*string, bool)`
-
-GetInameOk returns a tuple with the Iname field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIname
-
-`func (o *InlineObject197) SetIname(v string)`
-
-SetIname sets Iname field to given value.
-
+HasCustomPieChartItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

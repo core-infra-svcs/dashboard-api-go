@@ -4,8 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200461Items**](InlineResponse200461Items.md) | Sentry Group Policies for the Organization keyed by the Network or Locale Id the Policy belongs to | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Serials** | Pointer to **[]string** | Serials of the devices that were released | [optional] 
 
 ## Methods
 
@@ -26,55 +25,30 @@ NewInlineResponse200462WithDefaults instantiates a new InlineResponse200462 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetSerials
 
-`func (o *InlineResponse200462) GetItems() []InlineResponse200461Items`
+`func (o *InlineResponse200462) GetSerials() []string`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetSerials returns the Serials field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetSerialsOk
 
-`func (o *InlineResponse200462) GetItemsOk() (*[]InlineResponse200461Items, bool)`
+`func (o *InlineResponse200462) GetSerialsOk() (*[]string, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetSerials
 
-`func (o *InlineResponse200462) SetItems(v []InlineResponse200461Items)`
+`func (o *InlineResponse200462) SetSerials(v []string)`
 
-SetItems sets Items field to given value.
+SetSerials sets Serials field to given value.
 
-### HasItems
+### HasSerials
 
-`func (o *InlineResponse200462) HasItems() bool`
+`func (o *InlineResponse200462) HasSerials() bool`
 
-HasItems returns a boolean if a field has been set.
-
-### GetMeta
-
-`func (o *InlineResponse200462) GetMeta() InlineResponse200286Meta`
-
-GetMeta returns the Meta field if non-nil, zero value otherwise.
-
-### GetMetaOk
-
-`func (o *InlineResponse200462) GetMetaOk() (*InlineResponse200286Meta, bool)`
-
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMeta
-
-`func (o *InlineResponse200462) SetMeta(v InlineResponse200286Meta)`
-
-SetMeta sets Meta field to given value.
-
-### HasMeta
-
-`func (o *InlineResponse200462) HasMeta() bool`
-
-HasMeta returns a boolean if a field has been set.
+HasSerials returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,14 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Contents** | **string** | The private key and certificate used to inspect HTTPS traffic. The certificate must be in .pem format. | 
-**Serials** | **[]string** | Serial numbers of the security appliances that will receive the new HTTPS certificate for HTTPS Inspection | 
+**Name** | Pointer to **string** | Name of profile | [optional] 
+**Hostnames** | Pointer to **[]string** | The hostname patterns to match for redirection. For more information on Split DNS hostname pattern formatting, please consult the Split DNS KB. | [optional] 
+**Nameservers** | Pointer to [**OrganizationsOrganizationIdApplianceDnsSplitProfilesNameservers**](OrganizationsOrganizationIdApplianceDnsSplitProfilesNameservers.md) |  | [optional] 
 
 ## Methods
 
 ### NewInlineObject264
 
-`func NewInlineObject264(contents string, serials []string, ) *InlineObject264`
+`func NewInlineObject264() *InlineObject264`
 
 NewInlineObject264 instantiates a new InlineObject264 object
 This constructor will assign default values to properties that have it defined,
@@ -26,45 +27,80 @@ NewInlineObject264WithDefaults instantiates a new InlineObject264 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetContents
+### GetName
 
-`func (o *InlineObject264) GetContents() string`
+`func (o *InlineObject264) GetName() string`
 
-GetContents returns the Contents field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetContentsOk
+### GetNameOk
 
-`func (o *InlineObject264) GetContentsOk() (*string, bool)`
+`func (o *InlineObject264) GetNameOk() (*string, bool)`
 
-GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetContents
+### SetName
 
-`func (o *InlineObject264) SetContents(v string)`
+`func (o *InlineObject264) SetName(v string)`
 
-SetContents sets Contents field to given value.
+SetName sets Name field to given value.
 
+### HasName
 
-### GetSerials
+`func (o *InlineObject264) HasName() bool`
 
-`func (o *InlineObject264) GetSerials() []string`
+HasName returns a boolean if a field has been set.
 
-GetSerials returns the Serials field if non-nil, zero value otherwise.
+### GetHostnames
 
-### GetSerialsOk
+`func (o *InlineObject264) GetHostnames() []string`
 
-`func (o *InlineObject264) GetSerialsOk() (*[]string, bool)`
+GetHostnames returns the Hostnames field if non-nil, zero value otherwise.
 
-GetSerialsOk returns a tuple with the Serials field if it's non-nil, zero value otherwise
+### GetHostnamesOk
+
+`func (o *InlineObject264) GetHostnamesOk() (*[]string, bool)`
+
+GetHostnamesOk returns a tuple with the Hostnames field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerials
+### SetHostnames
 
-`func (o *InlineObject264) SetSerials(v []string)`
+`func (o *InlineObject264) SetHostnames(v []string)`
 
-SetSerials sets Serials field to given value.
+SetHostnames sets Hostnames field to given value.
 
+### HasHostnames
+
+`func (o *InlineObject264) HasHostnames() bool`
+
+HasHostnames returns a boolean if a field has been set.
+
+### GetNameservers
+
+`func (o *InlineObject264) GetNameservers() OrganizationsOrganizationIdApplianceDnsSplitProfilesNameservers`
+
+GetNameservers returns the Nameservers field if non-nil, zero value otherwise.
+
+### GetNameserversOk
+
+`func (o *InlineObject264) GetNameserversOk() (*OrganizationsOrganizationIdApplianceDnsSplitProfilesNameservers, bool)`
+
+GetNameserversOk returns a tuple with the Nameservers field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNameservers
+
+`func (o *InlineObject264) SetNameservers(v OrganizationsOrganizationIdApplianceDnsSplitProfilesNameservers)`
+
+SetNameservers sets Nameservers field to given value.
+
+### HasNameservers
+
+`func (o *InlineObject264) HasNameservers() bool`
+
+HasNameservers returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

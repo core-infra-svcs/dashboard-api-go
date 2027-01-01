@@ -4,10 +4,16 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**SiteId** | Pointer to **string** | Site ID | [optional] 
-**Name** | Pointer to **string** | Site name | [optional] 
-**History** | Pointer to [**[]InlineResponse200453History**](InlineResponse200453History.md) | Site level connectivity history | [optional] 
-**Devices** | Pointer to [**InlineResponse200453Devices**](InlineResponse200453Devices.md) |  | [optional] 
+**Type** | Pointer to **string** | Identifier for integration type. One of Axis, Catalyst SD-WAN, Cisco Spaces, Genea, OAuth, PagerDuty, Secure Access, Secure Connect, Splunk, XDR | [optional] 
+**Name** | Pointer to **string** | Integration name | [optional] 
+**Provider** | Pointer to **string** | Integration provider. One of Cisco, Genea, partner | [optional] 
+**Tags** | Pointer to **[]string** | Integration categories | [optional] 
+**ShortDescription** | Pointer to **string** | Short description for integration | [optional] 
+**IsDeployable** | Pointer to **bool** | Whether the integration is deployable for this organization | [optional] 
+**ReleaseType** | Pointer to **string** | Release type of the integration. One of Alpha, Beta, or GA | [optional] 
+**LogoUrl** | Pointer to **string** | Url for integration logo | [optional] 
+**RedirectUrl** | Pointer to **string** | Integration&#39;s redirect url | [optional] 
+**IsCiscoProduct** | Pointer to **bool** | Whether the integration is a Cisco product | [optional] 
 
 ## Methods
 
@@ -28,30 +34,30 @@ NewInlineResponse200453ItemsWithDefaults instantiates a new InlineResponse200453
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSiteId
+### GetType
 
-`func (o *InlineResponse200453Items) GetSiteId() string`
+`func (o *InlineResponse200453Items) GetType() string`
 
-GetSiteId returns the SiteId field if non-nil, zero value otherwise.
+GetType returns the Type field if non-nil, zero value otherwise.
 
-### GetSiteIdOk
+### GetTypeOk
 
-`func (o *InlineResponse200453Items) GetSiteIdOk() (*string, bool)`
+`func (o *InlineResponse200453Items) GetTypeOk() (*string, bool)`
 
-GetSiteIdOk returns a tuple with the SiteId field if it's non-nil, zero value otherwise
+GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSiteId
+### SetType
 
-`func (o *InlineResponse200453Items) SetSiteId(v string)`
+`func (o *InlineResponse200453Items) SetType(v string)`
 
-SetSiteId sets SiteId field to given value.
+SetType sets Type field to given value.
 
-### HasSiteId
+### HasType
 
-`func (o *InlineResponse200453Items) HasSiteId() bool`
+`func (o *InlineResponse200453Items) HasType() bool`
 
-HasSiteId returns a boolean if a field has been set.
+HasType returns a boolean if a field has been set.
 
 ### GetName
 
@@ -78,55 +84,205 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetHistory
+### GetProvider
 
-`func (o *InlineResponse200453Items) GetHistory() []InlineResponse200453History`
+`func (o *InlineResponse200453Items) GetProvider() string`
 
-GetHistory returns the History field if non-nil, zero value otherwise.
+GetProvider returns the Provider field if non-nil, zero value otherwise.
 
-### GetHistoryOk
+### GetProviderOk
 
-`func (o *InlineResponse200453Items) GetHistoryOk() (*[]InlineResponse200453History, bool)`
+`func (o *InlineResponse200453Items) GetProviderOk() (*string, bool)`
 
-GetHistoryOk returns a tuple with the History field if it's non-nil, zero value otherwise
+GetProviderOk returns a tuple with the Provider field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetHistory
+### SetProvider
 
-`func (o *InlineResponse200453Items) SetHistory(v []InlineResponse200453History)`
+`func (o *InlineResponse200453Items) SetProvider(v string)`
 
-SetHistory sets History field to given value.
+SetProvider sets Provider field to given value.
 
-### HasHistory
+### HasProvider
 
-`func (o *InlineResponse200453Items) HasHistory() bool`
+`func (o *InlineResponse200453Items) HasProvider() bool`
 
-HasHistory returns a boolean if a field has been set.
+HasProvider returns a boolean if a field has been set.
 
-### GetDevices
+### GetTags
 
-`func (o *InlineResponse200453Items) GetDevices() InlineResponse200453Devices`
+`func (o *InlineResponse200453Items) GetTags() []string`
 
-GetDevices returns the Devices field if non-nil, zero value otherwise.
+GetTags returns the Tags field if non-nil, zero value otherwise.
 
-### GetDevicesOk
+### GetTagsOk
 
-`func (o *InlineResponse200453Items) GetDevicesOk() (*InlineResponse200453Devices, bool)`
+`func (o *InlineResponse200453Items) GetTagsOk() (*[]string, bool)`
 
-GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
+GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevices
+### SetTags
 
-`func (o *InlineResponse200453Items) SetDevices(v InlineResponse200453Devices)`
+`func (o *InlineResponse200453Items) SetTags(v []string)`
 
-SetDevices sets Devices field to given value.
+SetTags sets Tags field to given value.
 
-### HasDevices
+### HasTags
 
-`func (o *InlineResponse200453Items) HasDevices() bool`
+`func (o *InlineResponse200453Items) HasTags() bool`
 
-HasDevices returns a boolean if a field has been set.
+HasTags returns a boolean if a field has been set.
+
+### GetShortDescription
+
+`func (o *InlineResponse200453Items) GetShortDescription() string`
+
+GetShortDescription returns the ShortDescription field if non-nil, zero value otherwise.
+
+### GetShortDescriptionOk
+
+`func (o *InlineResponse200453Items) GetShortDescriptionOk() (*string, bool)`
+
+GetShortDescriptionOk returns a tuple with the ShortDescription field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetShortDescription
+
+`func (o *InlineResponse200453Items) SetShortDescription(v string)`
+
+SetShortDescription sets ShortDescription field to given value.
+
+### HasShortDescription
+
+`func (o *InlineResponse200453Items) HasShortDescription() bool`
+
+HasShortDescription returns a boolean if a field has been set.
+
+### GetIsDeployable
+
+`func (o *InlineResponse200453Items) GetIsDeployable() bool`
+
+GetIsDeployable returns the IsDeployable field if non-nil, zero value otherwise.
+
+### GetIsDeployableOk
+
+`func (o *InlineResponse200453Items) GetIsDeployableOk() (*bool, bool)`
+
+GetIsDeployableOk returns a tuple with the IsDeployable field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsDeployable
+
+`func (o *InlineResponse200453Items) SetIsDeployable(v bool)`
+
+SetIsDeployable sets IsDeployable field to given value.
+
+### HasIsDeployable
+
+`func (o *InlineResponse200453Items) HasIsDeployable() bool`
+
+HasIsDeployable returns a boolean if a field has been set.
+
+### GetReleaseType
+
+`func (o *InlineResponse200453Items) GetReleaseType() string`
+
+GetReleaseType returns the ReleaseType field if non-nil, zero value otherwise.
+
+### GetReleaseTypeOk
+
+`func (o *InlineResponse200453Items) GetReleaseTypeOk() (*string, bool)`
+
+GetReleaseTypeOk returns a tuple with the ReleaseType field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetReleaseType
+
+`func (o *InlineResponse200453Items) SetReleaseType(v string)`
+
+SetReleaseType sets ReleaseType field to given value.
+
+### HasReleaseType
+
+`func (o *InlineResponse200453Items) HasReleaseType() bool`
+
+HasReleaseType returns a boolean if a field has been set.
+
+### GetLogoUrl
+
+`func (o *InlineResponse200453Items) GetLogoUrl() string`
+
+GetLogoUrl returns the LogoUrl field if non-nil, zero value otherwise.
+
+### GetLogoUrlOk
+
+`func (o *InlineResponse200453Items) GetLogoUrlOk() (*string, bool)`
+
+GetLogoUrlOk returns a tuple with the LogoUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetLogoUrl
+
+`func (o *InlineResponse200453Items) SetLogoUrl(v string)`
+
+SetLogoUrl sets LogoUrl field to given value.
+
+### HasLogoUrl
+
+`func (o *InlineResponse200453Items) HasLogoUrl() bool`
+
+HasLogoUrl returns a boolean if a field has been set.
+
+### GetRedirectUrl
+
+`func (o *InlineResponse200453Items) GetRedirectUrl() string`
+
+GetRedirectUrl returns the RedirectUrl field if non-nil, zero value otherwise.
+
+### GetRedirectUrlOk
+
+`func (o *InlineResponse200453Items) GetRedirectUrlOk() (*string, bool)`
+
+GetRedirectUrlOk returns a tuple with the RedirectUrl field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetRedirectUrl
+
+`func (o *InlineResponse200453Items) SetRedirectUrl(v string)`
+
+SetRedirectUrl sets RedirectUrl field to given value.
+
+### HasRedirectUrl
+
+`func (o *InlineResponse200453Items) HasRedirectUrl() bool`
+
+HasRedirectUrl returns a boolean if a field has been set.
+
+### GetIsCiscoProduct
+
+`func (o *InlineResponse200453Items) GetIsCiscoProduct() bool`
+
+GetIsCiscoProduct returns the IsCiscoProduct field if non-nil, zero value otherwise.
+
+### GetIsCiscoProductOk
+
+`func (o *InlineResponse200453Items) GetIsCiscoProductOk() (*bool, bool)`
+
+GetIsCiscoProductOk returns a tuple with the IsCiscoProduct field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsCiscoProduct
+
+`func (o *InlineResponse200453Items) SetIsCiscoProduct(v bool)`
+
+SetIsCiscoProduct sets IsCiscoProduct field to given value.
+
+### HasIsCiscoProduct
+
+`func (o *InlineResponse200453Items) HasIsCiscoProduct() bool`
+
+HasIsCiscoProduct returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

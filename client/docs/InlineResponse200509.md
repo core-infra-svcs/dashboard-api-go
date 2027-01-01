@@ -4,10 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Downstream** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream.md) |  | [optional] 
-**Upstream** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream.md) |  | [optional] 
-**Client** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientClient**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientClient.md) |  | [optional] 
-**Network** | Pointer to [**OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork**](OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork.md) |  | [optional] 
+**V2cEnabled** | Pointer to **bool** | Boolean indicating whether SNMP version 2c is enabled for the organization. | [optional] 
+**V2CommunityString** | Pointer to **string** | The community string for SNMP version 2c, if enabled. | [optional] 
+**V3Enabled** | Pointer to **bool** | Boolean indicating whether SNMP version 3 is enabled for the organization. | [optional] 
+**V3User** | Pointer to **string** | The user for SNMP version 3, if enabled. | [optional] 
+**V3AuthMode** | Pointer to **NullableString** | The SNMP version 3 authentication mode. Can be one of &#39;SHA&#39;, &#39;MD5&#39;, &#39;SHA256&#39;, &#39;SHA384&#39;, or &#39;SHA512&#39;. MD5 is not supported in the Cisco Meraki US Government Region. | [optional] 
+**V3PrivMode** | Pointer to **NullableString** | The SNMP version 3 privacy mode. Can be either &#39;DES&#39; or &#39;AES128&#39;. | [optional] 
+**PeerIps** | Pointer to **[]string** | The list of IPv4 addresses that are allowed to access the SNMP server. | [optional] 
+**Hostname** | Pointer to **string** | The hostname of the SNMP server. | [optional] 
+**Port** | Pointer to **int32** | The port of the SNMP server. | [optional] 
 
 ## Methods
 
@@ -28,105 +33,250 @@ NewInlineResponse200509WithDefaults instantiates a new InlineResponse200509 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDownstream
+### GetV2cEnabled
 
-`func (o *InlineResponse200509) GetDownstream() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream`
+`func (o *InlineResponse200509) GetV2cEnabled() bool`
 
-GetDownstream returns the Downstream field if non-nil, zero value otherwise.
+GetV2cEnabled returns the V2cEnabled field if non-nil, zero value otherwise.
 
-### GetDownstreamOk
+### GetV2cEnabledOk
 
-`func (o *InlineResponse200509) GetDownstreamOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream, bool)`
+`func (o *InlineResponse200509) GetV2cEnabledOk() (*bool, bool)`
 
-GetDownstreamOk returns a tuple with the Downstream field if it's non-nil, zero value otherwise
+GetV2cEnabledOk returns a tuple with the V2cEnabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDownstream
+### SetV2cEnabled
 
-`func (o *InlineResponse200509) SetDownstream(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientDownstream)`
+`func (o *InlineResponse200509) SetV2cEnabled(v bool)`
 
-SetDownstream sets Downstream field to given value.
+SetV2cEnabled sets V2cEnabled field to given value.
 
-### HasDownstream
+### HasV2cEnabled
 
-`func (o *InlineResponse200509) HasDownstream() bool`
+`func (o *InlineResponse200509) HasV2cEnabled() bool`
 
-HasDownstream returns a boolean if a field has been set.
+HasV2cEnabled returns a boolean if a field has been set.
 
-### GetUpstream
+### GetV2CommunityString
 
-`func (o *InlineResponse200509) GetUpstream() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream`
+`func (o *InlineResponse200509) GetV2CommunityString() string`
 
-GetUpstream returns the Upstream field if non-nil, zero value otherwise.
+GetV2CommunityString returns the V2CommunityString field if non-nil, zero value otherwise.
 
-### GetUpstreamOk
+### GetV2CommunityStringOk
 
-`func (o *InlineResponse200509) GetUpstreamOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream, bool)`
+`func (o *InlineResponse200509) GetV2CommunityStringOk() (*string, bool)`
 
-GetUpstreamOk returns a tuple with the Upstream field if it's non-nil, zero value otherwise
+GetV2CommunityStringOk returns a tuple with the V2CommunityString field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUpstream
+### SetV2CommunityString
 
-`func (o *InlineResponse200509) SetUpstream(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientUpstream)`
+`func (o *InlineResponse200509) SetV2CommunityString(v string)`
 
-SetUpstream sets Upstream field to given value.
+SetV2CommunityString sets V2CommunityString field to given value.
 
-### HasUpstream
+### HasV2CommunityString
 
-`func (o *InlineResponse200509) HasUpstream() bool`
+`func (o *InlineResponse200509) HasV2CommunityString() bool`
 
-HasUpstream returns a boolean if a field has been set.
+HasV2CommunityString returns a boolean if a field has been set.
 
-### GetClient
+### GetV3Enabled
 
-`func (o *InlineResponse200509) GetClient() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientClient`
+`func (o *InlineResponse200509) GetV3Enabled() bool`
 
-GetClient returns the Client field if non-nil, zero value otherwise.
+GetV3Enabled returns the V3Enabled field if non-nil, zero value otherwise.
 
-### GetClientOk
+### GetV3EnabledOk
 
-`func (o *InlineResponse200509) GetClientOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientClient, bool)`
+`func (o *InlineResponse200509) GetV3EnabledOk() (*bool, bool)`
 
-GetClientOk returns a tuple with the Client field if it's non-nil, zero value otherwise
+GetV3EnabledOk returns a tuple with the V3Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetClient
+### SetV3Enabled
 
-`func (o *InlineResponse200509) SetClient(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientClient)`
+`func (o *InlineResponse200509) SetV3Enabled(v bool)`
 
-SetClient sets Client field to given value.
+SetV3Enabled sets V3Enabled field to given value.
 
-### HasClient
+### HasV3Enabled
 
-`func (o *InlineResponse200509) HasClient() bool`
+`func (o *InlineResponse200509) HasV3Enabled() bool`
 
-HasClient returns a boolean if a field has been set.
+HasV3Enabled returns a boolean if a field has been set.
 
-### GetNetwork
+### GetV3User
 
-`func (o *InlineResponse200509) GetNetwork() OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork`
+`func (o *InlineResponse200509) GetV3User() string`
 
-GetNetwork returns the Network field if non-nil, zero value otherwise.
+GetV3User returns the V3User field if non-nil, zero value otherwise.
 
-### GetNetworkOk
+### GetV3UserOk
 
-`func (o *InlineResponse200509) GetNetworkOk() (*OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork, bool)`
+`func (o *InlineResponse200509) GetV3UserOk() (*string, bool)`
 
-GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+GetV3UserOk returns a tuple with the V3User field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetwork
+### SetV3User
 
-`func (o *InlineResponse200509) SetNetwork(v OrganizationsOrganizationIdWirelessDevicesPacketLossByClientNetwork)`
+`func (o *InlineResponse200509) SetV3User(v string)`
 
-SetNetwork sets Network field to given value.
+SetV3User sets V3User field to given value.
 
-### HasNetwork
+### HasV3User
 
-`func (o *InlineResponse200509) HasNetwork() bool`
+`func (o *InlineResponse200509) HasV3User() bool`
 
-HasNetwork returns a boolean if a field has been set.
+HasV3User returns a boolean if a field has been set.
+
+### GetV3AuthMode
+
+`func (o *InlineResponse200509) GetV3AuthMode() string`
+
+GetV3AuthMode returns the V3AuthMode field if non-nil, zero value otherwise.
+
+### GetV3AuthModeOk
+
+`func (o *InlineResponse200509) GetV3AuthModeOk() (*string, bool)`
+
+GetV3AuthModeOk returns a tuple with the V3AuthMode field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetV3AuthMode
+
+`func (o *InlineResponse200509) SetV3AuthMode(v string)`
+
+SetV3AuthMode sets V3AuthMode field to given value.
+
+### HasV3AuthMode
+
+`func (o *InlineResponse200509) HasV3AuthMode() bool`
+
+HasV3AuthMode returns a boolean if a field has been set.
+
+### SetV3AuthModeNil
+
+`func (o *InlineResponse200509) SetV3AuthModeNil(b bool)`
+
+ SetV3AuthModeNil sets the value for V3AuthMode to be an explicit nil
+
+### UnsetV3AuthMode
+`func (o *InlineResponse200509) UnsetV3AuthMode()`
+
+UnsetV3AuthMode ensures that no value is present for V3AuthMode, not even an explicit nil
+### GetV3PrivMode
+
+`func (o *InlineResponse200509) GetV3PrivMode() string`
+
+GetV3PrivMode returns the V3PrivMode field if non-nil, zero value otherwise.
+
+### GetV3PrivModeOk
+
+`func (o *InlineResponse200509) GetV3PrivModeOk() (*string, bool)`
+
+GetV3PrivModeOk returns a tuple with the V3PrivMode field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetV3PrivMode
+
+`func (o *InlineResponse200509) SetV3PrivMode(v string)`
+
+SetV3PrivMode sets V3PrivMode field to given value.
+
+### HasV3PrivMode
+
+`func (o *InlineResponse200509) HasV3PrivMode() bool`
+
+HasV3PrivMode returns a boolean if a field has been set.
+
+### SetV3PrivModeNil
+
+`func (o *InlineResponse200509) SetV3PrivModeNil(b bool)`
+
+ SetV3PrivModeNil sets the value for V3PrivMode to be an explicit nil
+
+### UnsetV3PrivMode
+`func (o *InlineResponse200509) UnsetV3PrivMode()`
+
+UnsetV3PrivMode ensures that no value is present for V3PrivMode, not even an explicit nil
+### GetPeerIps
+
+`func (o *InlineResponse200509) GetPeerIps() []string`
+
+GetPeerIps returns the PeerIps field if non-nil, zero value otherwise.
+
+### GetPeerIpsOk
+
+`func (o *InlineResponse200509) GetPeerIpsOk() (*[]string, bool)`
+
+GetPeerIpsOk returns a tuple with the PeerIps field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPeerIps
+
+`func (o *InlineResponse200509) SetPeerIps(v []string)`
+
+SetPeerIps sets PeerIps field to given value.
+
+### HasPeerIps
+
+`func (o *InlineResponse200509) HasPeerIps() bool`
+
+HasPeerIps returns a boolean if a field has been set.
+
+### GetHostname
+
+`func (o *InlineResponse200509) GetHostname() string`
+
+GetHostname returns the Hostname field if non-nil, zero value otherwise.
+
+### GetHostnameOk
+
+`func (o *InlineResponse200509) GetHostnameOk() (*string, bool)`
+
+GetHostnameOk returns a tuple with the Hostname field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetHostname
+
+`func (o *InlineResponse200509) SetHostname(v string)`
+
+SetHostname sets Hostname field to given value.
+
+### HasHostname
+
+`func (o *InlineResponse200509) HasHostname() bool`
+
+HasHostname returns a boolean if a field has been set.
+
+### GetPort
+
+`func (o *InlineResponse200509) GetPort() int32`
+
+GetPort returns the Port field if non-nil, zero value otherwise.
+
+### GetPortOk
+
+`func (o *InlineResponse200509) GetPortOk() (*int32, bool)`
+
+GetPortOk returns a tuple with the Port field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPort
+
+`func (o *InlineResponse200509) SetPort(v int32)`
+
+SetPort sets Port field to given value.
+
+### HasPort
+
+`func (o *InlineResponse200509) HasPort() bool`
+
+HasPort returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

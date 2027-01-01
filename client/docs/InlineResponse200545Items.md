@@ -4,8 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | The cloud ID of the wireless LAN controller | [optional] 
-**Interfaces** | Pointer to [**[]InlineResponse200545Interfaces**](InlineResponse200545Interfaces.md) | Interfaces belongs to the wireless LAN controller | [optional] 
+**Network** | Pointer to [**InlineResponse200545Network**](InlineResponse200545Network.md) |  | [optional] 
+**Ssid** | Pointer to [**InlineResponse200545Ssid**](InlineResponse200545Ssid.md) |  | [optional] 
+**Clients** | Pointer to [**InlineResponse200545Clients**](InlineResponse200545Clients.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +27,80 @@ NewInlineResponse200545ItemsWithDefaults instantiates a new InlineResponse200545
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSerial
+### GetNetwork
 
-`func (o *InlineResponse200545Items) GetSerial() string`
+`func (o *InlineResponse200545Items) GetNetwork() InlineResponse200545Network`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetNetworkOk
 
-`func (o *InlineResponse200545Items) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200545Items) GetNetworkOk() (*InlineResponse200545Network, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetNetwork
 
-`func (o *InlineResponse200545Items) SetSerial(v string)`
+`func (o *InlineResponse200545Items) SetNetwork(v InlineResponse200545Network)`
 
-SetSerial sets Serial field to given value.
+SetNetwork sets Network field to given value.
 
-### HasSerial
+### HasNetwork
 
-`func (o *InlineResponse200545Items) HasSerial() bool`
+`func (o *InlineResponse200545Items) HasNetwork() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetInterfaces
+### GetSsid
 
-`func (o *InlineResponse200545Items) GetInterfaces() []InlineResponse200545Interfaces`
+`func (o *InlineResponse200545Items) GetSsid() InlineResponse200545Ssid`
 
-GetInterfaces returns the Interfaces field if non-nil, zero value otherwise.
+GetSsid returns the Ssid field if non-nil, zero value otherwise.
 
-### GetInterfacesOk
+### GetSsidOk
 
-`func (o *InlineResponse200545Items) GetInterfacesOk() (*[]InlineResponse200545Interfaces, bool)`
+`func (o *InlineResponse200545Items) GetSsidOk() (*InlineResponse200545Ssid, bool)`
 
-GetInterfacesOk returns a tuple with the Interfaces field if it's non-nil, zero value otherwise
+GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetInterfaces
+### SetSsid
 
-`func (o *InlineResponse200545Items) SetInterfaces(v []InlineResponse200545Interfaces)`
+`func (o *InlineResponse200545Items) SetSsid(v InlineResponse200545Ssid)`
 
-SetInterfaces sets Interfaces field to given value.
+SetSsid sets Ssid field to given value.
 
-### HasInterfaces
+### HasSsid
 
-`func (o *InlineResponse200545Items) HasInterfaces() bool`
+`func (o *InlineResponse200545Items) HasSsid() bool`
 
-HasInterfaces returns a boolean if a field has been set.
+HasSsid returns a boolean if a field has been set.
+
+### GetClients
+
+`func (o *InlineResponse200545Items) GetClients() InlineResponse200545Clients`
+
+GetClients returns the Clients field if non-nil, zero value otherwise.
+
+### GetClientsOk
+
+`func (o *InlineResponse200545Items) GetClientsOk() (*InlineResponse200545Clients, bool)`
+
+GetClientsOk returns a tuple with the Clients field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetClients
+
+`func (o *InlineResponse200545Items) SetClients(v InlineResponse200545Clients)`
+
+SetClients sets Clients field to given value.
+
+### HasClients
+
+`func (o *InlineResponse200545Items) HasClients() bool`
+
+HasClients returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

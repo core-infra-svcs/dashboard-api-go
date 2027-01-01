@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**CaptureId** | Pointer to **string** | Id of packet capture file | [optional] 
-**DownloadUrl** | Pointer to **string** | Download URL of captured packet file -- Depracated | [optional] 
-**Url** | Pointer to **string** | Download URL of captured packet file | [optional] 
+**Items** | Pointer to [**[]InlineResponse200388Items**](InlineResponse200388Items.md) | List of campus gateway clusters with their associated network information | [optional] 
+**Meta** | Pointer to [**InlineResponse200388Meta**](InlineResponse200388Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200388WithDefaults instantiates a new InlineResponse200388 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetCaptureId
+### GetItems
 
-`func (o *InlineResponse200388) GetCaptureId() string`
+`func (o *InlineResponse200388) GetItems() []InlineResponse200388Items`
 
-GetCaptureId returns the CaptureId field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetCaptureIdOk
+### GetItemsOk
 
-`func (o *InlineResponse200388) GetCaptureIdOk() (*string, bool)`
+`func (o *InlineResponse200388) GetItemsOk() (*[]InlineResponse200388Items, bool)`
 
-GetCaptureIdOk returns a tuple with the CaptureId field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCaptureId
+### SetItems
 
-`func (o *InlineResponse200388) SetCaptureId(v string)`
+`func (o *InlineResponse200388) SetItems(v []InlineResponse200388Items)`
 
-SetCaptureId sets CaptureId field to given value.
+SetItems sets Items field to given value.
 
-### HasCaptureId
+### HasItems
 
-`func (o *InlineResponse200388) HasCaptureId() bool`
+`func (o *InlineResponse200388) HasItems() bool`
 
-HasCaptureId returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
-### GetDownloadUrl
+### GetMeta
 
-`func (o *InlineResponse200388) GetDownloadUrl() string`
+`func (o *InlineResponse200388) GetMeta() InlineResponse200388Meta`
 
-GetDownloadUrl returns the DownloadUrl field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetDownloadUrlOk
+### GetMetaOk
 
-`func (o *InlineResponse200388) GetDownloadUrlOk() (*string, bool)`
+`func (o *InlineResponse200388) GetMetaOk() (*InlineResponse200388Meta, bool)`
 
-GetDownloadUrlOk returns a tuple with the DownloadUrl field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDownloadUrl
+### SetMeta
 
-`func (o *InlineResponse200388) SetDownloadUrl(v string)`
+`func (o *InlineResponse200388) SetMeta(v InlineResponse200388Meta)`
 
-SetDownloadUrl sets DownloadUrl field to given value.
+SetMeta sets Meta field to given value.
 
-### HasDownloadUrl
+### HasMeta
 
-`func (o *InlineResponse200388) HasDownloadUrl() bool`
+`func (o *InlineResponse200388) HasMeta() bool`
 
-HasDownloadUrl returns a boolean if a field has been set.
-
-### GetUrl
-
-`func (o *InlineResponse200388) GetUrl() string`
-
-GetUrl returns the Url field if non-nil, zero value otherwise.
-
-### GetUrlOk
-
-`func (o *InlineResponse200388) GetUrlOk() (*string, bool)`
-
-GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUrl
-
-`func (o *InlineResponse200388) SetUrl(v string)`
-
-SetUrl sets Url field to given value.
-
-### HasUrl
-
-`func (o *InlineResponse200388) HasUrl() bool`
-
-HasUrl returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

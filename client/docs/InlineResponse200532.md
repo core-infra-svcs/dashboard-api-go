@@ -4,17 +4,18 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Unique identifier of the SSID profile | [optional] 
-**Name** | Pointer to **string** | Name of the SSID profile | [optional] 
-**Precedence** | Pointer to [**InlineResponse200529Precedence**](InlineResponse200529Precedence.md) |  | [optional] 
-**Ssid** | Pointer to [**InlineResponse200529Ssid**](InlineResponse200529Ssid.md) |  | [optional] 
-**IsAttached** | **bool** | True when this profile is attached to the selected SSID (&#x60;networkIds&#x60; + &#x60;ssidNumbers&#x60;). | 
+**Name** | **string** | The name of the switch. | 
+**Serial** | **string** | The serial number of the switch. | 
+**Mac** | **string** | The MAC address of the switch. | 
+**Network** | [**OrganizationsOrganizationIdSwitchPortsBySwitchNetwork**](OrganizationsOrganizationIdSwitchPortsBySwitchNetwork.md) |  | 
+**Model** | **string** | The model of the switch. | 
+**Ports** | [**[]OrganizationsOrganizationIdSwitchPortsBySwitchPorts**](OrganizationsOrganizationIdSwitchPortsBySwitchPorts.md) | Ports belonging to the switch | 
 
 ## Methods
 
 ### NewInlineResponse200532
 
-`func NewInlineResponse200532(isAttached bool, ) *InlineResponse200532`
+`func NewInlineResponse200532(name string, serial string, mac string, network OrganizationsOrganizationIdSwitchPortsBySwitchNetwork, model string, ports []OrganizationsOrganizationIdSwitchPortsBySwitchPorts, ) *InlineResponse200532`
 
 NewInlineResponse200532 instantiates a new InlineResponse200532 object
 This constructor will assign default values to properties that have it defined,
@@ -28,31 +29,6 @@ will change when the set of required properties is changed
 NewInlineResponse200532WithDefaults instantiates a new InlineResponse200532 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
-
-### GetId
-
-`func (o *InlineResponse200532) GetId() string`
-
-GetId returns the Id field if non-nil, zero value otherwise.
-
-### GetIdOk
-
-`func (o *InlineResponse200532) GetIdOk() (*string, bool)`
-
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetId
-
-`func (o *InlineResponse200532) SetId(v string)`
-
-SetId sets Id field to given value.
-
-### HasId
-
-`func (o *InlineResponse200532) HasId() bool`
-
-HasId returns a boolean if a field has been set.
 
 ### GetName
 
@@ -73,80 +49,105 @@ and a boolean to check if the value has been set.
 
 SetName sets Name field to given value.
 
-### HasName
 
-`func (o *InlineResponse200532) HasName() bool`
+### GetSerial
 
-HasName returns a boolean if a field has been set.
+`func (o *InlineResponse200532) GetSerial() string`
 
-### GetPrecedence
+GetSerial returns the Serial field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200532) GetPrecedence() InlineResponse200529Precedence`
+### GetSerialOk
 
-GetPrecedence returns the Precedence field if non-nil, zero value otherwise.
+`func (o *InlineResponse200532) GetSerialOk() (*string, bool)`
 
-### GetPrecedenceOk
-
-`func (o *InlineResponse200532) GetPrecedenceOk() (*InlineResponse200529Precedence, bool)`
-
-GetPrecedenceOk returns a tuple with the Precedence field if it's non-nil, zero value otherwise
+GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPrecedence
+### SetSerial
 
-`func (o *InlineResponse200532) SetPrecedence(v InlineResponse200529Precedence)`
+`func (o *InlineResponse200532) SetSerial(v string)`
 
-SetPrecedence sets Precedence field to given value.
+SetSerial sets Serial field to given value.
 
-### HasPrecedence
 
-`func (o *InlineResponse200532) HasPrecedence() bool`
+### GetMac
 
-HasPrecedence returns a boolean if a field has been set.
+`func (o *InlineResponse200532) GetMac() string`
 
-### GetSsid
+GetMac returns the Mac field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200532) GetSsid() InlineResponse200529Ssid`
+### GetMacOk
 
-GetSsid returns the Ssid field if non-nil, zero value otherwise.
+`func (o *InlineResponse200532) GetMacOk() (*string, bool)`
 
-### GetSsidOk
-
-`func (o *InlineResponse200532) GetSsidOk() (*InlineResponse200529Ssid, bool)`
-
-GetSsidOk returns a tuple with the Ssid field if it's non-nil, zero value otherwise
+GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSsid
+### SetMac
 
-`func (o *InlineResponse200532) SetSsid(v InlineResponse200529Ssid)`
+`func (o *InlineResponse200532) SetMac(v string)`
 
-SetSsid sets Ssid field to given value.
+SetMac sets Mac field to given value.
 
-### HasSsid
 
-`func (o *InlineResponse200532) HasSsid() bool`
+### GetNetwork
 
-HasSsid returns a boolean if a field has been set.
+`func (o *InlineResponse200532) GetNetwork() OrganizationsOrganizationIdSwitchPortsBySwitchNetwork`
 
-### GetIsAttached
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200532) GetIsAttached() bool`
+### GetNetworkOk
 
-GetIsAttached returns the IsAttached field if non-nil, zero value otherwise.
+`func (o *InlineResponse200532) GetNetworkOk() (*OrganizationsOrganizationIdSwitchPortsBySwitchNetwork, bool)`
 
-### GetIsAttachedOk
-
-`func (o *InlineResponse200532) GetIsAttachedOk() (*bool, bool)`
-
-GetIsAttachedOk returns a tuple with the IsAttached field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIsAttached
+### SetNetwork
 
-`func (o *InlineResponse200532) SetIsAttached(v bool)`
+`func (o *InlineResponse200532) SetNetwork(v OrganizationsOrganizationIdSwitchPortsBySwitchNetwork)`
 
-SetIsAttached sets IsAttached field to given value.
+SetNetwork sets Network field to given value.
+
+
+### GetModel
+
+`func (o *InlineResponse200532) GetModel() string`
+
+GetModel returns the Model field if non-nil, zero value otherwise.
+
+### GetModelOk
+
+`func (o *InlineResponse200532) GetModelOk() (*string, bool)`
+
+GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetModel
+
+`func (o *InlineResponse200532) SetModel(v string)`
+
+SetModel sets Model field to given value.
+
+
+### GetPorts
+
+`func (o *InlineResponse200532) GetPorts() []OrganizationsOrganizationIdSwitchPortsBySwitchPorts`
+
+GetPorts returns the Ports field if non-nil, zero value otherwise.
+
+### GetPortsOk
+
+`func (o *InlineResponse200532) GetPortsOk() (*[]OrganizationsOrganizationIdSwitchPortsBySwitchPorts, bool)`
+
+GetPortsOk returns a tuple with the Ports field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPorts
+
+`func (o *InlineResponse200532) SetPorts(v []OrganizationsOrganizationIdSwitchPortsBySwitchPorts)`
+
+SetPorts sets Ports field to given value.
 
 
 

@@ -4,16 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Mode** | Pointer to **string** | Intrusion detection mode | [optional] 
-**IdsRulesets** | Pointer to **string** | Intrusion detection ruleset | [optional] 
-**Policy** | Pointer to [**NullableInlineResponse20092Policy**](InlineResponse20092Policy.md) |  | [optional] 
-**ProtectedNetworks** | Pointer to [**InlineResponse20092ProtectedNetworks**](InlineResponse20092ProtectedNetworks.md) |  | [optional] 
+**Network** | [**InlineResponse20092Network**](InlineResponse20092Network.md) |  | 
+**Enabled** | **bool** | Whether HTTPS inspection is enabled. | 
+**AllowLists** | [**InlineResponse20092AllowLists**](InlineResponse20092AllowLists.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse20092
 
-`func NewInlineResponse20092() *InlineResponse20092`
+`func NewInlineResponse20092(network InlineResponse20092Network, enabled bool, allowLists InlineResponse20092AllowLists, ) *InlineResponse20092`
 
 NewInlineResponse20092 instantiates a new InlineResponse20092 object
 This constructor will assign default values to properties that have it defined,
@@ -28,115 +27,65 @@ NewInlineResponse20092WithDefaults instantiates a new InlineResponse20092 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetMode
+### GetNetwork
 
-`func (o *InlineResponse20092) GetMode() string`
+`func (o *InlineResponse20092) GetNetwork() InlineResponse20092Network`
 
-GetMode returns the Mode field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetModeOk
+### GetNetworkOk
 
-`func (o *InlineResponse20092) GetModeOk() (*string, bool)`
+`func (o *InlineResponse20092) GetNetworkOk() (*InlineResponse20092Network, bool)`
 
-GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMode
+### SetNetwork
 
-`func (o *InlineResponse20092) SetMode(v string)`
+`func (o *InlineResponse20092) SetNetwork(v InlineResponse20092Network)`
 
-SetMode sets Mode field to given value.
+SetNetwork sets Network field to given value.
 
-### HasMode
 
-`func (o *InlineResponse20092) HasMode() bool`
+### GetEnabled
 
-HasMode returns a boolean if a field has been set.
+`func (o *InlineResponse20092) GetEnabled() bool`
 
-### GetIdsRulesets
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse20092) GetIdsRulesets() string`
+### GetEnabledOk
 
-GetIdsRulesets returns the IdsRulesets field if non-nil, zero value otherwise.
+`func (o *InlineResponse20092) GetEnabledOk() (*bool, bool)`
 
-### GetIdsRulesetsOk
-
-`func (o *InlineResponse20092) GetIdsRulesetsOk() (*string, bool)`
-
-GetIdsRulesetsOk returns a tuple with the IdsRulesets field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIdsRulesets
+### SetEnabled
 
-`func (o *InlineResponse20092) SetIdsRulesets(v string)`
+`func (o *InlineResponse20092) SetEnabled(v bool)`
 
-SetIdsRulesets sets IdsRulesets field to given value.
+SetEnabled sets Enabled field to given value.
 
-### HasIdsRulesets
 
-`func (o *InlineResponse20092) HasIdsRulesets() bool`
+### GetAllowLists
 
-HasIdsRulesets returns a boolean if a field has been set.
+`func (o *InlineResponse20092) GetAllowLists() InlineResponse20092AllowLists`
 
-### GetPolicy
+GetAllowLists returns the AllowLists field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse20092) GetPolicy() InlineResponse20092Policy`
+### GetAllowListsOk
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+`func (o *InlineResponse20092) GetAllowListsOk() (*InlineResponse20092AllowLists, bool)`
 
-### GetPolicyOk
-
-`func (o *InlineResponse20092) GetPolicyOk() (*InlineResponse20092Policy, bool)`
-
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+GetAllowListsOk returns a tuple with the AllowLists field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetAllowLists
 
-`func (o *InlineResponse20092) SetPolicy(v InlineResponse20092Policy)`
+`func (o *InlineResponse20092) SetAllowLists(v InlineResponse20092AllowLists)`
 
-SetPolicy sets Policy field to given value.
+SetAllowLists sets AllowLists field to given value.
 
-### HasPolicy
-
-`func (o *InlineResponse20092) HasPolicy() bool`
-
-HasPolicy returns a boolean if a field has been set.
-
-### SetPolicyNil
-
-`func (o *InlineResponse20092) SetPolicyNil(b bool)`
-
- SetPolicyNil sets the value for Policy to be an explicit nil
-
-### UnsetPolicy
-`func (o *InlineResponse20092) UnsetPolicy()`
-
-UnsetPolicy ensures that no value is present for Policy, not even an explicit nil
-### GetProtectedNetworks
-
-`func (o *InlineResponse20092) GetProtectedNetworks() InlineResponse20092ProtectedNetworks`
-
-GetProtectedNetworks returns the ProtectedNetworks field if non-nil, zero value otherwise.
-
-### GetProtectedNetworksOk
-
-`func (o *InlineResponse20092) GetProtectedNetworksOk() (*InlineResponse20092ProtectedNetworks, bool)`
-
-GetProtectedNetworksOk returns a tuple with the ProtectedNetworks field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetProtectedNetworks
-
-`func (o *InlineResponse20092) SetProtectedNetworks(v InlineResponse20092ProtectedNetworks)`
-
-SetProtectedNetworks sets ProtectedNetworks field to given value.
-
-### HasProtectedNetworks
-
-`func (o *InlineResponse20092) HasProtectedNetworks() bool`
-
-HasProtectedNetworks returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

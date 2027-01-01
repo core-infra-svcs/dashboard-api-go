@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Override** | [**OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdRuleGroupsRuleGroupIdOverrideOverride**](OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdRuleGroupsRuleGroupIdOverrideOverride.md) |  | 
+**Policy** | [**OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdPolicy**](OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdPolicy.md) |  | 
 
 ## Methods
 
 ### NewInlineObject269
 
-`func NewInlineObject269(override OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdRuleGroupsRuleGroupIdOverrideOverride, ) *InlineObject269`
+`func NewInlineObject269(policy OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdPolicy, ) *InlineObject269`
 
 NewInlineObject269 instantiates a new InlineObject269 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject269WithDefaults instantiates a new InlineObject269 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetOverride
+### GetPolicy
 
-`func (o *InlineObject269) GetOverride() OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdRuleGroupsRuleGroupIdOverrideOverride`
+`func (o *InlineObject269) GetPolicy() OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdPolicy`
 
-GetOverride returns the Override field if non-nil, zero value otherwise.
+GetPolicy returns the Policy field if non-nil, zero value otherwise.
 
-### GetOverrideOk
+### GetPolicyOk
 
-`func (o *InlineObject269) GetOverrideOk() (*OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdRuleGroupsRuleGroupIdOverrideOverride, bool)`
+`func (o *InlineObject269) GetPolicyOk() (*OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdPolicy, bool)`
 
-GetOverrideOk returns a tuple with the Override field if it's non-nil, zero value otherwise
+GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOverride
+### SetPolicy
 
-`func (o *InlineObject269) SetOverride(v OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdRuleGroupsRuleGroupIdOverrideOverride)`
+`func (o *InlineObject269) SetPolicy(v OrganizationsOrganizationIdApplianceSecurityIntrusionPoliciesPolicyIdPolicy)`
 
-SetOverride sets Override field to given value.
+SetPolicy sets Policy field to given value.
 
 
 

@@ -4,22 +4,10 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | Serial of the device | [optional] 
-**Name** | Pointer to **string** | Name assigned to the device | [optional] 
-**DeviceStatus** | Pointer to **string** | Status of the device upgrade | [optional] 
-**CheckinFinishedAt** | Pointer to **NullableTime** | The time the device checkin finished | [optional] 
-**CheckinStartedAt** | Pointer to **NullableTime** | The time the device checkin started | [optional] 
-**DetailedStatus** | Pointer to **NullableString** | The detailed status of the device upgrade | [optional] 
-**DownloadFinishedAt** | Pointer to **NullableTime** | The time the device upgrade download finished | [optional] 
-**DownloadStartedAt** | Pointer to **NullableTime** | The time the device upgrade download started | [optional] 
-**DownloadStatus** | Pointer to **NullableString** | The status of the device upgrade download | [optional] 
-**InstallFinishedAt** | Pointer to **NullableTime** | The time the device upgrade install finished | [optional] 
-**InstallStartedAt** | Pointer to **NullableTime** | The time the device upgrade install started | [optional] 
-**InstallStatus** | Pointer to **NullableString** | The status of the device upgrade install | [optional] 
-**VerifyFinishedAt** | Pointer to **NullableTime** | The time the device upgrade verification finished | [optional] 
-**VerifyStartedAt** | Pointer to **NullableTime** | The time the device upgrade verification started | [optional] 
-**VerifyStatus** | Pointer to **NullableString** | The status of the device upgrade verification | [optional] 
-**Upgrade** | Pointer to [**OrganizationsOrganizationIdFirmwareUpgradesByDeviceUpgrade**](OrganizationsOrganizationIdFirmwareUpgradesByDeviceUpgrade.md) |  | [optional] 
+**Authority** | Pointer to [**InlineResponse200402Authority**](InlineResponse200402Authority.md) |  | [optional] 
+**Feature** | Pointer to [**InlineResponse200402Feature**](InlineResponse200402Feature.md) |  | [optional] 
+**Status** | Pointer to **string** | Feature certificate authority lifecycle state: untrusted (new), trusted (in use), revoked, or pending_revoked (revocation in progress). | [optional] 
+**Contents** | Pointer to **string** | PEM encoded certificate authority contents with newlines as \\n; null if not generated | [optional] 
 
 ## Methods
 
@@ -40,525 +28,105 @@ NewInlineResponse200403WithDefaults instantiates a new InlineResponse200403 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSerial
+### GetAuthority
 
-`func (o *InlineResponse200403) GetSerial() string`
+`func (o *InlineResponse200403) GetAuthority() InlineResponse200402Authority`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetAuthority returns the Authority field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetAuthorityOk
 
-`func (o *InlineResponse200403) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200403) GetAuthorityOk() (*InlineResponse200402Authority, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetAuthorityOk returns a tuple with the Authority field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetAuthority
 
-`func (o *InlineResponse200403) SetSerial(v string)`
+`func (o *InlineResponse200403) SetAuthority(v InlineResponse200402Authority)`
 
-SetSerial sets Serial field to given value.
+SetAuthority sets Authority field to given value.
 
-### HasSerial
+### HasAuthority
 
-`func (o *InlineResponse200403) HasSerial() bool`
+`func (o *InlineResponse200403) HasAuthority() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasAuthority returns a boolean if a field has been set.
 
-### GetName
+### GetFeature
 
-`func (o *InlineResponse200403) GetName() string`
+`func (o *InlineResponse200403) GetFeature() InlineResponse200402Feature`
 
-GetName returns the Name field if non-nil, zero value otherwise.
+GetFeature returns the Feature field if non-nil, zero value otherwise.
 
-### GetNameOk
+### GetFeatureOk
 
-`func (o *InlineResponse200403) GetNameOk() (*string, bool)`
+`func (o *InlineResponse200403) GetFeatureOk() (*InlineResponse200402Feature, bool)`
 
-GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+GetFeatureOk returns a tuple with the Feature field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetName
+### SetFeature
 
-`func (o *InlineResponse200403) SetName(v string)`
+`func (o *InlineResponse200403) SetFeature(v InlineResponse200402Feature)`
 
-SetName sets Name field to given value.
+SetFeature sets Feature field to given value.
 
-### HasName
+### HasFeature
 
-`func (o *InlineResponse200403) HasName() bool`
+`func (o *InlineResponse200403) HasFeature() bool`
 
-HasName returns a boolean if a field has been set.
+HasFeature returns a boolean if a field has been set.
 
-### GetDeviceStatus
+### GetStatus
 
-`func (o *InlineResponse200403) GetDeviceStatus() string`
+`func (o *InlineResponse200403) GetStatus() string`
 
-GetDeviceStatus returns the DeviceStatus field if non-nil, zero value otherwise.
+GetStatus returns the Status field if non-nil, zero value otherwise.
 
-### GetDeviceStatusOk
+### GetStatusOk
 
-`func (o *InlineResponse200403) GetDeviceStatusOk() (*string, bool)`
+`func (o *InlineResponse200403) GetStatusOk() (*string, bool)`
 
-GetDeviceStatusOk returns a tuple with the DeviceStatus field if it's non-nil, zero value otherwise
+GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDeviceStatus
+### SetStatus
 
-`func (o *InlineResponse200403) SetDeviceStatus(v string)`
+`func (o *InlineResponse200403) SetStatus(v string)`
 
-SetDeviceStatus sets DeviceStatus field to given value.
+SetStatus sets Status field to given value.
 
-### HasDeviceStatus
+### HasStatus
 
-`func (o *InlineResponse200403) HasDeviceStatus() bool`
+`func (o *InlineResponse200403) HasStatus() bool`
 
-HasDeviceStatus returns a boolean if a field has been set.
+HasStatus returns a boolean if a field has been set.
 
-### GetCheckinFinishedAt
+### GetContents
 
-`func (o *InlineResponse200403) GetCheckinFinishedAt() time.Time`
+`func (o *InlineResponse200403) GetContents() string`
 
-GetCheckinFinishedAt returns the CheckinFinishedAt field if non-nil, zero value otherwise.
+GetContents returns the Contents field if non-nil, zero value otherwise.
 
-### GetCheckinFinishedAtOk
+### GetContentsOk
 
-`func (o *InlineResponse200403) GetCheckinFinishedAtOk() (*time.Time, bool)`
+`func (o *InlineResponse200403) GetContentsOk() (*string, bool)`
 
-GetCheckinFinishedAtOk returns a tuple with the CheckinFinishedAt field if it's non-nil, zero value otherwise
+GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCheckinFinishedAt
+### SetContents
 
-`func (o *InlineResponse200403) SetCheckinFinishedAt(v time.Time)`
+`func (o *InlineResponse200403) SetContents(v string)`
 
-SetCheckinFinishedAt sets CheckinFinishedAt field to given value.
+SetContents sets Contents field to given value.
 
-### HasCheckinFinishedAt
+### HasContents
 
-`func (o *InlineResponse200403) HasCheckinFinishedAt() bool`
+`func (o *InlineResponse200403) HasContents() bool`
 
-HasCheckinFinishedAt returns a boolean if a field has been set.
-
-### SetCheckinFinishedAtNil
-
-`func (o *InlineResponse200403) SetCheckinFinishedAtNil(b bool)`
-
- SetCheckinFinishedAtNil sets the value for CheckinFinishedAt to be an explicit nil
-
-### UnsetCheckinFinishedAt
-`func (o *InlineResponse200403) UnsetCheckinFinishedAt()`
-
-UnsetCheckinFinishedAt ensures that no value is present for CheckinFinishedAt, not even an explicit nil
-### GetCheckinStartedAt
-
-`func (o *InlineResponse200403) GetCheckinStartedAt() time.Time`
-
-GetCheckinStartedAt returns the CheckinStartedAt field if non-nil, zero value otherwise.
-
-### GetCheckinStartedAtOk
-
-`func (o *InlineResponse200403) GetCheckinStartedAtOk() (*time.Time, bool)`
-
-GetCheckinStartedAtOk returns a tuple with the CheckinStartedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetCheckinStartedAt
-
-`func (o *InlineResponse200403) SetCheckinStartedAt(v time.Time)`
-
-SetCheckinStartedAt sets CheckinStartedAt field to given value.
-
-### HasCheckinStartedAt
-
-`func (o *InlineResponse200403) HasCheckinStartedAt() bool`
-
-HasCheckinStartedAt returns a boolean if a field has been set.
-
-### SetCheckinStartedAtNil
-
-`func (o *InlineResponse200403) SetCheckinStartedAtNil(b bool)`
-
- SetCheckinStartedAtNil sets the value for CheckinStartedAt to be an explicit nil
-
-### UnsetCheckinStartedAt
-`func (o *InlineResponse200403) UnsetCheckinStartedAt()`
-
-UnsetCheckinStartedAt ensures that no value is present for CheckinStartedAt, not even an explicit nil
-### GetDetailedStatus
-
-`func (o *InlineResponse200403) GetDetailedStatus() string`
-
-GetDetailedStatus returns the DetailedStatus field if non-nil, zero value otherwise.
-
-### GetDetailedStatusOk
-
-`func (o *InlineResponse200403) GetDetailedStatusOk() (*string, bool)`
-
-GetDetailedStatusOk returns a tuple with the DetailedStatus field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDetailedStatus
-
-`func (o *InlineResponse200403) SetDetailedStatus(v string)`
-
-SetDetailedStatus sets DetailedStatus field to given value.
-
-### HasDetailedStatus
-
-`func (o *InlineResponse200403) HasDetailedStatus() bool`
-
-HasDetailedStatus returns a boolean if a field has been set.
-
-### SetDetailedStatusNil
-
-`func (o *InlineResponse200403) SetDetailedStatusNil(b bool)`
-
- SetDetailedStatusNil sets the value for DetailedStatus to be an explicit nil
-
-### UnsetDetailedStatus
-`func (o *InlineResponse200403) UnsetDetailedStatus()`
-
-UnsetDetailedStatus ensures that no value is present for DetailedStatus, not even an explicit nil
-### GetDownloadFinishedAt
-
-`func (o *InlineResponse200403) GetDownloadFinishedAt() time.Time`
-
-GetDownloadFinishedAt returns the DownloadFinishedAt field if non-nil, zero value otherwise.
-
-### GetDownloadFinishedAtOk
-
-`func (o *InlineResponse200403) GetDownloadFinishedAtOk() (*time.Time, bool)`
-
-GetDownloadFinishedAtOk returns a tuple with the DownloadFinishedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDownloadFinishedAt
-
-`func (o *InlineResponse200403) SetDownloadFinishedAt(v time.Time)`
-
-SetDownloadFinishedAt sets DownloadFinishedAt field to given value.
-
-### HasDownloadFinishedAt
-
-`func (o *InlineResponse200403) HasDownloadFinishedAt() bool`
-
-HasDownloadFinishedAt returns a boolean if a field has been set.
-
-### SetDownloadFinishedAtNil
-
-`func (o *InlineResponse200403) SetDownloadFinishedAtNil(b bool)`
-
- SetDownloadFinishedAtNil sets the value for DownloadFinishedAt to be an explicit nil
-
-### UnsetDownloadFinishedAt
-`func (o *InlineResponse200403) UnsetDownloadFinishedAt()`
-
-UnsetDownloadFinishedAt ensures that no value is present for DownloadFinishedAt, not even an explicit nil
-### GetDownloadStartedAt
-
-`func (o *InlineResponse200403) GetDownloadStartedAt() time.Time`
-
-GetDownloadStartedAt returns the DownloadStartedAt field if non-nil, zero value otherwise.
-
-### GetDownloadStartedAtOk
-
-`func (o *InlineResponse200403) GetDownloadStartedAtOk() (*time.Time, bool)`
-
-GetDownloadStartedAtOk returns a tuple with the DownloadStartedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDownloadStartedAt
-
-`func (o *InlineResponse200403) SetDownloadStartedAt(v time.Time)`
-
-SetDownloadStartedAt sets DownloadStartedAt field to given value.
-
-### HasDownloadStartedAt
-
-`func (o *InlineResponse200403) HasDownloadStartedAt() bool`
-
-HasDownloadStartedAt returns a boolean if a field has been set.
-
-### SetDownloadStartedAtNil
-
-`func (o *InlineResponse200403) SetDownloadStartedAtNil(b bool)`
-
- SetDownloadStartedAtNil sets the value for DownloadStartedAt to be an explicit nil
-
-### UnsetDownloadStartedAt
-`func (o *InlineResponse200403) UnsetDownloadStartedAt()`
-
-UnsetDownloadStartedAt ensures that no value is present for DownloadStartedAt, not even an explicit nil
-### GetDownloadStatus
-
-`func (o *InlineResponse200403) GetDownloadStatus() string`
-
-GetDownloadStatus returns the DownloadStatus field if non-nil, zero value otherwise.
-
-### GetDownloadStatusOk
-
-`func (o *InlineResponse200403) GetDownloadStatusOk() (*string, bool)`
-
-GetDownloadStatusOk returns a tuple with the DownloadStatus field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDownloadStatus
-
-`func (o *InlineResponse200403) SetDownloadStatus(v string)`
-
-SetDownloadStatus sets DownloadStatus field to given value.
-
-### HasDownloadStatus
-
-`func (o *InlineResponse200403) HasDownloadStatus() bool`
-
-HasDownloadStatus returns a boolean if a field has been set.
-
-### SetDownloadStatusNil
-
-`func (o *InlineResponse200403) SetDownloadStatusNil(b bool)`
-
- SetDownloadStatusNil sets the value for DownloadStatus to be an explicit nil
-
-### UnsetDownloadStatus
-`func (o *InlineResponse200403) UnsetDownloadStatus()`
-
-UnsetDownloadStatus ensures that no value is present for DownloadStatus, not even an explicit nil
-### GetInstallFinishedAt
-
-`func (o *InlineResponse200403) GetInstallFinishedAt() time.Time`
-
-GetInstallFinishedAt returns the InstallFinishedAt field if non-nil, zero value otherwise.
-
-### GetInstallFinishedAtOk
-
-`func (o *InlineResponse200403) GetInstallFinishedAtOk() (*time.Time, bool)`
-
-GetInstallFinishedAtOk returns a tuple with the InstallFinishedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetInstallFinishedAt
-
-`func (o *InlineResponse200403) SetInstallFinishedAt(v time.Time)`
-
-SetInstallFinishedAt sets InstallFinishedAt field to given value.
-
-### HasInstallFinishedAt
-
-`func (o *InlineResponse200403) HasInstallFinishedAt() bool`
-
-HasInstallFinishedAt returns a boolean if a field has been set.
-
-### SetInstallFinishedAtNil
-
-`func (o *InlineResponse200403) SetInstallFinishedAtNil(b bool)`
-
- SetInstallFinishedAtNil sets the value for InstallFinishedAt to be an explicit nil
-
-### UnsetInstallFinishedAt
-`func (o *InlineResponse200403) UnsetInstallFinishedAt()`
-
-UnsetInstallFinishedAt ensures that no value is present for InstallFinishedAt, not even an explicit nil
-### GetInstallStartedAt
-
-`func (o *InlineResponse200403) GetInstallStartedAt() time.Time`
-
-GetInstallStartedAt returns the InstallStartedAt field if non-nil, zero value otherwise.
-
-### GetInstallStartedAtOk
-
-`func (o *InlineResponse200403) GetInstallStartedAtOk() (*time.Time, bool)`
-
-GetInstallStartedAtOk returns a tuple with the InstallStartedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetInstallStartedAt
-
-`func (o *InlineResponse200403) SetInstallStartedAt(v time.Time)`
-
-SetInstallStartedAt sets InstallStartedAt field to given value.
-
-### HasInstallStartedAt
-
-`func (o *InlineResponse200403) HasInstallStartedAt() bool`
-
-HasInstallStartedAt returns a boolean if a field has been set.
-
-### SetInstallStartedAtNil
-
-`func (o *InlineResponse200403) SetInstallStartedAtNil(b bool)`
-
- SetInstallStartedAtNil sets the value for InstallStartedAt to be an explicit nil
-
-### UnsetInstallStartedAt
-`func (o *InlineResponse200403) UnsetInstallStartedAt()`
-
-UnsetInstallStartedAt ensures that no value is present for InstallStartedAt, not even an explicit nil
-### GetInstallStatus
-
-`func (o *InlineResponse200403) GetInstallStatus() string`
-
-GetInstallStatus returns the InstallStatus field if non-nil, zero value otherwise.
-
-### GetInstallStatusOk
-
-`func (o *InlineResponse200403) GetInstallStatusOk() (*string, bool)`
-
-GetInstallStatusOk returns a tuple with the InstallStatus field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetInstallStatus
-
-`func (o *InlineResponse200403) SetInstallStatus(v string)`
-
-SetInstallStatus sets InstallStatus field to given value.
-
-### HasInstallStatus
-
-`func (o *InlineResponse200403) HasInstallStatus() bool`
-
-HasInstallStatus returns a boolean if a field has been set.
-
-### SetInstallStatusNil
-
-`func (o *InlineResponse200403) SetInstallStatusNil(b bool)`
-
- SetInstallStatusNil sets the value for InstallStatus to be an explicit nil
-
-### UnsetInstallStatus
-`func (o *InlineResponse200403) UnsetInstallStatus()`
-
-UnsetInstallStatus ensures that no value is present for InstallStatus, not even an explicit nil
-### GetVerifyFinishedAt
-
-`func (o *InlineResponse200403) GetVerifyFinishedAt() time.Time`
-
-GetVerifyFinishedAt returns the VerifyFinishedAt field if non-nil, zero value otherwise.
-
-### GetVerifyFinishedAtOk
-
-`func (o *InlineResponse200403) GetVerifyFinishedAtOk() (*time.Time, bool)`
-
-GetVerifyFinishedAtOk returns a tuple with the VerifyFinishedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVerifyFinishedAt
-
-`func (o *InlineResponse200403) SetVerifyFinishedAt(v time.Time)`
-
-SetVerifyFinishedAt sets VerifyFinishedAt field to given value.
-
-### HasVerifyFinishedAt
-
-`func (o *InlineResponse200403) HasVerifyFinishedAt() bool`
-
-HasVerifyFinishedAt returns a boolean if a field has been set.
-
-### SetVerifyFinishedAtNil
-
-`func (o *InlineResponse200403) SetVerifyFinishedAtNil(b bool)`
-
- SetVerifyFinishedAtNil sets the value for VerifyFinishedAt to be an explicit nil
-
-### UnsetVerifyFinishedAt
-`func (o *InlineResponse200403) UnsetVerifyFinishedAt()`
-
-UnsetVerifyFinishedAt ensures that no value is present for VerifyFinishedAt, not even an explicit nil
-### GetVerifyStartedAt
-
-`func (o *InlineResponse200403) GetVerifyStartedAt() time.Time`
-
-GetVerifyStartedAt returns the VerifyStartedAt field if non-nil, zero value otherwise.
-
-### GetVerifyStartedAtOk
-
-`func (o *InlineResponse200403) GetVerifyStartedAtOk() (*time.Time, bool)`
-
-GetVerifyStartedAtOk returns a tuple with the VerifyStartedAt field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVerifyStartedAt
-
-`func (o *InlineResponse200403) SetVerifyStartedAt(v time.Time)`
-
-SetVerifyStartedAt sets VerifyStartedAt field to given value.
-
-### HasVerifyStartedAt
-
-`func (o *InlineResponse200403) HasVerifyStartedAt() bool`
-
-HasVerifyStartedAt returns a boolean if a field has been set.
-
-### SetVerifyStartedAtNil
-
-`func (o *InlineResponse200403) SetVerifyStartedAtNil(b bool)`
-
- SetVerifyStartedAtNil sets the value for VerifyStartedAt to be an explicit nil
-
-### UnsetVerifyStartedAt
-`func (o *InlineResponse200403) UnsetVerifyStartedAt()`
-
-UnsetVerifyStartedAt ensures that no value is present for VerifyStartedAt, not even an explicit nil
-### GetVerifyStatus
-
-`func (o *InlineResponse200403) GetVerifyStatus() string`
-
-GetVerifyStatus returns the VerifyStatus field if non-nil, zero value otherwise.
-
-### GetVerifyStatusOk
-
-`func (o *InlineResponse200403) GetVerifyStatusOk() (*string, bool)`
-
-GetVerifyStatusOk returns a tuple with the VerifyStatus field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetVerifyStatus
-
-`func (o *InlineResponse200403) SetVerifyStatus(v string)`
-
-SetVerifyStatus sets VerifyStatus field to given value.
-
-### HasVerifyStatus
-
-`func (o *InlineResponse200403) HasVerifyStatus() bool`
-
-HasVerifyStatus returns a boolean if a field has been set.
-
-### SetVerifyStatusNil
-
-`func (o *InlineResponse200403) SetVerifyStatusNil(b bool)`
-
- SetVerifyStatusNil sets the value for VerifyStatus to be an explicit nil
-
-### UnsetVerifyStatus
-`func (o *InlineResponse200403) UnsetVerifyStatus()`
-
-UnsetVerifyStatus ensures that no value is present for VerifyStatus, not even an explicit nil
-### GetUpgrade
-
-`func (o *InlineResponse200403) GetUpgrade() OrganizationsOrganizationIdFirmwareUpgradesByDeviceUpgrade`
-
-GetUpgrade returns the Upgrade field if non-nil, zero value otherwise.
-
-### GetUpgradeOk
-
-`func (o *InlineResponse200403) GetUpgradeOk() (*OrganizationsOrganizationIdFirmwareUpgradesByDeviceUpgrade, bool)`
-
-GetUpgradeOk returns a tuple with the Upgrade field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUpgrade
-
-`func (o *InlineResponse200403) SetUpgrade(v OrganizationsOrganizationIdFirmwareUpgradesByDeviceUpgrade)`
-
-SetUpgrade sets Upgrade field to given value.
-
-### HasUpgrade
-
-`func (o *InlineResponse200403) HasUpgrade() bool`
-
-HasUpgrade returns a boolean if a field has been set.
+HasContents returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

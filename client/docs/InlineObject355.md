@@ -4,14 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Policy** | [**OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeletePolicy**](OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeletePolicy.md) |  | 
-**Targets** | [**[]OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeleteTargets**](OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeleteTargets.md) | Network enforcement targets to remove for the specified policy. Maximum 1000 per request. | 
+**RulesetId** | Pointer to **string** | ID of the ruleset to assign | [optional] 
+**PolicyId** | Pointer to **string** | ID of the policy to assign the ruleset to | [optional] 
+**Priority** | Pointer to **int32** | Priority of the ruleset assignment (lower numbers &#x3D; higher priority) | [optional] 
 
 ## Methods
 
 ### NewInlineObject355
 
-`func NewInlineObject355(policy OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeletePolicy, targets []OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeleteTargets, ) *InlineObject355`
+`func NewInlineObject355() *InlineObject355`
 
 NewInlineObject355 instantiates a new InlineObject355 object
 This constructor will assign default values to properties that have it defined,
@@ -26,45 +27,80 @@ NewInlineObject355WithDefaults instantiates a new InlineObject355 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetPolicy
+### GetRulesetId
 
-`func (o *InlineObject355) GetPolicy() OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeletePolicy`
+`func (o *InlineObject355) GetRulesetId() string`
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+GetRulesetId returns the RulesetId field if non-nil, zero value otherwise.
 
-### GetPolicyOk
+### GetRulesetIdOk
 
-`func (o *InlineObject355) GetPolicyOk() (*OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeletePolicy, bool)`
+`func (o *InlineObject355) GetRulesetIdOk() (*string, bool)`
 
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+GetRulesetIdOk returns a tuple with the RulesetId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetRulesetId
 
-`func (o *InlineObject355) SetPolicy(v OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeletePolicy)`
+`func (o *InlineObject355) SetRulesetId(v string)`
 
-SetPolicy sets Policy field to given value.
+SetRulesetId sets RulesetId field to given value.
 
+### HasRulesetId
 
-### GetTargets
+`func (o *InlineObject355) HasRulesetId() bool`
 
-`func (o *InlineObject355) GetTargets() []OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeleteTargets`
+HasRulesetId returns a boolean if a field has been set.
 
-GetTargets returns the Targets field if non-nil, zero value otherwise.
+### GetPolicyId
 
-### GetTargetsOk
+`func (o *InlineObject355) GetPolicyId() string`
 
-`func (o *InlineObject355) GetTargetsOk() (*[]OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeleteTargets, bool)`
+GetPolicyId returns the PolicyId field if non-nil, zero value otherwise.
 
-GetTargetsOk returns a tuple with the Targets field if it's non-nil, zero value otherwise
+### GetPolicyIdOk
+
+`func (o *InlineObject355) GetPolicyIdOk() (*string, bool)`
+
+GetPolicyIdOk returns a tuple with the PolicyId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTargets
+### SetPolicyId
 
-`func (o *InlineObject355) SetTargets(v []OrganizationsOrganizationIdPoliciesGlobalGroupPoliciesNetworksAssignmentsBulkDeleteTargets)`
+`func (o *InlineObject355) SetPolicyId(v string)`
 
-SetTargets sets Targets field to given value.
+SetPolicyId sets PolicyId field to given value.
 
+### HasPolicyId
+
+`func (o *InlineObject355) HasPolicyId() bool`
+
+HasPolicyId returns a boolean if a field has been set.
+
+### GetPriority
+
+`func (o *InlineObject355) GetPriority() int32`
+
+GetPriority returns the Priority field if non-nil, zero value otherwise.
+
+### GetPriorityOk
+
+`func (o *InlineObject355) GetPriorityOk() (*int32, bool)`
+
+GetPriorityOk returns a tuple with the Priority field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetPriority
+
+`func (o *InlineObject355) SetPriority(v int32)`
+
+SetPriority sets Priority field to given value.
+
+### HasPriority
+
+`func (o *InlineObject355) HasPriority() bool`
+
+HasPriority returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

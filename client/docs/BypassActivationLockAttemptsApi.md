@@ -31,7 +31,7 @@ import (
 
 func main() {
     networkId := "networkId_example" // string | Network ID
-    createNetworkSmBypassActivationLockAttempt := *openapiclient.NewInlineObject148([]string{"Ids_example"}) // InlineObject148 | 
+    createNetworkSmBypassActivationLockAttempt := *openapiclient.NewInlineObject150([]string{"Ids_example"}) // InlineObject150 | 
 
     configuration := openapiclient.NewConfiguration()
     apiClient := openapiclient.NewAPIClient(configuration)
@@ -61,7 +61,7 @@ Other parameters are passed through a pointer to a apiCreateNetworkSmBypassActiv
 Name | Type | Description  | Notes
 ------------- | ------------- | ------------- | -------------
 
- **createNetworkSmBypassActivationLockAttempt** | [**InlineObject148**](InlineObject148.md) |  | 
+ **createNetworkSmBypassActivationLockAttempt** | [**InlineObject150**](InlineObject150.md) |  | 
 
 ### Return type
 

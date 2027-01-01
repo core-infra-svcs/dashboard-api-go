@@ -4,14 +4,16 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Serial** | Pointer to **string** | Device serial number | [optional] 
-**Feature** | Pointer to [**InlineResponse20031ResultFeature**](InlineResponse20031ResultFeature.md) |  | [optional] 
-**Authority** | Pointer to [**InlineResponse200383Authority**](InlineResponse200383Authority.md) |  | [optional] 
-**Contents** | Pointer to **string** | PEM encoded device certificate with newlines as \\n | [optional] 
-**Status** | Pointer to **string** | Certificate status | [optional] 
-**ExpiresAt** | Pointer to **string** | Certificate expiry timestamp | [optional] 
-**IssuedAt** | Pointer to **string** | Certificate issuance timestamp | [optional] 
-**CertificateSerial** | Pointer to **string** | Certificate serial in hex with colons | [optional] 
+**Network** | Pointer to [**InlineResponse200383Network**](InlineResponse200383Network.md) |  | [optional] 
+**ClusterId** | Pointer to **string** | ID of the cluster | [optional] 
+**Name** | Pointer to **string** | Name of the cluster | [optional] 
+**Uplinks** | Pointer to [**[]InlineResponse20120Uplinks**](InlineResponse20120Uplinks.md) | Uplink settings of the cluster | [optional] 
+**Tunnels** | Pointer to [**[]InlineResponse20120Tunnels**](InlineResponse20120Tunnels.md) | Tunnel settings of the cluster | [optional] 
+**Nameservers** | Pointer to [**InlineResponse20120Nameservers**](InlineResponse20120Nameservers.md) |  | [optional] 
+**PortChannels** | Pointer to [**[]InlineResponse20120PortChannels**](InlineResponse20120PortChannels.md) | Port channel settings of the cluster | [optional] 
+**Devices** | Pointer to [**[]InlineResponse200383Devices**](InlineResponse200383Devices.md) | Devices in the cluster | [optional] 
+**Notes** | Pointer to **string** | Notes about cluster | [optional] 
+**Url** | Pointer to **string** | URL to display cluster details | [optional] 
 
 ## Methods
 
@@ -32,205 +34,255 @@ NewInlineResponse200383ItemsWithDefaults instantiates a new InlineResponse200383
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetSerial
+### GetNetwork
 
-`func (o *InlineResponse200383Items) GetSerial() string`
+`func (o *InlineResponse200383Items) GetNetwork() InlineResponse200383Network`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetNetwork returns the Network field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetNetworkOk
 
-`func (o *InlineResponse200383Items) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200383Items) GetNetworkOk() (*InlineResponse200383Network, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetNetwork
 
-`func (o *InlineResponse200383Items) SetSerial(v string)`
+`func (o *InlineResponse200383Items) SetNetwork(v InlineResponse200383Network)`
 
-SetSerial sets Serial field to given value.
+SetNetwork sets Network field to given value.
 
-### HasSerial
+### HasNetwork
 
-`func (o *InlineResponse200383Items) HasSerial() bool`
+`func (o *InlineResponse200383Items) HasNetwork() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasNetwork returns a boolean if a field has been set.
 
-### GetFeature
+### GetClusterId
 
-`func (o *InlineResponse200383Items) GetFeature() InlineResponse20031ResultFeature`
+`func (o *InlineResponse200383Items) GetClusterId() string`
 
-GetFeature returns the Feature field if non-nil, zero value otherwise.
+GetClusterId returns the ClusterId field if non-nil, zero value otherwise.
 
-### GetFeatureOk
+### GetClusterIdOk
 
-`func (o *InlineResponse200383Items) GetFeatureOk() (*InlineResponse20031ResultFeature, bool)`
+`func (o *InlineResponse200383Items) GetClusterIdOk() (*string, bool)`
 
-GetFeatureOk returns a tuple with the Feature field if it's non-nil, zero value otherwise
+GetClusterIdOk returns a tuple with the ClusterId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFeature
+### SetClusterId
 
-`func (o *InlineResponse200383Items) SetFeature(v InlineResponse20031ResultFeature)`
+`func (o *InlineResponse200383Items) SetClusterId(v string)`
 
-SetFeature sets Feature field to given value.
+SetClusterId sets ClusterId field to given value.
 
-### HasFeature
+### HasClusterId
 
-`func (o *InlineResponse200383Items) HasFeature() bool`
+`func (o *InlineResponse200383Items) HasClusterId() bool`
 
-HasFeature returns a boolean if a field has been set.
+HasClusterId returns a boolean if a field has been set.
 
-### GetAuthority
+### GetName
 
-`func (o *InlineResponse200383Items) GetAuthority() InlineResponse200383Authority`
+`func (o *InlineResponse200383Items) GetName() string`
 
-GetAuthority returns the Authority field if non-nil, zero value otherwise.
+GetName returns the Name field if non-nil, zero value otherwise.
 
-### GetAuthorityOk
+### GetNameOk
 
-`func (o *InlineResponse200383Items) GetAuthorityOk() (*InlineResponse200383Authority, bool)`
+`func (o *InlineResponse200383Items) GetNameOk() (*string, bool)`
 
-GetAuthorityOk returns a tuple with the Authority field if it's non-nil, zero value otherwise
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAuthority
+### SetName
 
-`func (o *InlineResponse200383Items) SetAuthority(v InlineResponse200383Authority)`
+`func (o *InlineResponse200383Items) SetName(v string)`
 
-SetAuthority sets Authority field to given value.
+SetName sets Name field to given value.
 
-### HasAuthority
+### HasName
 
-`func (o *InlineResponse200383Items) HasAuthority() bool`
+`func (o *InlineResponse200383Items) HasName() bool`
 
-HasAuthority returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetContents
+### GetUplinks
 
-`func (o *InlineResponse200383Items) GetContents() string`
+`func (o *InlineResponse200383Items) GetUplinks() []InlineResponse20120Uplinks`
 
-GetContents returns the Contents field if non-nil, zero value otherwise.
+GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
 
-### GetContentsOk
+### GetUplinksOk
 
-`func (o *InlineResponse200383Items) GetContentsOk() (*string, bool)`
+`func (o *InlineResponse200383Items) GetUplinksOk() (*[]InlineResponse20120Uplinks, bool)`
 
-GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
+GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetContents
+### SetUplinks
 
-`func (o *InlineResponse200383Items) SetContents(v string)`
+`func (o *InlineResponse200383Items) SetUplinks(v []InlineResponse20120Uplinks)`
 
-SetContents sets Contents field to given value.
+SetUplinks sets Uplinks field to given value.
 
-### HasContents
+### HasUplinks
 
-`func (o *InlineResponse200383Items) HasContents() bool`
+`func (o *InlineResponse200383Items) HasUplinks() bool`
 
-HasContents returns a boolean if a field has been set.
+HasUplinks returns a boolean if a field has been set.
 
-### GetStatus
+### GetTunnels
 
-`func (o *InlineResponse200383Items) GetStatus() string`
+`func (o *InlineResponse200383Items) GetTunnels() []InlineResponse20120Tunnels`
 
-GetStatus returns the Status field if non-nil, zero value otherwise.
+GetTunnels returns the Tunnels field if non-nil, zero value otherwise.
 
-### GetStatusOk
+### GetTunnelsOk
 
-`func (o *InlineResponse200383Items) GetStatusOk() (*string, bool)`
+`func (o *InlineResponse200383Items) GetTunnelsOk() (*[]InlineResponse20120Tunnels, bool)`
 
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+GetTunnelsOk returns a tuple with the Tunnels field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStatus
+### SetTunnels
 
-`func (o *InlineResponse200383Items) SetStatus(v string)`
+`func (o *InlineResponse200383Items) SetTunnels(v []InlineResponse20120Tunnels)`
 
-SetStatus sets Status field to given value.
+SetTunnels sets Tunnels field to given value.
 
-### HasStatus
+### HasTunnels
 
-`func (o *InlineResponse200383Items) HasStatus() bool`
+`func (o *InlineResponse200383Items) HasTunnels() bool`
 
-HasStatus returns a boolean if a field has been set.
+HasTunnels returns a boolean if a field has been set.
 
-### GetExpiresAt
+### GetNameservers
 
-`func (o *InlineResponse200383Items) GetExpiresAt() string`
+`func (o *InlineResponse200383Items) GetNameservers() InlineResponse20120Nameservers`
 
-GetExpiresAt returns the ExpiresAt field if non-nil, zero value otherwise.
+GetNameservers returns the Nameservers field if non-nil, zero value otherwise.
 
-### GetExpiresAtOk
+### GetNameserversOk
 
-`func (o *InlineResponse200383Items) GetExpiresAtOk() (*string, bool)`
+`func (o *InlineResponse200383Items) GetNameserversOk() (*InlineResponse20120Nameservers, bool)`
 
-GetExpiresAtOk returns a tuple with the ExpiresAt field if it's non-nil, zero value otherwise
+GetNameserversOk returns a tuple with the Nameservers field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetExpiresAt
+### SetNameservers
 
-`func (o *InlineResponse200383Items) SetExpiresAt(v string)`
+`func (o *InlineResponse200383Items) SetNameservers(v InlineResponse20120Nameservers)`
 
-SetExpiresAt sets ExpiresAt field to given value.
+SetNameservers sets Nameservers field to given value.
 
-### HasExpiresAt
+### HasNameservers
 
-`func (o *InlineResponse200383Items) HasExpiresAt() bool`
+`func (o *InlineResponse200383Items) HasNameservers() bool`
 
-HasExpiresAt returns a boolean if a field has been set.
+HasNameservers returns a boolean if a field has been set.
 
-### GetIssuedAt
+### GetPortChannels
 
-`func (o *InlineResponse200383Items) GetIssuedAt() string`
+`func (o *InlineResponse200383Items) GetPortChannels() []InlineResponse20120PortChannels`
 
-GetIssuedAt returns the IssuedAt field if non-nil, zero value otherwise.
+GetPortChannels returns the PortChannels field if non-nil, zero value otherwise.
 
-### GetIssuedAtOk
+### GetPortChannelsOk
 
-`func (o *InlineResponse200383Items) GetIssuedAtOk() (*string, bool)`
+`func (o *InlineResponse200383Items) GetPortChannelsOk() (*[]InlineResponse20120PortChannels, bool)`
 
-GetIssuedAtOk returns a tuple with the IssuedAt field if it's non-nil, zero value otherwise
+GetPortChannelsOk returns a tuple with the PortChannels field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetIssuedAt
+### SetPortChannels
 
-`func (o *InlineResponse200383Items) SetIssuedAt(v string)`
+`func (o *InlineResponse200383Items) SetPortChannels(v []InlineResponse20120PortChannels)`
 
-SetIssuedAt sets IssuedAt field to given value.
+SetPortChannels sets PortChannels field to given value.
 
-### HasIssuedAt
+### HasPortChannels
 
-`func (o *InlineResponse200383Items) HasIssuedAt() bool`
+`func (o *InlineResponse200383Items) HasPortChannels() bool`
 
-HasIssuedAt returns a boolean if a field has been set.
+HasPortChannels returns a boolean if a field has been set.
 
-### GetCertificateSerial
+### GetDevices
 
-`func (o *InlineResponse200383Items) GetCertificateSerial() string`
+`func (o *InlineResponse200383Items) GetDevices() []InlineResponse200383Devices`
 
-GetCertificateSerial returns the CertificateSerial field if non-nil, zero value otherwise.
+GetDevices returns the Devices field if non-nil, zero value otherwise.
 
-### GetCertificateSerialOk
+### GetDevicesOk
 
-`func (o *InlineResponse200383Items) GetCertificateSerialOk() (*string, bool)`
+`func (o *InlineResponse200383Items) GetDevicesOk() (*[]InlineResponse200383Devices, bool)`
 
-GetCertificateSerialOk returns a tuple with the CertificateSerial field if it's non-nil, zero value otherwise
+GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCertificateSerial
+### SetDevices
 
-`func (o *InlineResponse200383Items) SetCertificateSerial(v string)`
+`func (o *InlineResponse200383Items) SetDevices(v []InlineResponse200383Devices)`
 
-SetCertificateSerial sets CertificateSerial field to given value.
+SetDevices sets Devices field to given value.
 
-### HasCertificateSerial
+### HasDevices
 
-`func (o *InlineResponse200383Items) HasCertificateSerial() bool`
+`func (o *InlineResponse200383Items) HasDevices() bool`
 
-HasCertificateSerial returns a boolean if a field has been set.
+HasDevices returns a boolean if a field has been set.
+
+### GetNotes
+
+`func (o *InlineResponse200383Items) GetNotes() string`
+
+GetNotes returns the Notes field if non-nil, zero value otherwise.
+
+### GetNotesOk
+
+`func (o *InlineResponse200383Items) GetNotesOk() (*string, bool)`
+
+GetNotesOk returns a tuple with the Notes field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNotes
+
+`func (o *InlineResponse200383Items) SetNotes(v string)`
+
+SetNotes sets Notes field to given value.
+
+### HasNotes
+
+`func (o *InlineResponse200383Items) HasNotes() bool`
+
+HasNotes returns a boolean if a field has been set.
+
+### GetUrl
+
+`func (o *InlineResponse200383Items) GetUrl() string`
+
+GetUrl returns the Url field if non-nil, zero value otherwise.
+
+### GetUrlOk
+
+`func (o *InlineResponse200383Items) GetUrlOk() (*string, bool)`
+
+GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetUrl
+
+`func (o *InlineResponse200383Items) SetUrl(v string)`
+
+SetUrl sets Url field to given value.
+
+### HasUrl
+
+`func (o *InlineResponse200383Items) HasUrl() bool`
+
+HasUrl returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

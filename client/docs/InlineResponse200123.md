@@ -4,16 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**DeploymentMode** | Pointer to **string** | Deployment mode for the cellular gateways in the network. (Passthrough/Routed) | [optional] 
-**Cidr** | Pointer to **string** | CIDR of the pool of subnets. Each MG in this network will automatically pick a subnet from this pool. | [optional] 
-**Mask** | Pointer to **int32** | Mask used for the subnet of all MGs in  this network. | [optional] 
-**Subnets** | Pointer to [**[]InlineResponse200123Subnets**](InlineResponse200123Subnets.md) | List of subnets of all MGs in this network. | [optional] 
+**Enabled** | **bool** | If true, mDNS gateway settings is enabled for the ssid. | 
+**Rules** | [**[]InlineResponse200123Rules**](InlineResponse200123Rules.md) | All the settings configured by the user | 
 
 ## Methods
 
 ### NewInlineResponse200123
 
-`func NewInlineResponse200123() *InlineResponse200123`
+`func NewInlineResponse200123(enabled bool, rules []InlineResponse200123Rules, ) *InlineResponse200123`
 
 NewInlineResponse200123 instantiates a new InlineResponse200123 object
 This constructor will assign default values to properties that have it defined,
@@ -28,105 +26,45 @@ NewInlineResponse200123WithDefaults instantiates a new InlineResponse200123 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDeploymentMode
+### GetEnabled
 
-`func (o *InlineResponse200123) GetDeploymentMode() string`
+`func (o *InlineResponse200123) GetEnabled() bool`
 
-GetDeploymentMode returns the DeploymentMode field if non-nil, zero value otherwise.
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-### GetDeploymentModeOk
+### GetEnabledOk
 
-`func (o *InlineResponse200123) GetDeploymentModeOk() (*string, bool)`
+`func (o *InlineResponse200123) GetEnabledOk() (*bool, bool)`
 
-GetDeploymentModeOk returns a tuple with the DeploymentMode field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDeploymentMode
+### SetEnabled
 
-`func (o *InlineResponse200123) SetDeploymentMode(v string)`
+`func (o *InlineResponse200123) SetEnabled(v bool)`
 
-SetDeploymentMode sets DeploymentMode field to given value.
+SetEnabled sets Enabled field to given value.
 
-### HasDeploymentMode
 
-`func (o *InlineResponse200123) HasDeploymentMode() bool`
+### GetRules
 
-HasDeploymentMode returns a boolean if a field has been set.
+`func (o *InlineResponse200123) GetRules() []InlineResponse200123Rules`
 
-### GetCidr
+GetRules returns the Rules field if non-nil, zero value otherwise.
 
-`func (o *InlineResponse200123) GetCidr() string`
+### GetRulesOk
 
-GetCidr returns the Cidr field if non-nil, zero value otherwise.
+`func (o *InlineResponse200123) GetRulesOk() (*[]InlineResponse200123Rules, bool)`
 
-### GetCidrOk
-
-`func (o *InlineResponse200123) GetCidrOk() (*string, bool)`
-
-GetCidrOk returns a tuple with the Cidr field if it's non-nil, zero value otherwise
+GetRulesOk returns a tuple with the Rules field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCidr
+### SetRules
 
-`func (o *InlineResponse200123) SetCidr(v string)`
+`func (o *InlineResponse200123) SetRules(v []InlineResponse200123Rules)`
 
-SetCidr sets Cidr field to given value.
+SetRules sets Rules field to given value.
 
-### HasCidr
-
-`func (o *InlineResponse200123) HasCidr() bool`
-
-HasCidr returns a boolean if a field has been set.
-
-### GetMask
-
-`func (o *InlineResponse200123) GetMask() int32`
-
-GetMask returns the Mask field if non-nil, zero value otherwise.
-
-### GetMaskOk
-
-`func (o *InlineResponse200123) GetMaskOk() (*int32, bool)`
-
-GetMaskOk returns a tuple with the Mask field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetMask
-
-`func (o *InlineResponse200123) SetMask(v int32)`
-
-SetMask sets Mask field to given value.
-
-### HasMask
-
-`func (o *InlineResponse200123) HasMask() bool`
-
-HasMask returns a boolean if a field has been set.
-
-### GetSubnets
-
-`func (o *InlineResponse200123) GetSubnets() []InlineResponse200123Subnets`
-
-GetSubnets returns the Subnets field if non-nil, zero value otherwise.
-
-### GetSubnetsOk
-
-`func (o *InlineResponse200123) GetSubnetsOk() (*[]InlineResponse200123Subnets, bool)`
-
-GetSubnetsOk returns a tuple with the Subnets field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSubnets
-
-`func (o *InlineResponse200123) SetSubnets(v []InlineResponse200123Subnets)`
-
-SetSubnets sets Subnets field to given value.
-
-### HasSubnets
-
-`func (o *InlineResponse200123) HasSubnets() bool`
-
-HasSubnets returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

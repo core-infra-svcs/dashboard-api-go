@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Ts** | Pointer to **time.Time** | Timestamp of the start of the interval. | [optional] 
-**Draw** | Pointer to **float32** | The PoE power draw in watts for all switch ports in the organization for the given interval. | [optional] 
+**Items** | Pointer to [**[]InlineResponse200475Items**](InlineResponse200475Items.md) | Array of network move operations | [optional] 
+**Meta** | Pointer to [**InlineResponse200475Meta**](InlineResponse200475Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200475WithDefaults instantiates a new InlineResponse200475 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetTs
+### GetItems
 
-`func (o *InlineResponse200475) GetTs() time.Time`
+`func (o *InlineResponse200475) GetItems() []InlineResponse200475Items`
 
-GetTs returns the Ts field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetTsOk
+### GetItemsOk
 
-`func (o *InlineResponse200475) GetTsOk() (*time.Time, bool)`
+`func (o *InlineResponse200475) GetItemsOk() (*[]InlineResponse200475Items, bool)`
 
-GetTsOk returns a tuple with the Ts field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTs
+### SetItems
 
-`func (o *InlineResponse200475) SetTs(v time.Time)`
+`func (o *InlineResponse200475) SetItems(v []InlineResponse200475Items)`
 
-SetTs sets Ts field to given value.
+SetItems sets Items field to given value.
 
-### HasTs
+### HasItems
 
-`func (o *InlineResponse200475) HasTs() bool`
+`func (o *InlineResponse200475) HasItems() bool`
 
-HasTs returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
-### GetDraw
+### GetMeta
 
-`func (o *InlineResponse200475) GetDraw() float32`
+`func (o *InlineResponse200475) GetMeta() InlineResponse200475Meta`
 
-GetDraw returns the Draw field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetDrawOk
+### GetMetaOk
 
-`func (o *InlineResponse200475) GetDrawOk() (*float32, bool)`
+`func (o *InlineResponse200475) GetMetaOk() (*InlineResponse200475Meta, bool)`
 
-GetDrawOk returns a tuple with the Draw field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDraw
+### SetMeta
 
-`func (o *InlineResponse200475) SetDraw(v float32)`
+`func (o *InlineResponse200475) SetMeta(v InlineResponse200475Meta)`
 
-SetDraw sets Draw field to given value.
+SetMeta sets Meta field to given value.
 
-### HasDraw
+### HasMeta
 
-`func (o *InlineResponse200475) HasDraw() bool`
+`func (o *InlineResponse200475) HasMeta() bool`
 
-HasDraw returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

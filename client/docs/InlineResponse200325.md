@@ -4,17 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Type** | **string** | Alert type | 
-**Title** | **string** | Alert type title | 
-**CategoryType** | **string** | Alert category type | 
-**Severities** | [**[]OrganizationsOrganizationIdAssuranceAlertsTaxonomyTypesSeverities**](OrganizationsOrganizationIdAssuranceAlertsTaxonomyTypesSeverities.md) | List of possible severities for the alert type | 
-**DeviceTypes** | **[]string** | List of possible device types for the alert type | 
+**Items** | [**[]InlineResponse200325Items**](InlineResponse200325Items.md) | Historical Severity Counts | 
+**Meta** | [**InlineResponse200325Meta**](InlineResponse200325Meta.md) |  | 
 
 ## Methods
 
 ### NewInlineResponse200325
 
-`func NewInlineResponse200325(type_ string, title string, categoryType string, severities []OrganizationsOrganizationIdAssuranceAlertsTaxonomyTypesSeverities, deviceTypes []string, ) *InlineResponse200325`
+`func NewInlineResponse200325(items []InlineResponse200325Items, meta InlineResponse200325Meta, ) *InlineResponse200325`
 
 NewInlineResponse200325 instantiates a new InlineResponse200325 object
 This constructor will assign default values to properties that have it defined,
@@ -29,104 +26,44 @@ NewInlineResponse200325WithDefaults instantiates a new InlineResponse200325 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetType
+### GetItems
 
-`func (o *InlineResponse200325) GetType() string`
+`func (o *InlineResponse200325) GetItems() []InlineResponse200325Items`
 
-GetType returns the Type field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetTypeOk
+### GetItemsOk
 
-`func (o *InlineResponse200325) GetTypeOk() (*string, bool)`
+`func (o *InlineResponse200325) GetItemsOk() (*[]InlineResponse200325Items, bool)`
 
-GetTypeOk returns a tuple with the Type field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetType
+### SetItems
 
-`func (o *InlineResponse200325) SetType(v string)`
+`func (o *InlineResponse200325) SetItems(v []InlineResponse200325Items)`
 
-SetType sets Type field to given value.
+SetItems sets Items field to given value.
 
 
-### GetTitle
+### GetMeta
 
-`func (o *InlineResponse200325) GetTitle() string`
+`func (o *InlineResponse200325) GetMeta() InlineResponse200325Meta`
 
-GetTitle returns the Title field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetTitleOk
+### GetMetaOk
 
-`func (o *InlineResponse200325) GetTitleOk() (*string, bool)`
+`func (o *InlineResponse200325) GetMetaOk() (*InlineResponse200325Meta, bool)`
 
-GetTitleOk returns a tuple with the Title field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetTitle
+### SetMeta
 
-`func (o *InlineResponse200325) SetTitle(v string)`
+`func (o *InlineResponse200325) SetMeta(v InlineResponse200325Meta)`
 
-SetTitle sets Title field to given value.
-
-
-### GetCategoryType
-
-`func (o *InlineResponse200325) GetCategoryType() string`
-
-GetCategoryType returns the CategoryType field if non-nil, zero value otherwise.
-
-### GetCategoryTypeOk
-
-`func (o *InlineResponse200325) GetCategoryTypeOk() (*string, bool)`
-
-GetCategoryTypeOk returns a tuple with the CategoryType field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetCategoryType
-
-`func (o *InlineResponse200325) SetCategoryType(v string)`
-
-SetCategoryType sets CategoryType field to given value.
-
-
-### GetSeverities
-
-`func (o *InlineResponse200325) GetSeverities() []OrganizationsOrganizationIdAssuranceAlertsTaxonomyTypesSeverities`
-
-GetSeverities returns the Severities field if non-nil, zero value otherwise.
-
-### GetSeveritiesOk
-
-`func (o *InlineResponse200325) GetSeveritiesOk() (*[]OrganizationsOrganizationIdAssuranceAlertsTaxonomyTypesSeverities, bool)`
-
-GetSeveritiesOk returns a tuple with the Severities field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetSeverities
-
-`func (o *InlineResponse200325) SetSeverities(v []OrganizationsOrganizationIdAssuranceAlertsTaxonomyTypesSeverities)`
-
-SetSeverities sets Severities field to given value.
-
-
-### GetDeviceTypes
-
-`func (o *InlineResponse200325) GetDeviceTypes() []string`
-
-GetDeviceTypes returns the DeviceTypes field if non-nil, zero value otherwise.
-
-### GetDeviceTypesOk
-
-`func (o *InlineResponse200325) GetDeviceTypesOk() (*[]string, bool)`
-
-GetDeviceTypesOk returns a tuple with the DeviceTypes field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetDeviceTypes
-
-`func (o *InlineResponse200325) SetDeviceTypes(v []string)`
-
-SetDeviceTypes sets DeviceTypes field to given value.
+SetMeta sets Meta field to given value.
 
 
 

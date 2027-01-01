@@ -4,11 +4,9 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | Device name | [optional] 
-**Model** | Pointer to **string** | Device model | [optional] 
-**Serial** | Pointer to **string** | Device serial number | [optional] 
-**Url** | Pointer to **string** | Device URL | [optional] 
-**Status** | Pointer to **string** | Device status | [optional] 
+**Name** | Pointer to **string** | The name of the device. | [optional] 
+**Serial** | Pointer to **string** | The device&#39;s serial number. | [optional] 
+**Mac** | Pointer to **string** | The device&#39;s MAC address | [optional] 
 
 ## Methods
 
@@ -54,31 +52,6 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetModel
-
-`func (o *InlineResponse200351Device) GetModel() string`
-
-GetModel returns the Model field if non-nil, zero value otherwise.
-
-### GetModelOk
-
-`func (o *InlineResponse200351Device) GetModelOk() (*string, bool)`
-
-GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetModel
-
-`func (o *InlineResponse200351Device) SetModel(v string)`
-
-SetModel sets Model field to given value.
-
-### HasModel
-
-`func (o *InlineResponse200351Device) HasModel() bool`
-
-HasModel returns a boolean if a field has been set.
-
 ### GetSerial
 
 `func (o *InlineResponse200351Device) GetSerial() string`
@@ -104,55 +77,30 @@ SetSerial sets Serial field to given value.
 
 HasSerial returns a boolean if a field has been set.
 
-### GetUrl
+### GetMac
 
-`func (o *InlineResponse200351Device) GetUrl() string`
+`func (o *InlineResponse200351Device) GetMac() string`
 
-GetUrl returns the Url field if non-nil, zero value otherwise.
+GetMac returns the Mac field if non-nil, zero value otherwise.
 
-### GetUrlOk
+### GetMacOk
 
-`func (o *InlineResponse200351Device) GetUrlOk() (*string, bool)`
+`func (o *InlineResponse200351Device) GetMacOk() (*string, bool)`
 
-GetUrlOk returns a tuple with the Url field if it's non-nil, zero value otherwise
+GetMacOk returns a tuple with the Mac field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUrl
+### SetMac
 
-`func (o *InlineResponse200351Device) SetUrl(v string)`
+`func (o *InlineResponse200351Device) SetMac(v string)`
 
-SetUrl sets Url field to given value.
+SetMac sets Mac field to given value.
 
-### HasUrl
+### HasMac
 
-`func (o *InlineResponse200351Device) HasUrl() bool`
+`func (o *InlineResponse200351Device) HasMac() bool`
 
-HasUrl returns a boolean if a field has been set.
-
-### GetStatus
-
-`func (o *InlineResponse200351Device) GetStatus() string`
-
-GetStatus returns the Status field if non-nil, zero value otherwise.
-
-### GetStatusOk
-
-`func (o *InlineResponse200351Device) GetStatusOk() (*string, bool)`
-
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetStatus
-
-`func (o *InlineResponse200351Device) SetStatus(v string)`
-
-SetStatus sets Status field to given value.
-
-### HasStatus
-
-`func (o *InlineResponse200351Device) HasStatus() bool`
-
-HasStatus returns a boolean if a field has been set.
+HasMac returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

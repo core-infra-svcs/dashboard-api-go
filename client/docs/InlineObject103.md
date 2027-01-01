@@ -4,14 +4,20 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ConfigTemplateId** | **string** | The ID of the template to which the network should be bound. | 
-**AutoBind** | Pointer to **bool** | Optional boolean indicating whether the network&#39;s switches should automatically bind to profiles of the same model. Defaults to false if left unspecified. This option only affects switch networks and switch templates. Auto-bind is not valid unless the switch template has at least one profile and has at most one profile per switch model. | [optional] 
+**Confirmed** | Pointer to **bool** | Whether to accept the confirmation warnings for these changes. Defaults to true, which accepts confirmation warnings and preserves the existing update behavior. Set to false to opt in to confirmation warnings. Review the warnings returned in confirmations, then retry with confirmed: true to accept them. Fatal errors must be corrected before retrying. | [optional] 
+**Mode** | **string** | The site-to-site VPN mode. Can be one of &#39;none&#39;, &#39;spoke&#39; or &#39;hub&#39; | 
+**NatTraversal** | Pointer to [**NetworksNetworkIdApplianceVpnSiteToSiteVpnNatTraversal**](NetworksNetworkIdApplianceVpnSiteToSiteVpnNatTraversal.md) |  | [optional] 
+**Hubs** | Pointer to [**[]NetworksNetworkIdApplianceVpnSiteToSiteVpnHubs**](NetworksNetworkIdApplianceVpnSiteToSiteVpnHubs.md) | The list of VPN hubs, in order of preference. In spoke mode, at least 1 hub is required. | [optional] 
+**Subnets** | Pointer to [**[]NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets**](NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets.md) | The list of local VPN subnets and their VPN presence. VLAN entries include vlanId and subnetting where applicable. When the corresponding NFO is enabled, NAT settings are returned for every VLAN; non-VLAN entries omit vlanId, subnetting, and nat.legacy. | [optional] 
+**Sgt** | Pointer to [**InlineResponse200116Sgt**](InlineResponse200116Sgt.md) |  | [optional] 
+**Subnet** | Pointer to [**InlineResponse200116Subnet**](InlineResponse200116Subnet.md) |  | [optional] 
+**HostTranslations** | Pointer to [**[]NetworksNetworkIdApplianceVpnSiteToSiteVpnHostTranslations**](NetworksNetworkIdApplianceVpnSiteToSiteVpnHostTranslations.md) | The list of VPN host translations. Host translations are supported starting from MX firmware version 26.1.2 | [optional] 
 
 ## Methods
 
 ### NewInlineObject103
 
-`func NewInlineObject103(configTemplateId string, ) *InlineObject103`
+`func NewInlineObject103(mode string, ) *InlineObject103`
 
 NewInlineObject103 instantiates a new InlineObject103 object
 This constructor will assign default values to properties that have it defined,
@@ -26,50 +32,200 @@ NewInlineObject103WithDefaults instantiates a new InlineObject103 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetConfigTemplateId
+### GetConfirmed
 
-`func (o *InlineObject103) GetConfigTemplateId() string`
+`func (o *InlineObject103) GetConfirmed() bool`
 
-GetConfigTemplateId returns the ConfigTemplateId field if non-nil, zero value otherwise.
+GetConfirmed returns the Confirmed field if non-nil, zero value otherwise.
 
-### GetConfigTemplateIdOk
+### GetConfirmedOk
 
-`func (o *InlineObject103) GetConfigTemplateIdOk() (*string, bool)`
+`func (o *InlineObject103) GetConfirmedOk() (*bool, bool)`
 
-GetConfigTemplateIdOk returns a tuple with the ConfigTemplateId field if it's non-nil, zero value otherwise
+GetConfirmedOk returns a tuple with the Confirmed field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetConfigTemplateId
+### SetConfirmed
 
-`func (o *InlineObject103) SetConfigTemplateId(v string)`
+`func (o *InlineObject103) SetConfirmed(v bool)`
 
-SetConfigTemplateId sets ConfigTemplateId field to given value.
+SetConfirmed sets Confirmed field to given value.
 
+### HasConfirmed
 
-### GetAutoBind
+`func (o *InlineObject103) HasConfirmed() bool`
 
-`func (o *InlineObject103) GetAutoBind() bool`
+HasConfirmed returns a boolean if a field has been set.
 
-GetAutoBind returns the AutoBind field if non-nil, zero value otherwise.
+### GetMode
 
-### GetAutoBindOk
+`func (o *InlineObject103) GetMode() string`
 
-`func (o *InlineObject103) GetAutoBindOk() (*bool, bool)`
+GetMode returns the Mode field if non-nil, zero value otherwise.
 
-GetAutoBindOk returns a tuple with the AutoBind field if it's non-nil, zero value otherwise
+### GetModeOk
+
+`func (o *InlineObject103) GetModeOk() (*string, bool)`
+
+GetModeOk returns a tuple with the Mode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetAutoBind
+### SetMode
 
-`func (o *InlineObject103) SetAutoBind(v bool)`
+`func (o *InlineObject103) SetMode(v string)`
 
-SetAutoBind sets AutoBind field to given value.
+SetMode sets Mode field to given value.
 
-### HasAutoBind
 
-`func (o *InlineObject103) HasAutoBind() bool`
+### GetNatTraversal
 
-HasAutoBind returns a boolean if a field has been set.
+`func (o *InlineObject103) GetNatTraversal() NetworksNetworkIdApplianceVpnSiteToSiteVpnNatTraversal`
+
+GetNatTraversal returns the NatTraversal field if non-nil, zero value otherwise.
+
+### GetNatTraversalOk
+
+`func (o *InlineObject103) GetNatTraversalOk() (*NetworksNetworkIdApplianceVpnSiteToSiteVpnNatTraversal, bool)`
+
+GetNatTraversalOk returns a tuple with the NatTraversal field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNatTraversal
+
+`func (o *InlineObject103) SetNatTraversal(v NetworksNetworkIdApplianceVpnSiteToSiteVpnNatTraversal)`
+
+SetNatTraversal sets NatTraversal field to given value.
+
+### HasNatTraversal
+
+`func (o *InlineObject103) HasNatTraversal() bool`
+
+HasNatTraversal returns a boolean if a field has been set.
+
+### GetHubs
+
+`func (o *InlineObject103) GetHubs() []NetworksNetworkIdApplianceVpnSiteToSiteVpnHubs`
+
+GetHubs returns the Hubs field if non-nil, zero value otherwise.
+
+### GetHubsOk
+
+`func (o *InlineObject103) GetHubsOk() (*[]NetworksNetworkIdApplianceVpnSiteToSiteVpnHubs, bool)`
+
+GetHubsOk returns a tuple with the Hubs field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetHubs
+
+`func (o *InlineObject103) SetHubs(v []NetworksNetworkIdApplianceVpnSiteToSiteVpnHubs)`
+
+SetHubs sets Hubs field to given value.
+
+### HasHubs
+
+`func (o *InlineObject103) HasHubs() bool`
+
+HasHubs returns a boolean if a field has been set.
+
+### GetSubnets
+
+`func (o *InlineObject103) GetSubnets() []NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets`
+
+GetSubnets returns the Subnets field if non-nil, zero value otherwise.
+
+### GetSubnetsOk
+
+`func (o *InlineObject103) GetSubnetsOk() (*[]NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets, bool)`
+
+GetSubnetsOk returns a tuple with the Subnets field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSubnets
+
+`func (o *InlineObject103) SetSubnets(v []NetworksNetworkIdApplianceVpnSiteToSiteVpnSubnets)`
+
+SetSubnets sets Subnets field to given value.
+
+### HasSubnets
+
+`func (o *InlineObject103) HasSubnets() bool`
+
+HasSubnets returns a boolean if a field has been set.
+
+### GetSgt
+
+`func (o *InlineObject103) GetSgt() InlineResponse200116Sgt`
+
+GetSgt returns the Sgt field if non-nil, zero value otherwise.
+
+### GetSgtOk
+
+`func (o *InlineObject103) GetSgtOk() (*InlineResponse200116Sgt, bool)`
+
+GetSgtOk returns a tuple with the Sgt field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSgt
+
+`func (o *InlineObject103) SetSgt(v InlineResponse200116Sgt)`
+
+SetSgt sets Sgt field to given value.
+
+### HasSgt
+
+`func (o *InlineObject103) HasSgt() bool`
+
+HasSgt returns a boolean if a field has been set.
+
+### GetSubnet
+
+`func (o *InlineObject103) GetSubnet() InlineResponse200116Subnet`
+
+GetSubnet returns the Subnet field if non-nil, zero value otherwise.
+
+### GetSubnetOk
+
+`func (o *InlineObject103) GetSubnetOk() (*InlineResponse200116Subnet, bool)`
+
+GetSubnetOk returns a tuple with the Subnet field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSubnet
+
+`func (o *InlineObject103) SetSubnet(v InlineResponse200116Subnet)`
+
+SetSubnet sets Subnet field to given value.
+
+### HasSubnet
+
+`func (o *InlineObject103) HasSubnet() bool`
+
+HasSubnet returns a boolean if a field has been set.
+
+### GetHostTranslations
+
+`func (o *InlineObject103) GetHostTranslations() []NetworksNetworkIdApplianceVpnSiteToSiteVpnHostTranslations`
+
+GetHostTranslations returns the HostTranslations field if non-nil, zero value otherwise.
+
+### GetHostTranslationsOk
+
+`func (o *InlineObject103) GetHostTranslationsOk() (*[]NetworksNetworkIdApplianceVpnSiteToSiteVpnHostTranslations, bool)`
+
+GetHostTranslationsOk returns a tuple with the HostTranslations field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetHostTranslations
+
+`func (o *InlineObject103) SetHostTranslations(v []NetworksNetworkIdApplianceVpnSiteToSiteVpnHostTranslations)`
+
+SetHostTranslations sets HostTranslations field to given value.
+
+### HasHostTranslations
+
+`func (o *InlineObject103) HasHostTranslations() bool`
+
+HasHostTranslations returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

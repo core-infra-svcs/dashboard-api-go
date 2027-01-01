@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200305Items**](InlineResponse200305Items.md) | Rule group overview counts for the requested policy | [optional] 
-**Meta** | Pointer to [**InlineResponse200303Meta**](InlineResponse200303Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200305Items**](InlineResponse200305Items.md) | Rule groups for the requested policy | [optional] 
+**Meta** | Pointer to [**InlineResponse200305Meta**](InlineResponse200305Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200305) GetMeta() InlineResponse200303Meta`
+`func (o *InlineResponse200305) GetMeta() InlineResponse200305Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200305) GetMetaOk() (*InlineResponse200303Meta, bool)`
+`func (o *InlineResponse200305) GetMetaOk() (*InlineResponse200305Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200305) SetMeta(v InlineResponse200303Meta)`
+`func (o *InlineResponse200305) SetMeta(v InlineResponse200305Meta)`
 
 SetMeta sets Meta field to given value.
 

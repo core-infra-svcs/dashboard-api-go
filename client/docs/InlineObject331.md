@@ -4,14 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**LicenseIdToRenew** | **string** | The ID of the SM license to renew. This license must already be assigned to an SM network | 
-**UnusedLicenseId** | **string** | The SM license to use to renew the seats on &#39;licenseIdToRenew&#39;. This license must have at least as many seats available as there are seats on &#39;licenseIdToRenew&#39; | 
+**DestOrganizationId** | **string** | The ID of the organization to move the licenses to | 
+**LicenseIds** | **[]string** | A list of IDs of licenses to move to the new organization | 
 
 ## Methods
 
 ### NewInlineObject331
 
-`func NewInlineObject331(licenseIdToRenew string, unusedLicenseId string, ) *InlineObject331`
+`func NewInlineObject331(destOrganizationId string, licenseIds []string, ) *InlineObject331`
 
 NewInlineObject331 instantiates a new InlineObject331 object
 This constructor will assign default values to properties that have it defined,
@@ -26,44 +26,44 @@ NewInlineObject331WithDefaults instantiates a new InlineObject331 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetLicenseIdToRenew
+### GetDestOrganizationId
 
-`func (o *InlineObject331) GetLicenseIdToRenew() string`
+`func (o *InlineObject331) GetDestOrganizationId() string`
 
-GetLicenseIdToRenew returns the LicenseIdToRenew field if non-nil, zero value otherwise.
+GetDestOrganizationId returns the DestOrganizationId field if non-nil, zero value otherwise.
 
-### GetLicenseIdToRenewOk
+### GetDestOrganizationIdOk
 
-`func (o *InlineObject331) GetLicenseIdToRenewOk() (*string, bool)`
+`func (o *InlineObject331) GetDestOrganizationIdOk() (*string, bool)`
 
-GetLicenseIdToRenewOk returns a tuple with the LicenseIdToRenew field if it's non-nil, zero value otherwise
+GetDestOrganizationIdOk returns a tuple with the DestOrganizationId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLicenseIdToRenew
+### SetDestOrganizationId
 
-`func (o *InlineObject331) SetLicenseIdToRenew(v string)`
+`func (o *InlineObject331) SetDestOrganizationId(v string)`
 
-SetLicenseIdToRenew sets LicenseIdToRenew field to given value.
+SetDestOrganizationId sets DestOrganizationId field to given value.
 
 
-### GetUnusedLicenseId
+### GetLicenseIds
 
-`func (o *InlineObject331) GetUnusedLicenseId() string`
+`func (o *InlineObject331) GetLicenseIds() []string`
 
-GetUnusedLicenseId returns the UnusedLicenseId field if non-nil, zero value otherwise.
+GetLicenseIds returns the LicenseIds field if non-nil, zero value otherwise.
 
-### GetUnusedLicenseIdOk
+### GetLicenseIdsOk
 
-`func (o *InlineObject331) GetUnusedLicenseIdOk() (*string, bool)`
+`func (o *InlineObject331) GetLicenseIdsOk() (*[]string, bool)`
 
-GetUnusedLicenseIdOk returns a tuple with the UnusedLicenseId field if it's non-nil, zero value otherwise
+GetLicenseIdsOk returns a tuple with the LicenseIds field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUnusedLicenseId
+### SetLicenseIds
 
-`func (o *InlineObject331) SetUnusedLicenseId(v string)`
+`func (o *InlineObject331) SetLicenseIds(v []string)`
 
-SetUnusedLicenseId sets UnusedLicenseId field to given value.
+SetLicenseIds sets LicenseIds field to given value.
 
 
 

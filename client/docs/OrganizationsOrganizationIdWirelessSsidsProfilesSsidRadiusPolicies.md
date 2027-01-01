@@ -6,7 +6,7 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **Failover** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPoliciesFailover**](OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPoliciesFailover.md) |  | [optional] 
 **LoadBalancing** | Pointer to [**OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPoliciesLoadBalancing**](OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPoliciesLoadBalancing.md) |  | [optional] 
-**Fallback** | Pointer to [**InlineResponse200529SsidRadiusPoliciesFallback**](InlineResponse200529SsidRadiusPoliciesFallback.md) |  | [optional] 
+**Fallback** | Pointer to [**InlineResponse200575SsidRadiusPoliciesFallback**](InlineResponse200575SsidRadiusPoliciesFallback.md) |  | [optional] 
 **Attribute** | Pointer to **string** | RADIUS attribute for policies | [optional] 
 
 ## Methods
@@ -80,20 +80,20 @@ HasLoadBalancing returns a boolean if a field has been set.
 
 ### GetFallback
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPolicies) GetFallback() InlineResponse200529SsidRadiusPoliciesFallback`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPolicies) GetFallback() InlineResponse200575SsidRadiusPoliciesFallback`
 
 GetFallback returns the Fallback field if non-nil, zero value otherwise.
 
 ### GetFallbackOk
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPolicies) GetFallbackOk() (*InlineResponse200529SsidRadiusPoliciesFallback, bool)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPolicies) GetFallbackOk() (*InlineResponse200575SsidRadiusPoliciesFallback, bool)`
 
 GetFallbackOk returns a tuple with the Fallback field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetFallback
 
-`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPolicies) SetFallback(v InlineResponse200529SsidRadiusPoliciesFallback)`
+`func (o *OrganizationsOrganizationIdWirelessSsidsProfilesSsidRadiusPolicies) SetFallback(v InlineResponse200575SsidRadiusPoliciesFallback)`
 
 SetFallback sets Fallback field to given value.
 

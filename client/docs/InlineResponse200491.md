@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200491Items**](InlineResponse200491Items.md) | Switches | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Enabled** | Pointer to **bool** | Toggle depicting if SAML SSO settings are enabled | [optional] 
+**SpInitiated** | Pointer to [**InlineResponse200491SpInitiated**](InlineResponse200491SpInitiated.md) |  | [optional] 
 
 ## Methods
 
@@ -26,55 +26,55 @@ NewInlineResponse200491WithDefaults instantiates a new InlineResponse200491 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetItems
+### GetEnabled
 
-`func (o *InlineResponse200491) GetItems() []InlineResponse200491Items`
+`func (o *InlineResponse200491) GetEnabled() bool`
 
-GetItems returns the Items field if non-nil, zero value otherwise.
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-### GetItemsOk
+### GetEnabledOk
 
-`func (o *InlineResponse200491) GetItemsOk() (*[]InlineResponse200491Items, bool)`
+`func (o *InlineResponse200491) GetEnabledOk() (*bool, bool)`
 
-GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetItems
+### SetEnabled
 
-`func (o *InlineResponse200491) SetItems(v []InlineResponse200491Items)`
+`func (o *InlineResponse200491) SetEnabled(v bool)`
 
-SetItems sets Items field to given value.
+SetEnabled sets Enabled field to given value.
 
-### HasItems
+### HasEnabled
 
-`func (o *InlineResponse200491) HasItems() bool`
+`func (o *InlineResponse200491) HasEnabled() bool`
 
-HasItems returns a boolean if a field has been set.
+HasEnabled returns a boolean if a field has been set.
 
-### GetMeta
+### GetSpInitiated
 
-`func (o *InlineResponse200491) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200491) GetSpInitiated() InlineResponse200491SpInitiated`
 
-GetMeta returns the Meta field if non-nil, zero value otherwise.
+GetSpInitiated returns the SpInitiated field if non-nil, zero value otherwise.
 
-### GetMetaOk
+### GetSpInitiatedOk
 
-`func (o *InlineResponse200491) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200491) GetSpInitiatedOk() (*InlineResponse200491SpInitiated, bool)`
 
-GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
+GetSpInitiatedOk returns a tuple with the SpInitiated field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetMeta
+### SetSpInitiated
 
-`func (o *InlineResponse200491) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200491) SetSpInitiated(v InlineResponse200491SpInitiated)`
 
-SetMeta sets Meta field to given value.
+SetSpInitiated sets SpInitiated field to given value.
 
-### HasMeta
+### HasSpInitiated
 
-`func (o *InlineResponse200491) HasMeta() bool`
+`func (o *InlineResponse200491) HasSpInitiated() bool`
 
-HasMeta returns a boolean if a field has been set.
+HasSpInitiated returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

@@ -4,12 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**ThroughputTestId** | Pointer to **string** | ID of throughput test job | [optional] 
-**Url** | Pointer to **string** | GET this url to check the status of your throughput test request | [optional] 
-**Status** | Pointer to **string** | Status of the throughput test request | [optional] 
-**Result** | Pointer to [**InlineResponse20114Result**](InlineResponse20114Result.md) |  | [optional] 
-**Request** | Pointer to [**InlineResponse20114Request**](InlineResponse20114Request.md) |  | [optional] 
-**Error** | Pointer to **string** | Description of the error. | [optional] 
+**SummaryId** | Pointer to **string** | Id of the route table summary request. Used to check the status of the request. | [optional] 
+**Url** | Pointer to **string** | GET this url to check the status of your routing table summary request. | [optional] 
+**Status** | Pointer to **string** | Status of the routing table summary request. | [optional] 
+**Counts** | Pointer to [**InlineResponse20046Counts**](InlineResponse20046Counts.md) |  | [optional] 
+**Errors** | Pointer to **[]string** | An error message for a failed execution | [optional] 
 
 ## Methods
 
@@ -30,30 +29,30 @@ NewInlineResponse20046WithDefaults instantiates a new InlineResponse20046 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetThroughputTestId
+### GetSummaryId
 
-`func (o *InlineResponse20046) GetThroughputTestId() string`
+`func (o *InlineResponse20046) GetSummaryId() string`
 
-GetThroughputTestId returns the ThroughputTestId field if non-nil, zero value otherwise.
+GetSummaryId returns the SummaryId field if non-nil, zero value otherwise.
 
-### GetThroughputTestIdOk
+### GetSummaryIdOk
 
-`func (o *InlineResponse20046) GetThroughputTestIdOk() (*string, bool)`
+`func (o *InlineResponse20046) GetSummaryIdOk() (*string, bool)`
 
-GetThroughputTestIdOk returns a tuple with the ThroughputTestId field if it's non-nil, zero value otherwise
+GetSummaryIdOk returns a tuple with the SummaryId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetThroughputTestId
+### SetSummaryId
 
-`func (o *InlineResponse20046) SetThroughputTestId(v string)`
+`func (o *InlineResponse20046) SetSummaryId(v string)`
 
-SetThroughputTestId sets ThroughputTestId field to given value.
+SetSummaryId sets SummaryId field to given value.
 
-### HasThroughputTestId
+### HasSummaryId
 
-`func (o *InlineResponse20046) HasThroughputTestId() bool`
+`func (o *InlineResponse20046) HasSummaryId() bool`
 
-HasThroughputTestId returns a boolean if a field has been set.
+HasSummaryId returns a boolean if a field has been set.
 
 ### GetUrl
 
@@ -105,80 +104,55 @@ SetStatus sets Status field to given value.
 
 HasStatus returns a boolean if a field has been set.
 
-### GetResult
+### GetCounts
 
-`func (o *InlineResponse20046) GetResult() InlineResponse20114Result`
+`func (o *InlineResponse20046) GetCounts() InlineResponse20046Counts`
 
-GetResult returns the Result field if non-nil, zero value otherwise.
+GetCounts returns the Counts field if non-nil, zero value otherwise.
 
-### GetResultOk
+### GetCountsOk
 
-`func (o *InlineResponse20046) GetResultOk() (*InlineResponse20114Result, bool)`
+`func (o *InlineResponse20046) GetCountsOk() (*InlineResponse20046Counts, bool)`
 
-GetResultOk returns a tuple with the Result field if it's non-nil, zero value otherwise
+GetCountsOk returns a tuple with the Counts field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetResult
+### SetCounts
 
-`func (o *InlineResponse20046) SetResult(v InlineResponse20114Result)`
+`func (o *InlineResponse20046) SetCounts(v InlineResponse20046Counts)`
 
-SetResult sets Result field to given value.
+SetCounts sets Counts field to given value.
 
-### HasResult
+### HasCounts
 
-`func (o *InlineResponse20046) HasResult() bool`
+`func (o *InlineResponse20046) HasCounts() bool`
 
-HasResult returns a boolean if a field has been set.
+HasCounts returns a boolean if a field has been set.
 
-### GetRequest
+### GetErrors
 
-`func (o *InlineResponse20046) GetRequest() InlineResponse20114Request`
+`func (o *InlineResponse20046) GetErrors() []string`
 
-GetRequest returns the Request field if non-nil, zero value otherwise.
+GetErrors returns the Errors field if non-nil, zero value otherwise.
 
-### GetRequestOk
+### GetErrorsOk
 
-`func (o *InlineResponse20046) GetRequestOk() (*InlineResponse20114Request, bool)`
+`func (o *InlineResponse20046) GetErrorsOk() (*[]string, bool)`
 
-GetRequestOk returns a tuple with the Request field if it's non-nil, zero value otherwise
+GetErrorsOk returns a tuple with the Errors field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetRequest
+### SetErrors
 
-`func (o *InlineResponse20046) SetRequest(v InlineResponse20114Request)`
+`func (o *InlineResponse20046) SetErrors(v []string)`
 
-SetRequest sets Request field to given value.
+SetErrors sets Errors field to given value.
 
-### HasRequest
+### HasErrors
 
-`func (o *InlineResponse20046) HasRequest() bool`
+`func (o *InlineResponse20046) HasErrors() bool`
 
-HasRequest returns a boolean if a field has been set.
-
-### GetError
-
-`func (o *InlineResponse20046) GetError() string`
-
-GetError returns the Error field if non-nil, zero value otherwise.
-
-### GetErrorOk
-
-`func (o *InlineResponse20046) GetErrorOk() (*string, bool)`
-
-GetErrorOk returns a tuple with the Error field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetError
-
-`func (o *InlineResponse20046) SetError(v string)`
-
-SetError sets Error field to given value.
-
-### HasError
-
-`func (o *InlineResponse20046) HasError() bool`
-
-HasError returns a boolean if a field has been set.
+HasErrors returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

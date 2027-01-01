@@ -4,15 +4,14 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Policy** | [**InlineResponse200441Policy**](InlineResponse200441Policy.md) |  | 
-**Network** | [**InlineResponse200441Network**](InlineResponse200441Network.md) |  | 
-**Firewall** | [**InlineResponse200441Firewall**](InlineResponse200441Firewall.md) |  | 
+**Network** | [**InlineResponse200138Network**](InlineResponse200138Network.md) |  | 
+**Available** | [**[]InlineResponse200441Available**](InlineResponse200441Available.md) | The list of roles that can be assigned to a syslog server for this network | 
 
 ## Methods
 
 ### NewInlineResponse200441Items
 
-`func NewInlineResponse200441Items(policy InlineResponse200441Policy, network InlineResponse200441Network, firewall InlineResponse200441Firewall, ) *InlineResponse200441Items`
+`func NewInlineResponse200441Items(network InlineResponse200138Network, available []InlineResponse200441Available, ) *InlineResponse200441Items`
 
 NewInlineResponse200441Items instantiates a new InlineResponse200441Items object
 This constructor will assign default values to properties that have it defined,
@@ -27,64 +26,44 @@ NewInlineResponse200441ItemsWithDefaults instantiates a new InlineResponse200441
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetPolicy
-
-`func (o *InlineResponse200441Items) GetPolicy() InlineResponse200441Policy`
-
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
-
-### GetPolicyOk
-
-`func (o *InlineResponse200441Items) GetPolicyOk() (*InlineResponse200441Policy, bool)`
-
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetPolicy
-
-`func (o *InlineResponse200441Items) SetPolicy(v InlineResponse200441Policy)`
-
-SetPolicy sets Policy field to given value.
-
-
 ### GetNetwork
 
-`func (o *InlineResponse200441Items) GetNetwork() InlineResponse200441Network`
+`func (o *InlineResponse200441Items) GetNetwork() InlineResponse200138Network`
 
 GetNetwork returns the Network field if non-nil, zero value otherwise.
 
 ### GetNetworkOk
 
-`func (o *InlineResponse200441Items) GetNetworkOk() (*InlineResponse200441Network, bool)`
+`func (o *InlineResponse200441Items) GetNetworkOk() (*InlineResponse200138Network, bool)`
 
 GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNetwork
 
-`func (o *InlineResponse200441Items) SetNetwork(v InlineResponse200441Network)`
+`func (o *InlineResponse200441Items) SetNetwork(v InlineResponse200138Network)`
 
 SetNetwork sets Network field to given value.
 
 
-### GetFirewall
+### GetAvailable
 
-`func (o *InlineResponse200441Items) GetFirewall() InlineResponse200441Firewall`
+`func (o *InlineResponse200441Items) GetAvailable() []InlineResponse200441Available`
 
-GetFirewall returns the Firewall field if non-nil, zero value otherwise.
+GetAvailable returns the Available field if non-nil, zero value otherwise.
 
-### GetFirewallOk
+### GetAvailableOk
 
-`func (o *InlineResponse200441Items) GetFirewallOk() (*InlineResponse200441Firewall, bool)`
+`func (o *InlineResponse200441Items) GetAvailableOk() (*[]InlineResponse200441Available, bool)`
 
-GetFirewallOk returns a tuple with the Firewall field if it's non-nil, zero value otherwise
+GetAvailableOk returns a tuple with the Available field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFirewall
+### SetAvailable
 
-`func (o *InlineResponse200441Items) SetFirewall(v InlineResponse200441Firewall)`
+`func (o *InlineResponse200441Items) SetAvailable(v []InlineResponse200441Available)`
 
-SetFirewall sets Firewall field to given value.
+SetAvailable sets Available field to given value.
 
 
 

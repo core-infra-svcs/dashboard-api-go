@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Name** | Pointer to **string** | The name of the VRF this static route belongs to | [optional] 
-**LeakRouteToDefaultVrf** | Pointer to **bool** | Whether or not next-hop IP is reachable via default VRF | [optional] 
+**Name** | Pointer to **string** | The VRF name; null in organization responses when VRF is unavailable | [optional] 
+**LeakRouteToDefaultVrf** | Pointer to **bool** | Whether the next hop uses default VRF; null in organization responses when VRF is unavailable | [optional] 
 
 ## Methods
 

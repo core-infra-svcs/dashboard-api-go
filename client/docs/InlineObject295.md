@@ -4,13 +4,13 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**FeatureType** | **string** | Feature this CA serves (e.g., radsec, openroaming, zigbee) | 
+**Swaps** | [**[]OrganizationsOrganizationIdCellularGatewayEsimsSwapSwaps**](OrganizationsOrganizationIdCellularGatewayEsimsSwapSwaps.md) | Each object represents a swap for one eSIM | 
 
 ## Methods
 
 ### NewInlineObject295
 
-`func NewInlineObject295(featureType string, ) *InlineObject295`
+`func NewInlineObject295(swaps []OrganizationsOrganizationIdCellularGatewayEsimsSwapSwaps, ) *InlineObject295`
 
 NewInlineObject295 instantiates a new InlineObject295 object
 This constructor will assign default values to properties that have it defined,
@@ -25,24 +25,24 @@ NewInlineObject295WithDefaults instantiates a new InlineObject295 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetFeatureType
+### GetSwaps
 
-`func (o *InlineObject295) GetFeatureType() string`
+`func (o *InlineObject295) GetSwaps() []OrganizationsOrganizationIdCellularGatewayEsimsSwapSwaps`
 
-GetFeatureType returns the FeatureType field if non-nil, zero value otherwise.
+GetSwaps returns the Swaps field if non-nil, zero value otherwise.
 
-### GetFeatureTypeOk
+### GetSwapsOk
 
-`func (o *InlineObject295) GetFeatureTypeOk() (*string, bool)`
+`func (o *InlineObject295) GetSwapsOk() (*[]OrganizationsOrganizationIdCellularGatewayEsimsSwapSwaps, bool)`
 
-GetFeatureTypeOk returns a tuple with the FeatureType field if it's non-nil, zero value otherwise
+GetSwapsOk returns a tuple with the Swaps field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFeatureType
+### SetSwaps
 
-`func (o *InlineObject295) SetFeatureType(v string)`
+`func (o *InlineObject295) SetSwaps(v []OrganizationsOrganizationIdCellularGatewayEsimsSwapSwaps)`
 
-SetFeatureType sets FeatureType field to given value.
+SetSwaps sets Swaps field to given value.
 
 
 

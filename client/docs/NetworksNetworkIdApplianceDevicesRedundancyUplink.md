@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Mode** | Pointer to **string** | Uplink mode (public|virtual) | [optional] 
+**Mode** | Pointer to **NullableString** | Uplink mode (public|virtual); null is required for Catalyst active-active HA | [optional] 
 **Interfaces** | Pointer to [**[]NetworksNetworkIdApplianceDevicesRedundancyUplinkInterfaces**](NetworksNetworkIdApplianceDevicesRedundancyUplinkInterfaces.md) | Interfaces to configure | [optional] 
 **Sharing** | Pointer to [**NetworksNetworkIdApplianceDevicesRedundancyUplinkSharing**](NetworksNetworkIdApplianceDevicesRedundancyUplinkSharing.md) |  | [optional] 
 
@@ -52,6 +52,16 @@ SetMode sets Mode field to given value.
 
 HasMode returns a boolean if a field has been set.
 
+### SetModeNil
+
+`func (o *NetworksNetworkIdApplianceDevicesRedundancyUplink) SetModeNil(b bool)`
+
+ SetModeNil sets the value for Mode to be an explicit nil
+
+### UnsetMode
+`func (o *NetworksNetworkIdApplianceDevicesRedundancyUplink) UnsetMode()`
+
+UnsetMode ensures that no value is present for Mode, not even an explicit nil
 ### GetInterfaces
 
 `func (o *NetworksNetworkIdApplianceDevicesRedundancyUplink) GetInterfaces() []NetworksNetworkIdApplianceDevicesRedundancyUplinkInterfaces`

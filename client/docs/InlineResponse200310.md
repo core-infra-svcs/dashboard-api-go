@@ -4,8 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkId** | Pointer to **string** | Network ID | [optional] 
-**Uplinks** | Pointer to [**[]InlineResponse200109Uplinks**](InlineResponse200109Uplinks.md) | Per-uplink NAT exception configuration on the network. | [optional] 
+**Items** | Pointer to [**[]InlineResponse200105**](InlineResponse200105.md) | VPN exclusion rules by network | [optional] 
 
 ## Methods
 
@@ -26,55 +25,30 @@ NewInlineResponse200310WithDefaults instantiates a new InlineResponse200310 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkId
+### GetItems
 
-`func (o *InlineResponse200310) GetNetworkId() string`
+`func (o *InlineResponse200310) GetItems() []InlineResponse200105`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetItemsOk
 
-`func (o *InlineResponse200310) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200310) GetItemsOk() (*[]InlineResponse200105, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetItems
 
-`func (o *InlineResponse200310) SetNetworkId(v string)`
+`func (o *InlineResponse200310) SetItems(v []InlineResponse200105)`
 
-SetNetworkId sets NetworkId field to given value.
+SetItems sets Items field to given value.
 
-### HasNetworkId
+### HasItems
 
-`func (o *InlineResponse200310) HasNetworkId() bool`
+`func (o *InlineResponse200310) HasItems() bool`
 
-HasNetworkId returns a boolean if a field has been set.
-
-### GetUplinks
-
-`func (o *InlineResponse200310) GetUplinks() []InlineResponse200109Uplinks`
-
-GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
-
-### GetUplinksOk
-
-`func (o *InlineResponse200310) GetUplinksOk() (*[]InlineResponse200109Uplinks, bool)`
-
-GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetUplinks
-
-`func (o *InlineResponse200310) SetUplinks(v []InlineResponse200109Uplinks)`
-
-SetUplinks sets Uplinks field to given value.
-
-### HasUplinks
-
-`func (o *InlineResponse200310) HasUplinks() bool`
-
-HasUplinks returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

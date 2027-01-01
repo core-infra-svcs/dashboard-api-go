@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200427Items**](InlineResponse200427Items.md) | List of network groups | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200427Items**](InlineResponse200427Items.md) | List of cellular tower information for devices in the organization. Maximum 100 devices per page by default and 1000 maximum per page. | [optional] 
+**Meta** | Pointer to [**InlineResponse200427Meta**](InlineResponse200427Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200427) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200427) GetMeta() InlineResponse200427Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200427) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200427) GetMetaOk() (*InlineResponse200427Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200427) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200427) SetMeta(v InlineResponse200427Meta)`
 
 SetMeta sets Meta field to given value.
 

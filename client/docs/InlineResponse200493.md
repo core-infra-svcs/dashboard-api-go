@@ -4,12 +4,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkId** | Pointer to **string** | Network identifier | [optional] 
-**Serial** | Pointer to **string** | The uplink serial | [optional] 
-**Model** | Pointer to **string** | The uplink model | [optional] 
-**LastReportedAt** | Pointer to **time.Time** | Last reported time for the device | [optional] 
-**HighAvailability** | Pointer to [**OrganizationsOrganizationIdApplianceUplinkStatusesHighAvailability**](OrganizationsOrganizationIdApplianceUplinkStatusesHighAvailability.md) |  | [optional] 
-**Uplinks** | Pointer to [**[]OrganizationsOrganizationIdUplinksStatusesUplinks**](OrganizationsOrganizationIdUplinksStatusesUplinks.md) | Uplinks | [optional] 
+**Id** | Pointer to **string** | ID associated with the SAML role | [optional] 
+**Role** | Pointer to **string** | The role of the SAML administrator | [optional] 
+**OrgAccess** | Pointer to **string** | The privilege of the SAML administrator on the organization | [optional] 
+**Networks** | Pointer to [**[]OrganizationsOrganizationIdSamlRolesNetworks**](OrganizationsOrganizationIdSamlRolesNetworks.md) | The list of networks that the SAML administrator has privileges on | [optional] 
+**Tags** | Pointer to [**[]OrganizationsOrganizationIdSamlRolesTags**](OrganizationsOrganizationIdSamlRolesTags.md) | The list of tags that the SAML administrator has privleges on | [optional] 
+**Camera** | Pointer to [**[]OrganizationsOrganizationIdSamlRolesCamera**](OrganizationsOrganizationIdSamlRolesCamera.md) | The list of camera access privileges for SAML administrator | [optional] 
 
 ## Methods
 
@@ -30,155 +30,155 @@ NewInlineResponse200493WithDefaults instantiates a new InlineResponse200493 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkId
+### GetId
 
-`func (o *InlineResponse200493) GetNetworkId() string`
+`func (o *InlineResponse200493) GetId() string`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetId returns the Id field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetIdOk
 
-`func (o *InlineResponse200493) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200493) GetIdOk() (*string, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetId
 
-`func (o *InlineResponse200493) SetNetworkId(v string)`
+`func (o *InlineResponse200493) SetId(v string)`
 
-SetNetworkId sets NetworkId field to given value.
+SetId sets Id field to given value.
 
-### HasNetworkId
+### HasId
 
-`func (o *InlineResponse200493) HasNetworkId() bool`
+`func (o *InlineResponse200493) HasId() bool`
 
-HasNetworkId returns a boolean if a field has been set.
+HasId returns a boolean if a field has been set.
 
-### GetSerial
+### GetRole
 
-`func (o *InlineResponse200493) GetSerial() string`
+`func (o *InlineResponse200493) GetRole() string`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetRole returns the Role field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetRoleOk
 
-`func (o *InlineResponse200493) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200493) GetRoleOk() (*string, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetRoleOk returns a tuple with the Role field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetRole
 
-`func (o *InlineResponse200493) SetSerial(v string)`
+`func (o *InlineResponse200493) SetRole(v string)`
 
-SetSerial sets Serial field to given value.
+SetRole sets Role field to given value.
 
-### HasSerial
+### HasRole
 
-`func (o *InlineResponse200493) HasSerial() bool`
+`func (o *InlineResponse200493) HasRole() bool`
 
-HasSerial returns a boolean if a field has been set.
+HasRole returns a boolean if a field has been set.
 
-### GetModel
+### GetOrgAccess
 
-`func (o *InlineResponse200493) GetModel() string`
+`func (o *InlineResponse200493) GetOrgAccess() string`
 
-GetModel returns the Model field if non-nil, zero value otherwise.
+GetOrgAccess returns the OrgAccess field if non-nil, zero value otherwise.
 
-### GetModelOk
+### GetOrgAccessOk
 
-`func (o *InlineResponse200493) GetModelOk() (*string, bool)`
+`func (o *InlineResponse200493) GetOrgAccessOk() (*string, bool)`
 
-GetModelOk returns a tuple with the Model field if it's non-nil, zero value otherwise
+GetOrgAccessOk returns a tuple with the OrgAccess field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetModel
+### SetOrgAccess
 
-`func (o *InlineResponse200493) SetModel(v string)`
+`func (o *InlineResponse200493) SetOrgAccess(v string)`
 
-SetModel sets Model field to given value.
+SetOrgAccess sets OrgAccess field to given value.
 
-### HasModel
+### HasOrgAccess
 
-`func (o *InlineResponse200493) HasModel() bool`
+`func (o *InlineResponse200493) HasOrgAccess() bool`
 
-HasModel returns a boolean if a field has been set.
+HasOrgAccess returns a boolean if a field has been set.
 
-### GetLastReportedAt
+### GetNetworks
 
-`func (o *InlineResponse200493) GetLastReportedAt() time.Time`
+`func (o *InlineResponse200493) GetNetworks() []OrganizationsOrganizationIdSamlRolesNetworks`
 
-GetLastReportedAt returns the LastReportedAt field if non-nil, zero value otherwise.
+GetNetworks returns the Networks field if non-nil, zero value otherwise.
 
-### GetLastReportedAtOk
+### GetNetworksOk
 
-`func (o *InlineResponse200493) GetLastReportedAtOk() (*time.Time, bool)`
+`func (o *InlineResponse200493) GetNetworksOk() (*[]OrganizationsOrganizationIdSamlRolesNetworks, bool)`
 
-GetLastReportedAtOk returns a tuple with the LastReportedAt field if it's non-nil, zero value otherwise
+GetNetworksOk returns a tuple with the Networks field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetLastReportedAt
+### SetNetworks
 
-`func (o *InlineResponse200493) SetLastReportedAt(v time.Time)`
+`func (o *InlineResponse200493) SetNetworks(v []OrganizationsOrganizationIdSamlRolesNetworks)`
 
-SetLastReportedAt sets LastReportedAt field to given value.
+SetNetworks sets Networks field to given value.
 
-### HasLastReportedAt
+### HasNetworks
 
-`func (o *InlineResponse200493) HasLastReportedAt() bool`
+`func (o *InlineResponse200493) HasNetworks() bool`
 
-HasLastReportedAt returns a boolean if a field has been set.
+HasNetworks returns a boolean if a field has been set.
 
-### GetHighAvailability
+### GetTags
 
-`func (o *InlineResponse200493) GetHighAvailability() OrganizationsOrganizationIdApplianceUplinkStatusesHighAvailability`
+`func (o *InlineResponse200493) GetTags() []OrganizationsOrganizationIdSamlRolesTags`
 
-GetHighAvailability returns the HighAvailability field if non-nil, zero value otherwise.
+GetTags returns the Tags field if non-nil, zero value otherwise.
 
-### GetHighAvailabilityOk
+### GetTagsOk
 
-`func (o *InlineResponse200493) GetHighAvailabilityOk() (*OrganizationsOrganizationIdApplianceUplinkStatusesHighAvailability, bool)`
+`func (o *InlineResponse200493) GetTagsOk() (*[]OrganizationsOrganizationIdSamlRolesTags, bool)`
 
-GetHighAvailabilityOk returns a tuple with the HighAvailability field if it's non-nil, zero value otherwise
+GetTagsOk returns a tuple with the Tags field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetHighAvailability
+### SetTags
 
-`func (o *InlineResponse200493) SetHighAvailability(v OrganizationsOrganizationIdApplianceUplinkStatusesHighAvailability)`
+`func (o *InlineResponse200493) SetTags(v []OrganizationsOrganizationIdSamlRolesTags)`
 
-SetHighAvailability sets HighAvailability field to given value.
+SetTags sets Tags field to given value.
 
-### HasHighAvailability
+### HasTags
 
-`func (o *InlineResponse200493) HasHighAvailability() bool`
+`func (o *InlineResponse200493) HasTags() bool`
 
-HasHighAvailability returns a boolean if a field has been set.
+HasTags returns a boolean if a field has been set.
 
-### GetUplinks
+### GetCamera
 
-`func (o *InlineResponse200493) GetUplinks() []OrganizationsOrganizationIdUplinksStatusesUplinks`
+`func (o *InlineResponse200493) GetCamera() []OrganizationsOrganizationIdSamlRolesCamera`
 
-GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
+GetCamera returns the Camera field if non-nil, zero value otherwise.
 
-### GetUplinksOk
+### GetCameraOk
 
-`func (o *InlineResponse200493) GetUplinksOk() (*[]OrganizationsOrganizationIdUplinksStatusesUplinks, bool)`
+`func (o *InlineResponse200493) GetCameraOk() (*[]OrganizationsOrganizationIdSamlRolesCamera, bool)`
 
-GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
+GetCameraOk returns a tuple with the Camera field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetUplinks
+### SetCamera
 
-`func (o *InlineResponse200493) SetUplinks(v []OrganizationsOrganizationIdUplinksStatusesUplinks)`
+`func (o *InlineResponse200493) SetCamera(v []OrganizationsOrganizationIdSamlRolesCamera)`
 
-SetUplinks sets Uplinks field to given value.
+SetCamera sets Camera field to given value.
 
-### HasUplinks
+### HasCamera
 
-`func (o *InlineResponse200493) HasUplinks() bool`
+`func (o *InlineResponse200493) HasCamera() bool`
 
-HasUplinks returns a boolean if a field has been set.
+HasCamera returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

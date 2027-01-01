@@ -4,9 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Device** | Pointer to [**InlineResponse200283Device**](InlineResponse200283Device.md) |  | [optional] 
-**Port** | Pointer to [**InlineResponse200283Port**](InlineResponse200283Port.md) |  | [optional] 
-**Profile** | Pointer to [**InlineResponse200283Profile**](InlineResponse200283Profile.md) |  | [optional] 
+**InterfaceId** | Pointer to **string** | Interface ID | [optional] 
+**Name** | Pointer to **NullableString** | User-friendly name for the L3 interface | [optional] 
+**Ipv4** | Pointer to [**InlineResponse20118Ipv4**](InlineResponse20118Ipv4.md) |  | [optional] 
+**Network** | Pointer to [**InlineResponse200283Network**](InlineResponse200283Network.md) |  | [optional] 
+**Port** | Pointer to [**InlineResponse20118Port**](InlineResponse20118Port.md) |  | [optional] 
 
 ## Methods
 
@@ -27,47 +29,132 @@ NewInlineResponse200283ItemsWithDefaults instantiates a new InlineResponse200283
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetDevice
+### GetInterfaceId
 
-`func (o *InlineResponse200283Items) GetDevice() InlineResponse200283Device`
+`func (o *InlineResponse200283Items) GetInterfaceId() string`
 
-GetDevice returns the Device field if non-nil, zero value otherwise.
+GetInterfaceId returns the InterfaceId field if non-nil, zero value otherwise.
 
-### GetDeviceOk
+### GetInterfaceIdOk
 
-`func (o *InlineResponse200283Items) GetDeviceOk() (*InlineResponse200283Device, bool)`
+`func (o *InlineResponse200283Items) GetInterfaceIdOk() (*string, bool)`
 
-GetDeviceOk returns a tuple with the Device field if it's non-nil, zero value otherwise
+GetInterfaceIdOk returns a tuple with the InterfaceId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetDevice
+### SetInterfaceId
 
-`func (o *InlineResponse200283Items) SetDevice(v InlineResponse200283Device)`
+`func (o *InlineResponse200283Items) SetInterfaceId(v string)`
 
-SetDevice sets Device field to given value.
+SetInterfaceId sets InterfaceId field to given value.
 
-### HasDevice
+### HasInterfaceId
 
-`func (o *InlineResponse200283Items) HasDevice() bool`
+`func (o *InlineResponse200283Items) HasInterfaceId() bool`
 
-HasDevice returns a boolean if a field has been set.
+HasInterfaceId returns a boolean if a field has been set.
+
+### GetName
+
+`func (o *InlineResponse200283Items) GetName() string`
+
+GetName returns the Name field if non-nil, zero value otherwise.
+
+### GetNameOk
+
+`func (o *InlineResponse200283Items) GetNameOk() (*string, bool)`
+
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetName
+
+`func (o *InlineResponse200283Items) SetName(v string)`
+
+SetName sets Name field to given value.
+
+### HasName
+
+`func (o *InlineResponse200283Items) HasName() bool`
+
+HasName returns a boolean if a field has been set.
+
+### SetNameNil
+
+`func (o *InlineResponse200283Items) SetNameNil(b bool)`
+
+ SetNameNil sets the value for Name to be an explicit nil
+
+### UnsetName
+`func (o *InlineResponse200283Items) UnsetName()`
+
+UnsetName ensures that no value is present for Name, not even an explicit nil
+### GetIpv4
+
+`func (o *InlineResponse200283Items) GetIpv4() InlineResponse20118Ipv4`
+
+GetIpv4 returns the Ipv4 field if non-nil, zero value otherwise.
+
+### GetIpv4Ok
+
+`func (o *InlineResponse200283Items) GetIpv4Ok() (*InlineResponse20118Ipv4, bool)`
+
+GetIpv4Ok returns a tuple with the Ipv4 field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIpv4
+
+`func (o *InlineResponse200283Items) SetIpv4(v InlineResponse20118Ipv4)`
+
+SetIpv4 sets Ipv4 field to given value.
+
+### HasIpv4
+
+`func (o *InlineResponse200283Items) HasIpv4() bool`
+
+HasIpv4 returns a boolean if a field has been set.
+
+### GetNetwork
+
+`func (o *InlineResponse200283Items) GetNetwork() InlineResponse200283Network`
+
+GetNetwork returns the Network field if non-nil, zero value otherwise.
+
+### GetNetworkOk
+
+`func (o *InlineResponse200283Items) GetNetworkOk() (*InlineResponse200283Network, bool)`
+
+GetNetworkOk returns a tuple with the Network field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetNetwork
+
+`func (o *InlineResponse200283Items) SetNetwork(v InlineResponse200283Network)`
+
+SetNetwork sets Network field to given value.
+
+### HasNetwork
+
+`func (o *InlineResponse200283Items) HasNetwork() bool`
+
+HasNetwork returns a boolean if a field has been set.
 
 ### GetPort
 
-`func (o *InlineResponse200283Items) GetPort() InlineResponse200283Port`
+`func (o *InlineResponse200283Items) GetPort() InlineResponse20118Port`
 
 GetPort returns the Port field if non-nil, zero value otherwise.
 
 ### GetPortOk
 
-`func (o *InlineResponse200283Items) GetPortOk() (*InlineResponse200283Port, bool)`
+`func (o *InlineResponse200283Items) GetPortOk() (*InlineResponse20118Port, bool)`
 
 GetPortOk returns a tuple with the Port field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetPort
 
-`func (o *InlineResponse200283Items) SetPort(v InlineResponse200283Port)`
+`func (o *InlineResponse200283Items) SetPort(v InlineResponse20118Port)`
 
 SetPort sets Port field to given value.
 
@@ -76,31 +163,6 @@ SetPort sets Port field to given value.
 `func (o *InlineResponse200283Items) HasPort() bool`
 
 HasPort returns a boolean if a field has been set.
-
-### GetProfile
-
-`func (o *InlineResponse200283Items) GetProfile() InlineResponse200283Profile`
-
-GetProfile returns the Profile field if non-nil, zero value otherwise.
-
-### GetProfileOk
-
-`func (o *InlineResponse200283Items) GetProfileOk() (*InlineResponse200283Profile, bool)`
-
-GetProfileOk returns a tuple with the Profile field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetProfile
-
-`func (o *InlineResponse200283Items) SetProfile(v InlineResponse200283Profile)`
-
-SetProfile sets Profile field to given value.
-
-### HasProfile
-
-`func (o *InlineResponse200283Items) HasProfile() bool`
-
-HasProfile returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

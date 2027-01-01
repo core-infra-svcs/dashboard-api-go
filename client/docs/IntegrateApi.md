@@ -10,7 +10,7 @@ Method | HTTP request | Description
 
 ## GetOrganizationSpacesIntegrateStatus
 
-> InlineResponse200465 GetOrganizationSpacesIntegrateStatus(ctx, organizationId).Execute()
+> InlineResponse200510 GetOrganizationSpacesIntegrateStatus(ctx, organizationId).Execute()
 
 Get the status of the Spaces integration in Meraki
 
@@ -38,7 +38,7 @@ func main() {
         fmt.Fprintf(os.Stderr, "Error when calling `IntegrateApi.GetOrganizationSpacesIntegrateStatus``: %v\n", err)
         fmt.Fprintf(os.Stderr, "Full HTTP response: %v\n", r)
     }
-    // response from `GetOrganizationSpacesIntegrateStatus`: InlineResponse200465
+    // response from `GetOrganizationSpacesIntegrateStatus`: InlineResponse200510
     fmt.Fprintf(os.Stdout, "Response from `IntegrateApi.GetOrganizationSpacesIntegrateStatus`: %v\n", resp)
 }
 ```
@@ -62,7 +62,7 @@ Name | Type | Description  | Notes
 
 ### Return type
 
-[**InlineResponse200465**](InlineResponse200465.md)
+[**InlineResponse200510**](InlineResponse200510.md)
 
 ### Authorization
 

@@ -4,17 +4,15 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Route ID | [optional] 
-**IpVersion** | Pointer to **int32** | IP protocol version | [optional] 
-**NetworkId** | Pointer to **string** | Network ID | [optional] 
-**Enabled** | Pointer to **bool** | Whether the route is enabled or not | [optional] 
-**Name** | Pointer to **string** | Name of the route | [optional] 
-**Subnet** | Pointer to **string** | Subnet of the route | [optional] 
-**GatewayIp** | Pointer to **string** | Gateway IP address (next hop) | [optional] 
-**FixedIpAssignments** | Pointer to [**map[string]NetworksNetworkIdApplianceStaticRoutesFixedIpAssignments**](NetworksNetworkIdApplianceStaticRoutesFixedIpAssignments.md) | Fixed DHCP IP assignments on the route | [optional] 
-**ReservedIpRanges** | Pointer to [**[]NetworksNetworkIdApplianceStaticRoutesReservedIpRanges**](NetworksNetworkIdApplianceStaticRoutesReservedIpRanges.md) | DHCP reserved IP ranges | [optional] 
-**GatewayVlanId** | Pointer to **int32** | Gateway VLAN ID | [optional] 
-**Vrf** | Pointer to [**NetworksNetworkIdApplianceStaticRoutesVrf**](NetworksNetworkIdApplianceStaticRoutesVrf.md) |  | [optional] 
+**Number** | Pointer to **int32** | The number of the SSID. | [optional] 
+**Name** | Pointer to **string** | The name of the SSID. | [optional] 
+**Enabled** | Pointer to **bool** | Whether or not the SSID is enabled. | [optional] 
+**DefaultVlanId** | Pointer to **int32** | The VLAN ID of the VLAN associated to this SSID. | [optional] 
+**AuthMode** | Pointer to **string** | The association control method for the SSID. | [optional] 
+**RadiusServers** | Pointer to [**[]NetworksNetworkIdApplianceSsidsRadiusServers**](NetworksNetworkIdApplianceSsidsRadiusServers.md) | The RADIUS 802.1x servers to be used for authentication. | [optional] 
+**EncryptionMode** | Pointer to **string** | The psk encryption mode for the SSID. | [optional] 
+**WpaEncryptionMode** | Pointer to **string** | WPA encryption mode for the SSID. | [optional] 
+**Visible** | Pointer to **bool** | Boolean indicating whether the MX should advertise or hide this SSID. | [optional] 
 
 ## Methods
 
@@ -35,105 +33,30 @@ NewInlineResponse20098WithDefaults instantiates a new InlineResponse20098 object
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetId
+### GetNumber
 
-`func (o *InlineResponse20098) GetId() string`
+`func (o *InlineResponse20098) GetNumber() int32`
 
-GetId returns the Id field if non-nil, zero value otherwise.
+GetNumber returns the Number field if non-nil, zero value otherwise.
 
-### GetIdOk
+### GetNumberOk
 
-`func (o *InlineResponse20098) GetIdOk() (*string, bool)`
+`func (o *InlineResponse20098) GetNumberOk() (*int32, bool)`
 
-GetIdOk returns a tuple with the Id field if it's non-nil, zero value otherwise
+GetNumberOk returns a tuple with the Number field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetId
+### SetNumber
 
-`func (o *InlineResponse20098) SetId(v string)`
+`func (o *InlineResponse20098) SetNumber(v int32)`
 
-SetId sets Id field to given value.
+SetNumber sets Number field to given value.
 
-### HasId
+### HasNumber
 
-`func (o *InlineResponse20098) HasId() bool`
+`func (o *InlineResponse20098) HasNumber() bool`
 
-HasId returns a boolean if a field has been set.
-
-### GetIpVersion
-
-`func (o *InlineResponse20098) GetIpVersion() int32`
-
-GetIpVersion returns the IpVersion field if non-nil, zero value otherwise.
-
-### GetIpVersionOk
-
-`func (o *InlineResponse20098) GetIpVersionOk() (*int32, bool)`
-
-GetIpVersionOk returns a tuple with the IpVersion field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetIpVersion
-
-`func (o *InlineResponse20098) SetIpVersion(v int32)`
-
-SetIpVersion sets IpVersion field to given value.
-
-### HasIpVersion
-
-`func (o *InlineResponse20098) HasIpVersion() bool`
-
-HasIpVersion returns a boolean if a field has been set.
-
-### GetNetworkId
-
-`func (o *InlineResponse20098) GetNetworkId() string`
-
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
-
-### GetNetworkIdOk
-
-`func (o *InlineResponse20098) GetNetworkIdOk() (*string, bool)`
-
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetNetworkId
-
-`func (o *InlineResponse20098) SetNetworkId(v string)`
-
-SetNetworkId sets NetworkId field to given value.
-
-### HasNetworkId
-
-`func (o *InlineResponse20098) HasNetworkId() bool`
-
-HasNetworkId returns a boolean if a field has been set.
-
-### GetEnabled
-
-`func (o *InlineResponse20098) GetEnabled() bool`
-
-GetEnabled returns the Enabled field if non-nil, zero value otherwise.
-
-### GetEnabledOk
-
-`func (o *InlineResponse20098) GetEnabledOk() (*bool, bool)`
-
-GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetEnabled
-
-`func (o *InlineResponse20098) SetEnabled(v bool)`
-
-SetEnabled sets Enabled field to given value.
-
-### HasEnabled
-
-`func (o *InlineResponse20098) HasEnabled() bool`
-
-HasEnabled returns a boolean if a field has been set.
+HasNumber returns a boolean if a field has been set.
 
 ### GetName
 
@@ -160,155 +83,180 @@ SetName sets Name field to given value.
 
 HasName returns a boolean if a field has been set.
 
-### GetSubnet
+### GetEnabled
 
-`func (o *InlineResponse20098) GetSubnet() string`
+`func (o *InlineResponse20098) GetEnabled() bool`
 
-GetSubnet returns the Subnet field if non-nil, zero value otherwise.
+GetEnabled returns the Enabled field if non-nil, zero value otherwise.
 
-### GetSubnetOk
+### GetEnabledOk
 
-`func (o *InlineResponse20098) GetSubnetOk() (*string, bool)`
+`func (o *InlineResponse20098) GetEnabledOk() (*bool, bool)`
 
-GetSubnetOk returns a tuple with the Subnet field if it's non-nil, zero value otherwise
+GetEnabledOk returns a tuple with the Enabled field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSubnet
+### SetEnabled
 
-`func (o *InlineResponse20098) SetSubnet(v string)`
+`func (o *InlineResponse20098) SetEnabled(v bool)`
 
-SetSubnet sets Subnet field to given value.
+SetEnabled sets Enabled field to given value.
 
-### HasSubnet
+### HasEnabled
 
-`func (o *InlineResponse20098) HasSubnet() bool`
+`func (o *InlineResponse20098) HasEnabled() bool`
 
-HasSubnet returns a boolean if a field has been set.
+HasEnabled returns a boolean if a field has been set.
 
-### GetGatewayIp
+### GetDefaultVlanId
 
-`func (o *InlineResponse20098) GetGatewayIp() string`
+`func (o *InlineResponse20098) GetDefaultVlanId() int32`
 
-GetGatewayIp returns the GatewayIp field if non-nil, zero value otherwise.
+GetDefaultVlanId returns the DefaultVlanId field if non-nil, zero value otherwise.
 
-### GetGatewayIpOk
+### GetDefaultVlanIdOk
 
-`func (o *InlineResponse20098) GetGatewayIpOk() (*string, bool)`
+`func (o *InlineResponse20098) GetDefaultVlanIdOk() (*int32, bool)`
 
-GetGatewayIpOk returns a tuple with the GatewayIp field if it's non-nil, zero value otherwise
+GetDefaultVlanIdOk returns a tuple with the DefaultVlanId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGatewayIp
+### SetDefaultVlanId
 
-`func (o *InlineResponse20098) SetGatewayIp(v string)`
+`func (o *InlineResponse20098) SetDefaultVlanId(v int32)`
 
-SetGatewayIp sets GatewayIp field to given value.
+SetDefaultVlanId sets DefaultVlanId field to given value.
 
-### HasGatewayIp
+### HasDefaultVlanId
 
-`func (o *InlineResponse20098) HasGatewayIp() bool`
+`func (o *InlineResponse20098) HasDefaultVlanId() bool`
 
-HasGatewayIp returns a boolean if a field has been set.
+HasDefaultVlanId returns a boolean if a field has been set.
 
-### GetFixedIpAssignments
+### GetAuthMode
 
-`func (o *InlineResponse20098) GetFixedIpAssignments() map[string]NetworksNetworkIdApplianceStaticRoutesFixedIpAssignments`
+`func (o *InlineResponse20098) GetAuthMode() string`
 
-GetFixedIpAssignments returns the FixedIpAssignments field if non-nil, zero value otherwise.
+GetAuthMode returns the AuthMode field if non-nil, zero value otherwise.
 
-### GetFixedIpAssignmentsOk
+### GetAuthModeOk
 
-`func (o *InlineResponse20098) GetFixedIpAssignmentsOk() (*map[string]NetworksNetworkIdApplianceStaticRoutesFixedIpAssignments, bool)`
+`func (o *InlineResponse20098) GetAuthModeOk() (*string, bool)`
 
-GetFixedIpAssignmentsOk returns a tuple with the FixedIpAssignments field if it's non-nil, zero value otherwise
+GetAuthModeOk returns a tuple with the AuthMode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetFixedIpAssignments
+### SetAuthMode
 
-`func (o *InlineResponse20098) SetFixedIpAssignments(v map[string]NetworksNetworkIdApplianceStaticRoutesFixedIpAssignments)`
+`func (o *InlineResponse20098) SetAuthMode(v string)`
 
-SetFixedIpAssignments sets FixedIpAssignments field to given value.
+SetAuthMode sets AuthMode field to given value.
 
-### HasFixedIpAssignments
+### HasAuthMode
 
-`func (o *InlineResponse20098) HasFixedIpAssignments() bool`
+`func (o *InlineResponse20098) HasAuthMode() bool`
 
-HasFixedIpAssignments returns a boolean if a field has been set.
+HasAuthMode returns a boolean if a field has been set.
 
-### GetReservedIpRanges
+### GetRadiusServers
 
-`func (o *InlineResponse20098) GetReservedIpRanges() []NetworksNetworkIdApplianceStaticRoutesReservedIpRanges`
+`func (o *InlineResponse20098) GetRadiusServers() []NetworksNetworkIdApplianceSsidsRadiusServers`
 
-GetReservedIpRanges returns the ReservedIpRanges field if non-nil, zero value otherwise.
+GetRadiusServers returns the RadiusServers field if non-nil, zero value otherwise.
 
-### GetReservedIpRangesOk
+### GetRadiusServersOk
 
-`func (o *InlineResponse20098) GetReservedIpRangesOk() (*[]NetworksNetworkIdApplianceStaticRoutesReservedIpRanges, bool)`
+`func (o *InlineResponse20098) GetRadiusServersOk() (*[]NetworksNetworkIdApplianceSsidsRadiusServers, bool)`
 
-GetReservedIpRangesOk returns a tuple with the ReservedIpRanges field if it's non-nil, zero value otherwise
+GetRadiusServersOk returns a tuple with the RadiusServers field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetReservedIpRanges
+### SetRadiusServers
 
-`func (o *InlineResponse20098) SetReservedIpRanges(v []NetworksNetworkIdApplianceStaticRoutesReservedIpRanges)`
+`func (o *InlineResponse20098) SetRadiusServers(v []NetworksNetworkIdApplianceSsidsRadiusServers)`
 
-SetReservedIpRanges sets ReservedIpRanges field to given value.
+SetRadiusServers sets RadiusServers field to given value.
 
-### HasReservedIpRanges
+### HasRadiusServers
 
-`func (o *InlineResponse20098) HasReservedIpRanges() bool`
+`func (o *InlineResponse20098) HasRadiusServers() bool`
 
-HasReservedIpRanges returns a boolean if a field has been set.
+HasRadiusServers returns a boolean if a field has been set.
 
-### GetGatewayVlanId
+### GetEncryptionMode
 
-`func (o *InlineResponse20098) GetGatewayVlanId() int32`
+`func (o *InlineResponse20098) GetEncryptionMode() string`
 
-GetGatewayVlanId returns the GatewayVlanId field if non-nil, zero value otherwise.
+GetEncryptionMode returns the EncryptionMode field if non-nil, zero value otherwise.
 
-### GetGatewayVlanIdOk
+### GetEncryptionModeOk
 
-`func (o *InlineResponse20098) GetGatewayVlanIdOk() (*int32, bool)`
+`func (o *InlineResponse20098) GetEncryptionModeOk() (*string, bool)`
 
-GetGatewayVlanIdOk returns a tuple with the GatewayVlanId field if it's non-nil, zero value otherwise
+GetEncryptionModeOk returns a tuple with the EncryptionMode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGatewayVlanId
+### SetEncryptionMode
 
-`func (o *InlineResponse20098) SetGatewayVlanId(v int32)`
+`func (o *InlineResponse20098) SetEncryptionMode(v string)`
 
-SetGatewayVlanId sets GatewayVlanId field to given value.
+SetEncryptionMode sets EncryptionMode field to given value.
 
-### HasGatewayVlanId
+### HasEncryptionMode
 
-`func (o *InlineResponse20098) HasGatewayVlanId() bool`
+`func (o *InlineResponse20098) HasEncryptionMode() bool`
 
-HasGatewayVlanId returns a boolean if a field has been set.
+HasEncryptionMode returns a boolean if a field has been set.
 
-### GetVrf
+### GetWpaEncryptionMode
 
-`func (o *InlineResponse20098) GetVrf() NetworksNetworkIdApplianceStaticRoutesVrf`
+`func (o *InlineResponse20098) GetWpaEncryptionMode() string`
 
-GetVrf returns the Vrf field if non-nil, zero value otherwise.
+GetWpaEncryptionMode returns the WpaEncryptionMode field if non-nil, zero value otherwise.
 
-### GetVrfOk
+### GetWpaEncryptionModeOk
 
-`func (o *InlineResponse20098) GetVrfOk() (*NetworksNetworkIdApplianceStaticRoutesVrf, bool)`
+`func (o *InlineResponse20098) GetWpaEncryptionModeOk() (*string, bool)`
 
-GetVrfOk returns a tuple with the Vrf field if it's non-nil, zero value otherwise
+GetWpaEncryptionModeOk returns a tuple with the WpaEncryptionMode field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetVrf
+### SetWpaEncryptionMode
 
-`func (o *InlineResponse20098) SetVrf(v NetworksNetworkIdApplianceStaticRoutesVrf)`
+`func (o *InlineResponse20098) SetWpaEncryptionMode(v string)`
 
-SetVrf sets Vrf field to given value.
+SetWpaEncryptionMode sets WpaEncryptionMode field to given value.
 
-### HasVrf
+### HasWpaEncryptionMode
 
-`func (o *InlineResponse20098) HasVrf() bool`
+`func (o *InlineResponse20098) HasWpaEncryptionMode() bool`
 
-HasVrf returns a boolean if a field has been set.
+HasWpaEncryptionMode returns a boolean if a field has been set.
+
+### GetVisible
+
+`func (o *InlineResponse20098) GetVisible() bool`
+
+GetVisible returns the Visible field if non-nil, zero value otherwise.
+
+### GetVisibleOk
+
+`func (o *InlineResponse20098) GetVisibleOk() (*bool, bool)`
+
+GetVisibleOk returns a tuple with the Visible field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetVisible
+
+`func (o *InlineResponse20098) SetVisible(v bool)`
+
+SetVisible sets Visible field to given value.
+
+### HasVisible
+
+`func (o *InlineResponse20098) HasVisible() bool`
+
+HasVisible returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

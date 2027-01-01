@@ -4,10 +4,11 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**OverrideId** | Pointer to **string** | Identifier for the rule group override resource. | [optional] 
-**Policy** | Pointer to [**InlineResponse200301Policy**](InlineResponse200301Policy.md) |  | [optional] 
-**Group** | Pointer to [**InlineResponse200301Group**](InlineResponse200301Group.md) |  | [optional] 
-**Security** | Pointer to [**InlineResponse200301Security**](InlineResponse200301Security.md) |  | [optional] 
+**PolicyId** | Pointer to **NullableString** | Identifier for the policy (present for default base policies). | [optional] 
+**Name** | Pointer to **string** | Display name of the policy. | [optional] 
+**Description** | Pointer to **NullableString** | Details about the policy. | [optional] 
+**BasePolicy** | Pointer to [**NullableInlineResponse200301BasePolicy**](InlineResponse200301BasePolicy.md) |  | [optional] 
+**IsBasePolicy** | Pointer to **bool** | Indicates whether the policy is one of the default base policies. | [optional] 
 
 ## Methods
 
@@ -28,105 +29,160 @@ NewInlineResponse200301ItemsWithDefaults instantiates a new InlineResponse200301
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetOverrideId
+### GetPolicyId
 
-`func (o *InlineResponse200301Items) GetOverrideId() string`
+`func (o *InlineResponse200301Items) GetPolicyId() string`
 
-GetOverrideId returns the OverrideId field if non-nil, zero value otherwise.
+GetPolicyId returns the PolicyId field if non-nil, zero value otherwise.
 
-### GetOverrideIdOk
+### GetPolicyIdOk
 
-`func (o *InlineResponse200301Items) GetOverrideIdOk() (*string, bool)`
+`func (o *InlineResponse200301Items) GetPolicyIdOk() (*string, bool)`
 
-GetOverrideIdOk returns a tuple with the OverrideId field if it's non-nil, zero value otherwise
+GetPolicyIdOk returns a tuple with the PolicyId field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetOverrideId
+### SetPolicyId
 
-`func (o *InlineResponse200301Items) SetOverrideId(v string)`
+`func (o *InlineResponse200301Items) SetPolicyId(v string)`
 
-SetOverrideId sets OverrideId field to given value.
+SetPolicyId sets PolicyId field to given value.
 
-### HasOverrideId
+### HasPolicyId
 
-`func (o *InlineResponse200301Items) HasOverrideId() bool`
+`func (o *InlineResponse200301Items) HasPolicyId() bool`
 
-HasOverrideId returns a boolean if a field has been set.
+HasPolicyId returns a boolean if a field has been set.
 
-### GetPolicy
+### SetPolicyIdNil
 
-`func (o *InlineResponse200301Items) GetPolicy() InlineResponse200301Policy`
+`func (o *InlineResponse200301Items) SetPolicyIdNil(b bool)`
 
-GetPolicy returns the Policy field if non-nil, zero value otherwise.
+ SetPolicyIdNil sets the value for PolicyId to be an explicit nil
 
-### GetPolicyOk
+### UnsetPolicyId
+`func (o *InlineResponse200301Items) UnsetPolicyId()`
 
-`func (o *InlineResponse200301Items) GetPolicyOk() (*InlineResponse200301Policy, bool)`
+UnsetPolicyId ensures that no value is present for PolicyId, not even an explicit nil
+### GetName
 
-GetPolicyOk returns a tuple with the Policy field if it's non-nil, zero value otherwise
+`func (o *InlineResponse200301Items) GetName() string`
+
+GetName returns the Name field if non-nil, zero value otherwise.
+
+### GetNameOk
+
+`func (o *InlineResponse200301Items) GetNameOk() (*string, bool)`
+
+GetNameOk returns a tuple with the Name field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetPolicy
+### SetName
 
-`func (o *InlineResponse200301Items) SetPolicy(v InlineResponse200301Policy)`
+`func (o *InlineResponse200301Items) SetName(v string)`
 
-SetPolicy sets Policy field to given value.
+SetName sets Name field to given value.
 
-### HasPolicy
+### HasName
 
-`func (o *InlineResponse200301Items) HasPolicy() bool`
+`func (o *InlineResponse200301Items) HasName() bool`
 
-HasPolicy returns a boolean if a field has been set.
+HasName returns a boolean if a field has been set.
 
-### GetGroup
+### GetDescription
 
-`func (o *InlineResponse200301Items) GetGroup() InlineResponse200301Group`
+`func (o *InlineResponse200301Items) GetDescription() string`
 
-GetGroup returns the Group field if non-nil, zero value otherwise.
+GetDescription returns the Description field if non-nil, zero value otherwise.
 
-### GetGroupOk
+### GetDescriptionOk
 
-`func (o *InlineResponse200301Items) GetGroupOk() (*InlineResponse200301Group, bool)`
+`func (o *InlineResponse200301Items) GetDescriptionOk() (*string, bool)`
 
-GetGroupOk returns a tuple with the Group field if it's non-nil, zero value otherwise
+GetDescriptionOk returns a tuple with the Description field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetGroup
+### SetDescription
 
-`func (o *InlineResponse200301Items) SetGroup(v InlineResponse200301Group)`
+`func (o *InlineResponse200301Items) SetDescription(v string)`
 
-SetGroup sets Group field to given value.
+SetDescription sets Description field to given value.
 
-### HasGroup
+### HasDescription
 
-`func (o *InlineResponse200301Items) HasGroup() bool`
+`func (o *InlineResponse200301Items) HasDescription() bool`
 
-HasGroup returns a boolean if a field has been set.
+HasDescription returns a boolean if a field has been set.
 
-### GetSecurity
+### SetDescriptionNil
 
-`func (o *InlineResponse200301Items) GetSecurity() InlineResponse200301Security`
+`func (o *InlineResponse200301Items) SetDescriptionNil(b bool)`
 
-GetSecurity returns the Security field if non-nil, zero value otherwise.
+ SetDescriptionNil sets the value for Description to be an explicit nil
 
-### GetSecurityOk
+### UnsetDescription
+`func (o *InlineResponse200301Items) UnsetDescription()`
 
-`func (o *InlineResponse200301Items) GetSecurityOk() (*InlineResponse200301Security, bool)`
+UnsetDescription ensures that no value is present for Description, not even an explicit nil
+### GetBasePolicy
 
-GetSecurityOk returns a tuple with the Security field if it's non-nil, zero value otherwise
+`func (o *InlineResponse200301Items) GetBasePolicy() InlineResponse200301BasePolicy`
+
+GetBasePolicy returns the BasePolicy field if non-nil, zero value otherwise.
+
+### GetBasePolicyOk
+
+`func (o *InlineResponse200301Items) GetBasePolicyOk() (*InlineResponse200301BasePolicy, bool)`
+
+GetBasePolicyOk returns a tuple with the BasePolicy field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSecurity
+### SetBasePolicy
 
-`func (o *InlineResponse200301Items) SetSecurity(v InlineResponse200301Security)`
+`func (o *InlineResponse200301Items) SetBasePolicy(v InlineResponse200301BasePolicy)`
 
-SetSecurity sets Security field to given value.
+SetBasePolicy sets BasePolicy field to given value.
 
-### HasSecurity
+### HasBasePolicy
 
-`func (o *InlineResponse200301Items) HasSecurity() bool`
+`func (o *InlineResponse200301Items) HasBasePolicy() bool`
 
-HasSecurity returns a boolean if a field has been set.
+HasBasePolicy returns a boolean if a field has been set.
+
+### SetBasePolicyNil
+
+`func (o *InlineResponse200301Items) SetBasePolicyNil(b bool)`
+
+ SetBasePolicyNil sets the value for BasePolicy to be an explicit nil
+
+### UnsetBasePolicy
+`func (o *InlineResponse200301Items) UnsetBasePolicy()`
+
+UnsetBasePolicy ensures that no value is present for BasePolicy, not even an explicit nil
+### GetIsBasePolicy
+
+`func (o *InlineResponse200301Items) GetIsBasePolicy() bool`
+
+GetIsBasePolicy returns the IsBasePolicy field if non-nil, zero value otherwise.
+
+### GetIsBasePolicyOk
+
+`func (o *InlineResponse200301Items) GetIsBasePolicyOk() (*bool, bool)`
+
+GetIsBasePolicyOk returns a tuple with the IsBasePolicy field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetIsBasePolicy
+
+`func (o *InlineResponse200301Items) SetIsBasePolicy(v bool)`
+
+SetIsBasePolicy sets IsBasePolicy field to given value.
+
+### HasIsBasePolicy
+
+`func (o *InlineResponse200301Items) HasIsBasePolicy() bool`
+
+HasIsBasePolicy returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

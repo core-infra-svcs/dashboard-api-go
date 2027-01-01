@@ -4,7 +4,7 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Id** | Pointer to **string** | Identifier of the policy this rule group belongs to | [optional] 
+**Id** | Pointer to **string** | Identifier for the intrusion policy associated with the override. | [optional] 
 
 ## Methods
 

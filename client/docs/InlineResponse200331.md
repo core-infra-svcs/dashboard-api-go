@@ -4,9 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**NetworkId** | Pointer to **string** | The network id of the camera | [optional] 
-**Serial** | Pointer to **string** | The serial number of the camera | [optional] 
-**Boundaries** | Pointer to [**OrganizationsOrganizationIdCameraBoundariesLinesByDeviceBoundaries**](OrganizationsOrganizationIdCameraBoundariesLinesByDeviceBoundaries.md) |  | [optional] 
+**Meta** | Pointer to [**OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientMeta**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientMeta.md) |  | [optional] 
+**Items** | Pointer to [**[]OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientItems**](OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientItems.md) | Wired connection successes and failures by client. | [optional] 
 
 ## Methods
 
@@ -27,80 +26,55 @@ NewInlineResponse200331WithDefaults instantiates a new InlineResponse200331 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetNetworkId
+### GetMeta
 
-`func (o *InlineResponse200331) GetNetworkId() string`
+`func (o *InlineResponse200331) GetMeta() OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientMeta`
 
-GetNetworkId returns the NetworkId field if non-nil, zero value otherwise.
+GetMeta returns the Meta field if non-nil, zero value otherwise.
 
-### GetNetworkIdOk
+### GetMetaOk
 
-`func (o *InlineResponse200331) GetNetworkIdOk() (*string, bool)`
+`func (o *InlineResponse200331) GetMetaOk() (*OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientMeta, bool)`
 
-GetNetworkIdOk returns a tuple with the NetworkId field if it's non-nil, zero value otherwise
+GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetNetworkId
+### SetMeta
 
-`func (o *InlineResponse200331) SetNetworkId(v string)`
+`func (o *InlineResponse200331) SetMeta(v OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientMeta)`
 
-SetNetworkId sets NetworkId field to given value.
+SetMeta sets Meta field to given value.
 
-### HasNetworkId
+### HasMeta
 
-`func (o *InlineResponse200331) HasNetworkId() bool`
+`func (o *InlineResponse200331) HasMeta() bool`
 
-HasNetworkId returns a boolean if a field has been set.
+HasMeta returns a boolean if a field has been set.
 
-### GetSerial
+### GetItems
 
-`func (o *InlineResponse200331) GetSerial() string`
+`func (o *InlineResponse200331) GetItems() []OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientItems`
 
-GetSerial returns the Serial field if non-nil, zero value otherwise.
+GetItems returns the Items field if non-nil, zero value otherwise.
 
-### GetSerialOk
+### GetItemsOk
 
-`func (o *InlineResponse200331) GetSerialOk() (*string, bool)`
+`func (o *InlineResponse200331) GetItemsOk() (*[]OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientItems, bool)`
 
-GetSerialOk returns a tuple with the Serial field if it's non-nil, zero value otherwise
+GetItemsOk returns a tuple with the Items field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetSerial
+### SetItems
 
-`func (o *InlineResponse200331) SetSerial(v string)`
+`func (o *InlineResponse200331) SetItems(v []OrganizationsOrganizationIdAssuranceWiredExperienceSuccessfulConnectionsByNetworkByClientItems)`
 
-SetSerial sets Serial field to given value.
+SetItems sets Items field to given value.
 
-### HasSerial
+### HasItems
 
-`func (o *InlineResponse200331) HasSerial() bool`
+`func (o *InlineResponse200331) HasItems() bool`
 
-HasSerial returns a boolean if a field has been set.
-
-### GetBoundaries
-
-`func (o *InlineResponse200331) GetBoundaries() OrganizationsOrganizationIdCameraBoundariesLinesByDeviceBoundaries`
-
-GetBoundaries returns the Boundaries field if non-nil, zero value otherwise.
-
-### GetBoundariesOk
-
-`func (o *InlineResponse200331) GetBoundariesOk() (*OrganizationsOrganizationIdCameraBoundariesLinesByDeviceBoundaries, bool)`
-
-GetBoundariesOk returns a tuple with the Boundaries field if it's non-nil, zero value otherwise
-and a boolean to check if the value has been set.
-
-### SetBoundaries
-
-`func (o *InlineResponse200331) SetBoundaries(v OrganizationsOrganizationIdCameraBoundariesLinesByDeviceBoundaries)`
-
-SetBoundaries sets Boundaries field to given value.
-
-### HasBoundaries
-
-`func (o *InlineResponse200331) HasBoundaries() bool`
-
-HasBoundaries returns a boolean if a field has been set.
+HasItems returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)

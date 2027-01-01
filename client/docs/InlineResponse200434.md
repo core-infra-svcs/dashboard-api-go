@@ -4,8 +4,8 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**Items** | Pointer to [**[]InlineResponse200434Items**](InlineResponse200434Items.md) | List of Firewall Rules | [optional] 
-**Meta** | Pointer to [**InlineResponse200286Meta**](InlineResponse200286Meta.md) |  | [optional] 
+**Items** | Pointer to [**[]InlineResponse200434Items**](InlineResponse200434Items.md) | List of scheduled packet captures | [optional] 
+**Meta** | Pointer to [**InlineResponse200434Meta**](InlineResponse200434Meta.md) |  | [optional] 
 
 ## Methods
 
@@ -53,20 +53,20 @@ HasItems returns a boolean if a field has been set.
 
 ### GetMeta
 
-`func (o *InlineResponse200434) GetMeta() InlineResponse200286Meta`
+`func (o *InlineResponse200434) GetMeta() InlineResponse200434Meta`
 
 GetMeta returns the Meta field if non-nil, zero value otherwise.
 
 ### GetMetaOk
 
-`func (o *InlineResponse200434) GetMetaOk() (*InlineResponse200286Meta, bool)`
+`func (o *InlineResponse200434) GetMetaOk() (*InlineResponse200434Meta, bool)`
 
 GetMetaOk returns a tuple with the Meta field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetMeta
 
-`func (o *InlineResponse200434) SetMeta(v InlineResponse200286Meta)`
+`func (o *InlineResponse200434) SetMeta(v InlineResponse200434Meta)`
 
 SetMeta sets Meta field to given value.
 

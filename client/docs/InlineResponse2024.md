@@ -6,11 +6,11 @@ Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
 **ClusterId** | Pointer to **string** | ID of the cluster | [optional] 
 **Name** | Pointer to **string** | Name of the cluster | [optional] 
-**Uplinks** | Pointer to [**[]InlineResponse20119Uplinks**](InlineResponse20119Uplinks.md) | Uplink settings of the cluster | [optional] 
-**Tunnels** | Pointer to [**[]InlineResponse20119Tunnels**](InlineResponse20119Tunnels.md) | Tunnel settings of the cluster | [optional] 
-**Nameservers** | Pointer to [**InlineResponse20119Nameservers**](InlineResponse20119Nameservers.md) |  | [optional] 
-**PortChannels** | Pointer to [**[]InlineResponse20119PortChannels**](InlineResponse20119PortChannels.md) | Port channel settings of the cluster | [optional] 
-**Devices** | Pointer to [**[]InlineResponse20119Devices**](InlineResponse20119Devices.md) | Devices in the cluster | [optional] 
+**Uplinks** | Pointer to [**[]InlineResponse20120Uplinks**](InlineResponse20120Uplinks.md) | Uplink settings of the cluster | [optional] 
+**Tunnels** | Pointer to [**[]InlineResponse20120Tunnels**](InlineResponse20120Tunnels.md) | Tunnel settings of the cluster | [optional] 
+**Nameservers** | Pointer to [**InlineResponse20120Nameservers**](InlineResponse20120Nameservers.md) |  | [optional] 
+**PortChannels** | Pointer to [**[]InlineResponse20120PortChannels**](InlineResponse20120PortChannels.md) | Port channel settings of the cluster | [optional] 
+**Devices** | Pointer to [**[]InlineResponse20120Devices**](InlineResponse20120Devices.md) | Devices in the cluster | [optional] 
 **Notes** | Pointer to **string** | Notes about cluster | [optional] 
 **Url** | Pointer to **string** | URL to display cluster details | [optional] 
 **Failover** | Pointer to [**OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover**](OrganizationsOrganizationIdCampusGatewayClustersFailoverTargetsFailover.md) |  | [optional] 
@@ -86,20 +86,20 @@ HasName returns a boolean if a field has been set.
 
 ### GetUplinks
 
-`func (o *InlineResponse2024) GetUplinks() []InlineResponse20119Uplinks`
+`func (o *InlineResponse2024) GetUplinks() []InlineResponse20120Uplinks`
 
 GetUplinks returns the Uplinks field if non-nil, zero value otherwise.
 
 ### GetUplinksOk
 
-`func (o *InlineResponse2024) GetUplinksOk() (*[]InlineResponse20119Uplinks, bool)`
+`func (o *InlineResponse2024) GetUplinksOk() (*[]InlineResponse20120Uplinks, bool)`
 
 GetUplinksOk returns a tuple with the Uplinks field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetUplinks
 
-`func (o *InlineResponse2024) SetUplinks(v []InlineResponse20119Uplinks)`
+`func (o *InlineResponse2024) SetUplinks(v []InlineResponse20120Uplinks)`
 
 SetUplinks sets Uplinks field to given value.
 
@@ -111,20 +111,20 @@ HasUplinks returns a boolean if a field has been set.
 
 ### GetTunnels
 
-`func (o *InlineResponse2024) GetTunnels() []InlineResponse20119Tunnels`
+`func (o *InlineResponse2024) GetTunnels() []InlineResponse20120Tunnels`
 
 GetTunnels returns the Tunnels field if non-nil, zero value otherwise.
 
 ### GetTunnelsOk
 
-`func (o *InlineResponse2024) GetTunnelsOk() (*[]InlineResponse20119Tunnels, bool)`
+`func (o *InlineResponse2024) GetTunnelsOk() (*[]InlineResponse20120Tunnels, bool)`
 
 GetTunnelsOk returns a tuple with the Tunnels field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetTunnels
 
-`func (o *InlineResponse2024) SetTunnels(v []InlineResponse20119Tunnels)`
+`func (o *InlineResponse2024) SetTunnels(v []InlineResponse20120Tunnels)`
 
 SetTunnels sets Tunnels field to given value.
 
@@ -136,20 +136,20 @@ HasTunnels returns a boolean if a field has been set.
 
 ### GetNameservers
 
-`func (o *InlineResponse2024) GetNameservers() InlineResponse20119Nameservers`
+`func (o *InlineResponse2024) GetNameservers() InlineResponse20120Nameservers`
 
 GetNameservers returns the Nameservers field if non-nil, zero value otherwise.
 
 ### GetNameserversOk
 
-`func (o *InlineResponse2024) GetNameserversOk() (*InlineResponse20119Nameservers, bool)`
+`func (o *InlineResponse2024) GetNameserversOk() (*InlineResponse20120Nameservers, bool)`
 
 GetNameserversOk returns a tuple with the Nameservers field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetNameservers
 
-`func (o *InlineResponse2024) SetNameservers(v InlineResponse20119Nameservers)`
+`func (o *InlineResponse2024) SetNameservers(v InlineResponse20120Nameservers)`
 
 SetNameservers sets Nameservers field to given value.
 
@@ -161,20 +161,20 @@ HasNameservers returns a boolean if a field has been set.
 
 ### GetPortChannels
 
-`func (o *InlineResponse2024) GetPortChannels() []InlineResponse20119PortChannels`
+`func (o *InlineResponse2024) GetPortChannels() []InlineResponse20120PortChannels`
 
 GetPortChannels returns the PortChannels field if non-nil, zero value otherwise.
 
 ### GetPortChannelsOk
 
-`func (o *InlineResponse2024) GetPortChannelsOk() (*[]InlineResponse20119PortChannels, bool)`
+`func (o *InlineResponse2024) GetPortChannelsOk() (*[]InlineResponse20120PortChannels, bool)`
 
 GetPortChannelsOk returns a tuple with the PortChannels field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetPortChannels
 
-`func (o *InlineResponse2024) SetPortChannels(v []InlineResponse20119PortChannels)`
+`func (o *InlineResponse2024) SetPortChannels(v []InlineResponse20120PortChannels)`
 
 SetPortChannels sets PortChannels field to given value.
 
@@ -186,20 +186,20 @@ HasPortChannels returns a boolean if a field has been set.
 
 ### GetDevices
 
-`func (o *InlineResponse2024) GetDevices() []InlineResponse20119Devices`
+`func (o *InlineResponse2024) GetDevices() []InlineResponse20120Devices`
 
 GetDevices returns the Devices field if non-nil, zero value otherwise.
 
 ### GetDevicesOk
 
-`func (o *InlineResponse2024) GetDevicesOk() (*[]InlineResponse20119Devices, bool)`
+`func (o *InlineResponse2024) GetDevicesOk() (*[]InlineResponse20120Devices, bool)`
 
 GetDevicesOk returns a tuple with the Devices field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
 ### SetDevices
 
-`func (o *InlineResponse2024) SetDevices(v []InlineResponse20119Devices)`
+`func (o *InlineResponse2024) SetDevices(v []InlineResponse20120Devices)`
 
 SetDevices sets Devices field to given value.
 

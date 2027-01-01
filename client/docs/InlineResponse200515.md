@@ -4,9 +4,12 @@
 
 Name | Type | Description | Notes
 ------------ | ------------- | ------------- | -------------
-**CertificateAuthorityId** | Pointer to **string** | The ID of the Certificate Authority | [optional] 
-**Status** | Pointer to **string** | The status of the Certificate Authority | [optional] 
-**Contents** | Pointer to **string** | The PEM encoded contents of the Certificate Authority - with newlines as \&quot; \&quot;. Contents can be null, if the cert has not yet been generated. | [optional] 
+**AccessPoints** | Pointer to **[]string** | Device types in Access Points category | [optional] 
+**Switches** | Pointer to **[]string** | Device types in Switches category | [optional] 
+**Cameras** | Pointer to **[]string** | Device types in Cameras category | [optional] 
+**Sensors** | Pointer to **[]string** | Device types in Sensors category | [optional] 
+**SecurityAppliances** | Pointer to **[]string** | Device types in Security Appliances category | [optional] 
+**CellularGateways** | Pointer to **[]string** | Device types in Cellular Gateways category | [optional] 
 
 ## Methods
 
@@ -27,80 +30,155 @@ NewInlineResponse200515WithDefaults instantiates a new InlineResponse200515 obje
 This constructor will only assign default values to properties that have it defined,
 but it doesn't guarantee that properties required by API are set
 
-### GetCertificateAuthorityId
+### GetAccessPoints
 
-`func (o *InlineResponse200515) GetCertificateAuthorityId() string`
+`func (o *InlineResponse200515) GetAccessPoints() []string`
 
-GetCertificateAuthorityId returns the CertificateAuthorityId field if non-nil, zero value otherwise.
+GetAccessPoints returns the AccessPoints field if non-nil, zero value otherwise.
 
-### GetCertificateAuthorityIdOk
+### GetAccessPointsOk
 
-`func (o *InlineResponse200515) GetCertificateAuthorityIdOk() (*string, bool)`
+`func (o *InlineResponse200515) GetAccessPointsOk() (*[]string, bool)`
 
-GetCertificateAuthorityIdOk returns a tuple with the CertificateAuthorityId field if it's non-nil, zero value otherwise
+GetAccessPointsOk returns a tuple with the AccessPoints field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetCertificateAuthorityId
+### SetAccessPoints
 
-`func (o *InlineResponse200515) SetCertificateAuthorityId(v string)`
+`func (o *InlineResponse200515) SetAccessPoints(v []string)`
 
-SetCertificateAuthorityId sets CertificateAuthorityId field to given value.
+SetAccessPoints sets AccessPoints field to given value.
 
-### HasCertificateAuthorityId
+### HasAccessPoints
 
-`func (o *InlineResponse200515) HasCertificateAuthorityId() bool`
+`func (o *InlineResponse200515) HasAccessPoints() bool`
 
-HasCertificateAuthorityId returns a boolean if a field has been set.
+HasAccessPoints returns a boolean if a field has been set.
 
-### GetStatus
+### GetSwitches
 
-`func (o *InlineResponse200515) GetStatus() string`
+`func (o *InlineResponse200515) GetSwitches() []string`
 
-GetStatus returns the Status field if non-nil, zero value otherwise.
+GetSwitches returns the Switches field if non-nil, zero value otherwise.
 
-### GetStatusOk
+### GetSwitchesOk
 
-`func (o *InlineResponse200515) GetStatusOk() (*string, bool)`
+`func (o *InlineResponse200515) GetSwitchesOk() (*[]string, bool)`
 
-GetStatusOk returns a tuple with the Status field if it's non-nil, zero value otherwise
+GetSwitchesOk returns a tuple with the Switches field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetStatus
+### SetSwitches
 
-`func (o *InlineResponse200515) SetStatus(v string)`
+`func (o *InlineResponse200515) SetSwitches(v []string)`
 
-SetStatus sets Status field to given value.
+SetSwitches sets Switches field to given value.
 
-### HasStatus
+### HasSwitches
 
-`func (o *InlineResponse200515) HasStatus() bool`
+`func (o *InlineResponse200515) HasSwitches() bool`
 
-HasStatus returns a boolean if a field has been set.
+HasSwitches returns a boolean if a field has been set.
 
-### GetContents
+### GetCameras
 
-`func (o *InlineResponse200515) GetContents() string`
+`func (o *InlineResponse200515) GetCameras() []string`
 
-GetContents returns the Contents field if non-nil, zero value otherwise.
+GetCameras returns the Cameras field if non-nil, zero value otherwise.
 
-### GetContentsOk
+### GetCamerasOk
 
-`func (o *InlineResponse200515) GetContentsOk() (*string, bool)`
+`func (o *InlineResponse200515) GetCamerasOk() (*[]string, bool)`
 
-GetContentsOk returns a tuple with the Contents field if it's non-nil, zero value otherwise
+GetCamerasOk returns a tuple with the Cameras field if it's non-nil, zero value otherwise
 and a boolean to check if the value has been set.
 
-### SetContents
+### SetCameras
 
-`func (o *InlineResponse200515) SetContents(v string)`
+`func (o *InlineResponse200515) SetCameras(v []string)`
 
-SetContents sets Contents field to given value.
+SetCameras sets Cameras field to given value.
 
-### HasContents
+### HasCameras
 
-`func (o *InlineResponse200515) HasContents() bool`
+`func (o *InlineResponse200515) HasCameras() bool`
 
-HasContents returns a boolean if a field has been set.
+HasCameras returns a boolean if a field has been set.
+
+### GetSensors
+
+`func (o *InlineResponse200515) GetSensors() []string`
+
+GetSensors returns the Sensors field if non-nil, zero value otherwise.
+
+### GetSensorsOk
+
+`func (o *InlineResponse200515) GetSensorsOk() (*[]string, bool)`
+
+GetSensorsOk returns a tuple with the Sensors field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSensors
+
+`func (o *InlineResponse200515) SetSensors(v []string)`
+
+SetSensors sets Sensors field to given value.
+
+### HasSensors
+
+`func (o *InlineResponse200515) HasSensors() bool`
+
+HasSensors returns a boolean if a field has been set.
+
+### GetSecurityAppliances
+
+`func (o *InlineResponse200515) GetSecurityAppliances() []string`
+
+GetSecurityAppliances returns the SecurityAppliances field if non-nil, zero value otherwise.
+
+### GetSecurityAppliancesOk
+
+`func (o *InlineResponse200515) GetSecurityAppliancesOk() (*[]string, bool)`
+
+GetSecurityAppliancesOk returns a tuple with the SecurityAppliances field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetSecurityAppliances
+
+`func (o *InlineResponse200515) SetSecurityAppliances(v []string)`
+
+SetSecurityAppliances sets SecurityAppliances field to given value.
+
+### HasSecurityAppliances
+
+`func (o *InlineResponse200515) HasSecurityAppliances() bool`
+
+HasSecurityAppliances returns a boolean if a field has been set.
+
+### GetCellularGateways
+
+`func (o *InlineResponse200515) GetCellularGateways() []string`
+
+GetCellularGateways returns the CellularGateways field if non-nil, zero value otherwise.
+
+### GetCellularGatewaysOk
+
+`func (o *InlineResponse200515) GetCellularGatewaysOk() (*[]string, bool)`
+
+GetCellularGatewaysOk returns a tuple with the CellularGateways field if it's non-nil, zero value otherwise
+and a boolean to check if the value has been set.
+
+### SetCellularGateways
+
+`func (o *InlineResponse200515) SetCellularGateways(v []string)`
+
+SetCellularGateways sets CellularGateways field to given value.
+
+### HasCellularGateways
+
+`func (o *InlineResponse200515) HasCellularGateways() bool`
+
+HasCellularGateways returns a boolean if a field has been set.
 
 
 [[Back to Model list]](../README.md#documentation-for-models) [[Back to API list]](../README.md#documentation-for-api-endpoints) [[Back to README]](../README.md)
